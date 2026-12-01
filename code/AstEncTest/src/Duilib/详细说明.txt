@@ -1,0 +1,10 @@
+duilib bkimage 属性
+<Attribute name="bkimage" default="" type="STRING" comment="背景图片,如(bk.bmp或file='aaa.jpg' res='' restype='0' dest='0,0,0,0' source='0,0,0,0' corner='0,0,0,0' mask='#FF0000' fade='255' hole='false' xtiled='false' ytiled='false')"/>
+file.相对名字。
+dest    你要放在这个控件的哪里。如果不设就是整个控件 。
+source   图片的位置。想在控件上画出来图片的哪一块。这一个也可随便坐标。
+corner   这是九宫格画法的坐标。形如"20,30,40,50" 就是取图片的(左+20,上+30，右-40，下-50）这一区域进行拉伸处理。
+mask   如位图，要去掉某一颜色。
+fade,  透明,
+hole,ytiled,xtiled,xtitle平行拉伸。
+另外insert 是内部内容相对位置
