@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="680,440" caption="0,0,0,48" roundcorner="0,0" >  
+	
+
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\scrollbar.xml" />    
+	<Include source="xml\S1Control.xml" />   
+
+    <VerticalLayout bkcolor="FFE8EBEC" name="ui_frame" bordersize="1,1,1,1" bordercolor="#ff7b7b7b">
+    	
+		<Include source="occ\OccUI_CmdTitle.xml" />             	
+		
+
+		  <VerticalLayout>		
+			
+        </VerticalLayout>
+
+		<HorizontalLayout height="48">
+    		
+    		<Button name="closebtn" text="关闭"  style="s1_style_btn_确认1" float="true"  float8="0,0,0"/>
+    	</HorizontalLayout>	
+
+	</VerticalLayout>
+</Window>

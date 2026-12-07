@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="400,120" caption="0,0,0,28" sizebox="4,4,4,4" roundcorner="0,0" alpha1="230" >  
+	
+
+	<Include source="sceneset\Style.xml" />   
+    <Include source="xml\scrollbar.xml" />         	
+    <VerticalLayout bkcolor="ff487391" inset="1,1,1,1" name="ui_frame" bordersize="1,1,1,1" bordercolor="#ff7487391" bkimage1="file='skin\platform\bk3.png'" padding="0,0,0,0" >	   			
+		<Include source="xml\FrameTitle.xml" name="Title" />   
+		<VerticalLayout bkcolor="fff0f0f0" >
+
+			<HorizontalLayout bkcolor="ffD6D6D6">			
+				<RichEdit name="ui_edit" readonly="true"  />
+		    </HorizontalLayout  >		
+	    	<HorizontalLayout height="48" > 			
+				<Button name="okbtn"  text="确定" style="btn_round_rect" width="80" fontid="wryh_14" float="true" float8="0,0,0" height="24" />									
+			</HorizontalLayout  >		 
+		</VerticalLayout>			  	
+
+	</VerticalLayout>
+</Window>

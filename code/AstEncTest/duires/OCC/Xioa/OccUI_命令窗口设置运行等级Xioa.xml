@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="426,340" caption="0,0,0,48" roundcorner="0,0" >  
+	
+
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\scrollbar.xml" />    
+	<Include source="xml\S1Control.xml" />   
+	<Include source="xml\xp_style.xml" />   
+    <VerticalLayout bkcolor="FFF0F0F0" name="ui_frame" bordersize="1" bordercolor="#FFD4D4D4"> 
+		<Include source="occ\Xioa\OccUI_CmdTitleXioa.xml" />              	
+
+		<Include source="occ\Xioa\OccUI_CmdHeadXioa.xml"  />       	
+
+		<VerticalLayout name="tab" inset="10,5,10,0">
+			
+			<List name="ui_list_info" style="style_list_routeXioa" height="0" 
+			bkcolor="FFF0F0F0" inset="5,5,0,0" itemselectedtextcolor="FFFFFFFF" 
+			itemcheckimgsize="13,13" itemfontid="Xioa_5">
+	            <ListHeader >
+	                <ListHeaderItem text="下一站台" sepcolor="FFD4D4D4" sepwidth="1" width="120"  />
+	                <ListHeaderItem text="运行等级" sepcolor="FFD4D4D4" sepwidth="1" width="120" />     
+	                <ListHeaderItem text="一次有效" sepcolor="FFD4D4D4" sepwidth="1" width="120" />         
+	            </ListHeader>
+	        </List>      	    
+
+		</VerticalLayout>	
+
+		<Include source="occ\Xioa\OccUI_CmdBottomXioa.xml" height="48" />      
+
+	</VerticalLayout>
+</Window>

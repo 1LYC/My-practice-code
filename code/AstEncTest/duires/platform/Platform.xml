@@ -1,0 +1,100 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="1920,1080" caption="0,0,0,40" sizebox="4,4,4,4" roundcorner="0,0" >   
+  
+
+    
+
+	<Include source="platform\PlatformStyle.xml" />   
+    <Include source="xml\scrollbar.xml" />   
+		
+
+	<VerticalLayout name="ui_frame"  bkcolor="FF487391"  >			
+
+		<HorizontalLayout   >		
+
+			<!-- 最左边 -->
+			<VerticalLayout  width="180">	 
+				
+				<HorizontalLayout height="60" >	
+					<HeadIcon mouse="true" height="43" width="43" bkcolor="FFffffff" padding="5,5,0,0"  adjust="false" pencolor="FF123456" penwidth="1" bkimage="skin\title\xkicon.png" />
+					<Label text="OCC教员系统" textcolor="#FFFFFFFF" align="left" valign="vcenter" fontid="wryh_20"/>	
+				</HorizontalLayout >
+						
+				<VerticalLayout name="ui_menu" bkcolor="FF487391" visible="true" >
+
+					<Control height="100" />
+					<Option name="ui_op_page_course"  text="实训课程" style="style_page_op" group="ui_tab_page" selected="true" bkimage="file='Skin\s1tch\page\实训场景1.png' pos8='1,5,0,24,24' " selectedforeimage="file='Skin\s1tch\page\实训场景2.png' pos8='1,5,0,24,24' "  />		
+					<Option name="ui_op_page_device"  text="设备状态" style="style_page_op" group="ui_tab_page"  bkimage="file='Skin\s1tch\page\设备状态1.png' pos8='1,5,0,24,24' " selectedforeimage="file='Skin\s1tch\page\设备状态2.png' pos8='1,5,0,24,24' "   />		
+					<Option name="ui_op_page_user"  text="人员信息" style="style_page_op" group="ui_tab_page"  bkimage="file='Skin\s1tch\page\人员信息1.png' pos8='1,5,0,24,24' " selectedforeimage="file='Skin\s1tch\page\人员信息2.png' pos8='1,5,0,24,24' "  />		
+					<Option name="ui_op_page_record"  text="实训记录" style="style_page_op" group="ui_tab_page"  bkimage="file='Skin\s1tch\page\课程记录1.png' pos8='1,5,0,24,24' " selectedforeimage="file='Skin\s1tch\page\课程记录2.png' pos8='1,5,0,24,24' "  />		
+					
+					
+					<Control  />	
+
+
+					<VerticalLayout height="120">
+
+						<Button name="ui_btn_test"  text="测试" style="s1_style_btn_确认1" width="120" font="6"  visible="false"/>	
+
+						<Button name="closebtn" height="24" text="退出" align="left" valign="vcenter" textpadding="83,0,0,0" textcolor="FFFFFFFF" selectedtextcolor="FF000000" fontid="wryh_20" selectedbkcolor="FFFFFFFF" selected="true" allwayforeimage="file='Skin\icon\btnclose1.png' pos8='1,45,0,28,28' " />		
+					</VerticalLayout>	
+				</VerticalLayout>	
+
+
+			</VerticalLayout>			
+
+			<!-- 右大块	 -->
+			<VerticalLayout  bkimage="file='skin\platform\bk3.png'" padding="0,2,0,0" >	    
+				
+				<!-- 顶部标题 -->
+				<HorizontalLayout  height="80" inset="35,0,0,0" >	
+					<Label name="ui_label_head" text="实训课程" textcolor="#FF487391" align="left" valign="vcenter" fontid="wryh_28_1"/>	
+					<VerticalLayout inset="30,0,34,0">
+						<Control />
+						<Label name="ui_label_user" bkcolor="0000FF00" fontid="wryh_20_1" textcolor="FF487391" text="用户：test" align="right" valign="vcenter" />	
+						<Control height="10"/>
+						<Label name="ui_label_systermtime" bkcolor="0000FF00" height="24" fontid="wryh_20_1" textcolor="FF487391" text="2024/9/24 13:36:02 星期二" align="right" valign="vcenter" />									
+					</VerticalLayout  >	
+				</HorizontalLayout  >	  
+				
+				<!-- 主内容显示 -->
+				<VerticalLayout inset="30,0,30,30">	   
+					<TabLayout name="ui_tab_page" selectedid="0"  > 		
+						<Include source="platform\PageCenter.xml" />  					
+						<Include source="platform\PageDevice.xml" /> 
+						<Include source="platform\PageUser.xml" />  	
+						<Include source="platform\PageRecord.xml" />  
+					</TabLayout > 		  	 	
+				</VerticalLayout >	 		
+
+			</VerticalLayout>	    	 
+			
+		
+		</HorizontalLayout>
+
+		<!-- 底部5大按钮 -->
+		<HorizontalLayout inset="0,2,0,2" height="36" name="ui_bottom"  >    
+			<Control  width="180" />	 
+			<Control />   	
+			<HorizontalLayout width="495"  >
+				<CheckBox name="ui_check_pop_ats" text="站场图" style="style_check_pop" font="6" textcolor="ffffffff" />	    	
+				<Control width="5"/>
+				<CheckBox name="ui_check_pop_isc" text="电环图" style="style_check_pop" font="6" textcolor="ffffffff" />	  	    
+				<Control width="5"/>   						    			
+				<CheckBox name="ui_check_pop_pla" text="计划图"  style="style_check_pop"  font="6" textcolor="ffffffff" />	  	
+				<Control width="5"/>    		
+				<CheckBox name="ui_check_pop_vir" text="操控台"  style="style_check_pop"  font="6" textcolor="ffffffff" />	  	
+				<Control width="5"/>    					 			
+				<CheckBox name="ui_check_pop_mnt" text="终端机" style="style_check_pop" font="6" textcolor="ffffffff" />	  	
+			</HorizontalLayout>					
+			<Control />   	
+		</HorizontalLayout>		 	
+
+
+
+		<HorizontalLayout name="ui_forbid" float="true" bkcolor="99000000" visible="false"  >    
+
+		</HorizontalLayout   >    	
+	</VerticalLayout  >	    	 
+
+</Window>

@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window>
+	<OperateItem height="36" bordersize="1,1,1,1" inset="1,1,1,1" bordercolor="009B9B9B" >			
+		<HorizontalLayout height="24">	
+			<Label style="label_edit" name="ui_label_num" text="1"  width="48" />			
+			<Label style="label_edit" name="ui_label_time" text="1" width="80" />		
+			<Label style="label_edit" name="ui_label_wst" text="1"  width="200" />		
+			<Label style="label_edit" name="ui_label_log" text="1"  width="0" />		
+			<Label style="label_edit" name="ui_label_acc" text="1" width="160" />			
+		</HorizontalLayout>	
+	</OperateItem>		
+</Window >

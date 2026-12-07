@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="900,600" caption="0,0,0,28" sizebox="4,4,4,4" roundcorner="15,15" >  
+	
+
+	<Include source="platform\PlatformStyle.xml" />   
+    <Include source="xml\scrollbar.xml" />   
+
+     <VerticalLayout name="ui_frame" bkcolor="FFd6d6d6"  inset="2,0,2,2">    	
+	<!--VerticalLayout bkcolor="FFE8EBEC" name="ui_frame" bordersize="1,1,1,1" bordercolor="#ff7b7b7b"  inset="30,30,30,30"-->    		
+    	<Include source="platform\PlatTitle.xml" />
+        <VerticalLayout>	
+        	<VerticalLayout  height="50"  bkcolor="FFF0F0F0">		
+				<HorizontalLayout height="60" inset="0,18,0,18">
+					<HorizontalLayout  width="300">
+						<Label style="label_edit" text="课程名称：" align="center" width="100" />	
+						<Edit style="style_edit"  name="ui_GroupInfo_course" tipvalue=""    />										
+					</HorizontalLayout>
+					<HorizontalLayout  width="300">
+						<Label style="label_edit" text="案例组名称：" align="center" width="100" />	
+						<Edit style="style_edit"  name="ui_GroupInfo_name" tipvalue=""    />										
+					</HorizontalLayout>
+					<Control />				
+				</HorizontalLayout>
+			</VerticalLayout>
+
+			<HorizontalLayout  height="0"  bkimage="file='skin\platform\white214_round_rect.png' corner='12,12,12,12' " >		
+				<List name="ui_GroupInfo_list" style="style_list_1" itemalign="center" bkcolor="FFF0F0F0" header="show" bordercolor="FF283C9D" itemfontid="课程表头" itemselectedbkcolor="FFCD7F32" bordercolor="00283C9D" >	
+					<ListHeader height="32" menu="true" bkcolor="FF487391" >					
+						<ListHeaderItem text="序号"  style="style_list_header" width="50" />	
+						<ListHeaderItem text="车站"  style="style_list_header" />								
+						<ListHeaderItem text="设备名称"  style="style_list_header" />	
+						<ListHeaderItem text="点名称"  style="style_list_header" />	
+						<ListHeaderItem text="设置状态"  style="style_list_header"  width="100" />												
+						<ListHeaderItem text="延时"  style="style_list_header"  width="50" />			
+					</ListHeader>
+				</List>
+			</HorizontalLayout>
+        </VerticalLayout>
+	</VerticalLayout>
+</Window>

@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="600,480" caption="0,0,0,30" sizebox="4,4,4,4" roundcorner="0,0" mininfo="1440,900" PreSkin1="atshelper" > 
+  
+
+    <Include source="atshelper\ATSHelperStyle.xml" />   
+
+	<HorizontalLayout name="ui_frame" bkcolor="FF687CCD"  inset="20,20,20,20">	
+
+
+		
+		<MyLabel name="DD1"  padding1="10,10,10,10" textpadding="5,5,5,5" align="right" valign="top" text="asdfasdfasdfasdfasdfasdfasdfasdfasdfasdfasdf" width="200" textcolor="#FF7b7b7b" font="3" bordersize="1" bordercolor="ffff0000" borderround="10,10"  bkcolor="FF000000" />			
+
+		<Control width="10" />
+
+
+		<MyLabel name="DD2"  padding1="10,10,10,10" textpadding="5,5,5,5" align="right" valign="top" text="asdfasdfasdfasdfasdfasdfasdfasdfasdfasdfasdf" width="200" textcolor="#FF7b7b7b" font="3" bordersize="1" bordercolor="ff00FF00" borderround="10,10"  bkcolor="FFFFFFFF" />			
+
+						
+
+		<VerticalLayout>							
+			<Control bkimage="atshelper\skin\拨出.png" width="32" height="32"/>
+		</VerticalLayout>		
+
+
+
+	</HorizontalLayout>
+</Window>

@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="1024,600" caption="0,0,0,28" sizebox="4,4,4,4" roundcorner="0,0" >  
+	
+
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\scrollbar.xml" />    
+	<Include source="xml\S1Control.xml" />   
+
+    <VerticalLayout bkcolor="FFE8EBEC" name="ui_frame" bordersize="1,1,1,1" bordercolor="#ff7b7b7b">    	
+		
+		 <HorizontalLayout height="28">		
+		 	<Label name="ui_title" text="无标题" align="left" valign="vcenter" textcolor="FF222222" fontid="wryh_14" width="300" textpadding="5,0,0,0"/>	
+
+
+		 	<Control />
+			<HorizontalLayout width="74" inset="0,2,0,0">
+			 	<Control />
+				<Container width="23" height="19" visible="false">
+					<Button name="minbtn"  width="23" height="19" normalimage="skin\title\btn_mini_normal.png" hotimage="skin\title\btn_mini_highlight.png" disabledimage="file='skin\title\btn_mini_normal.png'" />
+				</Container>					
+				<Container width="23" height="19" >
+					<Button name="maxbtn" width="23" height="19" enabled="true" normalimage="skin\title\btn_max_normal.png" hotimage="skin\title\btn_max_highlight.png" />
+					<Button name="restorebtn" width="23" height="19" visible="false" normalimage="skin\title\btn_restore_normal.png" hotimage="skin\title\btn_restore_highlight.png" />
+				</Container>	
+
+				
+				<Container width="23" height="19" >		
+					<Button name="closebtn" width="23" height="19" normalimage="skin\title\btn_close_normal.png" hotimage="skin\title\btn_close_highlight.png" />
+				</Container>						
+			</HorizontalLayout>   	
+
+		 </HorizontalLayout>				
+      
+
+        <HVLayout  vscrollbar="true" hscrollbar="true" bkcolor="FF000000" > 		
+ 
+			 <Control width="1490"  height="1049" bkcolor="FF7B7B7B"  bkimage="skin\s1\图元说明.png" padding="20,20,20,20"/>
+			
+		 </HVLayout>	   	
+    	
+
+	</VerticalLayout>
+</Window>

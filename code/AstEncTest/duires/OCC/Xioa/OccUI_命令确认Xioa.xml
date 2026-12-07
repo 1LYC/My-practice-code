@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="380,240" caption="0,0,0,48" roundcorner="0,0" >  
+	
+
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\S1Control.xml" />   
+    <Include source="xml\scrollbar.xml" />   
+    <VerticalLayout bkcolor="FFF0F0F0" name="ui_frame" bordersize="1" bordercolor="#FFD4D4D4">    	
+		<Include source="occ\Xioa\OccUIPopupTitleXioa.xml" />  
+    	<VerticalLayout inset="15,15,15,0" > 
+
+            <RichEdit name="ui_rich_text" word_wrap="true"  textcolor="#FFA0A0A0"  text="asdfasdfasdfasdfsa"  bordercolor="FFD4D4D4" bordersize="1" inset="4,4,4,4" multiline="true" autovscroll="true" readonly="true" wantreturn="true" wantctrlreturn="true" menu="true" vscrollbar="true" keepshowvs="true" hscrollbar="false"   keepshowhs="true"  vscrollbarstyle="VScrollBarS1" hscrollbarstyle="HScrollBarS1" enabled="false" fontid="Xioa_5" />  
+
+    	</VerticalLayout>	
+    	<Include source="occ\OccUIPopupBottom.xml" />  
+	</VerticalLayout>
+</Window>

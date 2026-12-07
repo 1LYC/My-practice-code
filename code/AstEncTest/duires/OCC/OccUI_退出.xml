@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="300,200" caption="0,0,0,48" roundcorner="0,0" >  
+	
+
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\S1Control.xml" />   
+    <Include source="xml\scrollbar.xml" />   
+    <VerticalLayout bkcolor="FFF0F0F0" name="ui_frame" bordersize="1,1,1,1" bordercolor="#ff7b7b7b">    	
+		<Include source="occ\OccUI_CmdTitle.xml" />        
+    	<VerticalLayout inset="0,0,0,0" > 
+            <Label style="s1_style_label_静文本1" align="left" valign="vcenter" textpadding="24,0,0,0"  text="请输入登录密码退出：" height="24" />     
+           
+            <HorizontalLayout >                       
+                <Edit name="ui_edit_pswd" style="s1_style_edit_编辑框1" text="唯亭站"  width="190"  height="28" float="true" float8="0,0,0"  password="true" numberonly="true"/>            
+            </HorizontalLayout>  
+           
+
+    	</VerticalLayout>	
+        <Include source="occ\OccUI_CmdBottom.xml"  />    
+	</VerticalLayout>
+</Window>

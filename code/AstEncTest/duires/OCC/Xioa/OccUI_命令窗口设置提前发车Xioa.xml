@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="262,200" caption="0,0,0,48" roundcorner="0,0" >  
+	
+
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\scrollbar.xml" />    
+	<Include source="xml\S1Control.xml" />   
+
+    <VerticalLayout bkcolor="FFE8EBEC" name="ui_frame">
+    	
+		<Include source="occ\Xioa\OccUI_CmdTitleXioa.xml" />              	
+
+		<Include source="occ\Xioa\OccUI_CmdHeadXioa.xml"  />       	
+		<VerticalLayout padding="10,0,10,0"  inset="10,21,10,10" height="80"  groupboxstyle="xp_style_groupbox" groupboxtext="范围"  >    			
+			<HorizontalLayout inset="10,10,10,0" >
+				<Option name="ui_op_up_dock" style="xp_style_radio_Xioa" padding="0,10,0,0" text="本站台上行" width="90" group="way" selected="true"/>
+				<Option name="ui_op_dn_dock" style="xp_style_radio_Xioa" padding="10,10,0,0" text="本站台下行" width="90" group="way" />
+			</HorizontalLayout>		
+		</VerticalLayout>	
+		
+		<Include source="occ\Xioa\OccUI_CmdBottomXioa.xml" height="0" />      
+
+	</VerticalLayout>
+</Window>

@@ -18,7 +18,7 @@ protected:
 	virtual void OnRelease();
 	virtual CWindowBase * CreateMainWnd();
 	virtual void OnShowMainWnd();
-	virtual bool GetMutex(LPCTSTR name,LPCTSTR error);
+	virtual bool GetMutex(LPTSTR name,LPTSTR error);
 	virtual void OnProcessEvent();
 	void OnForceKill();
 private:

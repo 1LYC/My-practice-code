@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window>
+
+
+	<Style name="style_label" value="test=&quot; 0
+    &quot; align=&quot;left
+    &quot; valign=&quot;vcenter
+    &quot; textcolor=&quot;FF9b9b9b
+    &quot; selectedtextcolor=&quot;FF00a000
+    &quot; fontid=&quot;wryh_14
+    &quot; padding=&quot;0,0,0,0
+    &quot; textpadding=&quot;0,0,0,0       
+    &quot; width=&quot;100      
+    &quot; bkcolor=&quot;FFffffff
+    &quot; bkcolor2=&quot;FF9DABD4         
+    &quot; bordersize=&quot;1,1,1,1         
+    &quot; bordercolor=&quot;FF9B9B9B       
+
+    &quot;" />      
+
+  <RecordItem height="40"  name="RecordItem"   >
+
+  	<VerticalLayout >
+		<HorizontalLayout  >
+
+			<Label align="center" valign="vcenter" width="40"  text="1" fontid="wryh_12" textcolor="FF000000" height="40" bordersize="1,1,1,1" bordercolor="FF9B9B9B"  />	
+			<VerticalLayout >
+
+				<Label align="center" valign="vcenter" width="0"  text="安全调度规范" fontid="wryh_12" textcolor="FF000000"   bkcolor="FFffffff" bkcolor2="FF9DABD4" bordersize="1,1,1,1" bordercolor="FF9B9B9B"  />		
+				<HorizontalLayout  >
+
+							
+						<Label align="center" valign="vcenter" width="80"  text="张三" fontid="wryh_12" textcolor="FF000000" bordersize="1,1,1,1" bordercolor="FF9B9B9B"  />					
+
+					
+						<Label align="center" valign="vcenter" width="0"  text="调度/1班" fontid="wryh_12" textcolor="FF000000" bordersize="1,1,1,1" bordercolor="FF9B9B9B"  />			
+							
+
+								
+						<Label align="center" valign="vcenter" width="40"  text="90" fontid="wryh_12" textcolor="FF000000" bordersize="1,1,1,1" bordercolor="FF9B9B9B"  />	
+					
+
+								
+						<Label align="center" valign="vcenter" width="100"  text="2025.02.03" fontid="wryh_12" textcolor="FF000000" bordersize="1,1,1,1" bordercolor="FF9B9B9B"  />			
+					
+				</HorizontalLayout  >		
+			</VerticalLayout  >	
+		</HorizontalLayout  >	
+
+		
+	</VerticalLayout  >	
+  </RecordItem>
+</Window>
+
+
+<!--?xml version="1.0" encoding="UTF-8"?>
+<Window>
+  <RecordItem height="40"  name="RecordItem" >
+
+	<HorizontalLayout  >
+
+		<Label align="center" valign="vcenter" width="40"  text="1" fontid="wryh_12" textcolor="FF000000" height="40" />
+		<VerticalLayout >
+
+			<Label align="center" valign="vcenter" width="0"  text="安全调度规范" fontid="wryh_12" textcolor="FF000000" />		
+			<HorizontalLayout  >
+
+				<HorizontalLayout width="80" >				
+					<Label align="left" valign="vcenter" width="0"  text="张三" fontid="wryh_12" textcolor="FF000000" />			
+				</HorizontalLayout  >
+
+				<HorizontalLayout width="100" >				
+					<Label align="left" valign="vcenter" width="0"  text="调度/1班" fontid="wryh_12" textcolor="FF000000" />			
+				</HorizontalLayout  >			
+
+				<HorizontalLayout width="40" >				
+					<Label align="left" valign="vcenter" width="0"  text="90" fontid="wryh_12" textcolor="FF000000" />			
+				</HorizontalLayout  >	
+
+				<HorizontalLayout width="100" >				
+					<Label align="left" valign="vcenter" width="0"  text="2025.02.03" fontid="wryh_12" textcolor="FF000000" />			
+				</HorizontalLayout  >	
+			</HorizontalLayout  >
+			<HorizontalLayout  >
+			</HorizontalLayout  >
+		</VerticalLayout  >	
+	</HorizontalLayout  >	
+	<Control height="1"  float="true" float8="7,0,0" width="0" bkcolor="667F7F7F"  />			
+			
+  </RecordItem>
+</Window-->

@@ -1,0 +1,1461 @@
+<?xml version="1.0" encoding="utf-8"  ?>
+<Window size="1000,900" caption="0,0,0,30">
+	<Font name="新宋体" size="50" bold="true" />
+	<Font name="新宋体" size="20" bold="true" />
+	<Font name="微软雅黑" size="60" bold="true" />
+	<Font name="新宋体" size="15" />
+	
+	
+	<Include source="xml\scrollbar1.xml" />    
+	<Include source="xml\ButtonStyle.xml" />
+	
+	<VerticalLayout name="ui_frame" bkcolor="FF687CCD" inset="1,1,1,1" >
+		<VerticalLayout bkcolor="FF283C9D">
+			<Include source="xml\FrameTitle.xml" />
+			<VerticalLayout inset="1,1,1,1" bkcolor="FFFFFFFF" vscrollbar="true">
+				<VerticalLayout name="home_page" height="900">
+					<HorizontalLayout width = "180" height="100">
+						<Control bkimage="skin\logo\xa1.png" />
+					</HorizontalLayout>
+					
+					<HorizontalLayout height="80">
+						<Label align="center" valign="bottom" text="西安地铁运营分公司生产记录台账" textcolor="FF000000" font="0" />
+					</HorizontalLayout>
+					
+					<HorizontalLayout height="50" inset="0,0,30,0" bordersize="0,0,0,2" bordercolor="FF000000">
+						<Label padding="0,0,0,10" align="right" valign="bottom" text="XDY/JL-KY-ZW-SC-005" textcolor="FF000000" font="1" />
+					</HorizontalLayout>
+					
+					<HorizontalLayout>
+						<Label align="center" valign="center" text="当班登记交接本" textcolor="FF000000" font="2" />
+					</HorizontalLayout>
+					
+					<VerticalLayout height="100">
+						<HorizontalLayout>
+							<Control />
+							<HorizontalLayout width="600">
+								<Label align="center" width="20" text="自" font="1" textcolor="FF000000" />
+								<Edit align="center" bordersize="0,0,0,1" bordercolor="FF000000" font="1" />
+								<Label align="center" width="20" text="年" font="1" textcolor="FF000000" />
+								<Edit align="center" bordersize="0,0,0,1" bordercolor="FF000000" font="1" />
+								<Label align="center" width="20" text="月" font="1" textcolor="FF000000" />
+								<Edit align="center" bordersize="0,0,0,1" bordercolor="FF000000" font="1" />
+								<Label align="center" width="60" text="日起至" font="1" textcolor="FF000000" />
+								<Edit align="center" bordersize="0,0,0,1" bordercolor="FF000000" font="1" />
+								<Label align="center" width="20" text="年" font="1" textcolor="FF000000" />
+								<Edit align="center" bordersize="0,0,0,1" bordercolor="FF000000"  font="1" />
+								<Label align="center" width="20" text="月" font="1" textcolor="FF000000" />
+								<Edit align="center" bordersize="0,0,0,1" bordercolor="FF000000" font="1" />
+								<Label align="center" width="20" text="日" font="1" textcolor="FF000000" />
+							</HorizontalLayout>
+							<Control />
+						</HorizontalLayout>
+						
+						<HorizontalLayout >
+							<Control />
+							<HorizontalLayout width="500">
+								<Label align="center" width="200" text="西安地铁运营分公司" font="1" textcolor="FF000000" />
+								<Edit align="center" bordersize="0,0,0,1" bordercolor="FF000000" font="1" />
+								<Label align="center" width="20" text="部" font="1" textcolor="FF000000" />
+								<Edit align="center" bordersize="0,0,0,1" bordercolor="FF000000" font="1" />
+								<Label align="center" width="40" text="车站" font="1" textcolor="FF000000" />
+							</HorizontalLayout>
+							<Control />
+						</HorizontalLayout>
+					</VerticalLayout>
+				</VerticalLayout>
+				
+				<VerticalLayout height="5000">
+					<VerticalLayout height="100">
+						<HorizontalLayout height="50" inset="20,0,0,0">
+							<Label align="left" valign="bottom" text="XDY/JL-KY-ZW-SC-005" textcolor="FF000000" font="1" />
+						</HorizontalLayout>
+						
+						<HorizontalLayout height="50">
+							<HorizontalLayout width="250" inset="1,10,1,10">
+								<Edit align="center" font="1" />
+								<Label align="center" width="20" text="年" font="1" textcolor="FF000000" />
+								<Edit align="center" font="1" />
+								<Label align="center" width="20" text="月" font="1" textcolor="FF000000" />
+								<Edit align="center" font="1" />
+								<Label align="center" width="20" text="日" font="1" textcolor="FF000000" />
+							</HorizontalLayout>
+						
+							<HorizontalLayout width="200" inset="10,10,10,10">
+								<Edit align="center" font="1" />
+								<Label align="center" width="20" text=":" font="1" textcolor="FF000000" />
+								<Edit align="center" font="1" />
+							</HorizontalLayout>
+						
+							<HorizontalLayout inset="1,10,1,10">
+								<Label align="center" width="40" text="星期" font="1" textcolor="FF000000" />
+								<Edit align="center" font="1" />
+							</HorizontalLayout>
+						
+							<HorizontalLayout inset="1,10,1,10">
+								<Label align="center" width="40" text="班次" font="1" textcolor="FF000000" />
+								<Edit align="center" font="1" />
+							</HorizontalLayout>
+						
+							<HorizontalLayout width="250" inset="1,10,1,10">
+								<Label align="center" width="100" text="行车值班员" font="1" textcolor="FF000000" />
+								<Edit align="center" font="1" />
+							</HorizontalLayout>
+						</HorizontalLayout>
+					</VerticalLayout>
+					
+					<VerticalLayout height="700">
+						<HorizontalLayout height="30" padding="10,0,0,0">
+							<Label text="一、运营前检查重点项目确认卡控表" font="1" textcolor="FF000000" />
+						</HorizontalLayout>
+						
+						<VerticalLayout height="640" bordersize="1" bordercolor="FF000000">
+							<HorizontalLayout height="60">
+								<HorizontalLayout width="60" bordersize="0,0,1,1" bordercolor="FF000000">
+									<Label align="center" text="序号" font="1" textcolor="FF000000" />
+								</HorizontalLayout>
+								
+								<HorizontalLayout bordersize="0,0,1,1" bordercolor="FF000000">
+									<Label align="center" text="运营前检查项目" font="1" textcolor="FF000000" />
+								</HorizontalLayout>
+								
+								<HorizontalLayout width="300" bordersize="0,0,0,1" bordercolor="FF000000">
+									<Label align="center" text="检查情况（无异常打勾）" font="1" textcolor="FF000000" />
+								</HorizontalLayout>
+							</HorizontalLayout>
+							
+							<HorizontalLayout height="60">
+								<HorizontalLayout width="60" bordersize="0,0,1,1" bordercolor="FF000000">
+									<Label align="center" text="1" font="1" textcolor="FF000000" />
+								</HorizontalLayout>
+								
+								<HorizontalLayout bordersize="0,0,1,1" bordercolor="FF000000">
+									<Label align="left" multi="true" text="检查所有A类施工已全部结束，人员出清，防护已撤除，车控室红闪灯数量齐全。" font="1" textcolor="FF000000" />
+								</HorizontalLayout>
+								
+								<HorizontalLayout width="300" bordersize="0,0,0,1" bordercolor="FF000000" inset="1,1,1,1">
+									<Edit align="center" font="1" />
+								</HorizontalLayout>
+							</HorizontalLayout>
+							
+							<HorizontalLayout height="60">
+								<HorizontalLayout width="60" bordersize="0,0,1,1" bordercolor="FF000000">
+									<Label align="center" text="2" font="1" textcolor="FF000000" />
+								</HorizontalLayout>
+								
+								<HorizontalLayout bordersize="0,0,1,1" bordercolor="FF000000">
+									<Label align="left" multi="true" text="检查行车设备、配品齐全完好。" font="1" textcolor="FF000000" />
+								</HorizontalLayout>
+								
+								<HorizontalLayout width="300" bordersize="0,0,0,1" bordercolor="FF000000" inset="1,1,1,1">
+									<Edit align="center" font="1" />
+								</HorizontalLayout>
+							</HorizontalLayout>
+							
+							<HorizontalLayout height="60">
+								<HorizontalLayout width="60" bordersize="0,0,1,1" bordercolor="FF000000">
+									<Label align="center" text="3" font="1" textcolor="FF000000" />
+								</HorizontalLayout>
+								
+								<HorizontalLayout bordersize="0,0,1,1" bordercolor="FF000000">
+									<Label align="left" multi="true" text="值班站长将PSL钥匙插入PSL盘，检查PSL盘各指示灯状态正常，开关测试三次，确认屏蔽门无异常后，将PSL打回禁止位。" font="1" textcolor="FF000000" />
+								</HorizontalLayout>
+								
+								<HorizontalLayout width="300" bordersize="0,0,0,1" bordercolor="FF000000" inset="1,1,1,1">
+									<Edit align="center" font="1" />
+								</HorizontalLayout>
+							</HorizontalLayout>
+							
+							<HorizontalLayout height="60">
+								<HorizontalLayout width="60" bordersize="0,0,1,1" bordercolor="FF000000">
+									<Label align="center" text="4" font="1" textcolor="FF000000" />
+								</HorizontalLayout>
+								
+								<HorizontalLayout bordersize="0,0,1,1" bordercolor="FF000000">
+									<Label align="left" multi="true" text="行车值班员确认车控室IBP盘上屏蔽门操作开关处于禁止位。" font="1" textcolor="FF000000" />
+								</HorizontalLayout>
+								
+								<HorizontalLayout width="300" bordersize="0,0,0,1" bordercolor="FF000000" inset="1,1,1,1">
+									<Edit align="center" font="1" />
+								</HorizontalLayout>
+							</HorizontalLayout>
+							
+							<HorizontalLayout height="60">
+								<HorizontalLayout width="60" bordersize="0,0,1,1" bordercolor="FF000000">
+									<Label align="center" text="5" font="1" textcolor="FF000000" />
+								</HorizontalLayout>
+								
+								<HorizontalLayout bordersize="0,0,1,1" bordercolor="FF000000">
+									<Label align="left" multi="true" text="检查站台线路出清，无异常侵限。" font="1" textcolor="FF000000" />
+								</HorizontalLayout>
+								
+								<HorizontalLayout width="300" bordersize="0,0,0,1" bordercolor="FF000000" inset="1,1,1,1">
+									<Edit align="center" font="1" />
+								</HorizontalLayout>
+							</HorizontalLayout>
+							
+							<HorizontalLayout height="60">
+								<HorizontalLayout width="60" bordersize="0,0,1,1" bordercolor="FF000000">
+									<Label align="center" text="6" font="1" textcolor="FF000000" />
+								</HorizontalLayout>
+								
+								<HorizontalLayout bordersize="0,0,1,1" bordercolor="FF000000">
+									<Label align="left" multi="true" text="行值开启正常运营照明，检查车站供电、环控系统正常。" font="1" textcolor="FF000000" />
+								</HorizontalLayout>
+								
+								<HorizontalLayout width="300" bordersize="0,0,0,1" bordercolor="FF000000" inset="1,1,1,1">
+									<Edit align="center" font="1" />
+								</HorizontalLayout>
+							</HorizontalLayout>
+							
+							<HorizontalLayout height="100">
+								<HorizontalLayout width="60" bordersize="0,0,1,1" bordercolor="FF000000">
+									<Label align="center" text="7" font="1" textcolor="FF000000" />
+								</HorizontalLayout>
+								
+								<HorizontalLayout bordersize="0,0,1,1" bordercolor="FF000000">
+									<Label align="left" multi="true" text="行值向行调申请ATS操作权，操作ATS测试道岔及排列进路，确认道岔功能正常、进路排列无异常，并恢复设备，各联锁站进路及道岔测试表。" font="1" textcolor="FF000000" />
+								</HorizontalLayout>
+								
+								<HorizontalLayout width="300" bordersize="0,0,0,1" bordercolor="FF000000" inset="1,1,1,1">
+									<Edit align="center" font="1" />
+								</HorizontalLayout>
+							</HorizontalLayout>
+							
+							<HorizontalLayout height="60">
+								<HorizontalLayout bordersize="0,0,1,1" bordercolor="FF000000">
+									<Label align="center" multi="true" text="行值确认签名" font="1" textcolor="FF000000" />
+								</HorizontalLayout>
+								
+								<HorizontalLayout bordersize="0,0,1,1" bordercolor="FF000000" inset="1,1,1,1">
+									<Edit align="center" font="1" />
+								</HorizontalLayout>
+								
+								<HorizontalLayout bordersize="0,0,1,1" bordercolor="FF000000">
+									<Label align="center" multi="true" text="确认时间" font="1" textcolor="FF000000" />
+								</HorizontalLayout>
+								
+								<HorizontalLayout bordersize="0,0,0,1" bordercolor="FF000000" inset="1,1,1,1">
+									<Edit align="center" font="1" />
+								</HorizontalLayout>
+							</HorizontalLayout>
+							
+							<HorizontalLayout height="60">
+								<HorizontalLayout bordersize="0,0,1,0" bordercolor="FF000000">
+									<Label align="center" multi="true" text="值班站长确认签名" font="1" textcolor="FF000000" />
+								</HorizontalLayout>
+								
+								<HorizontalLayout inset="1,1,1,1" bordersize="0,0,1,0" bordercolor="FF000000">
+									<Edit align="center" font="1" />
+								</HorizontalLayout>
+								
+								<HorizontalLayout bordersize="0,0,1,0" bordercolor="FF000000">
+									<Label align="center" multi="true" text="确认时间" font="1" textcolor="FF000000" />
+								</HorizontalLayout>
+								
+								<HorizontalLayout inset="1,1,1,1">
+									<Edit align="center" font="1" />
+								</HorizontalLayout>
+							</HorizontalLayout>
+						</VerticalLayout>
+					</VerticalLayout>
+					
+					<VerticalLayout height="700">
+						<HorizontalLayout height="30" padding="10,0,0,0">
+							<Label text="二、今日重点工作记录" font="1" textcolor="FF000000" />
+						</HorizontalLayout>
+						
+						<VerticalLayout height="650" bordersize="1" bordercolor="FF000000">
+							<HorizontalLayout height="30" bordersize="0,0,0,1" bordercolor="FF000000">
+								<Label align="center" text="内容" font="1" textcolor="FF000000" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout inset="1,1,1,1">
+								<RichEdit font="1" />
+							</HorizontalLayout>
+						</VerticalLayout>
+					</VerticalLayout>
+					
+					<VerticalLayout height="700">
+						<HorizontalLayout height="30" padding="10,0,0,0">
+							<Label text="三、当班其他工作记录" font="1" textcolor="FF000000" />
+						</HorizontalLayout>
+						
+						<HorizontalLayout height="650" bordersize="1" bordercolor="FF000000">
+							<VerticalLayout>
+								<HorizontalLayout height="30" bordersize="0,0,1,1" bordercolor="FF000000">
+									<Label align="center" text="内 容" font="1" textcolor="FF000000" />
+								</HorizontalLayout>
+							
+								<HorizontalLayout inset="1,1,1,1" bordersize="0,0,1,0" bordercolor="FF000000">
+									<RichEdit font="1" />
+								</HorizontalLayout>
+							</VerticalLayout>
+							
+							<VerticalLayout width="300">
+								<HorizontalLayout height="30" bordersize="0,0,0,1" bordercolor="FF000000">
+									<Label align="center" text="备 注" font="1" textcolor="FF000000" />
+								</HorizontalLayout>
+							
+								<HorizontalLayout inset="1,1,1,1">
+									<RichEdit font="1" />
+								</HorizontalLayout>
+							</VerticalLayout>
+						</HorizontalLayout>
+					</VerticalLayout>
+					
+					<VerticalLayout height="250">
+						<HorizontalLayout height="30" padding="10,0,0,0">
+							<Label text="四、车站客运情况" font="1" textcolor="FF000000" />
+						</HorizontalLayout>
+						
+						<HorizontalLayout height="200" bordersize="1" bordercolor="FF000000">
+							<VerticalLayout>
+								<HorizontalLayout bordersize="0,0,1,1" bordercolor="FF000000">
+									<HorizontalLayout bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="本日进/出站客运量" font="1" textcolor="FF000000" />
+									</HorizontalLayout>
+									<HorizontalLayout>
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+								</HorizontalLayout>
+								
+								<HorizontalLayout bordersize="0,0,1,1" bordercolor="FF000000">
+									<HorizontalLayout bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="本日TVM售票数量" font="1" textcolor="FF000000" />
+									</HorizontalLayout>
+									<HorizontalLayout>
+										<Edit padding="1,0,1,1" align="center" font="3" />
+									</HorizontalLayout>
+								</HorizontalLayout>
+								
+								<HorizontalLayout bordersize="0,0,1,1" bordercolor="FF000000">
+									<HorizontalLayout bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="硬币库存" font="1" textcolor="FF000000" />
+									</HorizontalLayout>
+									<HorizontalLayout>
+										<Edit padding="1,0,1,1" align="center" font="3" />
+									</HorizontalLayout>
+								</HorizontalLayout>
+								
+								<HorizontalLayout bordersize="0,0,1,1" bordercolor="FF000000">
+									<HorizontalLayout bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="本日客伤数量" font="1" textcolor="FF000000" />
+									</HorizontalLayout>
+									<HorizontalLayout>
+										<Edit padding="1,0,1,1" align="center" font="3" />
+									</HorizontalLayout>
+								</HorizontalLayout>
+								
+								<HorizontalLayout bordersize="0,0,1,0" bordercolor="FF000000">
+									<HorizontalLayout bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="本日感谢信/锦旗数量" font="1" textcolor="FF000000" />
+									</HorizontalLayout>
+									<HorizontalLayout>
+										<Edit padding="1,0,1,1" align="center" font="3" />
+									</HorizontalLayout>
+								</HorizontalLayout>
+							</VerticalLayout>
+							
+							<VerticalLayout>
+								<HorizontalLayout bordersize="0,0,1,1" bordercolor="FF000000">
+									<HorizontalLayout bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="纪念票出售数量" font="1" textcolor="FF000000" />
+									</HorizontalLayout>
+									<HorizontalLayout>
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+								</HorizontalLayout>
+								
+								<HorizontalLayout bordersize="0,0,1,1" bordercolor="FF000000">
+									<HorizontalLayout bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="开边门次数" font="1" textcolor="FF000000" />
+									</HorizontalLayout>
+									<HorizontalLayout>
+										<Edit padding="1,0,1,1" align="center" font="3" />
+									</HorizontalLayout>
+								</HorizontalLayout>
+								
+								<HorizontalLayout bordersize="0,0,1,1" bordercolor="FF000000">
+									<HorizontalLayout bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="赠票站存" font="1" textcolor="FF000000" />
+									</HorizontalLayout>
+									<HorizontalLayout>
+										<Edit padding="1,0,1,1" align="center" font="3" />
+									</HorizontalLayout>
+								</HorizontalLayout>
+								
+								<HorizontalLayout bordersize="0,0,1,1" bordercolor="FF000000">
+									<HorizontalLayout bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="本日投诉数量" font="1" textcolor="FF000000" />
+									</HorizontalLayout>
+									<HorizontalLayout>
+										<Edit padding="1,0,1,1" align="center" font="3" />
+									</HorizontalLayout>
+								</HorizontalLayout>
+								
+								<HorizontalLayout bordersize="0,0,1,0" bordercolor="FF000000">
+									<HorizontalLayout bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="好人好事数量" font="1" textcolor="FF000000" />
+									</HorizontalLayout>
+									<HorizontalLayout>
+										<Edit padding="1,0,1,1" align="center" font="3" />
+									</HorizontalLayout>
+								</HorizontalLayout>
+							</VerticalLayout>
+						</HorizontalLayout>
+					</VerticalLayout>
+					
+					<VerticalLayout height="100">
+						<HorizontalLayout height="30" padding="10,0,0,0">
+							<Label text="五、票款收入" font="1" textcolor="FF000000" />
+						</HorizontalLayout>
+						
+						<HorizontalLayout height="50" bordersize="1" bordercolor="FF000000">
+							<HorizontalLayout bordersize="0,0,1,0" bordercolor="FF000000">
+								<HorizontalLayout bordersize="0,0,1,0" bordercolor="FF000000">
+									<Label align="center" text="本日TVM收入" font="1" textcolor="FF000000" />
+								</HorizontalLayout>
+								<HorizontalLayout>
+									<Edit padding="1,1,1,1" align="center" font="3" />
+								</HorizontalLayout>
+							</HorizontalLayout>
+							
+							<HorizontalLayout>
+								<HorizontalLayout bordersize="0,0,1,0" bordercolor="FF000000">
+									<Label align="center" text="其他票款收入" font="1" textcolor="FF000000" />
+								</HorizontalLayout>
+								<HorizontalLayout>
+									<Edit padding="1,1,1,1" align="center" font="3" />
+								</HorizontalLayout>
+							</HorizontalLayout>
+						</HorizontalLayout>
+					</VerticalLayout>
+					
+					<VerticalLayout height="1050">
+						<HorizontalLayout height="30" padding="10,0,0,0">
+							<Label text="六、备品交接情况" font="1" textcolor="FF000000" />
+						</HorizontalLayout>
+						
+						<HorizontalLayout height="1000" bordersize="1" bordercolor="FF000000">
+							<VerticalLayout name="left" bordersize="0,0,1,0" bordercolor="FF000000">
+								<HorizontalLayout bordersize="0,0,0,1" bordercolor="FF000000">
+									<HorizontalLayout width="180" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="行车备品名称" font="3" textcolor="FF000000" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="单位" font="3" textcolor="FF000000" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="数量" font="3" textcolor="FF000000" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout>
+										<Label align="center" text="状态情况" font="3" textcolor="FF000000" />
+									</HorizontalLayout>
+								</HorizontalLayout>
+								
+								<HorizontalLayout bordersize="0,0,0,1" bordercolor="FF000000">
+									<HorizontalLayout width="180" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="对讲机/手持台" font="3" textcolor="FF000000" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="台" font="3" textcolor="FF000000" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout>
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+								</HorizontalLayout>
+								
+								<HorizontalLayout bordersize="0,0,0,1" bordercolor="FF000000">
+									<HorizontalLayout width="180" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="IBP盘钥匙" font="3" textcolor="FF000000" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="个" font="3" textcolor="FF000000" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout>
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+								</HorizontalLayout>
+								
+								<HorizontalLayout bordersize="0,0,0,1" bordercolor="FF000000">
+									<HorizontalLayout width="180" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="屏蔽门三角钥匙" font="3" textcolor="FF000000" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="把" font="3" textcolor="FF000000" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout>
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+								</HorizontalLayout>
+								
+								<HorizontalLayout bordersize="0,0,0,1" bordercolor="FF000000">
+									<HorizontalLayout width="180" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="PSL钥匙" font="3" textcolor="FF000000" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="把" font="3" textcolor="FF000000" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout>
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+								</HorizontalLayout>
+								
+								<HorizontalLayout bordersize="0,0,0,1" bordercolor="FF000000">
+									<HorizontalLayout width="180" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="加长PSL钥匙" font="3" textcolor="FF000000" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="把" font="3" textcolor="FF000000" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout>
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+								</HorizontalLayout>
+								
+								<HorizontalLayout bordersize="0,0,0,1" bordercolor="FF000000">
+									<HorizontalLayout width="180" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="钥匙柜钥匙" font="3" textcolor="FF000000" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="把" font="3" textcolor="FF000000" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout>
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+								</HorizontalLayout>
+								
+								<HorizontalLayout bordersize="0,0,0,1" bordercolor="FF000000">
+									<HorizontalLayout width="180" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="红闪灯" font="3" textcolor="FF000000" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="个" font="3" textcolor="FF000000" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout>
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+								</HorizontalLayout>
+								
+								<HorizontalLayout bordersize="0,0,0,1" bordercolor="FF000000">
+									<HorizontalLayout width="180" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="手电筒" font="3" textcolor="FF000000" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="个" font="3" textcolor="FF000000" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout>
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+								</HorizontalLayout>
+								
+								<HorizontalLayout bordersize="0,0,0,1" bordercolor="FF000000">
+									<HorizontalLayout width="180" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="手摇式发电灯" font="3" textcolor="FF000000" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="个" font="3" textcolor="FF000000" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout>
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+								</HorizontalLayout>
+								
+								<HorizontalLayout bordersize="0,0,0,1" bordercolor="FF000000">
+									<HorizontalLayout width="180" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="信号灯" font="3" textcolor="FF000000" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="个" font="3" textcolor="FF000000" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout>
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+								</HorizontalLayout>
+								
+								<HorizontalLayout bordersize="0,0,0,1" bordercolor="FF000000">
+									<HorizontalLayout width="180" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="信号旗（红）" font="3" textcolor="FF000000" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="面" font="3" textcolor="FF000000" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout>
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+								</HorizontalLayout>
+								
+								<HorizontalLayout bordersize="0,0,0,1" bordercolor="FF000000">
+									<HorizontalLayout width="180" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="信号旗（黄）" font="3" textcolor="FF000000" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="面" font="3" textcolor="FF000000" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout>
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+								</HorizontalLayout>
+								
+								<HorizontalLayout bordersize="0,0,0,1" bordercolor="FF000000">
+									<HorizontalLayout width="180" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="信号旗（绿）" font="3" textcolor="FF000000" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="面" font="3" textcolor="FF000000" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout>
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+								</HorizontalLayout>
+								
+								<HorizontalLayout bordersize="0,0,0,1" bordercolor="FF000000">
+									<HorizontalLayout width="180" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="秒表" font="3" textcolor="FF000000" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="个" font="3" textcolor="FF000000" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout>
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+								</HorizontalLayout>
+								
+								<HorizontalLayout bordersize="0,0,0,1" bordercolor="FF000000">
+									<HorizontalLayout width="180" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="九件套维修套组" font="3" textcolor="FF000000" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="套" font="3" textcolor="FF000000" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout>
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+								</HorizontalLayout>
+								
+								<HorizontalLayout bordersize="0,0,0,1" bordercolor="FF000000">
+									<HorizontalLayout width="180" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="卷尺" font="3" textcolor="FF000000" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="个" font="3" textcolor="FF000000" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout>
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+								</HorizontalLayout>
+								
+								<HorizontalLayout bordersize="0,0,0,1" bordercolor="FF000000">
+									<HorizontalLayout width="180" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout>
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+								</HorizontalLayout>
+								
+								<HorizontalLayout bordersize="0,0,0,1" bordercolor="FF000000">
+									<HorizontalLayout width="180" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout>
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+								</HorizontalLayout>
+								
+								<HorizontalLayout bordersize="0,0,0,1" bordercolor="FF000000">
+									<HorizontalLayout width="180" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout>
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+								</HorizontalLayout>
+								
+								<HorizontalLayout bordersize="0,0,0,1" bordercolor="FF000000">
+									<HorizontalLayout width="180" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout>
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+								</HorizontalLayout>
+								
+								<HorizontalLayout bordersize="0,0,0,1" bordercolor="FF000000">
+									<HorizontalLayout width="180" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout>
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+								</HorizontalLayout>
+								
+								<HorizontalLayout bordersize="0,0,0,1" bordercolor="FF000000">
+									<HorizontalLayout width="180" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout>
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+								</HorizontalLayout>
+								
+								<HorizontalLayout bordersize="0,0,0,1" bordercolor="FF000000">
+									<HorizontalLayout width="180" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout>
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+								</HorizontalLayout>
+								
+								<HorizontalLayout bordersize="0,0,0,1" bordercolor="FF000000">
+									<HorizontalLayout width="180" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout>
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+								</HorizontalLayout>
+							</VerticalLayout>
+							
+							<VerticalLayout name="right">
+								<HorizontalLayout bordersize="1" bordercolor="FF000000">
+									<HorizontalLayout width="180" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="行车备品名称" font="3" textcolor="FF000000" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="单位" font="3" textcolor="FF000000" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="数量" font="3" textcolor="FF000000" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout>
+										<Label align="center" text="状态情况" font="3" textcolor="FF000000" />
+									</HorizontalLayout>
+								</HorizontalLayout>
+								
+								<HorizontalLayout bordersize="0,0,0,1" bordercolor="FF000000">
+									<HorizontalLayout width="180" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="站名章" font="3" textcolor="FF000000" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="个" font="3" textcolor="FF000000" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout>
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+								</HorizontalLayout>
+								
+								<HorizontalLayout bordersize="0,0,0,1" bordercolor="FF000000">
+									<HorizontalLayout width="180" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="行车/反向行车专用章" font="3" textcolor="FF000000" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="个" font="3" textcolor="FF000000" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout>
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+								</HorizontalLayout>
+								
+								<HorizontalLayout bordersize="0,0,0,1" bordercolor="FF000000">
+									<HorizontalLayout width="180" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="空气呼吸器" font="3" textcolor="FF000000" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="个" font="3" textcolor="FF000000" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout>
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+								</HorizontalLayout>
+								
+								<HorizontalLayout bordersize="0,0,0,1" bordercolor="FF000000">
+									<HorizontalLayout width="180" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="喊话器/扩音器" font="3" textcolor="FF000000" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="个" font="3" textcolor="FF000000" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout>
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+								</HorizontalLayout>
+								
+								<HorizontalLayout bordersize="0,0,0,1" bordercolor="FF000000">
+									<HorizontalLayout width="180" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="荧光衣/安全帽" font="3" textcolor="FF000000" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="件" font="3" textcolor="FF000000" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout>
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+								</HorizontalLayout>
+								
+								<HorizontalLayout bordersize="0,0,0,1" bordercolor="FF000000">
+									<HorizontalLayout width="180" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="绝缘靴/绝缘手套" font="3" textcolor="FF000000" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="双" font="3" textcolor="FF000000" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout>
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+								</HorizontalLayout>
+								
+								<HorizontalLayout bordersize="0,0,0,1" bordercolor="FF000000">
+									<HorizontalLayout width="180" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="钩锁器" font="3" textcolor="FF000000" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="个" font="3" textcolor="FF000000" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout>
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+								</HorizontalLayout>
+								
+								<HorizontalLayout bordersize="0,0,0,1" bordercolor="FF000000">
+									<HorizontalLayout width="180" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="钩锁器钥匙" font="3" textcolor="FF000000" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="条" font="3" textcolor="FF000000" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout>
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+								</HorizontalLayout>
+								
+								<HorizontalLayout bordersize="0,0,0,1" bordercolor="FF000000">
+									<HorizontalLayout width="180" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="钩锁器锁" font="3" textcolor="FF000000" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="个" font="3" textcolor="FF000000" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout>
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+								</HorizontalLayout>
+								
+								<HorizontalLayout bordersize="0,0,0,1" bordercolor="FF000000">
+									<HorizontalLayout width="180" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="手摇把" font="3" textcolor="FF000000" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="把" font="3" textcolor="FF000000" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout>
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+								</HorizontalLayout>
+								
+								<HorizontalLayout bordersize="0,0,0,1" bordercolor="FF000000">
+									<HorizontalLayout width="180" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="扳手" font="3" textcolor="FF000000" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="个" font="3" textcolor="FF000000" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout>
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+								</HorizontalLayout>
+								
+								<HorizontalLayout bordersize="0,0,0,1" bordercolor="FF000000">
+									<HorizontalLayout width="180" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="套筒" font="3" textcolor="FF000000" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="个" font="3" textcolor="FF000000" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout>
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+								</HorizontalLayout>
+								
+								<HorizontalLayout bordersize="0,0,0,1" bordercolor="FF000000">
+									<HorizontalLayout width="180" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="消防柜" font="3" textcolor="FF000000" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" multi="true" text="详见清单" font="3" textcolor="FF000000" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout>
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+								</HorizontalLayout>
+								
+								<HorizontalLayout bordersize="0,0,0,1" bordercolor="FF000000">
+									<HorizontalLayout width="180" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="路票（上/下行）" font="3" textcolor="FF000000" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="张" font="3" textcolor="FF000000" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout>
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+								</HorizontalLayout>
+								
+								<HorizontalLayout bordersize="0,0,0,1" bordercolor="FF000000">
+									<HorizontalLayout width="180" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="电话记录号（上/下行）" font="3" textcolor="FF000000" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="张" font="3" textcolor="FF000000" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout>
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+								</HorizontalLayout>
+								
+								<HorizontalLayout bordersize="0,0,0,1" bordercolor="FF000000">
+									<HorizontalLayout width="180" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="线路图" font="3" textcolor="FF000000" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Label align="center" text="张" font="3" textcolor="FF000000" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout>
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+								</HorizontalLayout>
+								
+								<HorizontalLayout bordersize="0,0,0,1" bordercolor="FF000000">
+									<HorizontalLayout width="180" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout>
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+								</HorizontalLayout>
+								
+								<HorizontalLayout bordersize="0,0,0,1" bordercolor="FF000000">
+									<HorizontalLayout width="180" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout>
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+								</HorizontalLayout>
+								
+								<HorizontalLayout bordersize="0,0,0,1" bordercolor="FF000000">
+									<HorizontalLayout width="180" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout>
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+								</HorizontalLayout>
+								
+								<HorizontalLayout bordersize="0,0,0,1" bordercolor="FF000000">
+									<HorizontalLayout width="180" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout>
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+								</HorizontalLayout>
+								
+								<HorizontalLayout bordersize="0,0,0,1" bordercolor="FF000000">
+									<HorizontalLayout width="180" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout>
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+								</HorizontalLayout>
+								
+								<HorizontalLayout bordersize="0,0,0,1" bordercolor="FF000000">
+									<HorizontalLayout width="180" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout>
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+								</HorizontalLayout>
+								
+								<HorizontalLayout bordersize="0,0,0,1" bordercolor="FF000000">
+									<HorizontalLayout width="180" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout>
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+								</HorizontalLayout>
+								
+								<HorizontalLayout bordersize="0,0,0,1" bordercolor="FF000000">
+									<HorizontalLayout width="180" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+									
+									<HorizontalLayout>
+										<Edit padding="1,1,1,1" align="center" font="3" />
+									</HorizontalLayout>
+								</HorizontalLayout>
+							</VerticalLayout>
+						</HorizontalLayout>
+					</VerticalLayout>
+					
+					<VerticalLayout>
+						<HorizontalLayout height="30" padding="10,0,0,0">
+							<Label text="七、交班记录" font="1" textcolor="FF000000" />
+						</HorizontalLayout>
+						
+						<VerticalLayout bordersize="1" bordercolor="FF000000">
+							<HorizontalLayout height="350" bordersize="0,0,0,1" bordercolor="FF000000">
+								<HorizontalLayout width="150" bordersize="0,0,1,0" bordercolor="FF000000">
+									<Label align="center" valign="vcenter" multi="true" text="1．行车有关事项交接" font="1" textcolor="FF000000" />
+								</HorizontalLayout>
+								
+								<HorizontalLayout inset="1,1,1,1">
+									<RichEdit font="1" />
+								</HorizontalLayout>
+							</HorizontalLayout>
+							
+							<HorizontalLayout height="500" bordersize="0,0,0,1" bordercolor="FF000000">
+								<HorizontalLayout width="150" bordersize="0,0,1,0" bordercolor="FF000000">
+									<Label align="center" valign="vcenter" multi="true" text="2．施工作业有关事项交接" font="1" textcolor="FF000000" />
+								</HorizontalLayout>
+								
+								<HorizontalLayout inset="1,1,1,1">
+									<RichEdit font="1" />
+								</HorizontalLayout>
+							</HorizontalLayout>
+							
+							<HorizontalLayout height="300" bordersize="0,0,0,1" bordercolor="FF000000">
+								<HorizontalLayout width="150" bordersize="0,0,1,0" bordercolor="FF000000">
+									<Label align="center" valign="vcenter" multi="true" text="3．其他事项交接" font="1" textcolor="FF000000" />
+								</HorizontalLayout>
+								
+								<HorizontalLayout inset="1,1,1,1">
+									<RichEdit font="1" />
+								</HorizontalLayout>
+							</HorizontalLayout>
+							
+							<HorizontalLayout bordersize="0,0,0,1" bordercolor="FF000000">
+								<HorizontalLayout width="150" bordersize="0,0,1,0" bordercolor="FF000000">
+									<Label align="center" valign="vcenter" multi="true" text="4．交接人签字" font="1" textcolor="FF000000" />
+								</HorizontalLayout>
+								
+								<VerticalLayout>
+									<HorizontalLayout bordersize="0,0,0,1" bordercolor="FF000000">
+										<HorizontalLayout width="60" bordersize="0,0,1,0" bordercolor="FF000000">
+											<Label align="center" valign="vcenter" text="交班" font="1" textcolor="FF000000" />
+										</HorizontalLayout>
+										
+										<VerticalLayout>
+											<HorizontalLayout bordersize="0,0,0,1" bordercolor="FF000000">
+												<HorizontalLayout width="100" bordersize="0,0,1,0" bordercolor="FF000000">
+													<Label align="center" valign="vcenter" text="值班员" font="1" textcolor="FF000000" />
+												</HorizontalLayout>
+												
+												<HorizontalLayout inset="1,1,1,1">
+													<Edit font="1" />
+												</HorizontalLayout>
+											</HorizontalLayout>
+											
+											<HorizontalLayout>
+												<HorizontalLayout width="100" width="100" bordersize="0,0,1,0" bordercolor="FF000000">
+													<Label align="center" valign="vcenter" text="值班站长" font="1" textcolor="FF000000" />
+												</HorizontalLayout>
+												
+												<HorizontalLayout inset="1,1,1,1">
+													<Edit font="1" />
+												</HorizontalLayout>
+											</HorizontalLayout>
+										</VerticalLayout>
+									</HorizontalLayout>
+									
+									<HorizontalLayout>
+										<HorizontalLayout width="60" bordersize="0,0,1,0" bordercolor="FF000000">
+											<Label align="center" valign="vcenter" text="接班" font="1" textcolor="FF000000" />
+										</HorizontalLayout>
+										
+										<VerticalLayout>
+											<HorizontalLayout bordersize="0,0,0,1" bordercolor="FF000000">
+												<HorizontalLayout width="100" width="100" bordersize="0,0,1,0" bordercolor="FF000000">
+													<Label align="center" valign="vcenter" text="值班员" font="1" textcolor="FF000000" />
+												</HorizontalLayout>
+												
+												<HorizontalLayout inset="1,1,1,1">
+													<Edit font="1" />
+												</HorizontalLayout>
+											</HorizontalLayout>
+											
+											<HorizontalLayout>
+												<HorizontalLayout width="100" width="100" bordersize="0,0,1,0" bordercolor="FF000000">
+													<Label align="center" valign="vcenter" text="值班站长" font="1" textcolor="FF000000" />
+												</HorizontalLayout>
+												
+												<HorizontalLayout inset="1,1,1,1">
+													<Edit font="1" />
+												</HorizontalLayout>
+											</HorizontalLayout>
+										</VerticalLayout>
+									</HorizontalLayout>
+								</VerticalLayout>
+							</HorizontalLayout>
+						</VerticalLayout>
+					</VerticalLayout>
+					
+				</VerticalLayout>
+				
+				<HorizontalLayout height="35" bkcolor="FFFFFFFF">
+					<Control />
+					<Button name="ui_btn_ok"  text="提交" style="blue_round_button" width="100" font="1" />
+					<Control />
+					<Button name="ui_btn_close"  text="取消" style="blue_round_button" width="100" font="1" />
+					<Control />
+				</HorizontalLayout>
+			</VerticalLayout>
+		</VerticalLayout>
+	</VerticalLayout>
+</Window>

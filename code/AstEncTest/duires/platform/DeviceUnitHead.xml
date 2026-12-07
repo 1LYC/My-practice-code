@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window>  
+
+	<DeviceUnitHead height="36" inset="0,0,0,0" >    
+    	<HorizontalLayout height="36">  	
+      		<Label style="设备标题" name="ui_label_name" text="车站值班员" textcolor="#FF222222" align="left" valign="vcenter" autow="true"   />	
+            <Control width="10" />
+      		<Label name="ui_label_online" text="在线" textcolor="#FFFFFFFF" align="left" valign="vcenter" fontid="wryh_20" autow="true" bkcolor="FF7B7B7B" textcolor="ff00ff00" padding="0,8,0,8" /> 
+            <Control width="10" />
+            <Label name="ui_label_state" text="考试中" textcolor="#FF0000DD" align="left" valign="vcenter" fontid="编辑标签" autow="true" bkcolor="FF7B7B7B" padding="0,8,0,8" /> 
+      	</HorizontalLayout>	 
+    </DeviceUnitHead >
+</Window>

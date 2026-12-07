@@ -1,0 +1,88 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="280,400" caption="0,0,0,30" roundcorner="0,0" >
+    <Font name="微软雅黑" size="13" />    
+	<Font name="微软雅黑" size="16" />    
+    <Font name="微软雅黑" size="16" bold="true" />    
+    <Font name="宋体" size="12" bold="true" />
+    <Font name="宋体" size="13" bold="true" />    
+    <Font name="宋体" size="14" bold="true" />  
+	<Font name="宋体" size="15" bold="true" />  
+	<Font name="宋体" size="16" bold="true" />  
+	<Font name="宋体" size="14"  />  
+	<Font name="宋体" size="15"  />  
+	<Font name="宋体" size="22" bold="true" />  
+	<Font name="微软雅黑" size="16" />  
+	<Default name="CheckBox" value=" textcolor=&quot;#FF454545&quot; disabledtextcolor=&quot;#FF888888&quot; width=&quot;10&quot; height=&quot;14&quot; textpadding=&quot;22,1,0,0&quot; align=&quot;left&quot; normalimage=&quot;file='skin\setting\check_normal.png' dest='0,0,14,14'&quot; hotimage=&quot;file='skin\setting\check_hover.png' dest='0,0,14,14'&quot; pushedimage=&quot;file='skin\setting\check_down.png' dest='0,0,14,14'&quot; disabledimage=&quot;file='skin\setting\check_disable.png' dest='0,0,14,14'&quot; selectedimage=&quot;file='skin\setting\checked_normal.png' dest='0,0,14,14'&quot; selectedhotimage=&quot;file='skin\setting\checked_hover.png' dest='0,0,14,14'&quot; selectedpushedimage=&quot;file='skin\setting\checked_down.png' dest='0,0,14,14'&quot; autocalcwidth=&quot;true&quot;"/>
+
+	
+	<Style name="style_label_describe" value="width=&quot;120&quot; align=&quot;right&quot; valign=&quot;vcenter&quot; textpadding=&quot;
+	0,0,20,0&quot; textcolor=&quot;#FF000000&quot; font=&quot;8
+	&quot;" />			
+	
+	<Style name="style_label_variable" value="align=&quot;left&quot; valign=&quot;vcenter&quot; textpadding=&quot;
+	0,0,0,0&quot; textcolor=&quot;#FF000000&quot; font=&quot;8
+	&quot;" />		
+	
+    <VerticalLayout bordersize="1" bordercolor="FF1883D7" bkcolor="FFF0F0F0" inset="1,1,1,1">
+		<HorizontalLayout height="42" bkcolor="FFFFFFFF">  			
+			<Control width="32" />    			
+			<Label name="title" text="fffffffff" align="left"  valign="vcenter" autocalcwidth="true" textcolor="#FF000000" font="11"/>
+            <Control />
+			<HorizontalLayout width="120" inset="0,12,24,13" >
+				<Control />				
+				<Button name="minbtn" width="26" height="17" normalimage="file='skin\app\sys_dlg_min.png' source='52,0,78,17'" hotimage="file='skin\app\sys_dlg_min.png' source='26,0,52,17'" pushedimage="file='skin\app\sys_dlg_min.png' source='0,0,26,17'" />
+				<Control width="5"/>
+				<Container width="26" height="17">
+					<Button name="maxbtn" 	   visible="true"  normalimage="file='skin\app\sys_dlg_max.png' source='52,0,78,17'" hotimage="file='skin\app\sys_dlg_max.png' source='26,0,52,18'" pushedimage="file='skin\app\sys_dlg_max.png' source='0,0,26,17'"/> 
+					<Button name="restorebtn"  visible="false" normalimage="file='skin\app\sys_dlg_restore.png' source='52,0,78,17'" hotimage="file='skin\app\sys_dlg_restore.png' source='26,0,52,17'" pushedimage="file='skin\app\sys_dlg_restore.png' source='0,0,26,17'" />
+				</Container>
+				<Control width="5"/>
+				<Button name="closebtn" width="26" height="17" normalimage="file='skin\app\sys_dlg_close.png' source='90,0,135,17'" hotimage="file='skin\app\sys_dlg_close.png' source='45,0,90,17'" pushedimage="file='skin\app\sys_dlg_close.png' source='0,0,45,17'" />
+						
+			</HorizontalLayout >            		
+        </HorizontalLayout>    		
+		
+		<VerticalLayout inset="20,20,20,0" >  	
+			<HorizontalLayout height="40" inset="0,9,0,9" >  
+				<Control />
+				<Label align="right"  valign="vcenter" text="账号：" width="42" maxchar="8" textcolor="#FF000000" font="8"/>
+				<Edit name="ui_edit_account" tooltip="输入账号" width="136"  />	
+				<Control />
+			</HorizontalLayout> 
+			<HorizontalLayout height="40" inset="0,9,0,9">  		
+				<Control />
+				<Label align="right"  valign="vcenter" text="密码：" width="42" maxchar="8" textcolor="#FF000000" font="8"/>				
+				<Edit name="ui_edit_password" tooltip="输入密码" width="136"  />	
+				<Control />
+			</HorizontalLayout> 
+			<Control height="30"/>
+			<VerticalLayout name="ui_vl_list" height="180" bkcolor="FFFFFFFF" bordersize="1" bordercolor="ff9498A0" inset="5,5,5,5" childpadding="0,5,0,0" vscrollbar="true"  >  	
+				<CheckBox name="ui_check_4" text="良睦路站" textcolor="#FFcccccc" enabled="false" selected="true"/>
+				<CheckBox name="ui_check_4" text="良睦路站" textcolor="#FFcccccc" enabled="false" selected="true"/>
+				<CheckBox name="ui_check_4" text="良睦路站" textcolor="#FFcccccc" enabled="false" selected="true"/>
+				<CheckBox name="ui_check_4" text="良睦路站" textcolor="#FFcccccc" enabled="false" selected="true"/>
+				<CheckBox name="ui_check_4" text="良睦路站" textcolor="#FFcccccc" enabled="false" selected="true"/>
+				<CheckBox name="ui_check_4" text="良睦路站" textcolor="#FFcccccc" enabled="false" selected="true"/>
+				<CheckBox name="ui_check_4" text="良睦路站" textcolor="#FFcccccc" enabled="false" selected="true"/>
+				<CheckBox name="ui_check_4" text="良睦路站" textcolor="#FFcccccc" enabled="false" selected="true"/>
+				<CheckBox name="ui_check_4" text="良睦路站" textcolor="#FFcccccc" enabled="false" selected="true"/>
+				<CheckBox name="ui_check_4" text="良睦路站" textcolor="#FFcccccc" enabled="false" selected="true"/>
+				<CheckBox name="ui_check_4" text="良睦路站" textcolor="#FFcccccc" enabled="false" selected="true"/>
+				<CheckBox name="ui_check_4" text="良睦路站" textcolor="#FFcccccc" enabled="false" selected="true"/>
+				<CheckBox name="ui_check_4" text="良睦路站" textcolor="#FFcccccc" enabled="false" selected="true"/>
+				<CheckBox name="ui_check_4" text="良睦路站" textcolor="#FFcccccc" enabled="false" selected="true"/>
+			</VerticalLayout >  	
+			<Control />	
+		</VerticalLayout>    		
+		<HorizontalLayout height="42" inset="0,8,0,8" >  		
+			<Control />
+			<Button name="ui_btn_varify" width="48" text="验证" textcolor="FF000000"  font="8" bkcolor="FFE1E1E1" hotbkcolor="DDE1E1E1" bordersize="1" bordercolor="FFBFBFBF"/> 
+			<Control width="20" />
+			<Button name="okbtn" width="48" text="登陆" textcolor="FF000000"  font="8" bkcolor="FFE1E1E1" hotbkcolor="DDE1E1E1" bordersize="1" bordercolor="FFBFBFBF"/> 
+			<Control width="20" />
+			<Button name="closebtn" width="48" text="关闭" textcolor="FF000000"  font="8" bkcolor="FFE1E1E1" hotbkcolor="DDE1E1E1" bordersize="1" bordercolor="FFBFBFBF"/> 
+			
+			<Control />	
+		</HorizontalLayout>    
+	</VerticalLayout>
+</Window>

@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window>
+	<OccUI_CmdLSXS name="ui_CmdLSXS" bkcolor="00222222" >	
+		   
+		<HorizontalLayout height="40" padding="0,10,0,0" >  
+
+			<HorizontalLayout >  
+				  <Label text="设置对象" textpadding="10,0,0,0" textcolor="FF000000" align="left" valign="vcenter" fontid="思源黑体_15"  /> 	
+			</HorizontalLayout >  
+			<HorizontalLayout >  
+				 <CheckBox name="ui_check_CTC" style="xp_style_check"  text="CBTC限速" width="100" float="true" float8="1,0,0"  fontid="思源黑体_15"/>
+			</HorizontalLayout >  
+
+			<HorizontalLayout >  
+				 <CheckBox name="ui_check_ITC" style="xp_style_check"  text="后备限速" width="100" float="true" float8="1,0,0"  fontid="思源黑体_15"/>
+			</HorizontalLayout >  
+
+		</HorizontalLayout >  					
+	   		
+
+   		<HorizontalLayout inset="10,0,10,0"  > 
+   			<VerticalLayout bkcolor="00007F7F" bordersize="1,1,1,1" bordercolor="#00000000" height="60"  groupboxstyle="xp_style_groupbox" groupboxtext="起点"  > 	
+   				
+
+   				<VerticalLayout inset="10,30,10,0" >      
+   					<Container height="22">
+	   					<Edit name="ui_edit_track_start" style="s1_style_edit_编辑框1" text=""  height="22" width="0" bkcolor="FFFFFFFF" enabled="false" />	
+	   					<Combo name="ui_combo_track_start" style="xp_style_combo" text="D0104"  width="0" enabled="true"  textcolor="FFFF0000" itemfontid="楷体_16" height="22" bkcolor="FFF0F0F0" visible="true" />  
+	   				</Container>	
+   				</VerticalLayout > 	 		   				
+	
+   			</VerticalLayout > 	
+
+   			<VerticalLayout bkcolor="00007F7F" bordersize="1,1,1,1" bordercolor="#00000000" height="60"  groupboxstyle="xp_style_groupbox" groupboxtext="终点"  > 	
+   				
+
+   				<VerticalLayout inset="10,30,10,0" >      
+   					<Container height="22">
+	   					<Edit name="ui_edit_track_end" style="s1_style_edit_编辑框1" text=""  height="22" width="0" bkcolor="FFFFFFFF" enabled="false" />	
+	   					<Combo name="ui_combo_track_end" style="xp_style_combo" text="D0104"  width="0" enabled="true"  textcolor="FFFF0000" itemfontid="楷体_16" height="22" bkcolor="FFF0F0F0" visible="true" />  
+	   				</Container>	
+   				</VerticalLayout > 	 		   				
+
+
+   			</VerticalLayout > 	
+
+   		</HorizontalLayout >  	
+
+
+   		<HorizontalLayout inset="10,9,10,9"  height="40" bkcolor="0"> 
+   			<HorizontalLayout height="22"  >   
+	        	<Label name="ui_combo_label" text="限速数值" textpadding="0,0,0,0" textcolor="FF000000" align="center" valign="vcenter" fontid="宋体_14"  width="70" />     			          
+	            <Combo name="ui_combo_value" style="xp_style_combo" text="D0104"  width="100" enabled="true"   itemfontid="楷体_16" bkcolor="FFF0F0F0"/>  	
+	    	</HorizontalLayout  >     
+
+	    	<HorizontalLayout >   
+	        	  <Button name="ui_btn_look" text="查看设备" style="s1_style_btn_确认2" width="74" float="true" float8="5,0,0" />	              	                
+	    	</HorizontalLayout  >     
+   		</HorizontalLayout >  										
+						
+
+	</OccUI_CmdLSXS>		
+</Window >

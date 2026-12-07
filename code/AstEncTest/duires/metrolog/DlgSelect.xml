@@ -1,0 +1,137 @@
+﻿<?xml version="1.0" encoding="utf-8"  ?>
+<Window size="830,800" caption="0,0,0,30" sizebox="4,4,4,4" roundcorner="0,0" alpha="255" mininfo="600,400" >
+    <Font name="新宋体" size="10" />    
+    <Font name="新宋体" size="11" />    
+    <Font name="新宋体" size="12" />   
+    <Font name="新宋体" size="13" />   
+    <Font name="新宋体" size="13" bold="true"/>    
+    <Font name="微软雅黑" size="14" bold="true" />  
+    <Font name="微软雅黑" size="16" bold="true" />    
+	<Font name="微软雅黑" size="22" bold="true" />  
+	<Font name="微软雅黑" size="24" bold="true" />  
+	<Font name="微软雅黑" size="28" bold="true" />  
+	<Font name="新宋体" size="22" />    
+	<Font name="新宋体" size="24" />   
+	<Font name="新宋体" size="26" /> 
+	<Font name="新宋体" size="28" /> 
+	<Font name="新宋体" size="28" bold="true" /> 
+	<!--15-->
+	<Font name="新宋体" size="32"  />  
+	<Font name="新宋体" size="36"  />  
+	<Font name="新宋体" size="40"  />  
+	<!--18-->
+	<Font name="新宋体" size="15"  />  
+	<Font name="新宋体" size="16"  />  
+
+    <Include source="xml\scrollbar1.xml" />    
+	<Include source="xml\ButtonStyle.xml" />   
+
+	<Style name="win_blue_round_button" value="textcolor=&quot;FFfbfbfb&quot; textpadding=&quot;0,-3,0,0&quot; align=&quot;center&quot; valign=&quot;vcenter&quot; width=&quot;0&quot; height=&quot;36&quot; font=&quot;7
+	&quot; normalimage=&quot;file='skin\button\btn_round_blue.png' source='0,0,115,36' corner='20,14,20,14'
+	&quot; hotimage=&quot;file='skin\button\btn_round_blue.png' source='0,37,115,73' corner='20,14,20,14'
+	&quot; pushedimage=&quot;file='skin\button\btn_round_blue.png' source='0,74,115,110' corner='20,14,20,14'
+	&quot; disabledimage=&quot;file='skin\button\btn_round_blue.png' source='0,111,115,147' corner='20,14,20,14'
+	&quot;" />
+
+    <VerticalLayout name="ui_frame" bkcolor="FF687CCD" borderround="0,0" inset="1,1,1,1"  >		
+    	<VerticalLayout bkcolor="FF283C9D"  >		
+			<Include source="xml\FrameTitle.xml" />
+			<HorizontalLayout>
+				<Control  width="5"/>
+				<VerticalLayout width="0">
+					<HorizontalLayout padding="0,10,0,0" >
+						<Label padding = "0,0,0,0" align="center" valign="center" text="车站辅助终端台账" textcolor="FFFFFFFF" font="7" />
+					</HorizontalLayout>
+					<HorizontalLayout padding="0,10,0,0">
+						<Button name="ui_btn_ticket_begin" text="首列车路票（限速25）" style="win_blue_round_button"  />
+					</HorizontalLayout>
+					<HorizontalLayout padding="0,10,0,0">
+						<Button name="ui_btn_ticket_up" text="上行路票（限速45）" style="win_blue_round_button"  />
+					</HorizontalLayout>
+					<HorizontalLayout padding="0,10,0,0">
+						<Button name="ui_btn_ticket_down" text="下行路票（限速45）" style="win_blue_round_button"  />
+					</HorizontalLayout>
+					<HorizontalLayout padding="0,10,0,0" >
+						<Button name="ui_btn_qian_dao" text="人员签到本" style="win_blue_round_button"  />
+					</HorizontalLayout>
+					<HorizontalLayout padding="0,10,0,0">
+						<Button name="ui_btn_xun_shi" text="巡视记录本" style="win_blue_round_button"  />
+					</HorizontalLayout>
+					<HorizontalLayout padding="0,10,0,0">
+						<Button name="ui_btn_dispatch_sta_shu" text="车站调度命令登记簿（书面命令）" style="win_blue_round_button"  />
+					</HorizontalLayout>	
+					<HorizontalLayout padding="0,10,0,0">
+						<Button name="ui_btn_dispatch_sta_kou" text="车站调度命令登记簿（口头命令）" style="win_blue_round_button"  />
+					</HorizontalLayout>
+					<HorizontalLayout padding="0,10,0,0">
+						<Button name="ui_btn_dispatch_sta" text="调度命令（复写两联）" style="win_blue_round_button"  />
+					</HorizontalLayout>
+					<HorizontalLayout padding="0,10,0,0">
+						<Button name="ui_btn_jie_chu" text="物资临时借出登记本" style="win_blue_round_button"  />
+					</HorizontalLayout>
+					<HorizontalLayout padding="0,10,0,0">
+						<Button name="ui_btn_train_log" text="行车日志" style="win_blue_round_button"  />
+					</HorizontalLayout>
+					<HorizontalLayout padding="0,10,0,0">
+						<Button name="ui_btn_jian_cha" text="运营前检查台账" style="win_blue_round_button"  />
+					</HorizontalLayout>
+					<HorizontalLayout padding="0,10,0,0">
+						<Button name="ui_btn_gu_zhang" text="设备故障登记本" style="win_blue_round_button"  />
+					</HorizontalLayout>
+					<HorizontalLayout padding="0,10,0,0">
+						<Button name="ui_btn_cz_xun_shi" text="车站巡视记录本" style="win_blue_round_button"  />
+					</HorizontalLayout>
+					<HorizontalLayout padding="0,10,0,0">
+						<Button name="ui_btn_deng_ji" text="外来人员登记本" style="win_blue_round_button"  />
+					</HorizontalLayout>
+					<HorizontalLayout padding="0,10,0,0">
+						<Button name="ui_btn_xun_cha" text="防火巡查记录本" style="win_blue_round_button"  />
+					</HorizontalLayout>
+					<HorizontalLayout padding="0,10,0,0">
+						<Button name="ui_btn_timetable" text="时刻表" style="win_blue_round_button"  />
+					</HorizontalLayout>
+				</VerticalLayout>
+				
+				<Control  width="20"/>
+				
+				<VerticalLayout width="0">
+					<HorizontalLayout padding="0,10,0,0" >
+						<Label padding = "0,0,0,0" align="center" valign="center" text="行调辅助终端台账" textcolor="FFFFFFFF" font="7" />
+					</HorizontalLayout>
+					<HorizontalLayout padding="0,10,0,0" >
+						<Button name="ui_btn_qiang_xiu" text="抢修命令登记簿" style="win_blue_round_button"  />
+					</HorizontalLayout>
+					<HorizontalLayout padding="0,10,0,0">
+						<Button name="ui_btn_work_log" text="综合日志" style="win_blue_round_button"  />
+					</HorizontalLayout>
+					<HorizontalLayout padding="0,10,0,0">
+						<Button name="ui_btn_jian_cha_work" text="运营前检查工作记录簿" style="win_blue_round_button"  />
+					</HorizontalLayout>	
+					<HorizontalLayout padding="0,10,0,0">
+						<Button name="ui_btn_train_deng_ji" text="电客车使用登记簿" style="win_blue_round_button"  />
+					</HorizontalLayout>
+					<HorizontalLayout padding="0,10,0,0">
+						<Button name="ui_btn_yi_jiao" text="调度设备操作控制权移交表" style="win_blue_round_button"   />
+					</HorizontalLayout>
+					<HorizontalLayout padding="0,10,0,0">
+						<Button name="ui_btn_dispatch_oper" text="运营调度命令登记簿" style="win_blue_round_button"  />
+					</HorizontalLayout>
+					<HorizontalLayout padding="0,10,0,0">
+						<Button name="ui_btn_diao_che" text="调车预申请单" style="win_blue_round_button"  />
+					</HorizontalLayout>
+					<HorizontalLayout padding="0,10,0,0" />
+					<HorizontalLayout padding="0,10,0,0" />
+					<HorizontalLayout padding="0,10,0,0" />
+					<HorizontalLayout padding="0,10,0,0" />
+					<HorizontalLayout padding="0,10,0,0" />
+					<HorizontalLayout padding="0,10,0,0" />
+					<HorizontalLayout padding="0,10,0,0" />
+					<HorizontalLayout padding="0,10,0,0" />
+					<HorizontalLayout padding="0,10,0,0" />
+				</VerticalLayout>
+				<Control  width="5"/>
+			</HorizontalLayout>
+			
+		</VerticalLayout>
+	</VerticalLayout>
+</Window>

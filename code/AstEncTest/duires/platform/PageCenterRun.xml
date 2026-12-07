@@ -1,0 +1,119 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window>
+	<PageCenterRun name="ui_PageCenterRun">		
+	
+
+		<HorizontalLayout  height="40" >			
+			<Label text="设备状态" align="left" valign="vcenter" fontid="wryh_20" width="100" textpadding="10,0,0,0"  />				
+		</HorizontalLayout>
+		
+		<!-- ats和iscs服务器状态 -->
+		<HorizontalLayout height="60" >							
+			<Include source="platform\ConnectUnit.xml" name="ui_connectunit_ats" />
+			<Control width="10"/>
+			<Include source="platform\ConnectUnit.xml" name="ui_connectunit_iscs" />
+		</HorizontalLayout>
+
+
+
+		<HorizontalLayout  height="40" >			
+			<Label text="工作站" align="left" valign="vcenter" fontid="wryh_20" width="100" textpadding="10,0,0,0"  />	
+		</HorizontalLayout>
+
+
+		<VerticalLayout  height="136"  bkimage="file='skin\platform\white214_round_rect.png' corner='12,12,12,12' " >		
+
+			<HorizontalLayout  name="ui_hori_band" height="124"  width="0" float="true" float8="0,0,0"   hscrollbarstyle="HScrollBarS1" autohscroll="true"  >			
+				<Control />
+
+				
+				<Control />
+			</HorizontalLayout>	
+			<Label name="ui_label_empty" text="未设置工作站" textpadding="80,0,0,0"  textcolor="FFA0A0A0" width="200" fontid="wryh_20" align="left" valign="vcenter" bkimage="file='skin\platform\缺少643.png' fade='180' pos8='1,0,0,64,64' " float="true" float8="0,0,0"   />
+
+		</VerticalLayout>
+			
+
+		<HorizontalLayout  height="40" >			
+			<Label text="基本信息" align="left" valign="vcenter" fontid="wryh_20" width="100" textpadding="10,0,0,0"  />	
+		</HorizontalLayout>
+
+
+		<VerticalLayout  height="60"  bkimage="file='skin\platform\white214_round_rect.png' corner='12,12,12,12' " >		
+
+
+			<HorizontalLayout height="60" inset="0,18,0,18">
+				<HorizontalLayout width="420" inset="0,0,10,0">
+					<Label style="label_edit" text="课程名称：" align="right" width="100" />	
+				
+					<Label style="label_edit" name="ui_label_name" text="计轴红光带故障处置123" align="left" autow="true" />								
+									
+				</HorizontalLayout>			
+
+				<HorizontalLayout width="0" inset="0,0,10,0">
+					<Label style="label_edit" text="时刻表：" align="right"  width="100" />				
+					<Label style="label_edit" name="ui_label_plan" text="平日计划" align="left" autow="true" />				
+				</HorizontalLayout>							
+				
+
+				<HorizontalLayout width="0" inset="0,0,10,0">
+					<Label  style="label_edit" text="仿真时间：" align="right" width="100" />				
+					<Label style="label_edit" name="ui_label_runtime" text="08:36:00" align="left" autow="true" />				
+									
+				</HorizontalLayout>					
+
+
+				<HorizontalLayout width="0" inset="0,0,10,0" visible="false" >
+					<Label style="label_edit"  text="实训模式：" align="right"  width="100" />						
+					<Label style="label_edit" name="ui_label_modeline" text="练习" align="left" autow="true" />		
+				</HorizontalLayout>			
+
+				<HorizontalLayout >
+					<Label style="label_edit"  text="课程状态：" align="right"  width="100" />							
+					<Label style="label_edit" name="ui_label_state" text="未初始化" align="left" width="100" textcolor="0xffFF0000" />		
+					<Label style="label_edit" name="ui_label_realtime" text="08:36:00" align="left" fontid="wryh_20"  textcolor="ff487391" autow="true" visible="false" />		
+
+				</HorizontalLayout>		
+			</HorizontalLayout>			
+		
+
+		</VerticalLayout>
+
+		<HorizontalLayout  height="40" >			
+			<Label text="故障列表" align="left" valign="vcenter" fontid="wryh_20" width="100" textpadding="10,0,0,0"  />
+			<Label text="打开ATS：" align="right" float="true" float8="4,156,8" valign="vcenter" fontid="wryh_18" textpadding="0,0,0,0"  height="24" width="100"/>
+			<Button name="ui_btn_run_addats"  float="true" float8="4,132,8" bkimage="file='skin\platform\信号机24.png' " tooltip="打开ATS" textcolor="FF222222" height="24" width="24" />
+			<Label text="打开ISCS：" align="right" float="true" float8="4,27,8" valign="vcenter" fontid="wryh_18" textpadding="0,0,0,0"  height="24" width="100"/>
+			<Button name="ui_btn_run_addiscs" float="true" float8="4,3,8" bkimage="file='skin\platform\扶梯24.png' " tooltip="打开ISCS" textcolor="FF222222" height="24" width="24" />				
+		</HorizontalLayout>
+		<VerticalLayout inset="3,0,3,0">
+		
+			<ListG name="ui_list_fault" style="style_list_1"  itemalign="center" bkcolor="FFF0F0F0" header="show" vscrollbar="true"
+					bordercolor="FF283C9D" itemfontid="课程表头" itemselectedbkcolor="FFCD7F32" itemhotbkcolor="FF9B9B9B" bordercolor="00283C9D" >	
+						<ListHeader height="32" menu="true" bkcolor="FF487391" >				
+					<ListHeaderItem text="序号"     	style="style_list_header" width="100" />	
+					<ListHeaderItem text="子系统"   	style="style_list_header" width="100" />									
+					<ListHeaderItem text="故障内容" 	style="style_list_header" width="0" />						
+					<ListHeaderItem text="触发时间" 	style="style_list_header" />			
+					<ListHeaderItem text="触发倒计时/状态"  	style="style_list_header" width="180"/>			
+					<ListHeaderItem text="来源"    	style="style_list_header" width="100" />	
+					<ListHeaderItem text="计数"    	style="style_list_header" width="100" />		
+					<ListHeaderItem text=""   		width="80" />	
+					<ListHeaderItem text=""   		width="80" />	
+					<ListHeaderItem text=""   		width="80" />	
+					<ListHeaderItem text=""     	width="10" />			
+				</ListHeader>
+			</ListG>			
+		</VerticalLayout>			
+
+
+
+		<HorizontalLayout height="36" > 			
+
+			<Button name="ui_btn_init"   text="初始化" style="btn_round_rect" height="36" width="120" font="6" float="true" float8="0,0,0" />		
+			<Button name="ui_btn_start"  text="发布" style="btn_round_rect" height="36" width="120" font="6" float="true" float8="0,200,0" />			
+			<Button name="ui_btn_back"   text="返回" style="btn_round_rect" height="36" width="120" font="6" float="true" float8="5,30,0" />		
+		</HorizontalLayout  >		
+
+	</PageCenterRun>		
+</Window >

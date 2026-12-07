@@ -1,0 +1,50 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="315,265" caption="0,0,0,48" roundcorner="0,0" >  
+	
+
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\scrollbar1.xml" />     
+	<Include source="xml\S1Control.xml" />   
+
+    <VerticalLayout bkcolor="FFF0F0F0" name="ui_frame" bordersize="1" bordercolor="#FFD4D4D4"> 	
+		<Include source="occ\Xioa\OccUI_CmdTitleXioa.xml" />              	
+
+		<Include source="occ\Xioa\OccUI_CmdHeadXioa.xml"  />      	 	
+
+
+		<HorizontalLayout  inset="10,21,10,10" height="70"  groupboxstyle="xp_style_groupboxXioa" groupboxtext="控制方式"  >    
+			<HorizontalLayout>
+				<Option name="ui_op_auto"  style="xp_style_radio_Xioa"  padding="0,10,0,0" height="16" width="60"   text="自动" fontid="Xioa_5"  group="way" selected="true" />
+				<Option name="ui_op_manual"  style="xp_style_radio_Xioa" padding="0,10,0,0" height="16" width="60" text="人工" fontid="Xioa_5"   group="way" />				
+			</HorizontalLayout>
+			
+			<!-- 微调框 -->
+			<HorizontalLayout>
+				<Edit name="ui_edit_count" style="Xioa_style_edit_编辑框2" padding="30,7,0,0" width="40" height="24"/>	
+				<Button name="ui_btn_up" text="▲"  float="true"  width="10" height="10" float8="0,0,-5" bordersize="1" bordercolor="FFF0F0F0" textcolor="FFCACACA" hottextcolor="FFC0C0C0" pushedtextcolor="FFB6B6B6" bkcolor="FFFFFFFF"/>
+				<Button name="ui_btn_dn" text="▼"  float="true" width="10" height="10" float8="0,0,5" bordersize="1" bordercolor="FFF0F0F0" textcolor="FFCACACA" hottextcolor="FFC0C0C0" pushedtextcolor="FFB6B6B6" bkcolor="FFFFFFFF"/>	
+				<Label name=""  style="Xioa_style_label_静文本1" align="left" padding="10,0,0,0" textpadding="2,0,0,0" text="秒" width="40"/>						
+			</HorizontalLayout>
+		
+		</HorizontalLayout>		
+
+
+		<Control height="5" />      
+
+
+		<HorizontalLayout inset="10,21,10,10" height="50"  groupboxstyle="xp_style_groupboxXioa" groupboxtext="有效次数"  >    
+		 	<HorizontalLayout>
+				<Option name="ui_op_one"  style="xp_style_radio_Xioa"  height="16" width="120"  float="true" float8="1,0,0" text="一次有效" fontid="Xioa_5" group="effect" selected="true" />
+			</HorizontalLayout>
+
+			<HorizontalLayout>
+				<Option name="ui_op_eternal"  style="xp_style_radio_Xioa"  height="16" width="120"  float="true" float8="1,0,0" text="一直有效" fontid="Xioa_5" group="effect"  />				
+			</HorizontalLayout>	 				
+		</HorizontalLayout>		
+		
+
+		<Include source="occ\Xioa\OccUI_CmdBottomXioa.xml" height="0" />      
+
+
+	</VerticalLayout>
+</Window>

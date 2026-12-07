@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window>
+	<WstUnitLog width="180" height="124" inset="0,0,0,0" bordercolor="009B9B9B" bkcolor="007B7B7B" >			
+
+		<VerticalLayout  >	
+			
+			<HorizontalLayout height="32">				
+				<Label style="label_edit" name="ui_label_sys" text="ISCS"  align="center" valign="vcenter" fontid="wryh_14" />										
+			</HorizontalLayout>					
+
+			
+			<VerticalLayout  name="ui_cont" >	
+
+									
+							
+			
+			</VerticalLayout>			
+
+
+		</VerticalLayout>				
+	
+
+	</WstUnitLog>		
+</Window >

@@ -1,0 +1,123 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="480,380" caption="0,0,0,28" sizebox="4,4,4,4" roundcorner="15,15" >  
+	
+
+	<Include source="platform\PlatformStyle.xml" />   
+    <Include source="xml\scrollbar.xml" />   
+
+
+
+    <Style name="style_win_opt" value="test=&quot;0
+    &quot; align=&quot;left
+    &quot; valign=&quot;vcenter
+    &quot; textcolor=&quot;FF000000  
+    &quot; width=&quot;70
+    &quot; height=&quot;24
+    &quot; fontid=&quot;wryh_14
+	&quot; padding=&quot;0,0,0,0
+	&quot; textpadding=&quot;18,0,0,0	
+	&quot; group=&quot;ddd
+	&quot; normalimage=&quot;file='skin\win\radio16.png' source='0,0,16,16' pos8='1,0,0,16,16'
+	&quot; hotimage=&quot;file='skin\win\radio16.png' source='0,0,16,16' pos8='1,0,0,16,16'
+	&quot; pushedimage=&quot;file='skin\win\radio16.png' source='0,0,16,16' pos8='1,0,0,16,16'
+	&quot; disabledimage=&quot;file='skin\win\radio16.png' source='0,0,16,16' pos8='1,0,0,16,16'
+	&quot; selectedimage=&quot;file='skin\win\radio16.png' source='0,16,16,32' pos8='1,0,0,16,16'
+	&quot; selectedhotimage=&quot;file='skin\win\radio16.png' source='0,16,16,32' pos8='1,0,0,16,16'
+	&quot; selectedpushedimage=&quot;file='skin\win\radio16.png' source='0,16,16,32' pos8='1,0,0,16,16'
+	&quot; disselectedimage=&quot;file='skin\win\radio16.png' source='0,0,16,16' pos8='1,0,0,16,16'
+	&quot;" />		
+
+
+
+	<Style name="label_jhpl" value="textcolor=&quot;FF111111
+	&quot; textpadding=&quot;0,0,0,0	
+	&quot; align=&quot;center
+	&quot; valign=&quot;vcenter
+	&quot; fontid=&quot;wryh_16		
+	&quot; padding=&quot;0,0,10,0			
+	&quot;" />			
+
+
+    <VerticalLayout name="ui_frame" bkcolor="FFd6d6d6"  inset="2,0,2,2">    	
+	<!--VerticalLayout bkcolor="FFE8EBEC" name="ui_frame" bordersize="1,1,1,1" bordercolor="#ff7b7b7b"  inset="30,30,30,30"-->    		
+    	<Include source="platform\PlatTitle.xml" />        
+
+      
+    	<VerticalLayout bkcolor="FFffffff" >    	
+	    	
+			 	  					
+			<HorizontalLayout  height="24" width="200" padding="0,20,0,10" >
+				<Label style="label_jhpl" text="车组号" align="right" width="80" />					
+				<Edit style="style_edit"  name="ui_edit_pvid" tipvalue=""    />										
+			</HorizontalLayout>			
+
+
+			<HorizontalLayout  height="24" width="400" padding="0,0,0,10"   >
+				
+				<HorizontalLayout  height="24" width="200"    >
+					<Label style="label_jhpl" text="服务号" align="right" width="80" />								
+					<Edit style="style_edit"  name="ui_edit_tid" tipvalue=""    />			
+				</HorizontalLayout>			
+
+				<HorizontalLayout  height="24" width="200"    >
+					<Label style="label_jhpl" text="单程号" align="right" width="80"  />								
+					<Edit style="style_edit"  name="ui_edit_trip" tipvalue=""    />			
+				</HorizontalLayout>			
+
+			</HorizontalLayout>			
+
+
+			<HorizontalLayout  height="24" width="400" padding="0,0,0,10"   >				
+				
+				<Label style="label_jhpl" text="站台" align="right" width="80" />								
+				<Combo style="style_combo" name="ui_cb_sta1"   />							
+
+				<Combo style="style_combo" name="ui_cb_sta2"   />		
+			</HorizontalLayout>			
+
+
+			<HorizontalLayout  height="24" width="300" padding="0,0,0,10"   >				
+				
+				<Label style="label_jhpl" text="时间偏离类型选择" align="right" width="160" />												
+
+				<Combo style="style_combo" name="ui_cb_pltype"   />		
+			</HorizontalLayout>			
+
+
+			<HorizontalLayout  height="24" width="400" padding="0,0,0,10"   >				
+				
+				<Label style="label_jhpl" text="时间偏离量下限" align="right" width="160" />												
+
+				<DateTime style="style_datetime"  name="ui_dt_lower"  dftype="time" tipvalue=""    />	
+			</HorizontalLayout>			
+
+
+			<HorizontalLayout  height="24" width="400" padding="0,0,0,10"   >				
+				
+				<Label style="label_jhpl" text="时间偏离量上限" align="right" width="160" />											
+
+				<DateTime style="style_datetime"  name="ui_dt_upper"  dftype="time" tipvalue=""    />	
+			</HorizontalLayout>			
+			
+			<Control />
+
+			<HorizontalLayout  height="24" width="400" padding="0,0,0,10"   >				
+				
+				<Label style="label_jhpl" text="排序方式：" align="right" width="100" />											
+
+			
+				<Option style="style_win_opt" name="ui_op_pvid"  text="车组号" padding="0,0,10,0" selected="true" />	
+				<Option style="style_win_opt" name="ui_op_trip"  text="单程号" padding="0,0,10,0" />	
+				<Option style="style_win_opt" name="ui_op_time"  text="时间" padding="0,0,10,0" />	
+
+			</HorizontalLayout>									
+
+
+			<HorizontalLayout height="36" > 			
+				<Button name="okbtn"  text="确定" style="btn_round_rect" width="60" font="5" float="true" float8="0,-40,0" height="24" />			
+				<Button name="closebtn"  text="取消" style="btn_round_rect" width="60" font="5" float="true" float8="0,40,0" height="24"/>		
+			</HorizontalLayout  >		
+	    	
+		</VerticalLayout >   
+	</VerticalLayout>
+</Window>

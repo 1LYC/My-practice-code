@@ -1,0 +1,205 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window>
+	<PageUser name="PageUser" bkimage="file='skin\platform\white240_round_rect.png' corner='12,12,12,12' " inset="10,0,10,0"  >
+	
+		
+		
+	
+
+		<HorizontalLayout  height="40" padding="0,20,0,20" >	
+
+
+			<Control />		
+
+
+			<Option name="PageUser_ui_op_bm" text="部门" width="160" textpadding="0" textcolor="FF9B9B9B" selectedtextcolor="FF487391" font="7" selectedforeimage="file='Skin\line\hl.png' pos8='7,0,0,92,5'" selectedhotforeimage="file='Skin\line\hl.png' pos8='7,0,0,92,5'" selectedpushedforeimage="file='Skin\line\hl.png' pos8='7,0,0,92,5'" group="ui_PageUser_tab" />		 
+
+
+			<Control width="2" bkcolor="FF7B7B7B" padding="0,10,0,10" />	
+
+			<Option name="PageUser_ui_op_gwxx" text="岗位" width="160" textpadding="0" textcolor="FF9B9B9B" selectedtextcolor="FF487391" font="7" selectedforeimage="file='Skin\line\hl.png' pos8='7,0,0,92,5'" selectedhotforeimage="file='Skin\line\hl.png' pos8='7,0,0,92,5'" selectedpushedforeimage="file='Skin\line\hl.png' pos8='7,0,0,92,5'" group="ui_PageUser_tab" />		 
+
+
+			<Control width="2" bkcolor="FF7B7B7B" padding="0,10,0,10" />	
+
+			<Option name="ui_main_Menu_gzyzx" text="工作站" width="160" textpadding="0" textcolor="FF9B9B9B" selectedtextcolor="FF487391" font="7" selectedforeimage="file='Skin\line\hl.png' pos8='7,0,0,92,5'" selectedhotforeimage="file='Skin\line\hl.png' pos8='7,0,0,92,5'" selectedpushedforeimage="file='Skin\line\hl.png' pos8='7,0,0,92,5'" group="ui_PageUser_tab" />		  
+
+			<Control width="2" bkcolor="FF7B7B7B" padding="0,10,0,10" />	
+
+
+			<Option name="ui_main_Menu_ats" text="ATS账号" width="160" textpadding="0" textcolor="FF9B9B9B" selectedtextcolor="FF487391" font="7" selectedforeimage="file='Skin\line\hl.png' pos8='7,0,0,92,5'" selectedhotforeimage="file='Skin\line\hl.png' pos8='7,0,0,92,5'" selectedpushedforeimage="file='Skin\line\hl.png' pos8='7,0,0,92,5'" group="ui_PageUser_tab" />		  
+
+			<Control width="2" bkcolor="FF7B7B7B" padding="0,10,0,10" />	
+
+
+			<Option name="ui_main_Menu_iscs" text="ISCS账号" width="160" textpadding="0" textcolor="FF9B9B9B" selectedtextcolor="FF487391" font="7" selectedforeimage="file='Skin\line\hl.png' pos8='7,0,0,92,5'" selectedhotforeimage="file='Skin\line\hl.png' pos8='7,0,0,92,5'" selectedpushedforeimage="file='Skin\line\hl.png' pos8='7,0,0,92,5'" group="ui_PageUser_tab" />		  
+
+			<Control width="2" bkcolor="FF7B7B7B" padding="0,10,0,10" />	
+
+
+
+			<Option name="ui_main_Menu_kszx" text="学员" width="160" textpadding="0" textcolor="FF9B9B9B" selectedtextcolor="FF487391" font="7" selectedforeimage="file='Skin\line\hl.png' pos8='7,0,0,92,5'" selectedhotforeimage="file='Skin\line\hl.png' pos8='7,0,0,92,5'" selectedpushedforeimage="file='Skin\line\hl.png' pos8='7,0,0,92,5'" group="ui_PageUser_tab" />		  
+
+
+			
+			<Control width="2" bkcolor="FF7B7B7B" padding="0,10,0,10" />	
+
+			<Option name="ui_main_Menu_sjgn" text="教员" width="160" textpadding="0" textcolor="FF9B9B9B" selectedtextcolor="FF487391" font="7" selectedforeimage="file='Skin\line\hl.png' pos8='7,0,0,92,5'" selectedhotforeimage="file='Skin\line\hl.png' pos8='7,0,0,92,5'" selectedpushedforeimage="file='Skin\line\hl.png' pos8='7,0,0,92,5'" group="ui_PageUser_tab" />		 
+			<Control />		
+		</HorizontalLayout>
+		
+
+	
+
+		<HorizontalLayout  height="52"  bkimage="file='skin\platform\white214_round_rect.png' corner='12,12,12,12' " >		
+
+	
+			<HorizontalLayout  width="420" height="24" float="true" float8="1,5,0" >
+				<Label style="label_edit" text="搜索" align="center" width="50" />	
+				<Edit style="style_edit"  name="PageUser_edit_keyword" tipvalue="请输入关键字"    />	
+				<Button name="PageUser_btn_query"  text="查找" style="btn_round_rect" width="60" font="5" height="0" padding="10,0,0,0"   />	
+			</HorizontalLayout>
+		
+
+		</HorizontalLayout>
+
+
+
+
+		<TabLayout name="ui_PageUser_tab" selectedid="0">
+
+
+
+			<HorizontalLayout name="dep"  userdata="部门编辑" >			
+
+				<ListG name="ui_PageUser_list_dep" style="style_list_1"  itemalign="left" bkcolor="ffffffff" header="show" vscrollbar="true"
+							bordercolor="FF283C9D" itemfontid="课程表头" itemselectedbkcolor="FFCD7F32" itemhotbkcolor="FF9B9B9B" bordercolor="00283C9D" >							
+					<ListHeader height="32" menu="true" bkcolor="FF487391" >					
+						<ListHeaderItem text="编号"  style="style_list_header" width="100" />												
+						<ListHeaderItem text="部门"  style="style_list_header" width="240" />		
+						<ListHeaderItem text=""     width="40" />	
+						<ListHeaderItem text=""     width="40" />												
+						<ListHeaderItem text=""  style="style_list_header" width="" />	
+					</ListHeader>
+				</ListG>			
+
+
+			</HorizontalLayout>
+
+			<HorizontalLayout name="role"  userdata="岗位编辑" >			
+
+				<ListG name="ui_PageUser_list_role" style="style_list_1"  itemalign="left" bkcolor="ffffffff" header="show" vscrollbar="true"
+							bordercolor="FF283C9D" itemfontid="课程表头" itemselectedbkcolor="FFCD7F32" itemhotbkcolor="FF9B9B9B" bordercolor="00283C9D" >							
+					<ListHeader height="32" menu="true" bkcolor="FF487391" >					
+						<ListHeaderItem text="编号"  style="style_list_header" width="100" />		
+						<ListHeaderItem text="部门"  style="style_list_header" width="240" />												
+						<ListHeaderItem text="岗位"  style="style_list_header" width="240" />		
+						<ListHeaderItem text=""     width="40" />	
+						<ListHeaderItem text=""     width="40" />												
+						<ListHeaderItem text=""  style="style_list_header" width="" />	
+					</ListHeader>
+				</ListG>							
+			</HorizontalLayout>
+
+			<HorizontalLayout name="wst"  userdata="工作站编辑" >			
+
+				<ListG name="ui_PageUser_list_wst" style="style_list_1"  itemalign="left" bkcolor="ffffffff" header="show" vscrollbar="true"
+							bordercolor="FF283C9D" itemfontid="课程表头" itemselectedbkcolor="FFCD7F32" itemhotbkcolor="FF9B9B9B" bordercolor="00283C9D" >					
+					<ListHeader height="32" menu="true" bkcolor="FF487391" >					
+						<ListHeaderItem text="编号"  style="style_list_header" width="100" />													
+						<ListHeaderItem text="名称"  style="style_list_header" width="500" />		
+						<ListHeaderItem text="终端"  style="style_list_header" width="240" />		
+						<ListHeaderItem text="车站"  style="style_list_header" width="240" />							
+
+						<ListHeaderItem text=""     width="40" />	
+						<ListHeaderItem text=""     width="40" />											
+						<ListHeaderItem text=""     width="" />	
+					</ListHeader>
+				</ListG>							
+			</HorizontalLayout>
+
+
+
+			<HorizontalLayout name="ats"  userdata="ATS编辑" >							
+				<ListG name="ui_PageUser_list_ats" style="style_list_1"  itemalign="left" bkcolor="ffffffff" header="show" vscrollbar="true"
+							bordercolor="FF283C9D" itemfontid="课程表头" itemselectedbkcolor="FFCD7F32" itemhotbkcolor="FF9B9B9B" bordercolor="00283C9D" >		
+					<ListHeader height="32" menu="true" bkcolor="FF487391" >					
+						<ListHeaderItem text="编号"   style="style_list_header" width="60" />													
+						<ListHeaderItem text="账号"   style="style_list_header" width="160" />									
+						<ListHeaderItem text="工作站" style="style_list_header"  width="240" />											
+						<ListHeaderItem text=""     width="40" />	
+						<ListHeaderItem text=""     width="40" />											
+						<ListHeaderItem text=""     width="" />	
+					</ListHeader>
+				</ListG>							
+			</HorizontalLayout>
+
+
+				<HorizontalLayout name="iscs"  userdata="ISCS编辑" >			
+
+				<ListG name="ui_PageUser_list_iscs" style="style_list_1"  itemalign="left" bkcolor="ffffffff" header="show" vscrollbar="true"
+							bordercolor="FF283C9D" itemfontid="课程表头" itemselectedbkcolor="FFCD7F32" itemhotbkcolor="FF9B9B9B" bordercolor="00283C9D" >				
+					<ListHeader height="32" menu="true" bkcolor="FF487391" >					
+						<ListHeaderItem text="编号"  style="style_list_header" width="100" />													
+						<ListHeaderItem text="账号"   style="style_list_header" width="160" />									
+						<ListHeaderItem text="工作站" style="style_list_header"  width="240" />						
+						<ListHeaderItem text="工作组" style="style_list_header"  width="240" />																					
+						<ListHeaderItem text=""     width="40" />	
+						<ListHeaderItem text=""     width="40" />											
+						<ListHeaderItem text=""     width="" />	
+					</ListHeader>
+				</ListG>							
+			</HorizontalLayout>
+
+
+
+			<HorizontalLayout  name="student"  userdata="学员编辑" >				
+
+				<ListG name="ui_PageUser_list_student" style="style_list_1"  itemalign="left" bkcolor="ffffffff" header="show" vscrollbar="true"
+							bordercolor="FF283C9D" itemfontid="课程表头" itemselectedbkcolor="FFCD7F32" itemhotbkcolor="FF9B9B9B" bordercolor="00283C9D" >		
+					<ListHeader height="32" menu="true" bkcolor="FF487391" >					
+						<ListHeaderItem text="编号"  style="style_list_header" width="100" />	
+						<ListHeaderItem text="账号"  style="style_list_header" width="200" />		
+						<ListHeaderItem text="工号"  style="style_list_header" width="200" />		
+						<ListHeaderItem text="部门"  style="style_list_header" width="200" />		
+						<ListHeaderItem text="岗位"  style="style_list_header" width="200" />
+						<ListHeaderItem text="姓名"  style="style_list_header" width="200" />						
+						<ListHeaderItem text="电话"  style="style_list_header" width="200" />	
+						<ListHeaderItem text=""     width="40" />	
+						<ListHeaderItem text=""     width="40" />	
+						<ListHeaderItem text=""  style="style_list_header" width="" />							
+					</ListHeader>
+				</ListG>							
+			</HorizontalLayout>
+		
+			<HorizontalLayout  name="teacher"  userdata="教员编辑" >						
+
+				<ListG name="ui_PageUser_list_teacher" style="style_list_1"  itemalign="left" bkcolor="ffffffff" header="show" vscrollbar="true"
+							bordercolor="FF283C9D" itemfontid="课程表头" itemselectedbkcolor="FFCD7F32" itemhotbkcolor="FF9B9B9B" bordercolor="00283C9D" >				
+					<ListHeader height="32" menu="true" bkcolor="FF487391" >					
+						<ListHeaderItem text="编号"  style="style_list_header" width="100" />										
+						<ListHeaderItem text="账号"  style="style_list_header" width="200" />	
+						<ListHeaderItem text="姓名"  style="style_list_header" width="200" />	
+						<ListHeaderItem text="电话"  style="style_list_header" width="200" />				
+						<ListHeaderItem text=""     width="40" />	
+						<ListHeaderItem text=""     width="40" />	
+						<ListHeaderItem text=""  	style="style_list_header" width="" />							
+					</ListHeader>
+				</ListG>							
+			</HorizontalLayout>
+		</TabLayout> 	
+
+
+		<Control height="2" bkimage="file='skin\line\vl2.png'"/>
+
+		<HorizontalLayout height="76"  > 			
+			<Button name="ui_PageUser_btn_new"  text="新增" style="btn_round_rect" height="36" width="120" font="6" float="true" float8="0,0,0" />							
+
+
+			<Button name="ui_PageUser_btn_import"  text="" style="btn_style" height="36" width="36" bkimage="file='skin\platform\导入48.png'" tooltip="excel导入"  float="true" float8="5,50,0" visible="false"  />							
+		</HorizontalLayout  >			
+
+
+		
+	</PageUser>		
+</Window >

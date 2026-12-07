@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window >	  
+	
+    <OccUI_CmdBottom  height="60" name="ui_CmdBottom"  >   
+
+    	<HorizontalLayout>
+
+	    	<HorizontalLayout>
+
+	    		 <Button name="okbtn" text="确认"  style="s1_style_btn_确认1" float="true"  float8="0,0,0"/>
+	    	</HorizontalLayout>	
+
+	    	<HorizontalLayout>
+
+	    		<Button name="closebtn" text="取消" style="s1_style_btn_确认1" float="true"  float8="0,0,0" />
+	    	</HorizontalLayout>	
+	    </HorizontalLayout>      
+    </OccUI_CmdBottom  >         
+</Window>

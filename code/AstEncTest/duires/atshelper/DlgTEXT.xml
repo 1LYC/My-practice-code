@@ -1,0 +1,70 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="800,600" caption="0,0,0,30" sizebox="4,4,4,4" roundcorner="0,0" mininfo="1440,900"  > 
+  
+
+
+
+    <Include source="ATSHelper\ATSHelperStyle.xml" />   
+     <Include source="ATSHelper\scrollbar.xml" />   
+	<VerticalLayout name="ui_frame" bkcolor="FF687CCD"  inset="1,1,1,1">		
+
+    	<VerticalLayout bkcolor="FF283C9D"  >		
+			<Include source="ATSHelper\FrameTitle.xml" height="28" />  
+			<VerticalLayout bkcolor="FFE9EBEE" >	
+
+				<HorizontalLayout >		
+
+
+					<VerticalLayout width="200">				
+
+						<TreeView name="ui_tree" menu="true"  itembkimage="file='atshelper\skin\tree\tree_top.png' corner='2,1,2,1' fade='100'" itemhotbkcolor="22F0F0F0"   itempushedbkcolor="50F0F0F0" itemselectedbkcolor="50F0F0F0" itemlinecolor="#FFE4EAF2" visiblefolderbtn="true" vscrollbar="true" hscrollbar="true" bkcolor="00FFFFFF" bordersize="1,1" bordercolor="FF7b7b7b" >
+						</TreeView>		
+
+					</VerticalLayout>	
+
+
+					<VerticalLayout inset="0,0,0,0" bkcolor="0"  >	
+
+						<Label height="28" text="列表选项" align="left" valign="vcenter" />
+						<List name="ui_list" header= "hidden" bkcolor="0" inset="2,0,0,0" itemtextstyle="cetner" itemtextcolor="FF000000" bordersize="1"  bordercolor="#ff969696"  vscrollbar="true" hscrollbar="true" >					
+						</List>	
+
+
+						<Control height="2" bkimage="file='atshelper\skin\line\hl.png'" />		
+
+
+						<Label height="28" text="参数补充" align="left" valign="vcenter" />
+						<VerticalLayout name="ui_dialog" bkcolor="FFFFFFFF" inset="5,5,5,5" childpadding="5,5"  height="100" >	
+						
+						</VerticalLayout>
+
+
+						<Label height="28" text="输出内容" align="left" valign="vcenter" />
+						<VerticalLayout height="120">
+							<RichEdit name="ui_re_text" enabled="true" readonly="true" textcolor="#FF000000" bkcolor="FFF0F0F0" bordercolor="0" bordersize="0,0" font="3" inset="4,4,4,4" multiline="true" vscrollbar="true" autovscroll="true" wantreturn="true" wantctrlreturn="true" menu="true"  normalimage="file='atshelper\skin\control\edit_bkgnd.png' source='100,0,150,23' corner='2,2,2,2'" hotimage="	file='atshelper\skin\control\edit_bkgnd.png' source='0,0,50,23' corner='2,2,2,2'" focusedimage="file='atshelper\skin\control\edit_bkgnd.png' source='50,0,100,23' corner='2,2,2,2'" />	
+							
+						</VerticalLayout>
+
+
+
+
+					</VerticalLayout>		
+
+
+				</HorizontalLayout>	
+
+
+				<HorizontalLayout height="48">	
+					<Button name="okbtn" style="style_button_send_text" width="80" height="32" float="true" float8="0,-50,0" text="确定"  />
+					<Button name="closebtn" style="style_button_send_text"  width="80" height="32" float="true" float8="0,50,0" text="取消"  />
+				</HorizontalLayout>	
+
+					    	
+			</VerticalLayout>			
+
+		
+		</VerticalLayout>
+
+		
+	</VerticalLayout>
+</Window>

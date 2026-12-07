@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"  ?>
+<Window size="900,1000" caption="0,0,0,30" >
+	<Font name="微软雅黑" size="16" bold="true" />
+	<Font name="微软雅黑" size="22" bold="true" />
+	<Font name="新宋体" size="15"  />
+	<Font name="新宋体" size="12"  />
+	<Font name="新宋体" size="13" bold="true"/>    
+    <Font name="微软雅黑" size="14" bold="true" />  
+    <Font name="微软雅黑" size="16" bold="true" />    
+	
+	<Include source="xml\scrollbar1.xml" />    
+	<Include source="xml\ButtonStyle.xml" />
+	
+	<VerticalLayout name="ui_frame" bkcolor="FF283C9D" inset="1,1,1,1">
+		
+		<Include source="xml\FrameTitle.xml" />
+		<VerticalLayout inset="1,1,1,1" bkcolor="FFFFFFFF" >
+			<VerticalLayout bordersize="2" bordercolor="FF000000" padding="0,1,0,0">
+				<VerticalLayout height="0" bordersize="0,0,0,1" bordercolor="FF000000">
+					<Label align="center" valign="vcenter" text="抢修命令登记表" font="1" textcolor="FF000000" bordersize="0,0,0,0" bordercolor="FF000000"/>
+					<HorizontalLayout height="30" bordersize="0,0,0,1" bordercolor="FF000000">
+						<Label align="right" valign="vcenter" text="签发人：" font="2" textcolor="FF000000" bordersize="0,0,0,0" bordercolor="FF000000"/>
+						<Edit name="" align="center" width="150" font="2" padding="2,2,10,2"/>
+					</HorizontalLayout>
+				</VerticalLayout>
+				<HorizontalLayout height="0" bordersize="0,0,0,1" bordercolor="FF000000">
+					<VerticalLayout bordersize="0,0,1,0" bordercolor="FF000000">
+						<Label align="left" valign="vcenter" text="命令号：" height="20" padding="10,0,0,0" font="2" textcolor="FF000000" bordersize="0,0,0,0" bordercolor="FF000000"/>
+						<Edit name="" align="center" font="2" height="0" padding="50,2,10,2" bordersize="0,0,0,0" bordercolor="FF000000"/>
+					</VerticalLayout>
+					<VerticalLayout bordersize="0,0,0,0" bordercolor="FF000000">
+						<Label align="left" valign="vcenter" text="日期：" height="20" padding="10,0,0,0" font="2" textcolor="FF000000" bordersize="0,0,0,0" bordercolor="FF000000"/>
+						<Edit name="" align="center" font="2" height="0" padding="50,2,10,2" bordersize="0,0,0,0" bordercolor="FF000000"/>
+					</VerticalLayout>
+				</HorizontalLayout>
+				<HorizontalLayout height="0" bordersize="0,0,0,1" bordercolor="FF000000">
+					<VerticalLayout bordersize="0,0,1,0" bordercolor="FF000000">
+						<Label align="left" valign="vcenter" text="发令时间：" height="20" padding="10,0,0,0" font="2" textcolor="FF000000" bordersize="0,0,0,0" bordercolor="FF000000"/>
+						<Edit name="" align="center" font="2" height="0" padding="50,2,10,2" bordersize="0,0,0,0" bordercolor="FF000000"/>
+					</VerticalLayout>
+					<VerticalLayout bordersize="0,0,0,0" bordercolor="FF000000">
+						<Label align="left" valign="vcenter" text="发令人：" height="20" padding="10,0,0,0" font="2" textcolor="FF000000" bordersize="0,0,0,0" bordercolor="FF000000"/>
+						<Edit name="" align="center" font="2" height="0" padding="50,2,10,2" bordersize="0,0,0,0" bordercolor="FF000000"/>
+					</VerticalLayout>
+				</HorizontalLayout>
+				<HorizontalLayout height="0" bordersize="0,0,0,1" bordercolor="FF000000">
+					<VerticalLayout bordersize="0,0,0,0" bordercolor="FF000000">
+						<Label align="left" valign="vcenter" text="抢修地点：" height="20" padding="10,0,0,0" font="2" textcolor="FF000000" bordersize="0,0,0,0" bordercolor="FF000000"/>
+						<Edit name="" align="center" font="2" height="0" padding="50,2,10,2" bordersize="0,0,0,0" bordercolor="FF000000"/>
+					</VerticalLayout>
+				</HorizontalLayout>
+				<HorizontalLayout height="0" bordersize="0,0,0,1" bordercolor="FF000000">
+					<VerticalLayout bordersize="0,0,0,0" bordercolor="FF000000">
+						<Label align="left" valign="vcenter" text="抢修事由：" height="20" padding="10,0,0,0" font="2" textcolor="FF000000" bordersize="0,0,0,0" bordercolor="FF000000"/>
+						<Edit name="" align="center" font="2" height="0" padding="50,2,10,2" bordersize="0,0,0,0" bordercolor="FF000000"/>
+					</VerticalLayout>
+				</HorizontalLayout>
+				<HorizontalLayout height="0" bordersize="0,0,0,1" bordercolor="FF000000">
+					<VerticalLayout bordersize="0,0,0,0" bordercolor="FF000000">
+						<Label align="left" valign="vcenter" text="受令单位：" height="20" padding="10,0,0,0" font="2" textcolor="FF000000" bordersize="0,0,0,0" bordercolor="FF000000"/>
+						<Edit name="" align="center" font="2" height="0" padding="50,2,10,2" bordersize="0,0,0,0" bordercolor="FF000000"/>
+					</VerticalLayout>
+				</HorizontalLayout>
+				<VerticalLayout height="0" bordersize="0,0,0,1" bordercolor="FF000000">
+					<Label align="center" valign="vcenter" text="抢修过程记录表" font="1" textcolor="FF000000" bordersize="0,0,0,0" bordercolor="FF000000"/>
+					<HorizontalLayout height="30" bordersize="0,0,0,1" bordercolor="FF000000">
+						<Label align="right" valign="vcenter" text="填报人：" font="2" textcolor="FF000000" bordersize="0,0,0,0" bordercolor="FF000000"/>
+						<Edit name="" align="center" width="150" font="2" padding="0,1,10,1"/>
+					</HorizontalLayout>
+				</VerticalLayout>
+				<HorizontalLayout height="0" bordersize="0,0,0,1" bordercolor="FF000000">
+					<VerticalLayout bordersize="0,0,0,0" bordercolor="FF000000">
+						<Label align="left" valign="vcenter" text="故障主题：" height="20" padding="10,0,0,0" font="2" textcolor="FF000000" bordersize="0,0,0,0" bordercolor="FF000000"/>
+						<Edit name="" align="center" font="2" height="0" padding="50,2,10,2" bordersize="0,0,0,0" bordercolor="FF000000"/>
+					</VerticalLayout>
+				</HorizontalLayout>
+				<HorizontalLayout height="0" bordersize="0,0,0,1" bordercolor="FF000000">
+					<VerticalLayout bordersize="0,0,1,0" bordercolor="FF000000">
+						<Label align="left" valign="vcenter" text="发令时间：" height="20" padding="10,0,0,0" font="2" textcolor="FF000000" bordersize="0,0,0,0" bordercolor="FF000000"/>
+						<Edit name="" align="center" font="2" height="0" padding="50,2,10,2" bordersize="0,0,0,0" bordercolor="FF000000"/>
+					</VerticalLayout>
+					<VerticalLayout bordersize="0,0,0,0" bordercolor="FF000000">
+						<Label align="left" valign="vcenter" text="发生地点：" height="20" padding="10,0,0,0" font="2" textcolor="FF000000" bordersize="0,0,0,0" bordercolor="FF000000"/>
+						<Edit name="" align="center" font="2" height="0" padding="50,2,10,2" bordersize="0,0,0,0" bordercolor="FF000000"/>
+					</VerticalLayout>
+				</HorizontalLayout>
+				<HorizontalLayout height="0" bordersize="0,0,0,1" bordercolor="FF000000">
+					<VerticalLayout bordersize="0,0,0,0" bordercolor="FF000000">
+						<Label align="left" valign="vcenter" text="现象及影响范围：" height="20" padding="10,0,0,0" font="2" textcolor="FF000000" bordersize="0,0,0,0" bordercolor="FF000000"/>
+						<Edit name="" align="center" font="2" height="0" padding="50,2,10,2" bordersize="0,0,0,0" bordercolor="FF000000"/>
+					</VerticalLayout>
+				</HorizontalLayout>
+				
+				<List name="ui_list_book"  minwidth="7" minheight="30" vscrollbar="false" padding="2,0,2,2" height="210" >
+					<ListHeader visible="true" height="30" >
+						<ListHeaderItem width="150"  text="时间" bordersize="0,0,1,1" bordercolor="FF000000"/>
+						<ListHeaderItem width="150" text="联系单位" bordersize="0,0,1,1" bordercolor="FF000000"/>
+						<ListHeaderItem width="150" text="联系人" bordersize="0,0,1,1" bordercolor="FF000000"/>
+						<ListHeaderItem width="50" text="收/发" bordersize="0,0,1,1" bordercolor="FF000000"/>
+						<ListHeaderItem width="0"  text="联系内容" bordersize="0,0,0,1" bordercolor="FF000000"/>
+					</ListHeader>
+				</List>
+			</VerticalLayout>
+		</VerticalLayout>
+		<HorizontalLayout height="35" bkcolor="FFFFFFFF">
+			<Control />
+			<Button name="ui_btn_ok"  text="提交" font="0" style="blue_round_button" width="100" />
+			<Control width="50"/>
+			<Button name="ui_btn_close"  text="取消" font="0" style="blue_round_button" width="100" />
+			<Control />
+		</HorizontalLayout>
+	</VerticalLayout>
+</Window>

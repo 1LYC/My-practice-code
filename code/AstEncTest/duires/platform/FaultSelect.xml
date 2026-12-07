@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window>
+  
+
+
+
+
+  <Style name="style_opt_type" value="test=&quot;0
+  &quot; height=&quot;24  
+  &quot; fontid=&quot;wryh_14
+  &quot; align=&quot;center
+  &quot; valign=&quot;vcenter  
+  &quot; textpadding=&quot;0,0,0,0 
+  &quot; textcolor=&quot;FF000000 
+  &quot; padding=&quot;5,0,5,0
+  &quot; selectedtextcolor=&quot;FFffffff
+  &quot; normalimage=&quot;file='skin\platform\opt\ba.png' source='0,0,96,24' corner='2,2,2,' 
+  &quot; hotimage=&quot;file='skin\platform\opt\bx.png' source='0,96,20,120' corner='2,2,2,' 
+  &quot; pushedimage=&quot;file='skin\platform\opt\faulttype.png' source='30,0,60,30' corner='2,2,2,' 
+  &quot; disabledimage=&quot;file='skin\platform\复选24g.png' pos8='1,0,0,24,24'  
+  &quot; selectedimage=&quot;file='skin\platform\opt\ba.png' source='0,48,96,72' corner='2,2,2,' 
+  &quot; selectedhotimage=&quot;file='skin\platform\opt\faulttype.png' source='60,0,90,30' corner='2,2,2,' 
+  &quot; selectedpushedimage=&quot;file='skin\platform\opt\faulttype.png' source='60,0,90,,30' corner='2,2,2,' 
+  &quot; disselectedimage=&quot;file='skin\platform\ba.png' source='0,72,96,96' corner='2,2,2,' 
+  &quot;" />    
+
+
+
+  <FaultSelect name="ui_FaultSelect" width="0"  height="0" inset="0,10,0,0"  >
+      <HorizontalLayout  >  
+         <VerticalLayout  width="200">          
+          <Label text="系统类型" align="left" valign="vcenter" fontid="wryh_16" height="24"  textpadding="20,0,0,0" />     
+          <VerticalLayout bkimage="file='skin\platform\white240_round_rect.png' corner='12,12,12,12' " inset="5,5,5,5"  padding="10,0,10,10" >            
+             <VerticalLayout name="ui_vert_script"  childpadding="10,0" vscrollbar="true" >
+
+            </VerticalLayout  >
+
+          </VerticalLayout  >    
+        </VerticalLayout  >          
+
+
+        <VerticalLayout  >          
+          <Label text="故障列表" align="left" valign="vcenter" fontid="wryh_16" height="24"  textpadding="20,0,0,0" />     
+          <VerticalLayout bkimage="file='skin\platform\white240_round_rect.png' corner='12,12,12,12' " inset="5,5,5,5"  padding="10,0,10,10" >            
+             <VerticalLayout name="ui_vert_type"  childpadding="10,0" vscrollbar="true" >
+
+            </VerticalLayout  >
+
+          </VerticalLayout  >    
+        </VerticalLayout  >               
+
+
+        <VerticalLayout  >          
+          <Label text="参数选项" align="left" valign="vcenter" fontid="wryh_16" height="24"  textpadding="20,0,0,0" />    
+          <VerticalLayout bkimage="file='skin\platform\white240_round_rect.png' corner='12,12,12,12' " inset="5,5,5,5"  padding="10,0,10,10" >
+            
+          
+             <VerticalLayout name="ui_vert_fault" vscrollbar="true" visible="false" >
+
+            </VerticalLayout  >
+
+             <VerticalLayout name="ui_vert_attr" vscrollbar="true" inset="0,0,0,0" bkcolor="00FFFF00" inset="0,0,0,0"  >
+
+            </VerticalLayout  >
+
+          </VerticalLayout  >    
+        </VerticalLayout  >               
+
+
+
+         <VerticalLayout  visible="false" >          
+          <Label text="突发事件" align="left" valign="vcenter" fontid="wryh_16" height="24"  textpadding="20,0,0,0" />    
+          <VerticalLayout bkimage="file='skin\platform\white240_round_rect.png' corner='12,12,12,12' " inset="5,5,5,5"  padding="10,0,10,10" >
+            
+            <VerticalLayout name="ui_vert_scene"  >
+            </VerticalLayout  >
+
+          </VerticalLayout  >    
+        </VerticalLayout  >            
+
+        <VerticalLayout width="160" >          
+          <Label text="操作确认" align="left" valign="vcenter" fontid="wryh_16" height="24"  textpadding="20,0,0,0" />    
+          <VerticalLayout bkimage="file='skin\platform\white240_round_rect.png' corner='12,12,12,12' " inset="5,5,5,5"  padding="10,0,10,10" >
+                 <Label name="ui_label_type" text="" align="center" valign="vcenter" fontid="wryh_16"  visible="false" />    
+                  <Combo style="style_combo" name="ui_combo_type" text=""  visible="false" />               
+                     
+                  <Label name="ui_label_name" text="" align="center" valign="vcenter" fontid="wryh_16" textcolor="FF4E00C4"  visible="false" />    
+                  <Edit  style="style_edit"  name="ui_edit_name" tipvalue=""   visible="false" />  
+
+                  <Button name="ui_btn_set"  text="确定" style="btn_round_rect" height="28" width="60" fontid="wryh_14" float="true" float8="0,0,0" />      
+
+
+          </VerticalLayout  >    
+        </VerticalLayout  >    
+     </HorizontalLayout>         
+  </FaultSelect>
+</Window>

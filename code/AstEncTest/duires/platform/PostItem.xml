@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window>
+	<PostItem height="60" >			
+		<HorizontalLayout >	
+
+
+			<Control name="ui_icon" width="64" />			
+			<Label style="label_edit" name="ui_label_time" text="1" width="100" />		
+			<Label style="label_edit" name="ui_label_wst" text="1"  width="240" />		
+			<Label style="label_edit" name="ui_label_log" text="1"  width="0" />		
+			<Label style="label_edit" name="ui_label_acc" text="1" width="160" />			
+		</HorizontalLayout>	
+	</PostItem>		
+</Window >

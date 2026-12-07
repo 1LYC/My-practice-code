@@ -1,0 +1,64 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="1024,600" caption="0,0,0,48" roundcorner="0,0" >  
+	
+
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\S1Control.xml" />   
+
+    <VerticalLayout bkcolor="FFF0F0F0" name="ui_frame" bordersize="1,1,1,1" bordercolor="#ff7b7b7b">
+    	<Control height="10" />
+		<Include source="occ\OccUIPopupTitle.xml" />  
+        <Control height="4" bkcolor="FFBEC9CF" padding="1,0,1,0" />
+    	<HorizontalLayout> 
+
+    		<VerticalLayout width="250" inset="5,0,20,0"> 
+    			<HorizontalLayout height="22" > 
+    				<Label align="left" valign="vcenter" textpadding="2,0,0,0" text="集中站" textcolor="#FF222222" fontid="wryh_14" mouse="false"/>			
+    				<Control width="5" />
+					<Label align="left" valign="vcenter" textpadding="2,0,0,0" text="始端信号机" textcolor="#FF222222" fontid="wryh_14" mouse="false"/>								
+
+    			</HorizontalLayout>		
+
+    			<HorizontalLayout height="22" > 
+    				<Edit name="S1" text="唯亭站"  textcolor="#FF000000" font="5" enabled="false" bkimage="file='skin\win\winbord.png' corner='2,2,2,2'"/>			
+    				<Control width="5" />
+					<Edit name="S2" text="X0305"  textcolor="#FF000000" font="5" enabled="false" bkimage="file='skin\win\winbord.png' corner='2,2,2,2'"/>								
+
+    			</HorizontalLayout>		
+
+
+    			<HorizontalLayout height="32"  inset="0,5,0,5"> 
+    				<Label align="left" valign="vcenter" textpadding="2,0,0,0" text="进路列表" textcolor="#FF222222" fontid="wryh_14" mouse="false"/>		   			
+    				<Control width="5" />
+    				<HorizontalLayout  > 
+    					<Button name="ui_btn_preview" float="true" float8="0,0,0" text="收起进路预览" textcolor="FF222222" fontid="wryh_14" align="center" valign="vcenter" width="100" height="22" bkcolor="FFCFCFCF" />
+    				</HorizontalLayout>			
+    				
+
+    			</HorizontalLayout>		
+
+
+    			<HorizontalLayout  > 	
+
+    				<List name="ui_list_route" style="style_list_route" vscrollbar="true" inset="5,0,0,0" itemalign="left"  itemfontid="wryh_14" itemtextcolor="FF222222" bkcolor="00FFFFFF" bkimage="file='skin\win\winbord.png' corner='2,2,2,2'"   >   
+						
+					</List>   
+
+
+    			</HorizontalLayout>		
+
+    			<Include source="occ\OccUIPopupBottom.xml" />  
+
+    		</VerticalLayout>	
+    		<VerticalLayout inset="0,0,10,0" name="ui_pane_preview" > 
+
+    			<InsetWnd name="ui_wnd_ats" bkcolor="FF000000" />   		
+
+    			<Control height="14" />
+
+    		</VerticalLayout>	
+    	</HorizontalLayout>	
+    	
+
+	</VerticalLayout>
+</Window>

@@ -1,0 +1,64 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="350,400" caption="0,0,0,28" roundcorner="0,0" >  
+
+
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\scrollbar.xml" />    
+	<Include source="xml\S1Control.xml" />   
+
+    <VerticalLayout bkcolor="FFf0f0f0" name="ui_frame">
+    	
+		<VerticalLayout height="28" bkcolor="FFFFFFFF" >
+	        <Label name="ui_title" text="添加列车识别号" textpadding="3,0,0,0" textcolor="FF000000" align="left" valign="vcenter" fontid="Xioa_5"  />
+			<Button visible="true" name="closebtn" style="style_button_lyc_clsbtn " float="true" float8="5,5,0" text=""  width="18" height="18"/>
+		</VerticalLayout>
+		
+		<VerticalLayout inset = "50,10,0,0">
+			<HorizontalLayout height="40" padding="0,30,0,0"> 	
+				<Label name="ui_label_mt_pvid" text="主控车车组号" textpadding="0,0,0,0" textcolor="FF000000" fontid="Xioa_5"  width="100" height="30"/>     			          
+				<Combo name="ui_combo_mt_pvid" style="xp_style_combo" text="D0104"  width="150" enabled="true"   itemfontid="Xioa_5" bkcolor="FFF0F0F0"/> 
+			</HorizontalLayout > 
+			
+			<HorizontalLayout height="40"> 	
+				<Label name="ui_label_mt_line" text="主控车线路号" textpadding="0,0,0,0" textcolor="FF000000" fontid="Xioa_5"  width="100" height="30"/>     			          
+				<Combo name="ui_combo_mt_line" style="xp_style_combo" text="D0104"  width="150" enabled="true"   itemfontid="Xioa_5" bkcolor="FFF0F0F0"/> 
+			</HorizontalLayout >
+			
+			<HorizontalLayout height="40"> 	
+				<Label name="ui_label_ft_pvid" text="跟随车车组号" textpadding="0,0,0,0" textcolor="FF000000" fontid="Xioa_5"  width="100" height="30"/>     			          
+				<Combo name="ui_combo_ft_pvid" style="xp_style_combo" text="D0104"  width="150" enabled="true"   itemfontid="Xioa_5" bkcolor="FFF0F0F0"/> 
+			</HorizontalLayout > 
+			
+			<HorizontalLayout height="40"> 	
+				<Label name="ui_label_ft_line" text="跟随车线路号" textpadding="0,0,0,0" textcolor="FF000000" fontid="Xioa_5"  width="100" height="30"/>     			          
+				<Combo name="ui_combo_ft_line" style="xp_style_combo" text="D0104"  width="150" enabled="true"   itemfontid="Xioa_5" bkcolor="FFF0F0F0"/> 
+			</HorizontalLayout >
+			
+			
+			<HorizontalLayout height="45" padding="10,0,0,0" >  
+				<CheckBox name="ui_check_JH" style="xp_style_radio_Xioa"  text="计划车" width="70" fontid="Xioa_5" group="type"/>
+				<CheckBox name="ui_check_TM" style="xp_style_radio_Xioa"  text="头码车" width="70" fontid="Xioa_5" group="type"/>
+				<CheckBox name="ui_check_RG" style="xp_style_radio_Xioa"  text="人工车" width="70" fontid="Xioa_5" group="type"/>
+			</HorizontalLayout > 
+				
+			<HorizontalLayout height="45"> 	
+				<Label name="ui_label_key_type" text="人工车类型" textpadding="0,0,0,0" textcolor="FF000000" fontid="Xioa_5"  width="100" height="30"/>     			          
+				<Combo name="ui_combo_key_value"  style="xp_style_combo" text="MM"  width="150" enabled="false"   itemfontid="Xioa_5" bkcolor="FFF0F0F0"/> 
+			</HorizontalLayout >	
+			
+			<HorizontalLayout height="45"> 	
+				<Label name="ui_label_dir" text="运行方向" textpadding="0,0,0,0" textcolor="FF000000" fontid="Xioa_5"  width="100" height="30"/>     			          
+				<Combo name="ui_combo_dir" style="xp_style_combo" text="MM"  width="150" itemfontid="Xioa_5" bkcolor="FFF0F0F0"/> 
+			</HorizontalLayout >	
+		
+		</VerticalLayout>
+		
+		<VerticalLayout height = "45">
+	    	<Button name="okbtn" text="确认"  style="s1_style_btn_确认2" float="true"  float8="0,-60,0"/>
+			<Button name="closebtn" text="取消" style="s1_style_btn_确认2" float="true"  float8="0,60,0" />
+	    </VerticalLayout>
+		<!-- <Include source="occ\Xioa\OccUI_CmdBottomXioa.xml" height="0"/>     -->
+	
+	</VerticalLayout>
+		
+</Window>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window>
+  <ListItemEx height="100" subcount="5" >
+	<VerticalLayout name="VITEM">
+		<HorizontalLayout name="HITEM">			
+		</HorizontalLayout>
+		<Control name="hori_sep" height="1" bkimage="skin\list\list_line.bmp"/>		
+	</VerticalLayout >
+  </ListItemEx>
+</Window>

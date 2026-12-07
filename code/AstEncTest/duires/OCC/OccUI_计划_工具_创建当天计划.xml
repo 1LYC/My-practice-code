@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="470,450" caption="0,0,0,48" roundcorner="0,0" >  
+	
+
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\S1Control.xml" />   
+    <Include source="xml\scrollbar.xml" />   
+    <VerticalLayout bkcolor="FFF0F0F0" name="ui_frame" bordersize="1,1,1,1" bordercolor="#ff7b7b7b">    	
+		<Include source="occ\OccUIPopupTitle.xml" />  
+    	<VerticalLayout inset="10,10,10,10" >            
+           
+                       
+            <VerticalLayout bkcolor="FFFF0000">   
+                <List name="ui_list_plan" header="false" inset="1,1,1,1" vscrollbar="true" itemcheckimgsize="14,14" itemtextpadding="5,0,0,0" hscrollbar="true" bkcolor="FFF0F0F0" bordersize="1" bordercolor="FF828790"  itembkcolor="FFFFFFFF" itemhotbkcolor="FFD9EBF9" itemlinecolor="ffE5E5E5" itemtextstyle="center" >
+                   
+                </List> 
+            </VerticalLayout>
+                
+    	</VerticalLayout>	
+             
+       <HorizontalLayout  height="60" inset="0,18,0,18" >   
+            <Control />       
+            <Button name="ui_btn_update" text="更新"  style="s1_style_btn_确认1" width="56" />            
+            <Control />      
+            <Button name="closebtn" text="关闭" style="s1_style_btn_确认1" width="56" />
+            <Control />       
+        </HorizontalLayout  >         
+	</VerticalLayout>
+</Window>

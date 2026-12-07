@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window>
+  <SubItem>
+	<Container name="vector" inset="2,2,2,2" >
+		<Label  name="label_text" visible="true" align="center" valign="vcenter" textcolor="#FF000000" font="3"/>
+		<Control name="control_picture" visible="true" bkimage="skin\me\me.jpg" />		
+		<Button name="button_delete" visible="false" bkimage="res='skin\icon\recycle128.png' mask='FFFFFFFF' " hotimage="file='skin\button\allbtn_over.png' corner='2,2,2,2' " pushedimage="file='skin\button\allbtn_down.png' corner='2,2,2,2'"  />
+		<Button name="button_edit" visible="false" bkimage="res='skin\icon\edit128.png' mask='FFFFFFFF' " hotimage="file='skin\button\allbtn_over.png' corner='2,2,2,2' " pushedimage="file='skin\button\allbtn_down.png' corner='2,2,2,2'"  />
+		<Button name="button_normal" visible="false" align="center" valign="vcenter" textcolor="FF386382" hottextcolor="FFDDDDDD" normalimage="res='skin\button\btn.png' source='0,0,96,24' corner='2,2,2,2'" hotimage="res='skin\button\btn.png' source='0,24,96,48' corner='2,2,2,2'" pushedimage="res='skin\button\btn.png' source='0,48,96,72' corner='2,2,2,2'" />
+		<Button name="button_text" visible="false" align="center" valign="vcenter" text="下一页" autocalcwidth="true" textcolor="#FF1E5494" hottextcolor="#FF0000FF" font="3"/>					
+		<Edit name="edit_text" visible="false"  />	
+		<Button name="button_common" visible="false" align="center" valign="vcenter" text="查看详情" autocalcwidth="true" textcolor="FF0000FF" hottextcolor="#FF1E5494" font="6"/>	
+		
+
+		<HorizontalLayout name="pane_check" visible="false" >
+			<Control />
+			<VerticalLayout width="24"  >	
+				<Control />	
+				<CheckBox name="check_select" style="style_option_check_green" height="24"/>	
+				<Control />
+			</VerticalLayout  >			
+			<Control />
+		</HorizontalLayout>
+
+		<HorizontalLayout name="pane_radio" visible="false" >
+			<Control />
+			<VerticalLayout width="24"  >	
+				<Control />	
+				<Option name="option_select" style="style_option_radio" height="24" />	
+				<Control />
+			</VerticalLayout  >			
+			<Control />
+		</HorizontalLayout>
+		
+
+		<HorizontalLayout name="pane_operate" visible="false" >
+			<Control />
+			<Button name="button_operate_modify" align="center" valign="vcenter" text="编辑" autocalcwidth="true" textcolor="#FF1E5494" hottextcolor="#FF0000FF" font="3"/>	
+			<Control width="5"/>
+			<Button name="button_operate_remove" align="center" valign="vcenter" text="删除" autocalcwidth="true" textcolor="#FF1E5494" hottextcolor="#FF0000FF" font="3"/>	
+			<Control />
+		</HorizontalLayout>
+		<HorizontalLayout name="pane_tool" visible="false" >
+			<Control />
+			<HorizontalLayout width="15" inset="1,1,1,1" >
+				<Button name="button_up" bkimage="file='skin\icon\arrowup32.png'" hotimage="file='Skin\icon\btnh.png' corner='3,3,3,3'"  pushedimage="file='Skin\icon\btnd.png' corner='3,3,3,3'" disbledimage="file='Skin\icon\btnd.png' corner='3,3,3,3'" />	
+			</HorizontalLayout>	
+			
+			<Control width="2"/>
+			<HorizontalLayout width="15" inset="1,1,1,1" >
+				<Button name="button_down" bkimage="file='skin\icon\arrowdn32.png'" hotimage="file='Skin\icon\btnh.png' corner='3,3,3,3'"  pushedimage="file='Skin\icon\btnd.png' corner='3,3,3,3'" />	
+			</HorizontalLayout>		
+			
+			<Control width="2"/>
+			<HorizontalLayout width="15" inset="1,1,1,1" >
+				<Button name="button_remove" bkimage="file='skin\icon\CW.png'" hotimage="file='Skin\icon\btnh.png' corner='3,3,3,3'"  pushedimage="file='Skin\icon\btnd.png' corner='3,3,3,3'" />	
+			</HorizontalLayout>		
+
+			<Control width="2"/>
+			<HorizontalLayout width="15" inset="1,1,1,1" >
+				<Button name="button_add" visible="false" bkimage="file='skin\button\add.png'" hotimage="file='Skin\icon\btnh.png' corner='3,3,3,3'"  pushedimage="file='Skin\icon\btnd.png' corner='3,3,3,3'" />	
+			</HorizontalLayout>												
+			<Control />
+		</HorizontalLayout>		
+	</Container >					
+	<Control name="vert_sep" width="1" bkimage="skin\list\list_header_sep.png"/>		
+  </SubItem>
+</Window>

@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="1920,1080" caption="0,0,0,28" sizebox="4,4,4,4" roundcorner="0,0" >  
+	
+
+	<Include source="SceneSet\Style.xml" />   
+    <Include source="xml\scrollbar.xml" />   
+    <VerticalLayout bkcolor="ff487391" inset="1,1,1,1" name="ui_frame" bordersize="1,1,1,1" bordercolor="#ff7487391" bkimage1="file='skin\platform\bk3.png'" padding="0,0,0,0" >               
+        <Include source="xml\FrameTitle.xml" name="Title" />   
+        <VerticalLayout bkcolor="ffD6D6D6">
+
+          
+        	<HorizontalLayout >
+
+        		<InsetWnd name="ui_wnd_ats"  bkcolor="FF000000" />   
+        		 
+        	</HorizontalLayout>							
+
+			
+
+        	
+        </VerticalLayout>           
+	</VerticalLayout>
+</Window>

@@ -1,0 +1,90 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="1920,140" >
+
+	
+	<Include source="xml\SuFontStyle.xml" />   
+	
+    <HorizontalLayout bkcolor="FF123145" name="ui_frame" height="140">	
+    	<VerticalLayout width="160" bordersize="1,1,1,1" bordercolor="FF2B5074" >  	
+    		<HorizontalLayout height="60">  
+
+    			<Control float="true" float8="0,-40,0" width="40" height="40" bkimage="file='skin\occ\logo.png'"/>
+    			<Label float="true" float8="0,20,0" align="left" valign="vcenter" text="SURT" width="80" height="60"  fontid="surt" textcolor="FFFFFFFF"/>
+
+                <Control float="true" float8="0,20,0"  width="100" height="2" bkcolor="FF000000" />
+    		</HorizontalLayout>  	
+    		<VerticalLayout height="80">  		
+
+    			<HorizontalLayout  bkimage="file='skin\occ\rd.png' pos8='3,0,0,120,64' corner='18,18,18,18' " >  
+    				<Label float="true" float8="0,-40,0" align="right" valign="vcenter" text="11" width="60" height="60"  fontid="wryh_36" textcolor="FFFFFFFF"/>
+
+
+    				<Label float="true" float8="0,20,-10" align="left" valign="vcenter" text="号线" width="60" height="30"  fontid="wryh_16" textcolor="FFFFFFFF"/>
+
+    				<Label float="true" float8="0,20,10" align="left" valign="vcenter" text="Line11" width="60" height="30"  fontid="wryh_16" textcolor="FFFFFFFF"/>
+
+
+    		
+	    		</HorizontalLayout>  	
+
+	    		<VerticalLayout height="20">  
+	    			<Label align="center" valign="vcenter" text="HMI操作系统" fontid="lhmi" textcolor="FFFFFFFF"/>
+	    			<Control height="4" />
+	    		</VerticalLayout>  	
+
+    		</VerticalLayout>  		
+    	</VerticalLayout>  			
+    	
+    	<VerticalLayout >  		
+    		<HorizontalLayout bordersize="1,1,1,1" bordercolor="FF2B5074" height="80">  
+    			<StationSelect name="ui_select" inset="30,0,60,0" btnhotbk="skin\btn\allbtn_over.png" />			
+    		</HorizontalLayout>  		
+
+    		<HorizontalLayout bordersize="1,1,1,1" bordercolor="FF2B5074" height="60" >  	
+
+    			<HorizontalLayout name="ui_device" inset="10,10,0,10" childpadding="5,0">   
+    			</HorizontalLayout>	
+             
+
+    			<VerticalLayout width="380" inset="0,10,0,10"> 
+                    <Label name="ui_adjust" align="left" valign="vcenter" text="系统模式：自动按图调整模式" fontid="user_font" textcolor="FFFFFFFF"/>                   
+
+                </VerticalLayout>   
+    			<VerticalLayout inset="0,10,0,10" width="60"> 
+
+	    			<Label align="right" valign="vcenter" text="操作员：" fontid="user_font" textcolor="FFFFFFFF"/>
+	    			<Label align="right" valign="vcenter" text="操作台：" fontid="user_font" textcolor="FFFFFFFF"/>
+	    		</VerticalLayout>  	
+
+    		</HorizontalLayout>  		
+    	</VerticalLayout>  		  
+
+    	<VerticalLayout width="160" >  		
+    		<HorizontalLayout bordersize="1,1,1,1" bordercolor="FF2B5074" height="80"> 
+    			<Label name="ui_time" float="true" float8="3,0,0" align="center" valign="bottom" text="16:53:00" height="45"  fontid="time" textcolor="FFFFFFFF"/>
+    			<Label name="ui_date" float="true" float8="7,0,0" align="center" valign="top" text="2023/08/14  星期一" height="30"  fontid="date" textcolor="FFFFFFFF"/>
+    		</HorizontalLayout>  		
+
+    		<VerticalLayout bordersize="1,1,1,1" bordercolor="FF2B5074" inset="5,10,0,10" height="60" >  
+
+    			<Label name="ui_user" align="left" valign="vcenter" text="" fontid="user_font" textcolor="FFFFFFFF"/>
+    			<Label name="ui_type" align="left" valign="vcenter" text="" fontid="user_font" textcolor="FFFFFFFF"/>
+    		</VerticalLayout>  		
+    	</VerticalLayout>  		    		
+		  		
+		<VerticalLayout width="160" >  		
+    		<HorizontalLayout bordersize="1,1,1,1" bordercolor="FF2B5074" bkimage="file='skin\occ\ksklogo1.png' pos8='0,0,0,135,60'" height="80">  			
+    		</HorizontalLayout>  		
+
+    		<VerticalLayout bordersize="1,1,1,1" bordercolor="FF2B5074" height="60" >  
+    			<Label name="ui_connect" align="left" valign="vcenter" text="当前连接:" height="20"  fontid="lhmi" textcolor="FFFFFFFF" textpadding="5,0,0,0" />
+    			<HorizontalLayout >  
+    				<HeartBeat name="ui_heart" />
+    			</HorizontalLayout>  
+
+    		</VerticalLayout>  		
+    	</VerticalLayout>  		    		
+		  		
+		
+	</HorizontalLayout>
+</Window>

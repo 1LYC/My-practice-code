@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window>
+  <ListItemGrid height="100" subcount="5" >
+	<VerticalLayout name="ROW">
+		<HorizontalLayout name="COL">			
+		</HorizontalLayout>
+		<Control height="1" visible="false" bkimage="skin\list\list_line.bmp"/>		
+	</VerticalLayout >
+  </ListItemGrid>
+</Window>

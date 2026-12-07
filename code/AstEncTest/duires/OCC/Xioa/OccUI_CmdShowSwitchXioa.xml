@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"  ?>
+<Window  >  
+    <OccUI_CmdShowSwitchXioa height="32" bkcolor="FFFFFFFF" name="ui_ShowSwitch" inset="5,0,0,0">         
+      
+        <Label name="ui_label_title" text="设置进路" textcolor="FF000000" fontid="Xioa_5" align="left" valign="center" />        
+		<Button visible="true" name="closebtn" style="style_button_lyc_clsbtn " float="true" float8="5,5,0" text=""  width="18" height="18"/>
+	</OccUI_CmdShowSwitchXioa>
+</Window>

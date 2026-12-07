@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"  ?>
+<Window>
+	<VerticalLayout width="0" inset="1,1,1,1" bkcolor="FFFFFFFF"  >
+		<HorizontalLayout height="50">
+			<HorizontalLayout padding="20,0,0,0">
+				<Label align="center" width="100" text="检查时间：" font="0" textcolor="FF000000" />
+				<Edit name="" align="center" width="40" height="40" font="2" bordersize="0,0,0,1" bordercolor="FF000000" />
+				<Label align="center" width="20" text="月" font="0" textcolor="FF000000" />
+				<Edit name="" align="center" width="40" height="40" font="2" bordersize="0,0,0,1" bordercolor="FF000000" />
+				<Label align="center" width="20" text="日" font="0" textcolor="FF000000" />
+				<Edit name="" align="center" width="70" height="40" font="2" bordersize="0,0,0,1" bordercolor="FF000000" />
+				<Label align="center" width="20" text="至" font="0" textcolor="FF000000" />
+				<Edit name="" align="center" width="70" height="40" font="2" bordersize="0,0,0,1" bordercolor="FF000000" />
+			</HorizontalLayout>
+			<Control width="50"/>
+			<HorizontalLayout width="250">
+				<Label align="center" valign="vcenter" width="150" text="当天运营时刻表:" font="0" textcolor="FF000000" />
+				<Edit name="" align="center" width="100" height="40" font="2" bordersize="0,0,0,1" bordercolor="FF000000" />
+			</HorizontalLayout>
+			<Control width="50"/>
+		</HorizontalLayout>
+		
+		<VerticalLayout bordersize="2" bordercolor="FF000000">
+			<HorizontalLayout height="0" padding="2,2,2,0" bordersize="0,0,0,1" bordercolor="FF000000" >
+				<Label align="center" valign="vcenter" width="150" text="车站名" multi="true" font="2" textcolor="FF000000" bordersize="0,0,1,0" bordercolor="FF000000"/>
+				<Label align="center" valign="vcenter" width="0" text="当值人员" multi="true" font="2" textcolor="FF000000" bordersize="0,0,1,0" bordercolor="FF000000"/>
+				<Label align="center" valign="vcenter" width="0" text="人员到位情况" multi="true" font="2" textcolor="FF000000" bordersize="0,0,1,0" bordercolor="FF000000"/>
+				<Label align="center" valign="vcenter" width="0" text="线路全部出清" multi="true" font="2" textcolor="FF000000" bordersize="0,0,1,0" bordercolor="FF000000"/>
+				<Label align="center" valign="vcenter" width="0" text="联锁设备正常" multi="true" font="2" textcolor="FF000000" bordersize="0,0,1,0" bordercolor="FF000000"/>
+				<Label align="center" valign="vcenter" width="0" text="站台门正常" multi="true" font="2" textcolor="FF000000" bordersize="0,0,1,0" bordercolor="FF000000"/>
+				<Label align="center" valign="vcenter" width="0" text="通信设备良好" multi="true" font="2" textcolor="FF000000" bordersize="0,0,0,0" bordercolor="FF000000"/>
+			</HorizontalLayout>
+			<List name="ui_list_sta"  minwidth="28" minheight="29" vscrollbar="false" padding="2,0,2,1" >
+				<ListHeader visible="false" >
+					<ListHeaderItem width="150"  text="" bordersize="0,0,1,1" bordercolor="FF000000"/>
+					<ListHeaderItem width="0" text="" bordersize="0,0,1,1" bordercolor="FF000000"/>
+					<ListHeaderItem width="0" text="" bordersize="0,0,1,1" bordercolor="FF000000"/>
+					<ListHeaderItem width="0" text="" bordersize="0,0,1,1" bordercolor="FF000000"/>
+					<ListHeaderItem width="0" text="" bordersize="0,0,1,1" bordercolor="FF000000"/>
+					<ListHeaderItem width="0" text="" bordersize="0,0,1,1" bordercolor="FF000000"/>
+					<ListHeaderItem width="0" text="" bordersize="0,0,1,1" bordercolor="FF000000"/>
+				</ListHeader>
+			</List>
+		</VerticalLayout>
+		
+		<Control height="20" />
+	</VerticalLayout>
+</Window>

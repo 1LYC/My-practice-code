@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window>   
+
+
+
+  <Style name="Script_style_combo" value="test=&quot;0
+  &quot; height=&quot;24  
+  &quot; fontid=&quot;wryh_16 
+  &quot; align=&quot;left
+  &quot; valign=&quot;vcenter
+  &quot; textcolor=&quot;FF222222
+  &quot; itemtextpadding=&quot;4,0,0,0
+  &quot; droptype=&quot;droplist
+  &quot; itemfontid=&quot;思源黑体_15
+  &quot; normalimage=&quot;file='skin\win\combo.png' source='0,0,80,24' corner='2,2,20,2'
+  &quot; hotimage=&quot;file='skin\win\combo.png' source='0,0,80,24' corner='2,2,20,2'
+  &quot; pushedimage=&quot;file='skin\win\combo.png' source='0,24,80,48' corner='2,2,20,2'  
+  &quot;" />    
+
+
+
+
+
+  <Style name="label_edit" value="textcolor=&quot;FF111111
+  &quot; textpadding=&quot;0,0,0,0  
+  &quot; align=&quot;right
+  &quot; valign=&quot;vcenter
+  &quot; fontid=&quot;wryh_16   
+  &quot;" />      
+
+  <Style name="Script_style_edit" value="test=&quot;0
+  &quot; align=&quot;left
+  &quot; valign=&quot;vcenter
+  &quot; textcolor=&quot;FF222222
+  &quot; fontid=&quot;思源黑体_15
+  &quot; bordersize=&quot;0
+  &quot; bkimage=&quot;file='skin\win\winbord.png' corner='2,2,2,2'
+  &quot;" />    
+
+
+
+  <Style name="Script_slabel_edit" value="textcolor=&quot;FF111111
+  &quot; textpadding=&quot;0,0,0,0  
+  &quot; align=&quot;center
+  &quot; valign=&quot;vcenter
+  &quot; fontid=&quot;wryh_16   
+  &quot;" />    
+
+
+
+  <Style name="Script_style_datetime" value="test=&quot;0
+  &quot; dftype=&quot;time  
+  &quot; width=&quot;80
+  &quot; height=&quot;0
+  &quot; valign=&quot;vcenter
+  &quot; align=&quot;left
+  &quot; textpadding=&quot;4,1,1,1
+  &quot; textcolor=&quot;FF000000
+  &quot; bordersize=&quot;1
+  &quot; bordercolor=&quot;FF487391
+  &quot; font=&quot;3
+  &quot;" />  
+
+
+<Style name="Script_style_rich11" value="test=&quot;0
+  &quot; align=&quot;left
+  &quot; valign=&quot;vcenter
+  &quot; textcolor=&quot;FFFF0000
+  &quot; fontid=&quot;wryh_14
+  &quot; padding=&quot;0,0,0,0
+  &quot; textpadding=&quot;4,0,0,0
+  &quot; readonly=&quot;false
+  &quot; wantreturn=&quot;true
+  &quot; wantctrlreturn=&quot;true  
+  &quot; multiline=&quot;true
+  &quot; vscrollbar=&quot;true
+  &quot; fixedvscrollbar=&quot;true
+  &quot; vscrollbarstyle=&quot;VScrollBarS1
+  &quot; autovscroll=&quot;true
+  &quot; bkimage=&quot;file='SceneSet\edit_bkgnd.png' source='100,0,150,23' corner='2,2,2,2'
+  &quot; normalimage=&quot;file='SceneSet\edit_bkgnd.png' source='100,0,150,23' corner='2,2,2,2'
+  &quot; hotimage=&quot;file='SceneSet\edit_bkgnd.png' source='0,0,50,23' corner='2,2,2,2'
+  &quot; pushedimage=&quot;file='SceneSet\btnbk.png' source='0,48,20,72' 
+  &quot; focusedimage=&quot;file='SceneSet\edit_bkgnd.png' source='50,0,100,23' corner='2,2,2,2' 
+  &quot; disabledimage=&quot;file='SceneSet\btn1.png' source='0,72,20,96'      
+  &quot;" />  
+
+
+  <Style name="Script_style_rich" value="test=&quot;0 
+  &quot; textcolor=&quot;FFFF0000
+  &quot; fontid=&quot;wryh_14
+  &quot; padding=&quot;0,0,0,0
+  &quot; textpadding=&quot;5,5,5,5
+  &quot; wantreturn=&quot;true
+  &quot; wantctrlreturn=&quot;true
+  &quot; multiline=&quot;true
+  &quot; vscrollbar=&quot;true
+  &quot; fixedvscrollbar=&quot;true
+  &quot; vscrollbarstyle=&quot;VScrollBarS1
+  &quot; autovscroll=&quot;true
+  &quot; bkimage=&quot;file='SceneSet\winbord.png'  corner='2,2,2,2'
+  &quot;" />  
+
+
+
+
+  <Style name="style_bkimage" value="align=&quot;center&quot; valign=&quot;vcenter&quot; textcolor=&quot;FF000000   
+  &quot; hotimage=&quot;file='SceneSet\btn_hot.png' corner='2,2,2,2'
+  &quot; pushedimage=&quot;file='SceneSet\btn_push.png' corner='2,2,2,2'  
+  &quot;" />    
+
+  <ScriptAttr width="0"  height="26" borderround="5,5,5,5" inset="1,1,1,1" bkcolor="009B9B9B" padding="0,2,0,0">    
+    <Label style="label_edit1" name="ui_name" width="100" align="right" valign="vcenter" text="" textpadding="0,0,10,0"/>
+    <TabLayout name="ui_tab" selected="0" >
+      <HorizontalLayout name="Combo" >      
+        <Combo style="style_combo" name="ui_combo"  width="0"  /> 
+        <Control width="60"/>
+      </HorizontalLayout>  
+      <HorizontalLayout name="Edit" >     
+        <Edit style="style_edit"  name="ui_edit" width="0"  />  
+         <Control width="60"/>
+      </HorizontalLayout>  
+      <HorizontalLayout name="Label" >     
+         <Label style="Script_slabel_edit" name="ui_label" width="0" />
+          <Control width="60"/>
+      </HorizontalLayout>  
+      <HorizontalLayout name="Time" >             
+         <DateTime style="Script_style_datetime" name="ui_time" dftype="time"     /> 
+          <Control width="60"/>
+      </HorizontalLayout>  
+      <HorizontalLayout name="Date" >             
+         <DateTime style="Script_style_datetime" name="ui_date" dftype="date"     /> 
+          <Control width="60"/>
+      </HorizontalLayout>  
+       <HorizontalLayout name="Fixed" >             
+         <DateTime style="Script_style_datetime" name="ui_fixed" dftype="fixed"   /> 
+          <Control width="60"/>
+      </HorizontalLayout>  
+
+      <HorizontalLayout name="Select" >                      
+        <Edit style="style_edit"  name="ui_select" width="0" readonly="true"  />  
+        <HorizontalLayout width="60">
+          <Button style="style_bkimage" width="24" height="24"  name="ui_btn_select" bkimage="SceneSet\多选列表.png" float="true" float8="1,10,0" />
+        </HorizontalLayout>  
+      </HorizontalLayout>     
+
+
+
+      <HorizontalLayout name="Rich" >            
+
+         <!--RichEdit style="Script_style_rich" name="ui_rich"  /-->    
+
+          <RichEdit name="ui_rich" textcolor="#FF000000"  inset="2,2,2,2" bkcolor="FFFFFFFF" bordersize="0,0" fontid="思源黑体_15"  textpadding="5,5,5,5" text="&lt;01&gt;&lt;远程紧急制动缓解&gt;执行成功"  multiline="true" vscrollbar="true" fixedvscrollbar="true" vscrollbarstyle="VScrollBarS1" autovscroll="true" enabled="true"  wantreturn="true" wantctrlreturn="true" menu="true"  bkimage="file='SceneSet\winbord.png' corner='2,2,2,2'" textcolor="FF000000"  />    
+
+        <Control width="60"/>
+      </HorizontalLayout>      
+
+
+
+    
+    </TabLayout>     
+  </ScriptAttr>
+</Window>

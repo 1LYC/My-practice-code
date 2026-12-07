@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="1280,1024" caption="0,0,0,40" sizebox="4,4,4,4"roundcorner="0,0" >   
+    <Font name="新宋体" size="10" />    
+    <Font name="新宋体" size="11" />    
+    <Font name="新宋体" size="12" />  
+    <Font name="微软雅黑" size="16" bold="true" />    
+	<Font name="微软雅黑" size="24" bold="true" />  
+	<Font name="微软雅黑" size="28" bold="true" />  
+    <Font name="微软雅黑" size="16"  />    
+	<Font name="微软雅黑" size="36" bold="true" />     
+	<Font name="微软雅黑" size="12" bold="true" />     
+
+
+    <Style name="button_state_nor" value="textcolor=&quot;FFfbfbfb&quot; textpadding=&quot;0,-3,0,0&quot; width=&quot;0&quot; height=&quot;36&quot; font=&quot;6	
+	&quot; normalimage=&quot;file='atsserver\btn_round_blue.png' source='0,0,115,36' corner='20,14,20,14'
+	&quot; hotimage=&quot;file='atsserver\btn_round_blue.png' source='0,37,115,73' corner='20,14,20,14'
+	&quot; pushedimage=&quot;file='atsserver\btn_round_blue.png' source='0,74,115,110' corner='20,14,20,14'
+	&quot; disabledimage=&quot;file='atsserver\btn_round_blue.png' source='0,111,115,147' corner='20,14,20,14'
+	&quot;" />		
+
+
+	<Style name="button_state_nor1" value="textpadding=&quot;0,-3,0,0&quot; width=&quot;0&quot; height=&quot;36&quot; font=&quot;6	
+	&quot; textcolor=&quot;FFfbfbfb
+	&quot; hotbkcolor=&quot;FFfbfbfb
+	&quot; padding=&quot;5,5,5,5
+	&quot; normalimage=&quot;file='atsserver\btn.png' source='0,24,96,48' corner='2,2,2,2'
+	&quot; hotimage=&quot;file='atsserver\btn.png' source='0,48,96,72' corner='2,2,2,2'
+	&quot; pushedimage=&quot;file='atsserver\btn.png' source='0,0,96,24' corner='2,2,2,2'	
+	&quot; disabledimage=&quot;file='atsserver\btn.png' source='0,72,96,96' corner='2,2,2,2'
+	&quot;" />		
+
+
+
+
+
+
+	<VerticalLayout name="ui_frame" bkcolor="#ff0051A2"  bkcolor3="#FFBCD5EC"   inset="2,2,2,2">	
+		<VerticalLayout >			
+			<Include source="xml\FrameTitle.xml" />  		
+			
+			<VerticalLayout bkcolor="FFE6E6DC" inset="30,30,30,0" >			
+				<VerticalLayout name="ui_vert_cmd" height="600" >    								
+				</VerticalLayout>	   			
+			</VerticalLayout>	   			
+    		
+    	</VerticalLayout>	   
+
+    	<!--VerticalLayout height="13">	
+    		<Slider name="ui_slider" font="5"  sendmove="true" bordersize="0" height="13" width="150" thumbsize="13,13" max="80" value="0" bkimage="res='skin\opt\slider_bg.png' " disbkimage="res='skin\opt\slider_bg_dis.png' " thumbimage="res='skin\opt\slider_thumb.png'" disthumbimage="res='skin\opt\slider_thumb_dis.png'" thumbhotimage="res='skin\opt\slider_thumb.png'" />
+    	</VerticalLayout-->	   
+    	
+		
+	</VerticalLayout>
+</Window>

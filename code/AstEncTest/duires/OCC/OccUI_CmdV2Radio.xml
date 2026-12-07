@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window>
+	<OccUI_CmdV2Radio name="ui_CmdV2Radio" >		 
+		
+		<VerticalLayout name="ui_vert_1">
+			<Option name="ui_op_set"  style="xp_style_radio"  height="16" width="0"  text="设置自动通过" fontid="wryh_14"  group="v2radio"  float="true" float8="1,0,0" selected="true" />
+		</VerticalLayout>
+
+
+		<VerticalLayout name="ui_vert_2">
+			<Option name="ui_op_del"  style="xp_style_radio"  height="16" width="0"  text="取消自动通过" fontid="wryh_14"  group="v2radio" float="true" float8="1,0,0" />
+		</VerticalLayout>
+
+		<!--Option name="ui_op_set"  style="xp_style_radio"  height="16" width="0"  text="设置自动通过" fontid="wryh_14"  group="v2radio" selected="true" />
+		<Control />
+		<Option name="ui_op_del"  style="xp_style_radio"  height="16" width="0"  text="取消自动通过" fontid="wryh_14"  group="v2radio" /-->			
+		
+		 
+	</OccUI_CmdV2Radio>		
+</Window >

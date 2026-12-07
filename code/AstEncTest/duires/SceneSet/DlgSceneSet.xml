@@ -1,0 +1,70 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="1024,768s" caption="0,0,0,28" sizebox="4,4,4,4" roundcorner="0,0" alpha1="230" >  
+	
+
+	<Include source="SceneSet\Style.xml" />   
+    <Include source="xml\scrollbar.xml" />         	
+    <VerticalLayout bkcolor="ff487391" inset="1,1,1,1" name="ui_frame" bordersize="1,1,1,1" bordercolor="#ff7487391" bkimage1="file='skin\platform\bk3.png'" padding="0,0,0,0" >	   			
+		<Include source="xml\FrameTitle.xml" name="Title" />   
+		<HorizontalLayout bkcolor="ffD6D6D6">
+			<VerticalLayout width="340">
+			
+
+				<TreeView name="ui_tree_emer" menu="true"  itembkimage="file='skin\tree\tree_top.png' corner='2,1,2,1' fade='100'" itemhotbkcolor="22F0F0F0"   itempushedbkcolor="50F0F0F0" itemselectedbkcolor="50F0F0F0" itemlinecolor="#FFE4EAF2" visiblefolderbtn="true" vscrollbar="true" hscrollbar="true" bkcolor="00FFFFFF" bordersize="1,1" bordercolor="FF7b7b7b" >
+				</TreeView>		
+
+			</VerticalLayout>	
+
+			<Control width="2" bkcolor="FF7B7B7B" />	
+	        <VerticalLayout bordersize="2,0,2,2" bordercolor="00FFFFFF" inset="2,2,2,2" bkimage="file='skin\win\winbord.png' corner='2,2,2,2'"> 	
+	 
+	 			<Label style="label_edit" name="ui_label_emer" align="center" valign="vcenter" textcolor="FF0000FF" fontid="wryh_24" height="60"   />
+	 			<Control height="2" bkimage="file='skin\line\vl2.png'  " width="0"  />
+				
+			  	<VerticalLayout name="ui_vert_com" inset="0,0,30,0" padding="150,0,150,0" >		 			  	
+			  	</VerticalLayout>
+
+
+
+			  	<DateTime style="style_datetime" name="ui_fixed1223" dftype="fixed"  width="110"   padding="0,20,0,20" visible="false"  /> 
+			  	<HorizontalLayout height="300" visible="false" > 			
+					
+					<Button name="ui_btn_dev"  text="存储文本" style="btn_round_rect" width="80" fontid="wryh_14" font="5" float="true" float8="0,-100,0" height="24"/>		
+
+					<Button name="ui_btn_net"  text="网络发送" style="btn_round_rect" width="80" fontid="wryh_14" font="5" float="true" float8="0,100,0" height="24"/>		
+
+				</HorizontalLayout  >	
+
+				<Control />
+
+				<VerticalLayout height="135" padding="20,0,20,100" > 		
+
+					<HorizontalLayout > 			
+						<Label style="label_edit" text="格式1：" autow="true" height="24"  />					
+					
+
+						<Edit style="style_edit"  name="ui_rich_readtext" readonly="true" width="0"  textpadding="5,5,5,5" fontid="楷体_14" multiline="true" />  
+
+					</HorizontalLayout  >	
+					<Control height="5" />
+					<HorizontalLayout > 		
+						<Label style="label_edit" text="格式2：" autow="true" height="24"  />									
+
+						<Edit style="style_edit"  name="ui_rich_codetext" readonly="true" width="0"  textpadding="5,5,5,5" fontid="楷体_14" multiline="true" />  
+
+					</HorizontalLayout  >	
+				</VerticalLayout  >	
+
+
+				
+
+			  	<HorizontalLayout height="60" > 			
+					<Button name="okbtn"  text="确定" style="btn_round_rect" width="80" fontid="wryh_14" float="true" float8="0,-60,0" height="24" />			
+					<Button name="closebtn"  text="取消" style="btn_round_rect" width="80" fontid="wryh_14" font="5" float="true" float8="0,60,0" height="24"/>		
+				</HorizontalLayout  >		    	
+	    	</VerticalLayout>	
+	    </HorizontalLayout  >		
+    		
+
+	</VerticalLayout>
+</Window>

@@ -1,0 +1,50 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="1280,720" caption="0,0,0,28" sizebox="4,4,4,4" roundcorner="15,15" >  
+	
+
+	<Style name="style_list_header" value="test=&quot;0
+	&quot; textcolor=&quot;FF000000
+	&quot; sepwidth=&quot;1	
+	&quot; fontid=&quot;wryh_16
+	&quot; sepcolor=&quot;FF000000	
+	&quot;" />		
+    <!--Include source="xml\scrollbar.xml" /-->   
+
+    <VerticalLayout name="ui_frame" bkcolor="FFFFFFFF"   >    	
+	<!--VerticalLayout bkcolor="FFE8EBEC" name="ui_frame" bordersize="1,1,1,1" bordercolor="#ff7b7b7b"  inset="30,30,30,30"-->    
+      	<VerticalLayout height="48">
+      		<Label text="计划偏离报告" align="center" fontid="wryh_18" textcolor="FF000000" />	
+      		<Label name="ui_labe_range" text="2022-11-23 00:00:00 2022-11-23 23:59:59" align="center" fontid="wryh_18" textcolor="FF000000" />	      		
+        </VerticalLayout>	       
+		
+		<HorizontalLayout inset="10,10,10,10" >
+			<Control />
+			<List name="ui_list_info" inset="1,1,1,1" itemalign="center" bkcolor="000F0F0" header="show" vscrollbar="true" itemfontid="思源黑体_14" itemalign="center" itemselectedbkcolor="0" bordersize="1,1,1,1" bordercolor="FF000000" itemlinecolor="ff000000" width="1450" >	
+
+				<ListHeader height="32" menu="true" bkcolor="FFFFFFFF" >					
+					<ListHeaderItem text="服务号"  style="style_list_header"  width="60" sepwidth="1"/>	
+					<ListHeaderItem text="单程号"  style="style_list_header"  width="60" sepwidth="1"/>				
+					<ListHeaderItem text="车组号"  style="style_list_header"  width="60" sepwidth="1"/>												
+					<ListHeaderItem text="目的地号"  style="style_list_header"  width="100" sepwidth="1"/>					
+					<ListHeaderItem text="车站"  style="style_list_header"     width="150" sepwidth="1"/>		
+					<ListHeaderItem text="站台"  style="style_list_header"     width="60" sepwidth="1"/>		
+					<ListHeaderItem text="到站时间(计划/实际)"  style="style_list_header"     width="160" sepwidth="1"/>		
+					<ListHeaderItem text="到站偏离"  style="style_list_header"  width="100" sepwidth="1"/>	
+
+					<ListHeaderItem text="离站时间(计划/实际)"  style="style_list_header"     width="160" sepwidth="1"/>		
+					<ListHeaderItem text="离站偏离"  style="style_list_header"  width="100" sepwidth="1"/>	
+				
+					<ListHeaderItem text="区间运行时间"  style="style_list_header"     width="120" sepwidth="1"/>		
+					<ListHeaderItem text="区间运行偏离"  style="style_list_header"  width="120" sepwidth="1"/>	
+
+
+					<ListHeaderItem text="停站时间"  style="style_list_header"     width="100" sepwidth="1"/>		
+					<ListHeaderItem text="停站偏离"  style="style_list_header"  width="100" sepwidth="1"/>	
+
+				</ListHeader>
+			</List>
+			<Control />
+		</HorizontalLayout>
+
+	</VerticalLayout>
+</Window>

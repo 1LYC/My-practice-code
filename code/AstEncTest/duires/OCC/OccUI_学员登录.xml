@@ -1,0 +1,117 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="300,180" caption="0,0,0,0" sizebox="0,0,0,0" roundcorner="5,5" bktran1s="true111" >   
+  
+
+    
+
+   
+	<Style name="style_button_teach" value="textcolor=&quot;FFfbfbfb&quot; width=&quot;128&quot; height=&quot;36
+	&quot; normalimage=&quot;file='skin\button\btnbk.png' source='0,0,20,24' corner='2,2,2,2'
+	&quot; hotimage=&quot;file='skin\button\btnbk.png' source='0,24,20,48' corner='2,2,2,2'
+	&quot; pushedimage=&quot;file='skin\button\btnbk.png' source='0,48,20,72' corner='2,2,2,2'
+	&quot; disabledimage=&quot;file='skin\button\btnbk.png' source='0,72,20,96' corner='2,2,2,2'
+	&quot;" />		
+
+
+
+
+     <Style name="style_check_for" value="test=&quot;0	
+	&quot; normalimage=&quot;file='skin\occ\斜三角.png' 
+	&quot; hotimage=&quot;file='skin\occ\斜三角.png' 
+	&quot; pushedimage=&quot;file='skin\occ\斜三角.png' 
+	&quot; disabledimage=&quot;file='skin\button\btn.png' source='0,0,96,24' 
+	&quot; selectedimage=&quot;file='skin\occ\斜三角2.png' 
+	&quot; selectedhotimage=&quot;file='skin\occ\斜三角2.png' 
+	&quot; selectedpushedimage=&quot;file='occ\斜三角2.png' 
+	&quot; disselectedimage=&quot;file='skin\button\btn.png' source='0,24,96,48' 		
+	&quot;" />		
+
+
+
+	 <VerticalLayout name="ui_frame" bkcolor="00d6d6d6" bkimage="file='skin\platform\bk3.png'"   >    	
+
+	 	
+	 	<HorizontalLayout height="48" >		
+ 	 		
+ 	 		<HeadIcon name="ui_icon_head" bkimage="skin\occ\考核账号灰.png"  penwidth="2" pencolor="FFD2D2D2" height="48" height="48" float="true" float8="0,0,0"   />
+
+
+ 	 		<HorizontalLayout height="48"  bkimage="file='skin\bk\bk.png' corner='30,0,0,0'" padding="54,0,0,0"  >		
+ 	 			
+ 	 		</HorizontalLayout >		
+
+ 	 		<Label name="ui_label_head" align="center"  valign="vcenter" text="考核账号"  textcolor="FF444444" fontid="wryh_18" width="160" float="true" float8="0,0,0"  height="38" />	
+ 	 			
+ 	 			
+
+ 	 			
+
+ 	 	</HorizontalLayout >		
+
+ 	 	<TabLayout  name="ui_tab_page" selectedid="0" padding="0,0,0,0" width="0" bordersize1="1,1,1,1" bordercolor1="FF00FF00" >
+ 	 	 	<VerticalLayout padding="40,0,40,0">
+	 	 		<Control />
+	 	 	 	<HorizontalLayout bkcolor="00FF0000" height="24">							
+					<Label align="left"   valign="vcenter" text="工号  " autow="true" textcolor="#FFFFFFFF" fontid="wryh_14" textcolor="FF222222" />						
+					<Edit name="ui_edit_user" style="style_edit" maxchar="18" tipvalue="" />					
+				</HorizontalLayout>			
+				<Control height="10" />
+				<HorizontalLayout height="24">							
+					<Label align="left"   valign="vcenter" text="密码  " autow="true" textcolor="#FFFFFFFF" fontid="wryh_14" textcolor="FF222222" />									
+					<Edit name="ui_edit_pswd" style="style_edit"  maxchar="18" tipvalue="" password="true" />					
+				</HorizontalLayout>			
+				<Control />					
+					
+			
+			</VerticalLayout>
+
+			<VerticalLayout padding="40,0,40,0">
+				<Control />
+			
+	 	 	 	<HorizontalLayout height="24">							
+					<Label align="left"   valign="vcenter" text="工号  " autow="true" textcolor="#FFFFFFFF" fontid="wryh_14" textcolor="FF222222" />						
+					<Label name="ui_label_user"  align="left" valign="vcenter" textcolor="ff0000FF"  fontid="wryg_18" text="200535687" />					
+				</HorizontalLayout>			
+				<Control height="10" />
+				<HorizontalLayout height="24">							
+					<Label align="left"   valign="vcenter" text="姓名  " autow="true"  textcolor="#FFFFFFFF" fontid="wryh_14" textcolor="FF222222" />									
+					<Label name="ui_label_name" align="left" valign="vcenter" textcolor="ff0000FF"  fontid="wryg_18" text="张三" />		
+				</HorizontalLayout>			
+				<Control />
+			
+			</VerticalLayout>	
+
+			<HorizontalLayout>
+				<HorizontalLayout width="0" padding="0,8,0,8" >			 	 	 	
+
+					<Label  name="ui_label_error" align="center" valign="vcenter" textcolor="ffFF0000"  fontid="wryg_14" text="账号或密码错误，请检查！" />		
+
+				</HorizontalLayout>	
+				
+			</HorizontalLayout>	
+
+
+			<HorizontalLayout>
+				<HorizontalLayout width="0" padding="0,8,0,8" >			 	
+					<Label  align="center" valign="vcenter" textcolor="ffFF0000"  fontid="wryg_14" text="正在登录验证，请稍后..." />		
+				</HorizontalLayout>				
+			</HorizontalLayout>	
+
+	 	</TabLayout>
+	
+
+		<VerticalLayout height="32">
+			<Button  name="ui_btn_repeat" style="style_button_teach"  width="60" height="24" text="重试" float="true" float8="0,0,0" />									
+			<Button  name="ui_btn_logout" style="style_button_teach" width="60" height="24" text="注销" float="true" float8="0,0,0" />		
+			<Button  name="ui_btn_login" style="style_button_teach"  width="60" height="24" text="登录" float="true" float8="0,0,0" />	
+		</VerticalLayout>	
+
+		<CheckBox  name="ui_opt_shrink" style="style_check_for" width="24" height="24" float="true" float8="6,0,0" />
+
+
+	 	 
+
+
+	</VerticalLayout  >	    	 
+
+</Window>

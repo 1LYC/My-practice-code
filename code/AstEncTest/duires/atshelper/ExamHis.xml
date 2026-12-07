@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window>
+	<ExamHis name="ExamHis" inset="5,5,5,5"  >
+		<List name="ExamHis_ui_list_history" bkcolor="FFF0F0F0" header="hidden" borderround="0,0" vscrollbar="true" inset="1,0,1,1" hscrollbar="true" bordersize="1" bordercolor="FF7B7B7B" itemtextstyle="center"  itemselectedbkcolor="FFDAA520" itemhotbkcolor="FFBA8500" >				
+		</List>	
+	</ExamHis>		
+</Window >

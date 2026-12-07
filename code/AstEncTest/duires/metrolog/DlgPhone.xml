@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="utf-8"  ?>
+<Window size="450,800" caption="0,0,0,28"  >
+	
+	
+
+
+
+    <Style name="style_ck" value="test=&quot; 0
+    &quot; align=&quot;left
+    &quot; valign=&quot;vcenter
+    &quot; textcolor=&quot;FF222222
+    &quot; fontid=&quot;wryh_14
+    &quot; padding=&quot;0,0,0,0
+    &quot; textpadding=&quot;18,0,0,0       
+    &quot; width=&quot;100      
+    &quot; height=&quot;28      
+    &quot; normalimage=&quot;file='skin\opt\checkgreen.png' source='0,0,16,16' pos8='1,0,0,16,16'  corner='2,2,2,2'
+    &quot; hotimage=&quot;file='skin\opt\checkgreen.png' source='0,16,16,32' pos8='1,0,0,16,16' corner='2,2,2,2'
+    &quot; pushedimage=&quot;file='skin\opt\checkgreen.png' source='0,16,16,32' pos8='1,0,0,16,16' corner='2,2,2,2' fade='220'
+    &quot; disabledimage=&quot;file='skin\opt\checkgreen.png' source='0,0,16,16' pos8='1,0,0,16,16' corner='2,2,2,2'
+    &quot; selectedimage=&quot;file='skin\opt\checkgreen.png' source='0,32,16,48' pos8='1,0,0,16,16' corner='2,2,2,2'
+    &quot; selectedhotimage=&quot;file='skin\opt\checkgreen.png' source='0,32,16,48' pos8='1,0,0,16,16' corner='2,2,2,2' fade='220'
+    &quot; selectedpushedimage=&quot;file='skin\opt\checkgreen.png' source='0,32,16,48' pos8='1,0,0,16,16' corner='2,2,2,2' fade='180'
+    &quot; disselectedimage=&quot;file='skin\opt\checkgreen.png' source='0,0,16,16' pos8='1,0,0,16,16' corner='2,2,2,2'
+    &quot;" />      
+
+
+
+    <Style name="style_op" value="test=&quot; 0
+    &quot; align=&quot;left
+    &quot; valign=&quot;vcenter
+    &quot; textcolor=&quot;FF9b9b9b
+    &quot; selectedtextcolor=&quot;FF00a000
+    &quot; fontid=&quot;wryh_14
+    &quot; padding=&quot;0,0,0,0
+    &quot; textpadding=&quot;0,0,0,0       
+    &quot; width=&quot;60      
+    &quot; height=&quot;28            
+    &quot; bkimage=&quot;file='skin\menu\箭头.png' pos8='5,16,0,16,16'  corner='2,2,2,2'
+    &quot;" />      
+
+
+ 	<Style name="style_op2" value="test=&quot; 0
+    &quot; align=&quot;left
+    &quot; valign=&quot;vcenter
+    &quot; textcolor=&quot;FF9b9b9b
+    &quot; selectedtextcolor=&quot;FF00a000
+    &quot; fontid=&quot;wryh_14
+    &quot; padding=&quot;0,0,0,0
+    &quot; textpadding=&quot;0,0,0,0       
+    &quot; width=&quot;100      
+    &quot; height=&quot;28         
+    &quot; normalimage=&quot;file='skin\opt\opt_nosel.png' source='0,0,16,16' pos8='1,0,0,16,16'  corner='2,2,2,2'
+    &quot; hotimage=&quot;file='skin\opt\opt_nosel.png' source='0,16,16,32' pos8='1,0,0,16,16' corner='2,2,2,2'
+    &quot; pushedimage=&quot;file='skin\opt\opt_nosel.png' source='0,16,16,32' pos8='1,0,0,16,16' corner='2,2,2,2' fade='220'
+    &quot; disabledimage=&quot;file='skin\opt\checkgreen.png' source='0,0,16,16' pos8='1,0,0,16,16' corner='2,2,2,2'
+    &quot; selectedimage=&quot;file='skin\opt\opt_sel.png' source='0,32,16,48' pos8='1,0,0,16,16' corner='2,2,2,2'
+    &quot; selectedhotimage=&quot;file='skin\opt\opt_sel.png' source='0,32,16,48' pos8='1,0,0,16,16' corner='2,2,2,2' fade='220'
+    &quot; selectedpushedimage=&quot;file='skin\opt\opt_sel.png' source='0,32,16,48' pos8='1,0,0,16,16' corner='2,2,2,2' fade='180'
+    &quot; disselectedimage=&quot;file='skin\opt\opt_sel.png' source='0,0,16,16' pos8='1,0,0,16,16' corner='2,2,2,2'
+    &quot;" />      
+
+
+
+
+    <Include source="MetroLog\Style.xml" />   
+    <Include source="xml\scrollbar.xml" />   
+		
+	<VerticalLayout name="ui_frame" inset="1,1,1,1" bkcolor="FFFFFFFF"  bordersize="1,1,1,1" bordercolor="ff000000" >
+
+		<HorizontalLayout height="28" >
+			
+		</HorizontalLayout>		
+		<HorizontalLayout height="80">
+			<Label align="center" valign="vcenter" width="0"  text="历史记录" fontid="wryh_20_1" textcolor="FF000000" />
+		</HorizontalLayout>		
+
+		<Control height="1" bkcolor="FF7B7B7B"/>
+
+		<HorizontalLayout height="28" >
+			<Label align="left" valign="vcenter"  text="分类" fontid="wryh_18" textcolor="FFffffff" bkcolor="FF3B64FC" autow="true" padding="3,3,3,3" />
+
+			<Control width="40"/>
+			<Option name="ui_op_center" style="style_op" text="班组" group="ui_tab_con"  />
+    		<Option name="ui_op_online" style="style_op" text="分数"   group="ui_tab_con"  />		
+			<Option name="ui_op_admin" style="style_op" text="类型" group="ui_tab_con"  />
+			<Option name="ui_op_course" style="style_op" text="结果" group="ui_tab_con"  />
+			<Option name="ui_op_course" style="style_op" text="时间" group="ui_tab_con"  />
+		</HorizontalLayout>		
+
+		<TabLayout name="ui_tab_con" height="150">
+
+			<VerticalLayout bkcolor="00FF0000" inset="20,0,0,0" >
+
+				<CheckBox style="style_ck" text="全选" />
+
+				<HorizontalLayout height="28" >
+
+					<CheckBox style="style_ck" text="乘务中心" />
+
+					<CheckBox style="style_ck" text="工建中心" />
+
+					<CheckBox style="style_ck" text="客运中心" />
+
+					<CheckBox style="style_ck" text="机电中心" />
+
+				</HorizontalLayout>		
+
+				<HorizontalLayout height="28" >					
+					
+					
+
+					<CheckBox style="style_ck" text="车辆中心" />
+					<CheckBox style="style_ck" text="调度中心" />
+
+					<CheckBox style="style_ck" text="供电中心" />
+					<CheckBox style="style_ck" text="交控安捷" />
+				</HorizontalLayout>		
+
+
+
+
+			</VerticalLayout>		
+			<VerticalLayout bkcolor="0000ff00" inset="20,0,0,0" >
+
+
+				<Option name="ui_op_c3" style="style_op2" text="" group="ui_tab_fs"  />
+
+
+
+				<Option name="ui_op_c33" style="style_op2" text="" group="ui_tab_fs"  />
+
+
+			
+			</VerticalLayout>		
+			<VerticalLayout bkcolor="000000ff" inset="20,0,0,0" >
+
+
+				<CheckBox style="style_ck" text="全选" />
+
+				<HorizontalLayout height="28" >
+
+					<CheckBox style="style_ck" text="必修" />
+
+					<CheckBox style="style_ck" text="选修" />
+		
+
+				</HorizontalLayout>		
+				
+
+			</VerticalLayout>		
+
+				<VerticalLayout bkcolor="000000ff" inset="20,0,0,0" >
+
+
+
+				<CheckBox style="style_ck" text="全选" />
+
+				<HorizontalLayout height="28" >					
+
+				<CheckBox style="style_ck" text="通过" />
+
+				<CheckBox style="style_ck" text="未通过" />
+
+				<CheckBox style="style_ck" text="待补考" />		
+		
+
+				</HorizontalLayout>						
+						
+
+			</VerticalLayout>			
+
+
+			<VerticalLayout bkcolor="000000ff" inset="20,0,0,0" >
+
+				
+			</VerticalLayout>					
+		
+		</TabLayout>
+
+		<HorizontalLayout height="28" >
+
+
+
+			
+			<Button name="ui_btn_ok"  text="查询" font="0" style="blue_round_button" width="100"   float="true" float8="6,5,5" />			
+
+
+			<Button name="ui_btn_ok1"   width="16"  heght="16" float="true" float8="7,0,0" bkimage="file='skin\menu\箭头上.png'   "  />			
+
+		</HorizontalLayout>	
+
+		<HorizontalLayout height="28" >
+
+			<Label align="left" valign="vcenter"  text="显示：" fontid="wryh_18" textcolor="FFffffff" bkcolor="FF3B64FC" autow="true" padding="3,3,3,3" />
+
+			<CheckBox style="style_ck" text="班组" width="50" />
+			<CheckBox style="style_ck" text="日期" width="50" />
+
+		</HorizontalLayout>		
+				
+
+		<Control height="1" bkcolor="FF7B7B7B"/>
+		<TabLayout>
+
+			<VerticalLayout >
+
+
+			
+
+				<List name="ui_PageCenter_list_course" visible="false" style="style_list_1"  itemalign="center" bkcolor="FFF0F0F0" header="show" vscrollbar="true"
+					bordercolor="FF283C9D" itemfontid="课程表头" itemselectedbkcolor="FFCD7F32" itemhotbkcolor="FF9B9B9B" bordercolor="00283C9D" >	
+					<ListHeader height="24" menu="true" bkcolor="FF7B7B7B" bkcolor2="FF282923" >
+						<ListHeaderItem text="序号"  style="style_list_header" width="100" sepcolor="FF7B7B7B" font="6"/>										
+						<ListHeaderItem text="考试名称"  style="style_list_header" sepcolor="FF7B7B7B" font="6"/>			
+						<ListHeaderItem text="姓名"  style="style_list_header" sepcolor="FF7B7B7B" font="6"/>										
+						<ListHeaderItem text="分数"  style="style_list_header" sepcolor="FF7B7B7B" font="6"/>	
+						<ListHeaderItem text="日期"  style="style_list_header" sepcolor="FF7B7B7B" font="6"/>								
+
+					</ListHeader>
+				</List>						
+
+
+
+
+
+
+
+				<Include source="MetroLog\RecordItem.xml" />
+
+					<Control height="30" />		
+				<Include source="MetroLog\RecordItem.xml" />
+			</VerticalLayout>		
+		
+		</TabLayout>
+		
+	</VerticalLayout>
+</Window>

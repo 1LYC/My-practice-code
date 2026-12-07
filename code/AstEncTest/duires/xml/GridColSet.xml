@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window>
+
+
+	<Style name="GridColSet_style_green1" value="textcolor=&quot;FFfbfbfb&quot; textpadding=&quot;0,-3,0,0&quot; width=&quot;128&quot; height=&quot;36
+	&quot; normalimage=&quot;file='skin\button\btn_round_white.png' source='0,0,115,36' corner='20,14,20,14'	
+	&quot; hotimage=&quot;file='skin\button\btn_round_white.png' source='0,37,115,73' corner='20,14,20,14'
+	&quot; pushedimage=&quot;file='skin\button\btn_round_white.png' source='0,74,115,110' corner='20,14,20,14'
+	&quot; foreimage=&quot;file='skin\icon\ZQ.png' pos8='0,0,0,20,20' 
+	&quot; hotforeimage=&quot;file='skin\icon\ZQ.png' pos8='0,0,0,20,20' 
+	&quot; pushedforeimage=&quot;file='skin\icon\ZQ.png' pos8='0,0,0,20,20' 
+	&quot; disabledimage=&quot;file='skin\button\btn_round_green.png' source='0,111,115,147' corner='20,14,20,14'
+	&quot;" />		
+	
+
+
+	<GridColSet name="GridColSet" >				
+	
+		<Button name="GridColSet_select"  style="button_bkimage" bkimage="file='skin\icon\设置.png'" float="true" float8="0,-20,0," width="22" height="22" />		
+
+		<CheckBox name="GridColSet_start"  style="button_bkimage" bkimage="file='skin\icon\start_green.png'" float="true" float8="0,20,0," width="22" height="22" />	
+
+	</GridColSet>		
+</Window >

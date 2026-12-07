@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="1600,800" caption="0,0,0,28" sizebox="4,4,4,4" roundcorner="0,0" >  
+	
+
+	<Include source="platform\PlatformStyle.xml" />   
+    <Include source="xml\scrollbar.xml" />   
+    <VerticalLayout bkcolor="FFE8EBEC" name="ui_frame" bordersize="1,1,1,1" bordercolor="#ff7b7b7b">    	
+		
+		<Include source="platform\PlatTitle.xml" />        
+      
+
+        <HorizontalLayout bordersize="2,0,2,2" bordercolor="FFFFFFFF" inset="2,2,2,2" bkimage="file='skin\win\winbord.png' corner='2,2,2,2'"> 		
+
+			<InsetWnd name="ui_wnd_ats"  bkcolor="FF000000" />   		
+			
+		</HorizontalLayout>	   	
+    	
+ 		<HorizontalLayout height="50"> 		
+
+			<Button name="ui_btn_jhpl"  text="计划偏离报告" style="btn_round_rect" height="36" width="120" font="6" float="true" float8="0,0,0" />		
+			
+		</HorizontalLayout>	   	
+    	
+
+	</VerticalLayout>
+</Window>

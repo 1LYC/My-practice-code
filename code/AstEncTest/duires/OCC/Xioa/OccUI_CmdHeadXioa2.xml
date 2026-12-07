@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window>
+	<OccUI_CmdHead name="ui_CmdHead" inset="5,0,5,5" height="54" bkcolor="00222222" >
+		<HorizontalLayout childpadding="5,0" >			
+			<HorizontalLayout name="ui_vert1"> 
+				<Label name="ui_label_station"  style="Xioa_style_label_静文本1" align="left" textpadding="2,0,0,0" text="车站名称" width="40"/>						
+				<Edit name="ui_edit_station" style="Xioa_style_edit_编辑框1" padding="0,13,0,0" text="唯亭站"  enabled="false" width="120" height="24" valign="center"/>	
+			</HorizontalLayout>					
+			<HorizontalLayout name="ui_vert2"> 
+				<Label name="ui_label_obj"  style="Xioa_style_label_静文本1" align="left" textpadding="2,0,0,0" text="始端信号机" width="40"/>				
+				<Edit name="ui_edit_obj" style="Xioa_style_edit_编辑框1" padding="0,13,0,0"  text="X0305"  enabled="false" width="120" height="24" valign="center"/>
+			</HorizontalLayout>		
+		</HorizontalLayout>		
+	</OccUI_CmdHead>		
+</Window >

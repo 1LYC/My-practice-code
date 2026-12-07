@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"  ?>
+<Window>
+	<VerticalLayout width="0" inset="1,1,1,1" bkcolor="FFFFFFFF"  >
+		<Control height="50" />
+
+		<VerticalLayout bordersize="2" bordercolor="FF000000">
+			<HorizontalLayout height="50" padding="2,2,2,0" bordersize="0,0,0,1" bordercolor="FF000000" >
+				<Label align="center" valign="vcenter" width="150" text="车站名" multi="true" font="2" textcolor="FF000000" bordersize="0,0,1,0" bordercolor="FF000000"/>
+				<Label align="center" valign="vcenter" width="0" text="当值人员" multi="true" font="2" textcolor="FF000000" bordersize="0,0,1,0" bordercolor="FF000000"/>
+				<Label align="center" valign="vcenter" width="0" text="人员到位情况" multi="true" font="2" textcolor="FF000000" bordersize="0,0,1,0" bordercolor="FF000000"/>
+				<Label align="center" valign="vcenter" width="0" text="线路全部出清" multi="true" font="2" textcolor="FF000000" bordersize="0,0,1,0" bordercolor="FF000000"/>
+				<Label align="center" valign="vcenter" width="0" text="联锁设备正常" multi="true" font="2" textcolor="FF000000" bordersize="0,0,1,0" bordercolor="FF000000"/>
+				<Label align="center" valign="vcenter" width="0" text="站台门正常" multi="true" font="2" textcolor="FF000000" bordersize="0,0,1,0" bordercolor="FF000000"/>
+				<Label align="center" valign="vcenter" width="0" text="通信设备良好" multi="true" font="2" textcolor="FF000000" bordersize="0,0,0,0" bordercolor="FF000000"/>
+			</HorizontalLayout>
+			<List name="ui_list_sta2"  minwidth="2" minheight="29" vscrollbar="false" padding="2,0,2,0" >
+				<ListHeader visible="false" >
+					<ListHeaderItem width="150"  text="" bordersize="0,0,1,1" bordercolor="FF000000"/>
+					<ListHeaderItem width="0" text="" bordersize="0,0,1,1" bordercolor="FF000000"/>
+					<ListHeaderItem width="0" text="" bordersize="0,0,1,1" bordercolor="FF000000"/>
+					<ListHeaderItem width="0" text="" bordersize="0,0,1,1" bordercolor="FF000000"/>
+					<ListHeaderItem width="0" text="" bordersize="0,0,1,1" bordercolor="FF000000"/>
+					<ListHeaderItem width="0" text="" bordersize="0,0,1,1" bordercolor="FF000000"/>
+					<ListHeaderItem width="0" text="" bordersize="0,0,1,1" bordercolor="FF000000"/>
+				</ListHeader>
+			</List>
+			<VerticalLayout height="0" padding="2,0,2,2" bordersize="0,0,0,0" bordercolor="FF000000">
+				<Label align="left" valign="vcenter" height="40" text="注：检查中发现问题，应在对应栏中标注序号，并在此简要描述问题及恢复时间等信息。" multi="true" font="2" textcolor="FF000000" />
+				<HorizontalLayout bordersize="0,0,0,0" bordercolor="FF000000">
+					<RichEdit align="left" text="" font="2" textcolor="FF000000" padding="10,5,10,20"/>
+				</HorizontalLayout>
+			</VerticalLayout>
+		</VerticalLayout>
+		<Control height="50"/>
+		<HorizontalLayout height="250" bordersize="2" bordercolor="FF000000">
+			<VerticalLayout width="150" bordersize="0,0,1,0" bordercolor="FF000000">
+				<Label align="center" valign="vcenter" height="80" text="朝阳路车辆段        时间/场调" multi="true" font="2" textcolor="FF000000" bordersize="0,0,0,1" bordercolor="FF000000"/>
+				<Label align="center" valign="vcenter" height="80" text="华侨停车场          时间/场调" multi="true" font="2" textcolor="FF000000" bordersize="0,0,0,1" bordercolor="FF000000"/>
+				<Label align="center" valign="vcenter" height="0" text="时间/电调" multi="true" font="2" textcolor="FF000000" bordersize="0,0,0,1" bordercolor="FF000000"/>
+				<Label align="center" valign="vcenter" height="0" text="时间/环调" multi="true" font="2" textcolor="FF000000" bordersize="0,0,0,0" bordercolor="FF000000"/>
+			</VerticalLayout>
+			<VerticalLayout width="150" bordersize="0,0,1,0" bordercolor="FF000000">
+				<HorizontalLayout height="80" bordersize="0,0,0,1" bordercolor="FF000000">
+					<Edit name="" align="center" valign="vcenter" font="2" padding="2,2,2,2" />
+				</HorizontalLayout>
+				<HorizontalLayout height="80" bordersize="0,0,0,1" bordercolor="FF000000">
+					<Edit name="" align="center" valign="vcenter" font="2" padding="2,2,2,2" />
+				</HorizontalLayout>
+				<HorizontalLayout height="0" bordersize="0,0,0,1" bordercolor="FF000000">
+					<Edit name="" align="center" valign="vcenter" font="2" padding="2,2,2,2" />
+				</HorizontalLayout>
+				<HorizontalLayout height="0" bordersize="0,0,0,0" bordercolor="FF000000">
+					<Edit name="" align="center" valign="vcenter" font="2" padding="2,2,2,2" />
+				</HorizontalLayout>
+			</VerticalLayout>
+			<VerticalLayout width="150" bordersize="0,0,1,0" bordercolor="FF000000">
+				<HorizontalLayout height="80" bordersize="0,0,0,1" bordercolor="FF000000">
+					<Label align="center" valign="vcenter" width="90" text="上线运用      车数量" multi="true" font="2" textcolor="FF000000" bordersize="0,0,1,0" bordercolor="FF000000"/>
+					<Edit name="" align="center" valign="vcenter" font="2" padding="2,2,2,2" />
+				</HorizontalLayout>
+				<HorizontalLayout height="80" bordersize="0,0,0,1" bordercolor="FF000000">
+					<Label align="center" valign="vcenter" width="90" text="上线运用      车数量" multi="true" font="2" textcolor="FF000000" bordersize="0,0,1,0" bordercolor="FF000000"/>
+					<Edit name="" align="center" valign="vcenter" font="2" padding="2,2,2,2" />
+				</HorizontalLayout>
+				<HorizontalLayout height="0" bordersize="0,0,0,1" bordercolor="FF000000">
+					<Label align="center" valign="vcenter" text="全线供电情况" multi="true" font="2" textcolor="FF000000" bordersize="0,0,0,0" bordercolor="FF000000"/>
+				</HorizontalLayout>
+				<HorizontalLayout height="0" bordersize="0,0,0,0" bordercolor="FF000000">
+					<Label align="center" valign="vcenter" text="机电设备情况" multi="true" font="2" textcolor="FF000000" bordersize="0,0,0,0" bordercolor="FF000000"/>
+				</HorizontalLayout>
+			</VerticalLayout>
+			<VerticalLayout width="0" bordersize="0,0,1,0" bordercolor="FF000000">
+				<VerticalLayout height="80" bordersize="0,0,1,0" bordercolor="FF000000">
+					<HorizontalLayout  bordersize="0,0,0,1" bordercolor="FF000000">
+						<Label align="center" valign="vcenter" width="200" text="车场接触网供电情况" multi="true" font="2" textcolor="FF000000" bordersize="0,0,1,0" bordercolor="FF000000"/>
+						<Edit name="" align="center" valign="vcenter" font="2" padding="2,2,2,2" />
+					</HorizontalLayout>
+					<HorizontalLayout  bordersize="0,0,0,1" bordercolor="FF000000">
+						<Label align="center" valign="vcenter" width="200" text="车场线路情况" multi="true" font="2" textcolor="FF000000" bordersize="0,0,1,0" bordercolor="FF000000"/>
+						<Edit name="" align="center" valign="vcenter" font="2" padding="2,2,2,2" />
+					</HorizontalLayout>
+				</VerticalLayout>
+				<VerticalLayout height="80" bordersize="0,0,1,0" bordercolor="FF000000">
+					<HorizontalLayout  bordersize="0,0,0,1" bordercolor="FF000000">
+						<Label align="center" valign="vcenter" width="200" text="车场接触网供电情况" multi="true" font="2" textcolor="FF000000" bordersize="0,0,1,0" bordercolor="FF000000"/>
+						<Edit name="" align="center" valign="vcenter" font="2" padding="2,2,2,2" />
+					</HorizontalLayout>
+					<HorizontalLayout  bordersize="0,0,0,1" bordercolor="FF000000">
+						<Label align="center" valign="vcenter" width="200" text="车场线路情况" multi="true" font="2" textcolor="FF000000" bordersize="0,0,1,0" bordercolor="FF000000"/>
+						<Edit name="" align="center" valign="vcenter" font="2" padding="2,2,2,2" />
+					</HorizontalLayout>
+				</VerticalLayout>
+				<HorizontalLayout height="0" bordersize="0,0,0,1" bordercolor="FF000000">
+					<Edit name="" align="center" valign="vcenter" font="2" padding="2,2,2,2" />
+				</HorizontalLayout>
+				<HorizontalLayout height="0" bordersize="0,0,0,0" bordercolor="FF000000">
+					<Edit name="" align="center" valign="vcenter" font="2" padding="2,2,2,2" />
+				</HorizontalLayout>
+			</VerticalLayout>
+		</HorizontalLayout>
+		<Control height="20"/>
+		<HorizontalLayout height="50">
+			<HorizontalLayout >
+				<Label align="center" width="100" text="时间/行调1：" font="2" textcolor="FF000000" />
+				<Edit name="" align="center" width="130" height="40" font="2" bordersize="0,0,0,1" bordercolor="FF000000" />
+			</HorizontalLayout>
+			<HorizontalLayout >
+				<Label align="center" width="100" text="时间/行调2：" font="2" textcolor="FF000000"/>
+				<Edit name="" align="center" width="130" height="40" font="2" bordersize="0,0,0,1" bordercolor="FF000000" />
+			</HorizontalLayout>
+			<HorizontalLayout width="280">
+				<Label align="center" width="140" text="时间/值班调度长：" font="2" textcolor="FF000000" />
+				<Edit name="" align="center" width="130" height="40" font="2" bordersize="0,0,0,1" bordercolor="FF000000" />
+			</HorizontalLayout>
+		</HorizontalLayout>
+		<Control height="20"/>
+	</VerticalLayout>
+</Window>

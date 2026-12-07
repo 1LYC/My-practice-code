@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="350,90" caption="0,0,0,28" roundcorner="0,0" bktrans="false">
+	
+
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\scrollbar.xml" />    
+	<Include source="xml\S1Control.xml" />   
+
+    <VerticalLayout bkcolor="00F0F0F0" name="ui_frame" bordersize="1" bordercolor="ff000000" inset="1,1,1,1">
+    	
+		 <VerticalLayout height="28" bkcolor="FFFFFFFF" >               
+	        <Label name="title" text="LC会话状态" textpadding="3,0,0,0" textcolor="FF000000" align="left" valign="vcenter" fontid="宋体_12"  /> 
+	    </VerticalLayout>      
+		<VerticalLayout bkcolor="FFF0F0F0" > 
+
+
+		
+			<List name="ui_list" inset="1,1,1,1" vscrollbar="true" itemcheckimgsize="14,14" itemtextpadding="5,0,0,0" hscrollbar="true" bkcolor="FFFFFFFF" bordersize="1" bordercolor="FF828790"  itembkcolor="00DCDCDC" itemhotbkcolor="00D9EBF9" itemselectedbkcolor="00D9EBF9" itemlinecolor="ffE5E5E5" itemtextstyle="center" vscrollbarstyle="VScrollBarS1" hscrollbarstyle="HScrollBarS1">   
+
+	            <ListHeader menu="true" style="style_list_header_3" bordersize="0"  height="24" bkcolor="FFDCDCDC" >    
+	                <ListHeaderItem text="名称"  width="" style="style_listheader_s1" sepwidth="1" sepcolor="FF000000" align="left" />      	                	
+	                <ListHeaderItem text="已打开会话时间"  width="" style="style_listheader_s1" sepwidth="1" sepcolor="FF000000" align="left" />    
+	                <ListHeaderItem text="会话剩余时间"  width=""  style="style_listheader_s1" sepwidth="1" sepcolor="FF000000" align="left" />       	               
+	                
+	            </ListHeader>
+	        </List>   
+
+
+			
+		</VerticalLayout>  	  			
+
+	</VerticalLayout>
+
+
+
+</Window>

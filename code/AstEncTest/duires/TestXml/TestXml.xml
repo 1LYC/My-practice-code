@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="600,200" caption="0,0,0,48" roundcorner="0,0" >  
+	
+
+	<Include source="xml\S1Font.xml" />   
+    <Include source="xml\scrollbar.xml" />   
+	<Include source="xml\S1Control.xml" />     
+    <VerticalLayout name="ui_frame" bkcolor="FF687CCD" borderround="0,0" inset="1,1,1,1"  >     
+        <VerticalLayout bkcolor="FF283C9D"  >       
+            <Include source="xml\FrameTitle.xml" />  
+            <VerticalLayout inset="1,50,1,1" bkcolor="FFF0F0F0" >
+
+
+                <HorizontalLayout height="24" inset="0,0,0,0" > 
+                    <Label align="right" valign="vcenter" textpadding="0,0,10,0" text="目录：" textcolor="#FF222222" fontid="wryh_14" mouse="false" width="80" />       
+                    <Edit name="ui_edit_folder" text="8010"  style="s1_style_edit_编辑框1" />         
+                </HorizontalLayout > 
+
+
+                <HorizontalLayout height="24" inset="0,0,0,0" > 
+                    <Label align="right" valign="vcenter" textpadding="0,0,10,0" text="文件：" textcolor="#FF222222" fontid="wryh_14" mouse="false" width="80" />          
+                    <Edit name="ui_edit_file" text="8010"  style="s1_style_edit_编辑框1" />         
+                </HorizontalLayout > 
+                <Control />                 
+
+
+
+            </VerticalLayout>
+           <HorizontalLayout height="60" inset="0,0,0,0"  bkcolor="FFF0F0F0" > 
+                <Button name="ui_btn_test" width="40" align="center" valign="vcenter"  width="100" height="38" float="true" float8="0,0,0" text="预览" fontid="楷体_22" textcolor="#FFffffff" bkcolor="FF0073EB" hotbkcolor="FF3095FF" disabledtextcolor="#FFffffff"  disabledbkcolor="ffB2D5F9" /> 
+            </HorizontalLayout >           
+        </VerticalLayout>
+
+	</VerticalLayout>
+
+
+</Window>

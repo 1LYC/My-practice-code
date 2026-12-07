@@ -1,0 +1,788 @@
+<?xml version="1.0" encoding="utf-8"  ?>
+<Window size="1440,900" alpha="255"  caption="0,0,0,30" >
+    <Font name="微软雅黑" size="16" bold="true" />
+	<Font name="微软雅黑" size="24" bold="true" />
+	<Font name="新宋体" size="15"  />
+	<Font name="新宋体" size="12"  />
+
+	<Font name="新宋体" size="13" bold="true"/>    
+    <Font name="微软雅黑" size="14" bold="true" />  
+    <Font name="微软雅黑" size="16" bold="true" />    
+
+    <Include source="xml\scrollbar1.xml" />    
+	<Include source="xml\ButtonStyle.xml" />   
+
+
+	
+
+    <VerticalLayout name="ui_frame" inset="1,1,1,1"  >		
+
+    	<VerticalLayout bkcolor="FF283C9D"  >		
+			<Include source="xml\FrameTitle.xml" />
+			<VerticalLayout inset="1,1,1,1" bkcolor="FFFFFFFF" >   
+			
+				<HorizontalLayout height="50" bordersize="0,0,0,2" bordercolor="FF000000">
+					<HorizontalLayout width="150">
+						<Control bkimage="skin\logo\xa1.png" />
+					</HorizontalLayout>
+					
+					<HorizontalLayout>
+						<Label padding="10,0,0,5" align="left" valign="bottom" text="运营记录" font="0" textcolor="FF000000" />
+					</HorizontalLayout>
+					
+					<HorizontalLayout>
+						<Label padding="0,0,10,5" align="right" valign="bottom" text="行调工作日志" font="0" textcolor="FF000000" />
+					</HorizontalLayout>
+				</HorizontalLayout>
+				
+				<HorizontalLayout height="50">
+					<Label align="center" valign="vcenter" text="行调工作日志"  font="1" textcolor="FF000000"  />
+				</HorizontalLayout>
+				
+				<HorizontalLayout height="20">
+					<Label align="left" valign="bottom" text="XDY/JL-DD-DL-001"  font="0" textcolor="FF000000"  />
+				</HorizontalLayout>
+				
+				<HorizontalLayout>
+					<VerticalLayout bordersize="1,1,1,1" bordercolor="FF000000">
+						<HorizontalLayout height="30" bordersize="0,0,0,1" bordercolor="FF000000">
+							<Label align="center" valign="vcenter" text="工作记录" font="0" textcolor="FF000000" />
+						</HorizontalLayout>
+						
+						<HorizontalLayout inset="5,5,5,5">
+							<RichEdit name="ui_edit_workLog" font="2"/>
+						</HorizontalLayout>
+					</VerticalLayout>
+
+					<VerticalLayout bordersize="1,1,1,1" bordercolor="FF000000">
+						<HorizontalLayout height="30" bordersize="0,0,0,1" bordercolor="FF000000">
+							<Label align="center" valign="vcenter" text="故障信息记录" font="0" textcolor="FF000000" />
+						</HorizontalLayout>
+						
+						<HorizontalLayout height="40" bordersize="0,0,0,1" bordercolor="FF000000">
+							<HorizontalLayout width="30" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Label align="center" valign="vcenter" multi="true" text="序号" font="2" textcolor="FF000000" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="80" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Label align="center" valign="vcenter" multi="true" text="时间" font="2" textcolor="FF000000" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="80" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Label align="center" valign="vcenter" multi="true" text="发生地点" font="2" textcolor="FF000000" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Label align="center" valign="vcenter" multi="true" text="车次" font="2" textcolor="FF000000" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Label align="center" valign="vcenter" multi="true" text="车组" font="2" textcolor="FF000000" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="50" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Label align="center" valign="vcenter" multi="true" text="报告人" font="2" textcolor="FF000000" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="50" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Label align="center" valign="vcenter" multi="true" text="接报人" font="2" textcolor="FF000000" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout bordersize="0,0,1,0" bordercolor="FF000000">
+								<Label align="center" valign="vcenter" multi="true" text="概况" font="2" textcolor="FF000000" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="80" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Label align="center" valign="vcenter" multi="true" text="跟踪措施" font="2" textcolor="FF000000" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="80">
+								<Label align="center" valign="vcenter" multi="true" text="恢复时间" font="2" textcolor="FF000000" />
+							</HorizontalLayout>
+						</HorizontalLayout>
+						
+						<HorizontalLayout name="first" height="40" bordersize="0,0,0,1" bordercolor="FF000000">
+							<HorizontalLayout width="30" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_first_order" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="80" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_first_time" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="80" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_first_locale" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_first_number" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_first_group" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="50" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_first_reporter" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="50" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_first_receiver" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_first_survey" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="80" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_first_measures" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="80">
+								<Edit name="ui_edit_first_recovery_time" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+						</HorizontalLayout>
+						
+						<HorizontalLayout name="second" height="40" bordersize="0,0,0,1" bordercolor="FF000000">
+							<HorizontalLayout width="30" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_second_order" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="80" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_second_time" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="80" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_second_locale" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_second_number" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_second_group" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="50" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_second_reporter" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="50" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_second_receiver" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_second_survey" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="80" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_second_measures" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="80">
+								<Edit name="ui_edit_second_recovery_time" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+						</HorizontalLayout>
+						
+						<HorizontalLayout name="third" height="40" bordersize="0,0,0,1" bordercolor="FF000000">
+							<HorizontalLayout width="30" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_third_order" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="80" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_third_time" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="80" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_third_locale" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_third_number" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_third_group" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="50" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_third_reporter" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="50" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_third_receiver" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_third_survey" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="80" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_third_measures" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="80" >
+								<Edit name="ui_edit_third_recovery_time" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+						</HorizontalLayout>
+						
+						<HorizontalLayout name="fourth" height="40" bordersize="0,0,0,1" bordercolor="FF000000">
+							<HorizontalLayout width="30" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_fourth_order" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="80" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_fourth_time" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="80" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_fourth_locale" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_fourth_number" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_fourth_group" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="50" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_fourth_reporter" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="50" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_fourth_receiver" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_fourth_survey" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="80" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_fourth_measures" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="80" >
+								<Edit name="ui_edit_fourth_recovery_time" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+						</HorizontalLayout>
+						
+						<HorizontalLayout name="fifth" height="40" bordersize="0,0,0,1" bordercolor="FF000000">
+							<HorizontalLayout width="30" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_fifth_order" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="80" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_fifth_time" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="80" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_fifth_locale" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_fifth_number" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_fifth_group" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="50" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_fifth_reporter" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="50" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_fifth_receiver" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_fifth_survey" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="80" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_fifth_measures" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="80" >
+								<Edit name="ui_edit_fifth_recovery_time" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+						</HorizontalLayout>
+						
+						<HorizontalLayout name="sixth" height="40" bordersize="0,0,0,1" bordercolor="FF000000">
+							<HorizontalLayout width="30" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_sixth_order" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="80" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_sixth_time" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="80" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_sixth_locale" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_sixth_number" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_sixth_group" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="50" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_sixth_reporter" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="50" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_sixth_receiver" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_sixth_survey" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="80" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_sixth_measures" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="80" >
+								<Edit name="ui_edit_sixth_recovery_time" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+						</HorizontalLayout>
+						
+						<HorizontalLayout name="seventh" height="40" bordersize="0,0,0,1" bordercolor="FF000000">
+							<HorizontalLayout width="30" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_seventh_order" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="80" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_seventh_time" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="80" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_seventh_locale" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_seventh_number" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_seventh_group" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="50" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_seventh_reporter" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="50" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_seventh_receiver" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_seventh_survey" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="80" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_seventh_measures" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="80" >
+								<Edit name="ui_edit_seventh_recovery_time" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+						</HorizontalLayout>
+						
+						<HorizontalLayout name="eighth" height="40" bordersize="0,0,0,1" bordercolor="FF000000">
+							<HorizontalLayout width="30" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_eighth_order" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="80" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_eighth_time" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="80" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_eighth_locale" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_eighth_number" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_eighth_group" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="50" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_eighth_reporter" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="50" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_eighth_receiver" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_eighth_survey" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="80" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_eighth_measures" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="80" >
+								<Edit name="ui_edit_eighth_recovery_time" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+						</HorizontalLayout>
+						
+						<HorizontalLayout name="ninth" height="40" bordersize="0,0,0,1" bordercolor="FF000000">
+							<HorizontalLayout width="30" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_ninth_order" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="80" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_ninth_time" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="80" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_ninth_locale" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_ninth_number" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_ninth_group" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="50" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_ninth_reporter" align="center" padding="0,0,1,1"  font="3"/>
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="50" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_ninth_receiver" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_ninth_survey" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="80" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_ninth_measures" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="80" >
+								<Edit name="ui_edit_ninth_recovery_time" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+						</HorizontalLayout>
+						
+						<HorizontalLayout name="tenth" height="40" bordersize="0,0,0,1" bordercolor="FF000000">
+							<HorizontalLayout width="30" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_tenth_order" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="80" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_tenth_time" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="80" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_tenth_locale" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_tenth_number" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_tenth_group" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="50" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_tenth_reporter" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="50" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_tenth_receiver" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_tenth_survey" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="80" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_tenth_measures" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="80" >
+								<Edit name="ui_edit_tenth_recovery_time" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+						</HorizontalLayout>
+						
+						<HorizontalLayout name="eleventh" height="40" bordersize="0,0,0,1" bordercolor="FF000000">
+							<HorizontalLayout width="30" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_eleventh_order" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="80" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_eleventh_time" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="80" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_eleventh_locale" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_eleventh_number" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_eleventh_group" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="50" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_eleventh_reporter" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="50" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_eleventh_receiver" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_eleventh_survey" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="80" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_eleventh_measures" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="80" >
+								<Edit name="ui_edit_eleventh_recovery_time" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+						</HorizontalLayout>
+						
+						<HorizontalLayout name="twelfth" height="40" bordersize="0,0,0,1" bordercolor="FF000000">
+							<HorizontalLayout width="30" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_twelfth_order" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="80" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_twelfth_time" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="80" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_twelfth_locale" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_twelfth_number" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_twelfth_group" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="50" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_twelfth_reporter" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="50" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_twelfth_receiver" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_twelfth_survey" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="80" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_twelfth_measures" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="80" >
+								<Edit name="ui_edit_twelfth_recovery_time" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+						</HorizontalLayout>
+						
+						<HorizontalLayout name="thirteenth" height="40" bordersize="0,0,0,1" bordercolor="FF000000">
+							<HorizontalLayout width="30" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_thirteenth_order" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="80" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_thirteenth_time" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="80" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_thirteenth_locale" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_thirteenth_number" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_thirteenth_group" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="50" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_thirteenth_reporter" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="50" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_thirteenth_receiver" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_thirteenth_survey" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="80" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_thirteenth_measures" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="80" >
+								<Edit name="ui_edit_thirteenth_recovery_time" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+						</HorizontalLayout>
+						
+						<HorizontalLayout name="fourteenth" height="40" bordersize="0,0,0,1" bordercolor="FF000000">
+							<HorizontalLayout width="30" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_fourteenth_order" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="80" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_fourteenth_time" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="80" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_fourteenth_locale" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_fourteenth_number" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_fourteenth_group" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="50" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_fourteenth_reporter" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="50" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_fourteenth_receiver" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_fourteenth_survey" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="80" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_fourteenth_measures" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="80" >
+								<Edit name="ui_edit_fourteenth_recovery_time" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+						</HorizontalLayout>
+						
+						<HorizontalLayout name="fifteenth" height="40" bordersize="0,0,0,1" bordercolor="FF000000">
+							<HorizontalLayout width="30" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_fifteenth_order" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="80" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_fifteenth_time" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="80" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_fifteenth_locale" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_fifteenth_number" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_fifteenth_group" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="50" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_fifteenth_reporter" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="50" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_fifteenth_receiver" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_fifteenth_survey" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="80" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_fifteenth_measures" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="80" >
+								<Edit name="ui_edit_fifteenth_recovery_time" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+						</HorizontalLayout>
+						
+						<HorizontalLayout name="sixteenth">
+							<HorizontalLayout width="30" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_sixteenth_order" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="80" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_sixteenth_time" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="80" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_sixteenth_locale" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_sixteenth_number" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="40" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_sixteenth_group" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="50" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_sixteenth_reporter" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="50" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_sixteenth_receiver" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_sixteenth_survey" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="80" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit name="ui_edit_sixteenth_measures" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout width="80" >
+								<Edit name="ui_edit_sixteenth_recovery_time" align="center" padding="0,0,1,1" font="3" />
+							</HorizontalLayout>
+						</HorizontalLayout>
+					</VerticalLayout>
+				</HorizontalLayout>
+				
+				<HorizontalLayout height="35">
+					<Control />
+					<Button name="ui_btn_ok"  text="提交" style="blue_round_button" width="100" font="0" />
+					<Control />
+					<Button name="ui_btn_close"  text="取消" style="blue_round_button" width="100" font="0" />
+					<Control />
+				</HorizontalLayout>
+			</VerticalLayout>
+		</VerticalLayout>
+	</VerticalLayout>
+</Window>

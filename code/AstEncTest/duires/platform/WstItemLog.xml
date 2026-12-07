@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window>
+	<WstItemLog width="180" height="124" inset="0,0,0,0" bordercolor="009B9B9B" bkcolor="007B7B7B" >			
+
+		<VerticalLayout  >	
+			
+			<HorizontalLayout height="32">				
+				<Label style="label_edit" name="ui_label_sys" text="ISCS"  align="center" valign="vcenter" fontid="wryh_14" />										
+			</HorizontalLayout>					
+
+			
+			<VerticalLayout  height="68"  >	
+
+				<VerticalLayout name="ui_rect" height="68" width="68"  float="true" float8="3,0,0" selectedid="0" bkimage="file='skin\platform\直方框36.png' cornner='3,3,3,3' "  padding="0,0,0,2" bkcolor="002CB3B3" >
+					<Control name="ui_ctr_icon" bkimage="file='skin\platform\zby64.png'" height="56" width="56" float="true" float8="0,0,0" />							
+					<Button name="ui_btn_del" width="24" height="24" bkimage="file='skin\platform\关闭24_1.png'" float="true" float8="4,0,0" visible="false"   />	
+					
+				</VerticalLayout>									
+							
+			
+			</VerticalLayout>			
+
+
+		</VerticalLayout>				
+	
+
+	</WstItemLog>		
+</Window >

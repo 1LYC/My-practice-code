@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="350,180" caption="0,0,0,48" roundcorner="0,0" >  
+	
+
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\scrollbar.xml" />    
+	<Include source="xml\S1Control.xml" />   
+
+    <VerticalLayout bkcolor="FFE8EBEC" name="ui_frame" bordersize="1,1,1,1" bordercolor="#ff7b7b7b">
+    	
+		<Include source="occ\OccUI_CmdTitle.xml" />              	
+
+		<Include source="occ\OccUI_CmdHead2.xml" name="ui_CmdHead" />      
+
+		
+
+
+		
+		<HorizontalLayout height="22" name="ui_vert2" inset="5,0,5,0" >	
+			<Label style="s1_style_label_静文本1" text="控制策略" align="left"  width="80" font="1" />							
+			<Combo name="ui_combo_set" style="xp_style_combo" width="0" bkcolor="FFFFFFFF"  />   
+		</HorizontalLayout>	
+		
+
+		<Include source="occ\OccUI_CmdBottom.xml" height="48" />      
+
+
+	</VerticalLayout>
+</Window>

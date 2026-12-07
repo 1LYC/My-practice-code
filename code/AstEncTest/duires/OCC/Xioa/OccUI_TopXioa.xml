@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="1920,70" >
+
+	
+	<Include source="xml\SuFontStyle.xml" />   
+	
+    <HorizontalLayout bkcolor="FFF0F0F0" name="ui_frame" height="70">	
+    	<HorizontalLayout bkcolor="FFF0F0F0" inset="10,0,0,0" width = "420">   
+			<DevicePane name="ui_device" childpadding="5,0,0,0">        
+
+			</DevicePane> 
+			
+		</HorizontalLayout>	  
+    	
+		<HorizontalLayout  inset="10,3,0,0" width = "330" height = "66">   
+			<TimePane name="ui_Time" bkcolor="FF000000" width = "230">        
+
+			</TimePane>
+			<VerticalLayout height="66">  
+	    		<Label name="ui_timeUp" align="center" valign="vcenter" text="11/11/11" fontid="wryh_18" textcolor="FF57E145" bkcolor="FF828282"/>
+	    		<Label name="ui_timeDn" align="center" valign="vcenter" text="星  期  一" fontid="wryh_18" textcolor="FF57E145" bkcolor="FF828282"/>
+			</VerticalLayout>  
+		</HorizontalLayout>	  
+		
+		<HorizontalLayout>      		
+			  <Control float="true" float8="1,5,0" width = "150" height = "64" bkimage="file='skin\\Xioa\\Logo.png'" visible="true" />
+    	</HorizontalLayout>			
+		
+		<HorizontalLayout bkcolor="FFF0F0F0" inset="10,0,0,0" width = "420"> 
+			<ShowSwitch name="ui_showSwitch" childpadding="5,10,0,0">        
+
+			</ShowSwitch> 
+		</HorizontalLayout>	 
+		
+		
+	</HorizontalLayout>
+</Window>

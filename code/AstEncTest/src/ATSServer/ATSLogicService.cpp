@@ -7,14 +7,13 @@ bool OnPreCctv(void*lp);
 
 CATSLogicService::CATSLogicService()
 {
-
 }
 
 bool CATSLogicService::Init()
 {
     TestBeforInit();
-    LogMgr->Init();// CLog//日志文件夹
-    ThrMgr->Init();// 线程管理-初始化
+    LogMgr->Init();// 日志
+    ThrMgr->Init();// 线程
     TestAfterInit();
     return true;
 }
@@ -42,16 +41,14 @@ void CATSLogicService::Reset()
 
 void CATSLogicService::SetAtsTime(int h,int m,int s)
 {
-
 }
-
 void CATSLogicService::LoadPlan(LPCTSTR plan,SYSTEMTIME st)
 {
+
 }
 
 void TestBeforInit()
 {
-
 
 }
 

@@ -14,100 +14,100 @@
 #define ATS_OK  0
 #define ATS_ERROR -1
 
-//ä½ç§»
+//Î»ÒÆ
 #define OFS(n) (1 << n)
 
-//ä¸Šä¸‹è¡Œ
+//ÉÏÏÂĞĞ
 enum EN_WAY_TYPE
 {
     WAY_NO      = 0,
-    WAY_UP      = 1,    // ä¸Šè¡Œ
-    WAY_DN      = 2,    // ä¸‹è¡Œ
+    WAY_UP      = 1,    // ÉÏĞĞ
+    WAY_DN      = 2,    // ÏÂĞĞ
     WAY_BOTH    = 3,
 };
 
-//å·¦å³æ‰‹
+//×óÓÒÊÖ
 enum EN_HAND_TYPE
 {
-    HAND_LEFT   = 0,    //å·¦æ‰‹
-    HAND_RIGHT  = 1     //å³æ‰‹
+    HAND_LEFT   = 0,    //×óÊÖ
+    HAND_RIGHT  = 1     //ÓÒÊÖ
 };
 
 
-//çº¿è·¯
+//ÏßÂ·
 enum EN_LINE_TYPE
 {
-    LINE_UPPER  = 1, //é«˜çº¿è·¯(ç«™åœºå›¾é é¡¶éƒ¨)
-    LINE_LOWER  = 2  //ä½çº¿è·¯(ç«™åœºå›¾é åº•éƒ¨)
+    LINE_UPPER  = 1, //¸ßÏßÂ·(Õ¾³¡Í¼¿¿¶¥²¿)
+    LINE_LOWER  = 2  //µÍÏßÂ·(Õ¾³¡Í¼¿¿µ×²¿)
 };
 
-//åˆ—è½¦
+//ÁĞ³µ
 enum EN_SIDE_TYPE
 {
-    SIDE_UPPER  = 1, //åˆ—è½¦é«˜ä¾§(ç«™åœºå›¾é é¡¶éƒ¨)
-    SIDE_LOWER  = 2  //åˆ—è½¦åº•ä¾§(ç«™åœºå›¾é åº•éƒ¨)
+    SIDE_UPPER  = 1, //ÁĞ³µ¸ß²à(Õ¾³¡Í¼¿¿¶¥²¿)
+    SIDE_LOWER  = 2  //ÁĞ³µµ×²à(Õ¾³¡Í¼¿¿µ×²¿)
 };
 
-//ç«™å°é£æ ¼
+//Õ¾Ì¨·ç¸ñ
 enum EN_DOCK_STYLE
 {
-    ISLE_DOCK  = 0,    // å²›å¼ç«™å°
-    SIDE_DOCK  = 1     // ä¾§å¼ç«™å°
+    ISLE_DOCK  = 0,    // µºÊ½Õ¾Ì¨
+    SIDE_DOCK  = 1     // ²àÊ½Õ¾Ì¨
 };
 
-// åœè½¦è½¨ç±»å‹
+// Í£³µ¹ìÀàĞÍ
 enum EN_PARK_TYPE
 {
-    PARK_DOCK,         //ç«™å°
-    PARK_TEMP,         //å­˜è½¦çº¿
-    PARK_LINK         //è½¬æ¢è½¨
+    PARK_DOCK,         //Õ¾Ì¨
+    PARK_TEMP,         //´æ³µÏß
+    PARK_LINK         //×ª»»¹ì
 };
 
-//ä¿¡å·æ˜¾ç¤º
+//ĞÅºÅÏÔÊ¾
 enum EN_ASPECT_TYPE
 {
-    ASPECT_ERROR   = 0,// æ•…éšœ
-    ASPECT_GREEN   = 0x1,// ç»¿ç¯
-    ASPECT_YELLOW  = 0x2,// é»„ç¯
+    ASPECT_ERROR   = 0,// ¹ÊÕÏ
+    ASPECT_GREEN   = 0x1,// ÂÌµÆ
+    ASPECT_YELLOW  = 0x2,// »ÆµÆ
     ASPECT_BOTH    = (ASPECT_GREEN|ASPECT_YELLOW)
 };
 
-//ç³»ç»Ÿç­‰çº§
+//ÏµÍ³µÈ¼¶
 enum EN_SYSTEM_TYPE
 {
-    SYSTEM_NUL = 0,        // æœªå®šä¹‰
-    SYSTEM_CTC = 1,        // ç§»åŠ¨é—­å¡
-    SYSTEM_ITC = 2,         // ç‚¹å¼åå¤‡
-    SYSTEM_IXL = 3,        // è”é”æ¨¡å¼
+    SYSTEM_NUL = 0,        // Î´¶¨Òå
+    SYSTEM_CTC = 1,        // ÒÆ¶¯±ÕÈû
+    SYSTEM_ITC = 2,         // µãÊ½ºó±¸
+    SYSTEM_IXL = 3,        // ÁªËøÄ£Ê½
 };
 
-//æœåŠ¡ç±»å‹
+//·şÎñÀàĞÍ
 enum EN_SERVICE_TYPE
 {
-    SERVICE_GCC = -1,       //å·¥ç¨‹è½¦
-    SERVICE_RGC = 0,        //äººå·¥è½¦
-    SERVICE_JHC,            //(1~499) æ­£å¸¸è®¡åˆ’è¿è¥è½¦
-    SERVICE_TMCN,           //(500~799) æ­£å¸¸è®¡åˆ’è¿è¥è½¦
-    SERVICE_TMCR,           //(800~850) åå‘æ™®é€šå¤´ç è½¦
-    SERVICE_TMCNS,          //(900~950) æ­£å‘ä¸“åˆ—è½½å®¢å¤´ç è½¦
-    SERVICE_TMCRS,          //(851~899) æ­£å‘ä¸“åˆ—è½½å®¢å¤´ç è½¦
-    SERVICE_TMCZ,           //(951~999) æ­£å‘ä¸è½½å®¢ç›´è¾¾è½¦
+    SERVICE_GCC = -1,       //¹¤³Ì³µ
+    SERVICE_RGC = 0,        //ÈË¹¤³µ
+    SERVICE_JHC,            //(1~499) Õı³£¼Æ»®ÔËÓª³µ
+    SERVICE_TMCN,           //(500~799) Õı³£¼Æ»®ÔËÓª³µ
+    SERVICE_TMCR,           //(800~850) ·´ÏòÆÕÍ¨Í·Âë³µ
+    SERVICE_TMCNS,          //(900~950) ÕıÏò×¨ÁĞÔØ¿ÍÍ·Âë³µ
+    SERVICE_TMCRS,          //(851~899) ÕıÏò×¨ÁĞÔØ¿ÍÍ·Âë³µ
+    SERVICE_TMCZ,           //(951~999) ÕıÏò²»ÔØ¿ÍÖ±´ï³µ
 };
 
-// æ­£å‘ä¸è½½å®¢ç›´è¾¾è½¦
+// ÕıÏò²»ÔØ¿ÍÖ±´ï³µ
 enum EN_WORK_TYPE
 {
-    WORK_å¾…å‘½,
-    WORK_å”¤é†’,
-    WORK_ä¸‹çº¿åœºæ®µè¿è¡Œ,
-    WORK_æ´—è½¦,
-    WORK_å·¡é“,
-    WORK_æ­£çº¿æœåŠ¡,
-    WORK_æ¸…æ‰«,
-    WORK_ä¼‘çœ ,
+    WORK_´ıÃü,
+    WORK_»½ĞÑ,
+    WORK_ÏÂÏß³¡¶ÎÔËĞĞ,
+    WORK_Ï´³µ,
+    WORK_Ñ²µÀ,
+    WORK_ÕıÏß·şÎñ,
+    WORK_ÇåÉ¨,
+    WORK_ĞİÃß,
 };
 
-//é©¾é©¶æ¨¡å¼
+//¼İÊ»Ä£Ê½
 enum EN_TRAIN_TYPE
 {
     TRAIN_NUL,
@@ -116,42 +116,42 @@ enum EN_TRAIN_TYPE
     TRAIN_RM,                       //RM
     TRAIN_IXL_END,
     TRAIN_ITC_FST,
-    TRAIN_CMI    = TRAIN_ITC_FST,  //ç‚¹å¼æ‰‹åŠ¨
-    TRAIN_AMI,                      //ç‚¹å¼è‡ªåŠ¨
-    TRAIN_CMB,                      //ç‚¹å¼æ‰‹åŠ¨-å¢å¼ºå‹
-    TRAIN_AMB,                      //ç‚¹å¼è‡ªåŠ¨-å¢å¼ºå‹
+    TRAIN_CMI    = TRAIN_ITC_FST,  //µãÊ½ÊÖ¶¯
+    TRAIN_AMI,                      //µãÊ½×Ô¶¯
+    TRAIN_CMB,                      //µãÊ½ÊÖ¶¯-ÔöÇ¿ĞÍ
+    TRAIN_AMB,                      //µãÊ½×Ô¶¯-ÔöÇ¿ĞÍ
     TRAIN_ITC_END,
     TRAIN_CTC_FST,
     TRAIN_CM     = TRAIN_CTC_FST,
-    TRAIN_AM,                      //CTC, è‡ªåŠ¨é©¾é©¶
-    TRAIN_ATB,                     //è‡ªåŠ¨æŠ˜è¿”
+    TRAIN_AM,                      //CTC, ×Ô¶¯¼İÊ»
+    TRAIN_ATB,                     //×Ô¶¯ÕÛ·µ
     TRAIN_FTC_FST,
-    TRAIN_FRM    = TRAIN_FTC_FST,  //FRM-è¿œç¨‹FRM
-    TRAIN_CAM,                      //CAM-è •åŠ¨é©¾é©¶, è‡ªåŠ¨é˜²æŠ¤äººå·¥é©¾é©¶
-    TRAIN_FAM,                      //FAM-å…¨è‡ªåŠ¨é©¾é©¶æ¨¡å¼
+    TRAIN_FRM    = TRAIN_FTC_FST,  //FRM-Ô¶³ÌFRM
+    TRAIN_CAM,                      //CAM-Èä¶¯¼İÊ», ×Ô¶¯·À»¤ÈË¹¤¼İÊ»
+    TRAIN_FAM,                      //FAM-È«×Ô¶¯¼İÊ»Ä£Ê½
     TRAIN_FTC_END,
     TRAIN_CTC_END = TRAIN_FTC_END,
 };
 
-//è½¦å‹
+//³µĞÍ
 enum EN_MODEL_TYPE
 {
-    MODEL_B = 0,     //Bå‹è½¦
-    MODEL_A,        //Aå‹è½¦
-    MODEL_P,         //På‹è½¦(å·¥ç¨‹è½¦)
+    MODEL_B = 0,     //BĞÍ³µ
+    MODEL_A,        //AĞÍ³µ
+    MODEL_P,         //PĞÍ³µ(¹¤³Ì³µ)
 };
 
-//æŠ˜è¿”ç±»å‹
+//ÕÛ·µÀàĞÍ
 enum EN_TURNBACK_TYPE
 {
-	TURNBACK_NUL = 0,    //æœªå®šä¹‰
-	TURNBACK_STRA,       //ç›´çº¿æŠ˜è¿”
-	TURNBACK_BEND,       //ä¾§çº¿æŠ˜è¿”
-	TURNBACK_BENDP,      //ä¾§çº¿ä¼˜å…ˆ
-	TURNBACK_STRAP,      //ç›´çº¿ä¼˜å…ˆ
+	TURNBACK_NUL = 0,    //Î´¶¨Òå
+	TURNBACK_STRA,       //Ö±ÏßÕÛ·µ
+	TURNBACK_BEND,       //²àÏßÕÛ·µ
+	TURNBACK_BENDP,      //²àÏßÓÅÏÈ
+	TURNBACK_STRAP,      //Ö±ÏßÓÅÏÈ
 };
 
-//ç»‘å®š
+//°ó¶¨
 enum EN_BAND_TYPE
 {
     BAND_NUL = 0,
@@ -161,52 +161,52 @@ enum EN_BAND_TYPE
     BAND_SIM = OFS(3),
 };
 
-//è¿›è·¯åŠç†æ–¹å¼
+//½øÂ·°ìÀí·½Ê½
 enum EN_ARRANGE_TYPE
 {
-	ARRANGE_CMD = 0,      //äººå·¥æ¨¡å¼
-	ARRANGE_ARS,          //è‡ªæ’æ¨¡å¼
-	ARRANGE_FLT,          //è½¦é˜Ÿæ¨¡å¼/è¿ç»­æ’åˆ—è¿›è·¯?
+	ARRANGE_CMD = 0,      //ÈË¹¤Ä£Ê½
+	ARRANGE_ARS,          //×ÔÅÅÄ£Ê½
+	ARRANGE_FLT,          //³µ¶ÓÄ£Ê½/Á¬ĞøÅÅÁĞ½øÂ·?
 };
 
-//è·¯å¾„ç±»å‹
+//Â·¾¶ÀàĞÍ
 enum EN_XTD_TYPE
 {
-	XTD_TG, //ç›´è½¨
-	XTD_FG, //è¿›å²”
-	XTD_NG, //å®šæ¨¡
-	XTD_RG, //åå²”
+	XTD_TG, //Ö±¹ì
+	XTD_FG, //½ø²í
+	XTD_NG, //¶¨Ä£
+	XTD_RG, //·´²í
 };
 
-//æŠ˜è¿”ç±»å‹
+//ÕÛ·µÀàĞÍ
 enum EN_CYCLE_TYPE
 {
-	CYCLE_EJ=1,        //Cycleä¸­çš„ç‰µå…¥åŸºæœ¬è¿›è·¯
-	CYCLE_EZ=2,        //Cycleä¸­çš„ç‰µå…¥æŠ˜è¿”è¿›è·¯
-	CYCLE_OJ=3,        //Cycleä¸­çš„ç‰µå‡ºåŸºæœ¬è¿›è·¯
-	CYCLE_OZ=4,        //Cycleä¸­çš„ç‰µå‡ºæŠ˜è¿”è¿›è·¯
-	CYCLE_AJ=5,        //è”é”è‡ªåŠ¨è§¦å‘åŸºæœ¬è¿›è·¯
-	CYCLE_AZ=6,        //è”é”è‡ªåŠ¨è§¦å‘æŠ˜è¿”è¿›è·¯
+	CYCLE_EJ=1,        //CycleÖĞµÄÇ£Èë»ù±¾½øÂ·
+	CYCLE_EZ=2,        //CycleÖĞµÄÇ£ÈëÕÛ·µ½øÂ·
+	CYCLE_OJ=3,        //CycleÖĞµÄÇ£³ö»ù±¾½øÂ·
+	CYCLE_OZ=4,        //CycleÖĞµÄÇ£³öÕÛ·µ½øÂ·
+	CYCLE_AJ=5,        //ÁªËø×Ô¶¯´¥·¢»ù±¾½øÂ·
+	CYCLE_AZ=6,        //ÁªËø×Ô¶¯´¥·¢ÕÛ·µ½øÂ·
 };
 
-//å¯¹æ ‡
+//¶Ô±ê
 enum EN_SSP_TYPE
 {
-	SSP_OK, // å¯¹æ ‡æ­£ç¡®
-	SSP_NO, // å¯¹æ ‡é”™è¯¯
+	SSP_OK, // ¶Ô±êÕıÈ·
+	SSP_NO, // ¶Ô±ê´íÎó
 };
 
-// ATSç±»å‹
+// ATSÀàĞÍ
 enum EN_ATSTYPE
 {
 	ATSTYPE_NO,
-	ATSTYPE_CC,    //ä¸­å¿ƒ
-	ATSTYPE_LC,    //ç°åœ°å·¥ä½œç«™
-	ATSTYPE_MC,    //ç›‘è§†å·¥ä½œç«™
-	ATSTYPE_SC,    //å¤§å±
-	ATSTYPE_TC,    //æ•™å‘˜
-	ATSTYPE_XC,    //å…¶ä»–
-	ATSTYPE_CI,    //è”é”
+	ATSTYPE_CC,    //ÖĞĞÄ
+	ATSTYPE_LC,    //ÏÖµØ¹¤×÷Õ¾
+	ATSTYPE_MC,    //¼àÊÓ¹¤×÷Õ¾
+	ATSTYPE_SC,    //´óÆÁ
+	ATSTYPE_TC,    //½ÌÔ±
+	ATSTYPE_XC,    //ÆäËû
+	ATSTYPE_CI,    //ÁªËø
 };
 
 
@@ -218,20 +218,20 @@ enum EN_CONNEX_TYPE
     CONNEX_D,
     CONNEX_S,
     CONNEX_E,
-    CONNEX_DD,    //å¸¦åŠ¨
+    CONNEX_DD,    //´ø¶¯
 };
 
 enum EN_MA_TYPE
 {
-	MA_ROUTE=0, //åŒºæ®µå…è®¸,å¹¶ä¸”æ˜¯è¿›è·¯æœ«ç«¯
-	MA_BLOCK,   //åŒºæ®µç¦æ­¢
-	MA_TRAIN,   //åŒºæ®µå…è®¸,åŒºæ®µåˆ—è½¦è¿½è¸ª
-	MA_PARK,    //åŒºæ®µå…è®¸,åŒºæ®µåœè½¦å¯¹æ ‡
-	MA_NPARK,   //åŒºæ®µå…è®¸,åŒºæ®µåœè½¦æ¬ æ ‡
+	MA_ROUTE=0, //Çø¶ÎÔÊĞí,²¢ÇÒÊÇ½øÂ·Ä©¶Ë
+	MA_BLOCK,   //Çø¶Î½ûÖ¹
+	MA_TRAIN,   //Çø¶ÎÔÊĞí,Çø¶ÎÁĞ³µ×·×Ù
+	MA_PARK,    //Çø¶ÎÔÊĞí,Çø¶ÎÍ£³µ¶Ô±ê
+	MA_NPARK,   //Çø¶ÎÔÊĞí,Çø¶ÎÍ£³µÇ·±ê
 };
 
 
-//æ›´æ–°
+//¸üĞÂ
 enum EN_UPDATE_TYPE
 {
     UPDATE_ALL = 0,
@@ -239,44 +239,44 @@ enum EN_UPDATE_TYPE
 };
 
 /////////////////////////////////////////////////////////////
-////***è¿™ä¸ªåŒºåŸŸéœ€è¦é…ç½®
+////***Õâ¸öÇøÓòĞèÒªÅäÖÃ
 
 
-#define RT          3.6f      //æ­¥è¿›ç‡
-#define ATP_TRACK_END  3.0f   //åˆ—è½¦å¤´éƒ¨åˆ°åŒºæ®µæœ«ç«¯çš„è·ç¦»
-#define ATP_TRAIN_END  50.0f  //åˆ—è½¦å®‰å…¨é˜²æŠ¤è·ç¦»
-// lyc:é›„å®‰åˆ—è½¦é•¿åº¦
-//#define JHC_TRAIN_LEN  119.06f  //è½¦èº«é•¿åº¦
-#define JHC_TRAIN_LEN  187.2f   //è½¦èº«é•¿åº¦-é›„å®‰
-#define GCC_TRAIN_LEN  17.292f  //å·¥ç¨‹è½¦é•¿åº¦
+#define RT          3.6f      //²½½øÂÊ
+#define ATP_TRACK_END  3.0f   //ÁĞ³µÍ·²¿µ½Çø¶ÎÄ©¶ËµÄ¾àÀë
+#define ATP_TRAIN_END  50.0f  //ÁĞ³µ°²È«·À»¤¾àÀë
+// lyc:ĞÛ°²ÁĞ³µ³¤¶È
+//#define JHC_TRAIN_LEN  119.06f  //³µÉí³¤¶È
+#define JHC_TRAIN_LEN  187.2f   //³µÉí³¤¶È-ĞÛ°²
+#define GCC_TRAIN_LEN  17.292f  //¹¤³Ì³µ³¤¶È
 
 
-#define MAX_LINE_SPEED 1000    //çº¿è·¯å…è®¸æœ€å¤§é€Ÿåº¦
-#define MAX_DOCK_SPEED  40     //ç«™å°åŒºåŸŸé€Ÿåº¦
+#define MAX_LINE_SPEED 1000    //ÏßÂ·ÔÊĞí×î´óËÙ¶È
+#define MAX_DOCK_SPEED  40     //Õ¾Ì¨ÇøÓòËÙ¶È
 
 
-#define ARRANGE_DEFAULT_TICK 1500  //æ’åˆ—ç›´é€šè¿›è·¯æ—¶é—´
-#define ARRANGE_TURNING_TICK 4200   //æ’åˆ—è½¬å²”è¿›è·¯æ—¶é—´
+#define ARRANGE_DEFAULT_TICK 1500  //ÅÅÁĞÖ±Í¨½øÂ·Ê±¼ä
+#define ARRANGE_TURNING_TICK 4200   //ÅÅÁĞ×ª²í½øÂ·Ê±¼ä
 
-// lyc:é›„å®‰æ–¹å‘ç›¸å
-//#define DIR_RIGHT    WAY_DN    //æ­£çº¿å‘å³çš„è¡Œåˆ«
-#define DIR_RIGHT    WAY_UP     //æ­£çº¿å‘å³çš„è¡Œåˆ«-é›„å®‰
+// lyc:ĞÛ°²·½ÏòÏà·´
+//#define DIR_RIGHT    WAY_DN    //ÕıÏßÏòÓÒµÄĞĞ±ğ
+#define DIR_RIGHT    WAY_UP     //ÕıÏßÏòÓÒµÄĞĞ±ğ-ĞÛ°²
 
 
-#define DEF_PARK     HAND_LEFT  //åˆ—è½¦é»˜è®¤åœé å·¦æ‰‹
-#define DOCK_UPPER   WAY_UP     //ä¸Šéƒ¨ç«™å°(ç«™åœºå›¾é é¡¶éƒ¨)
+#define DEF_PARK     HAND_LEFT  //ÁĞ³µÄ¬ÈÏÍ£¿¿×óÊÖ
+#define DOCK_UPPER   WAY_UP     //ÉÏ²¿Õ¾Ì¨(Õ¾³¡Í¼¿¿¶¥²¿)
 
-// lyc:è®°å½•
-// è½¦æ¬¡å· = æœåŠ¡å·
-// åˆ—è½¦è¯†åˆ«å· = ç›®çš„å· + æœåŠ¡å· + åºåˆ—å·(è·‘äº†å‡ æ¬¡), 11281502903 = 112815 + 029 + 03
-// è½¦æ¬¡å·, æ˜¯åœ¨æ‰¾ä¸€ä¸ªç©ºé—²åˆ—è½¦, ä¸åœè½¦ç»„å·, å°†åˆ—è½¦åå­—å½“åšæˆè½¦ç»„å·
-// è€Œåˆ—è½¦å¯¹è±¡æ˜¯åœ¨è§£æè”é”è¡¨æ—¶, æå–åˆ›å»ºå¥½çš„åˆ—è½¦å
-// æ‰€ä»¥ä¸‹å‘è®¡åˆ’æ—¶, åˆ—è½¦çš„è½¦ç»„å·æ˜¯éšæœºçš„, å’Œæ—¶åˆ»è¡¨æ²¡æœ‰å…³ç³»
-////***è¿™ä¸ªåŒºåŸŸéœ€è¦é…ç½®
+// lyc:¼ÇÂ¼
+// ³µ´ÎºÅ = ·şÎñºÅ
+// ÁĞ³µÊ¶±ğºÅ = Ä¿µÄºÅ + ·şÎñºÅ + ĞòÁĞºÅ(ÅÜÁË¼¸´Î), 11281502903 = 112815 + 029 + 03
+// ³µ´ÎºÅ, ÊÇÔÚÕÒÒ»¸ö¿ÕÏĞÁĞ³µ, ²»Í£³µ×éºÅ, ½«ÁĞ³µÃû×Öµ±×ö³É³µ×éºÅ
+// ¶øÁĞ³µ¶ÔÏóÊÇÔÚ½âÎöÁªËø±íÊ±, ÌáÈ¡´´½¨ºÃµÄÁĞ³µÃû
+// ËùÒÔÏÂ·¢¼Æ»®Ê±, ÁĞ³µµÄ³µ×éºÅÊÇËæ»úµÄ, ºÍÊ±¿Ì±íÃ»ÓĞ¹ØÏµ
+////***Õâ¸öÇøÓòĞèÒªÅäÖÃ
 /////////////////////////////////////////////////////////////
 
 
-// åˆ¤æ–­å„ç§é©¾é©¶æ¨¡å¼
+// ÅĞ¶Ï¸÷ÖÖ¼İÊ»Ä£Ê½
 #define IS_FTC(m)  ((m)>=TRAIN_FTC_FST&&(m)<TRAIN_FTC_END)
 #define IS_CTC(m)  ((m)>=TRAIN_CTC_FST&&(m)<TRAIN_CTC_END)
 #define IS_ITC(m)  ((m)>=TRAIN_ITC_FST&&(m)<TRAIN_ITC_END)
@@ -289,16 +289,16 @@ enum EN_UPDATE_TYPE
 #define IS_ITC_UPPER(m) ((m)>=TRAIN_ITC_FST&&(m)<TRAIN_CTC_END)
 
 
-// åˆ¤æ–­é«˜ä½çº¿è·¯?
-#define DOCK2LINE(way)    ((way)==DOCK_UPPER?LINE_UPPER:LINE_LOWER)   //å‘å·¦
+// ÅĞ¶Ï¸ßµÍÏßÂ·?
+#define DOCK2LINE(way)    ((way)==DOCK_UPPER?LINE_UPPER:LINE_LOWER)   //Ïò×ó
 
-#define DIR_LEFT        (WAY_UP+WAY_DN-DIR_RIGHT)  //å‘å·¦
-#define DOCK_LOWER      (WAY_UP+WAY_DN-DOCK_UPPER) //(ç«™åœºå›¾é åº•éƒ¨)
+#define DIR_LEFT        (WAY_UP+WAY_DN-DIR_RIGHT)  //Ïò×ó
+#define DOCK_LOWER      (WAY_UP+WAY_DN-DOCK_UPPER) //(Õ¾³¡Í¼¿¿µ×²¿)
 
-//æ–¹å‘è½¬è¡Œåˆ«
+//·½Ïò×ªĞĞ±ğ
 #define DIR2WAY(dir)    (dir==DIR_RIGHT?DIR_RIGHT:DIR_LEFT)
 
-//è¡Œåˆ«è½¬æ–¹å‘
+//ĞĞ±ğ×ª·½Ïò
 #define WAY2DIR(way)    DIR2WAY(way)
 
 //
@@ -306,25 +306,25 @@ enum EN_UPDATE_TYPE
 #define IS_WAY_UP(way)   ((way)==WAY_UP)
 #define IS_WAY_DN(way)   ((way)==WAY_DN)
 
-//è¡Œåˆ«å‘å³?
+//ĞĞ±ğÏòÓÒ?
 #define IS_DIR_RIGHT(way)  (DIR_RIGHT==way)
 #define IS_DIR_LEFT(way)   (DIR_LEFT==way)
 
-//è¡Œåˆ«å‘å³?
+//ĞĞ±ğÏòÓÒ?
 #define IS_HAND_LEFT(hand)  (HAND_LEFT==(hand))
 #define IS_HAND_RIGHT(hand)  (HAND_RIGHT==(hand))
 
-//çº¿è·¯é«˜ä½
+//ÏßÂ·¸ßµÍ
 #define IS_LINE_UPPER(line) (LINE_UPPER==(line))
 #define IS_LINE_LOWER(line) (LINE_LOWER==(line))
 
-//è®¡ç®—å·¦å³
+//¼ÆËã×óÓÒ
 #define LINE2HAND(line,way,dock) \
 	(IS_LINE_UPPER(line)?\
 	(IS_DIR_RIGHT(way)&&(ISLE_DOCK==dock)||IS_DIR_LEFT(way)&&(SIDE_DOCK==dock)?HAND_RIGHT:HAND_LEFT):\
 	(IS_DIR_RIGHT(way)&&(SIDE_DOCK==dock)||IS_DIR_LEFT(way)&&(ISLE_DOCK==dock)?HAND_RIGHT:HAND_LEFT))
 
-//è®¡ç®—é«˜ä½
+//¼ÆËã¸ßµÍ
 #define LINE2SIDE(line,dock) \
     (IS_LINE_UPPER(line)?\
     (ISLE_DOCK==(dock)?SIDE_LOWER:SIDE_UPPER):\
@@ -332,7 +332,7 @@ enum EN_UPDATE_TYPE
 
 
 
-// ä¸»è¦ç”¨äº: æ‹¿åˆ°ä¸€ä¸ªå¯¹è±¡æŒ‡é’ˆ, å°±èƒ½å–åˆ°å®ƒçš„ç±»å‹ ID, åˆ¤æ–­æ˜¯ä»€ä¹ˆæ§ä»¶
+// Ö÷ÒªÓÃÓÚ: ÄÃµ½Ò»¸ö¶ÔÏóÖ¸Õë, ¾ÍÄÜÈ¡µ½ËüµÄÀàĞÍ ID, ÅĞ¶ÏÊÇÊ²Ã´¿Ø¼ş
 #define TOX(x) #x
 
 template<class T>
@@ -345,7 +345,7 @@ struct CLASS_KEY{};
     template<>struct CLASS_KEY<class_name>{enum {KEY = class_type}; static LPCTSTR na(){return TOX(class_name);} };
 
 
-// ä½çš„å„ç§ç®¡ç†
+// Î»µÄ¸÷ÖÖ¹ÜÀí
 #define SET_BIT(state,bit,set) \
     ((int&)state)=(set?(state|bit):(state&~(bit)))
 
@@ -356,11 +356,11 @@ struct CLASS_KEY{};
 #define MODIFY_STATE(val,set,flag) MODIFY_VALUE(val, (set)?(flag):0, (!(set))?(flag):0)
 
 
-// ç»“æ„ä½“åˆå§‹åŒ–æ¸…é›¶
+// ½á¹¹Ìå³õÊ¼»¯ÇåÁã
 #define ZERO_STRUCT(struct_name) \
     struct_name(){memset(this,0,sizeof(*this));}
 
-// æ—¶åˆ»è¡¨çš„ç»“æ„ä½“
+// Ê±¿Ì±íµÄ½á¹¹Ìå
 struct DB_TTL
 {
     DB_TTL()
@@ -369,30 +369,30 @@ struct DB_TTL
     }
 	int              No;
 	BYTE             DBVersion;
-	BYTE             ID;          //æœåŠ¡å· = è½¦æ¬¡å·
-	BYTE             Consist;     //è”åˆ
-	BYTE             ID2;         //åºåˆ—å·
-	BYTE             TripID;      //åºåˆ—å·
-	BYTE             DIDValue;   //äº¤è·¯å·
-	BYTE             Type;        //æœåŠ¡ç±»å‹: ä¹˜å®¢-PE-PP
-	BYTE             Dir;         //æ–¹å‘
-	int              ID3;        //ç´¢å¼•-å•ä¸ªè¡Œç¨‹
-	TCHAR            TrackName[32];//è½¨é“
-	int              Arrival;      //åˆ°ç«™æ—¶é—´
-	int              Departure;    //ç¦»ç«™æ—¶é—´
-	UINT             Color;        //é¢œè‰²
-	BYTE             PenStyle;     //ç”»ç¬”
-	BYTE             Dir2;         //å½“Dir2=0,è¡¨ç¤ºç»ˆç‚¹ç«™
-	BYTE             Tag;          //ç›®æ ‡
-	BYTE             Type2;        //ç±»å‹2
-	int              Sid;          //è½¦ç«™ID
-	int              Pvid;         //è½¦ç»„å·
-	int              Dcid;         //ç›®çš„åœ°
-	int              Tid;          //æœåŠ¡å·
-	int              Trip;         //åºåˆ—å·
-	int              Per;          //ç™¾åˆ†æ¯”
-	int              Way;          //æ–¹å‘
-	int              Tag3;         //ä¿ç•™
+	BYTE             ID;          //·şÎñºÅ = ³µ´ÎºÅ
+	BYTE             Consist;     //ÁªºÏ
+	BYTE             ID2;         //ĞòÁĞºÅ
+	BYTE             TripID;      //ĞòÁĞºÅ
+	BYTE             DIDValue;   //½»Â·ºÅ
+	BYTE             Type;        //·şÎñÀàĞÍ: ³Ë¿Í-PE-PP
+	BYTE             Dir;         //·½Ïò
+	int              ID3;        //Ë÷Òı-µ¥¸öĞĞ³Ì
+	TCHAR            TrackName[32];//¹ìµÀ
+	int              Arrival;      //µ½Õ¾Ê±¼ä
+	int              Departure;    //ÀëÕ¾Ê±¼ä
+	UINT             Color;        //ÑÕÉ«
+	BYTE             PenStyle;     //»­±Ê
+	BYTE             Dir2;         //µ±Dir2=0,±íÊ¾ÖÕµãÕ¾
+	BYTE             Tag;          //Ä¿±ê
+	BYTE             Type2;        //ÀàĞÍ2
+	int              Sid;          //³µÕ¾ID
+	int              Pvid;         //³µ×éºÅ
+	int              Dcid;         //Ä¿µÄµØ
+	int              Tid;          //·şÎñºÅ
+	int              Trip;         //ĞòÁĞºÅ
+	int              Per;          //°Ù·Ö±È
+	int              Way;          //·½Ïò
+	int              Tag3;         //±£Áô
 };
 
 #define DEFINE_DB_TTL

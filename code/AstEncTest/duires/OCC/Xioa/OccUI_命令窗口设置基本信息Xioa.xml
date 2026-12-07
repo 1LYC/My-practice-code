@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="262,136" caption="0,0,0,48" roundcorner="0,0" >  
+	
+
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\scrollbar.xml" />    
+	<Include source="xml\S1Control.xml" />   
+
+    <VerticalLayout bkcolor="FFE8EBEC" name="ui_frame">
+    	
+		<Include source="occ\Xioa\OccUI_CmdTitleXioa.xml" />              	
+
+		<Include source="occ\Xioa\OccUI_CmdHeadXioa.xml"  />       			
+
+		<Include source="occ\Xioa\OccUI_CmdBottomXioa.xml" height="0" />      
+
+	</VerticalLayout>
+</Window>

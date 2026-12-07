@@ -1,0 +1,65 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="620,500" >
+
+	
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\S1Control.xml" />   
+    <Include source="xml\scrollbar.xml" />   
+	
+    <VerticalLayout bkcolor="FFF0F0F0" name="ui_frame" inset="3,3,1,1" bordercolor="#ff7b7b7b">    			
+		  
+		
+		<VerticalLayout>	
+			   <HorizontalLayout height="22" > 
+	                <Button name="ui_btn_gp_confirm_one" text="确认"  style="s1_style_btn_确认1" width="100" height="20" fontid="思源黑体_13" />
+
+	                <Control width="10"/>
+	                <Button name="ui_btn_gp_confirm_all" text="确认所有"  style="s1_style_btn_确认1" width="100" height="20" fontid="思源黑体_13" />
+	                 <Control width="10"/>
+
+	                <Button name="ui_btn_gp_confirm_filter" text="过滤"  style="s1_style_btn_确认1" width="100" height="20" fontid="思源黑体_13" />
+	                   
+	                <Label text="轨旁设备报警" style="s1_style_label_静文本1"  align="center" valign="vcenter" height="22"  />        
+	            </HorizontalLayout>  
+	             <List name="ui_list_warn_gp" style="xp_style_list" >
+	                <ListHeader height="24" menu="true">
+	                    <ListHeaderItem text=""  width="40" />
+	                    <ListHeaderItem text="时间" width="150"  />
+	                    <ListHeaderItem text="状态" width="60"  />
+	                    <ListHeaderItem text="事件" width="0"  />      
+	                    <ListHeaderItem text="级别" width="115"  />                         
+	                  
+	                </ListHeader>
+	            </List> 
+
+
+		</VerticalLayout>		  	
+		<VerticalLayout>	
+			   <HorizontalLayout height="22" > 
+	                <Button name="ui_btn_cc_confirm_one1" text="确认"  style="s1_style_btn_确认1" width="100" height="20" fontid="思源黑体_13" />
+
+	                <Control width="10"/>
+	                <Button name="ui_btn_cc_confirm_all1" text="确认所有"  style="s1_style_btn_确认1" width="100" height="20" fontid="思源黑体_13" />
+	                 <Control width="10"/>
+
+	                <Button name="ui_btn_cc_confirm_filter1" text="过滤"  style="s1_style_btn_确认1" width="100" height="20" fontid="思源黑体_13" />
+	                   
+	                <Label text="车站设备报警" style="s1_style_label_静文本1"  align="center" valign="vcenter" height="22"  />        
+	            </HorizontalLayout>  
+	             <List name="ui_list_warn_cc" style="xp_style_list" >
+	                <ListHeader height="24" menu="true">
+	                    <ListHeaderItem text="" width="40" />
+	                    <ListHeaderItem text="时间" width="150"/>
+	                    <ListHeaderItem text="状态" width="60" />
+	                    <ListHeaderItem text="事件" width="0"  />      
+	                    <ListHeaderItem text="级别" width="115" />                         
+	                  
+	                </ListHeader>
+	            </List> 
+
+
+		</VerticalLayout>		  	
+
+		
+	</VerticalLayout>
+</Window>

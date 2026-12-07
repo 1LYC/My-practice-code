@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FontStyle>	
+
+	<Font id="0" name="新宋体" size="10" />    
+    <Font id="1" name="新宋体" size="11" />    
+    <Font id="2" name="新宋体" size="12" />   
+    <Font id="3" name="新宋体" size="13" />   
+    <Font id="4" name="新宋体" size="13" bold="true"/>    
+    <Font id="5" name="微软雅黑" size="14" bold="true" />  
+    <Font id="6" name="微软雅黑" size="16" bold="true" />    
+	<Font id="7" name="微软雅黑" size="22" bold="true" />  
+	<Font id="8" name="微软雅黑" size="24" bold="true" />  
+	<Font id="9" name="微软雅黑" size="28" bold="true" />  
+	<Font id="10" name="新宋体" size="22" />    
+	<Font id="11" name="新宋体" size="24" />   
+	<Font id="12" name="新宋体" size="26" /> 
+	<Font id="13" name="新宋体" size="28" /> 
+	<Font id="14" name="新宋体" size="28" bold="true" /> 
+	<!--15-->
+	<Font id="15" name="新宋体" size="32"  />  
+	<Font id="16" name="新宋体" size="36"  />  
+	<Font id="17" name="新宋体" size="40"  />  
+
+
+	<Font id="ss" name="新宋体" size="28"  />  
+	<Font id="a6" name="微软雅黑" size="16" />  
+
+
+	<Font id="wryh_30" name="微软雅黑" size="30"  />  
+	<Font id="zzgf_14" name="造字工房" size="14"  />  
+	<Font id="wryh_14" name="微软雅黑" size="14"  />  
+	<Font id="wryh_12" name="微软雅黑" size="12"  />  
+
+	<Font id="0" name="新宋体" size="10" />    
+
+
+	<Font id="surt" name="Arial Black" size="24" bold="true" italic="true" />  
+	<Font id="lhmi" name="微软雅黑" size="12"  />  
+
+
+	<Font id="S1" name="微软雅黑" size="40"  />  
+	<Font id="LineS1" name="微软雅黑" size="20"  />  
+
+	<Font id="time" name="微软雅黑" size="20"  />  
+	<Font id="date" name="微软雅黑" size="14"  />  
+
+
+	<Font id="warnx" name="微软雅黑" size="16"  />  
+
+
+	<Font id="sehngyin" name="新宋体" size="20"  />  
+
+	<Font id="guipang" name="新宋体" size="32"  />  
+
+
+	<Font id="xtcd" name="微软雅黑" size="14"  />  
+
+	<Font id="user_font" name="微软雅黑" size="13"  />  
+
+
+
+	<Font id="page_text" name="微软雅黑" size="22"  />  
+
+	<Font id="课程表头" name="新宋体" size="16"  />  
+
+
+
+	<Font id="xxbq" name="微软雅黑" size="16"  />  
+
+
+
+		
+	<Style name="btn_round_rect" value="textcolor=&quot;FFfbfbfb
+	&quot; textpadding=&quot;0,0,0,0
+	&quot; width=&quot;128
+	&quot; height=&quot;36
+	&quot; font=&quot;6	
+	&quot; normalimage=&quot;file='SceneSet\btn1.png' corner='10,10,10,10'
+	&quot; hotimage=&quot;file='SceneSet\btn1.png' corner='10,10,10,10' fade='180' 
+	&quot; pushedimage=&quot;file='SceneSet\btn1.png' corner='10,10,10,10' fade='220' 
+	&quot; disabledimage=&quot;file='SceneSet\btn1.png' corner='10,10,10,10' fade='40' 
+	&quot;" />		
+
+
+
+
+	<Style name="style_combo" value="test=&quot;0
+	&quot; height=&quot;24	
+	&quot; fontid=&quot;wryh_16	
+	&quot; align=&quot;left
+	&quot; valign=&quot;vcenter
+	&quot; textcolor=&quot;FF222222
+	&quot; itemtextpadding=&quot;4,0,0,0
+	&quot; droptype=&quot;droplist
+	&quot; itemfontid=&quot;思源黑体_15
+	&quot; normalimage=&quot;file='SceneSet\combo.png' source='0,0,100,22' corner='2,2,21,2'
+	&quot; hotimage=&quot;file='SceneSet\combo.png' source='0,22,100,44' corner='2,2,21,2'
+	&quot; pushedimage=&quot;file='SceneSet\combo.png' source='0,44,100,66' corner='2,2,21,2'	
+	&quot;" />		
+
+
+
+
+	<Style name="style_edit" value="test=&quot;0
+	&quot; align=&quot;left
+	&quot; valign=&quot;vcenter
+	&quot; textcolor=&quot;FF222222
+	&quot; fontid=&quot;思源黑体_15
+	&quot; textpadding=&quot;4,0,0,0						
+	&quot; normalimage=&quot;file='SceneSet\edit_bkgnd.png' source='100,0,150,23' corner='2,2,2,2'
+	&quot; hotimage=&quot;file='SceneSet\edit_bkgnd.png' source='0,0,50,23' corner='2,2,2,2'
+	&quot; pushedimage=&quot;file='SceneSet\btnbk.png' source='0,48,20,72' 
+	&quot; focusedimage=&quot;file='SceneSet\edit_bkgnd.png' source='50,0,100,23' corner='2,2,2,2' 
+	&quot; disabledimage=&quot;file='SceneSet\btn1.png' source='0,72,20,96' 			
+	&quot;" />		
+
+
+	<Style name="style_datetime" value="test=&quot;0
+	&quot; dftype=&quot;time	
+	&quot; width=&quot;0
+	&quot; height=&quot;0
+	&quot; valign=&quot;vcenter
+	&quot; align=&quot;left
+	&quot; textpadding=&quot;4,1,1,1
+	&quot; textcolor=&quot;FFFF0000
+	&quot; bordersize=&quot;1
+	&quot; bordercolor=&quot;FF487391
+	&quot; font=&quot;3
+	&quot; bkimage=&quot;file='SceneSet\btn.png' source='0,0,96,24' corner='2,2,2,2'
+	&quot;" />	
+
+	<Style name="btn_blue" value="test=&quot;0
+	&quot; textcolor=&quot;FFfbfbfb	
+	&quot; textpadding=&quot;0,0,0,0
+	&quot; width=&quot;60
+	&quot; height=&quot;24
+	&quot; font=&quot;6	
+	&quot; normalimage=&quot;file='SceneSet\ba.png' source='0,48,96,72' corner='2,2,2,2'
+	&quot; hotimage=&quot;file='SceneSet\ba.png' source='0,0,96,24' corner='2,2,2,2'
+	&quot; pushedimage=&quot;file='SceneSet\ba.png' source='0,0,96,24' corner='2,2,2,2'
+	&quot; disabledimage=&quot;file='SceneSet\ba.png' source='0,72,96,96' corner='2,2,2,2'
+	&quot;" />		
+
+
+
+	
+	<Style name="style_btn_bkimage" value="align=&quot;center&quot; valign=&quot;vcenter&quot; textcolor=&quot;FF000000		
+	&quot; hotimage=&quot;file='SceneSet\btn_hot.png' corner='2,2,2,2'
+	&quot; pushedimage=&quot;file='SceneSet\btn_push.png' corner='2,2,2,2'	
+	&quot;" />		
+
+
+
+	<Style name="style_check" value="test=&quot;0
+	&quot; height=&quot;24	
+	&quot; width=&quot;240		
+	&quot; padding=&quot;5,2,5,0
+	&quot; textpadding=&quot;20,0,0,0
+	&quot; align=&quot;left		
+	&quot; valign=&quot;vcenter		
+	&quot; textcolor=&quot;FF000000
+	&quot; fontid=&quot;wryh_14	
+	&quot; normalimage=&quot;file='SceneSet\bg.png' source='0,16,16,32' corner='2,2,2,2' pos8='1,0,0,16,16' 
+	&quot; hotimage=&quot;file='SceneSet\bg.png' source='0,16,16,32' corner='2,2,2,2' pos8='1,0,0,16,16' 
+	&quot; pushedimage=&quot;file='SceneSet\bg.png' source='0,16,16,32' corner='2,2,2,2' pos8='1,0,0,16,16' 
+	&quot; disabledimage=&quot;file='SceneSet\bg.png' source='0,48,16,64' corner='2,2,2,2' pos8='1,0,0,16,16' 
+	&quot; selectedimage=&quot;file='SceneSet\bg.png' source='0,32,16,48' corner='2,2,2,2' pos8='1,0,0,16,16' 
+	&quot; selectedhotimage=&quot;file='SceneSet\bg.png' source='0,32,16,48' corner='2,2,2,2' pos8='1,0,0,16,16' 
+	&quot; selectedpushedimage=&quot;file='SceneSet\bg.png' source='0,32,16,48' corner='2,2,2,2' pos8='1,0,0,16,16' 
+	&quot; disselectedimage=&quot;file='SceneSet\bg.png' source='0,48,16,64' corner='2,2,2,2' pos8='1,0,0,16,16' 
+	&quot;" />		
+
+	<Style name="style_radio" value="test=&quot;0
+	&quot; height=&quot;24	
+	&quot; width=&quot;240		
+	&quot; padding=&quot;5,2,5,0
+	&quot; textpadding=&quot;18,0,0,0
+	&quot; align=&quot;left		
+	&quot; valign=&quot;vcenter		
+	&quot; textcolor=&quot;FF000000
+	&quot; fontid=&quot;wryh_14	
+	&quot; normalimage=&quot;file='SceneSet\opt_nor.png' source='0,0,16,16'  corner='2,2,2,2' pos8='1,0,0,16,16' 
+	&quot; hotimage=&quot;file='SceneSet\opt_nor.png' source='0,16,16,32' corner='2,2,2,2' pos8='1,0,0,16,16' 
+	&quot; pushedimage=&quot;file='SceneSet\opt_nor.png' source='0,32,16,48' corner='2,2,2,2' pos8='1,0,0,16,16' 
+	&quot; disabledimage=&quot;file='SceneSet\opt_nor.png' source='0,48,16,64' corner='2,2,2,2' pos8='1,0,0,16,16' 
+	&quot; selectedimage=&quot;file='SceneSet\opt_sel.png' source='0,0,16,16' corner='2,2,2,2' pos8='1,0,0,16,16' 
+	&quot; selectedhotimage=&quot;file='SceneSet\opt_sel.png' source='0,16,16,32' corner='2,2,2,2' pos8='1,0,0,16,16' 
+	&quot; selectedpushedimage=&quot;file='SceneSet\opt_sel.png' source='0,32,16,48' corner='2,2,2,2' pos8='1,0,0,16,16' 
+	&quot; disselectedimage=&quot;file='SceneSet\opt_sel.png' source='0,48,16,64' corner='2,2,2,2' pos8='1,0,0,16,16' 
+	&quot;" />		
+
+
+
+	<Style name="style_list" value="test=&quot;0
+	&quot; inset=&quot;1,1,1,1
+	&quot; align=&quot;vcenter
+	&quot; valign=&quot;vcenter
+	&quot; textcolor=&quot;FF000000
+	&quot; itemfontid=&quot;wryh_14
+	&quot; header=&quot;show
+	&quot; vscrollbar=&quot;true
+	&quot; hscrollbar=&quot;true
+	&quot; bordersize=&quot;1
+	&quot; bordercolor=&quot;FFD3D3D5				
+	&quot; bkcolor=&quot;FFF0F0F0
+	&quot; itemtextstyle=&quot;center
+	&quot; itemtextcolor=&quot;FF000000
+	&quot; itempushedbkcolor=&quot;EE7B7B7B
+	&quot; itemselectedbkcolor=&quot;0				
+	&quot; itemhotbkcolor=&quot;FFD3D3D5	
+	&quot; itemhottextcolor=&quot;FFFFFFFF	
+	&quot; itemselectedtextcolor=&quot;FFFFFFFF			
+	&quot; itemselectedimage=&quot;file='skin\list\list_item_down.png' corner='5,5,5,5' 
+	&quot;" />		
+
+
+
+</FontStyle>

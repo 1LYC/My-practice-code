@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="340,300" caption="0,0,0,48" roundcorner="0,0" >  
+	
+
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\S1Control.xml" />   
+    <Include source="xml\scrollbar.xml" />   
+	
+    <VerticalLayout bkcolor="FFF0F0F0" name="ui_frame" >    	
+		<Include source="occ\Xioa\OccUIPopupTitleXioa.xml" />  
+	
+    	<VerticalLayout  bordersize="1" bordercolor="#FFDCDCDC" height="200" inset="5,5,5,0">
+			<HorizontalLayout inset = "10,0,10,0">  
+				<Label name="ui_label_psd1" padding="10,10,10,10" text="密码 :" textpadding="0,0,10,0" textcolor="FF000001" fontid="Xioa_5"  width="40" height="20"/>        
+				<Edit name="ui_edit_psd1" padding="0,10,10,10" style="Xioa_style_edit_编辑框1" text="123" valign="vcenter" width="230" height="20" enabled="false" />					
+		   </HorizontalLayout  >
+			<HorizontalLayout inset = "10,0,10,0">  
+				<Label name="ui_label_psd2" padding="10,0,10,0" text="密码 :" textpadding="0,0,10,0" textcolor="FF000001" fontid="Xioa_5"  width="40" height="20"/>        
+				<Edit name="ui_edit_psd2" padding="0,0,10,0" style="Xioa_style_edit_编辑框1" text="" valign="vcenter" width="230" height="20" enabled="true" readonly="true"/>					
+			</HorizontalLayout  >
+			<HorizontalLayout inset = "20,0,10,0">  
+				<Button name="ui_btn_1" padding="5,0,5,0" text="1" style="s1_style_btn_确认2" width="30" height="25"/>
+				<Button name="ui_btn_2" padding="5,0,5,0" text="2" style="s1_style_btn_确认2" width="30" height="25"/>
+				<Button name="ui_btn_3" padding="5,0,5,0" text="3" style="s1_style_btn_确认2" width="30" height="25"/>
+				<Button name="ui_btn_4" padding="5,0,5,0" text="4" style="s1_style_btn_确认2" width="30" height="25"/>
+				<Button name="ui_btn_5" padding="5,0,5,0" text="5" style="s1_style_btn_确认2" width="30" height="25"/>
+				<Button name="ui_btn_back" padding="5,0,5,0" text="回退" style="s1_style_btn_确认2" width="70" height="25"/>
+			</HorizontalLayout  >
+			<HorizontalLayout inset = "20,0,10,0">  
+				<Button name="ui_btn_6" padding="5,0,5,0" text="6" style="s1_style_btn_确认2" width="30" height="25"/>
+				<Button name="ui_btn_7" padding="5,0,5,0" text="7" style="s1_style_btn_确认2" width="30" height="25"/>
+				<Button name="ui_btn_8" padding="5,0,5,0" text="8" style="s1_style_btn_确认2" width="30" height="25"/>
+				<Button name="ui_btn_9" padding="5,0,5,0" text="9" style="s1_style_btn_确认2" width="30" height="25"/>
+				<Button name="ui_btn_0" padding="5,0,5,0" text="0" style="s1_style_btn_确认2" width="30" height="25"/>
+				<Button name="ui_btn_clear" padding="5,0,5,0" text="清空" style="s1_style_btn_确认2" width="70" height="25"/>
+			</HorizontalLayout  >
+    	</VerticalLayout>	
+
+    	<Include source="occ\OccUIPopupBottom.xml" />  
+	</VerticalLayout>
+</Window>

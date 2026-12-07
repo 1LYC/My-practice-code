@@ -1,0 +1,65 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="700,400" caption="0,0,0,48" roundcorner="0,0" >  
+	
+
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\scrollbar.xml" />    
+	<Include source="xml\S1Control.xml" />   
+
+    <VerticalLayout bkcolor="FFf0f0f0" name="ui_frame" bordersize="1" bordercolor="ff000000" inset="2,2,2,2">
+		<!-- 标题 -->
+		<VerticalLayout height="28" bkcolor="FFFFFFFF" >  
+			<HorizontalLayout>    
+				<Label name="ui_title" text="安全命令下达" textpadding="5,0,0,0" textcolor="FF000000" align="left" valign="vcenter" fontid="Xioa_5"  /> 
+				<Button visible="true" name="closebtn" style="style_button_lyc_clsbtn " float="true" float8="5,5,0" text=""  width="18" height="18"/>	       
+			</HorizontalLayout>    
+		</VerticalLayout>      
+
+		<Control height="5"/>
+		
+		<!-- 命令消息 -->
+		<VerticalLayout height="90" groupboxstyle="xp_style_groupbox" groupboxtext="命令消息"> 		
+			<HorizontalLayout inset = "10,40,10,0">  
+				<Label name="ui_label_type" text="类型" float="true" float8="1,20,0" textpadding="0,0,10,0" textcolor="FF000001" fontid="Xioa_5"  width="40" height="20"/>        
+				<Edit name="ui_edit_type" style="Xioa_style_edit_编辑框1" float="true" float8="1,70,0" text="人解列车进路" valign="vcenter" width="130" height="30" enabled="false" />					
+				
+				<Label name="ui_label_station" text="车站名称" float="true" float8="0,-60,0" textpadding="0,0,10,0" textcolor="FF000001" fontid="Xioa_5"  width="70" height="20"/>        
+				<Edit name="ui_edit_station" style="Xioa_style_edit_编辑框1" float="true" float8="0,60,0" text="东呗西站" valign="vcenter" width="130" height="30" enabled="false" />					
+				
+				<Label name="ui_label_dev" text="设备名称" float="true" float8="5,150,0" textpadding="0,0,10,0" textcolor="FF000001"  fontid="Xioa_5"  width="70" height="20"/>        
+				<Edit name="ui_edit_dev" style="Xioa_style_edit_编辑框1" float="true" float8="5,20,0" text="F5" valign="vcenter" width="130" height="30" enabled="false" />					
+		   </HorizontalLayout  > 
+		</VerticalLayout > 
+			
+		<Control height="10"/>
+		
+		<!-- 列表 -->
+		<VerticalLayout height="180" inset="5,2,5,0">
+			<List name="ui_list_safe" style="style_list_routeXioa" inset="5,0,5,0">   
+				 <ListHeader height="24" menu="true">
+					<ListHeaderItem text="序号" sepcolor="FFD4D4D4" sepwidth="1"   width="150" />
+					<ListHeaderItem text="时间" sepcolor="FFD4D4D4" sepwidth="1"   width="150" />     
+					<ListHeaderItem text="执行过程" sepcolor="FFD4D4D4" sepwidth="1"   width="150" />     
+					<ListHeaderItem text="执行结果" sepcolor="FFD4D4D4" sepwidth="1"   width="150" />     
+				</ListHeader>
+			</List>
+		</VerticalLayout>	
+		
+		<!-- 操作提示 -->
+		<VerticalLayout  height="50" inset="10,9,5,9" >   
+			<HorizontalLayout >  
+				<Label name="ui_label_opr_tip" text="操作提示" textpadding="0,0,10,0" textcolor="ff000001" align="left" valign="vcenter" fontid="Xioa_5"  width="70" height="20" />        
+	           	<Edit name="ui_edit_opr_tip"   text="请下达首次确认命令"  width="600" height="25" enabled="true" readonly="true"/>
+	        </HorizontalLayout  >
+    	</VerticalLayout  > 
+		
+		
+		<!-- 三个按钮 -->
+		<VerticalLayout  height="30">   
+			<Button name="ui_btn_send" text="下达" style="s1_style_btn_确认2" width="74" height="20" float="true" float8="1,10,0" enabled="true"/>
+			<Button name="ui_btn_ok" text="确认" style="s1_style_btn_确认2" width="74" height="20" float="true" float8="0,0,0" enabled="false"/>
+			<Button name="ui_btn_stop" text="中止" style="s1_style_btn_确认2" width="74" height="20" float="true" float8="5,10,0" enabled="false"/>
+    	</VerticalLayout  > 
+		
+	</VerticalLayout>
+</Window>

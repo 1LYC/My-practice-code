@@ -1,0 +1,246 @@
+#ifndef _ATSSTATEHEAD_H_
+#define _ATSSTATEHEAD_H_
+#pragma once
+
+#define  ATSSTATE_CLASS ATS_CLASS
+#define  ATSSTATE_API   ATS_API
+
+
+//状态设备对象类型
+enum emATSStateObjX
+{
+	ATSSTATE_OBJ_NUL=0,
+	ATSSTATE_OBJ_BASE    = 1,
+	ATSSTATE_OBJ_SIGNAL,
+	ATSSTATE_OBJ_SWITCH,
+	ATSSTATE_OBJ_TRACK,
+	ATSSTATE_OBJ_DOCK,
+	ATSSTATE_OBJ_STATION,
+	ATSSTATE_OBJ_PSD,
+	ATSSTATE_OBJ_ESB,
+	ATSSTATE_OBJ_SPK,
+	ATSSTATE_OBJ_FD,
+	ATSSTATE_OBJ_TD,
+	ATSSTATE_OBJ_PARAM,
+	ATSSTATE_OBJ_ROUTE,
+	ATSSTATE_OBJ_APPROACH,
+	ATSSTATE_OBJ_TRAIN,
+	ATSSTATE_OBJ_CYCLE,
+	ATSSTATE_OBJ_ZC,
+	ATSSTATE_OBJ_OVERLAPBASE,
+	ATSSTATE_OBJ_OVERLAPITEM,
+	ATSSTATE_OBJ_PROTECTSWITCH,
+	ATSSTATE_OBJ_PROTECTTRACK,
+	ATSSTATE_OBJ_SWITCHLOGIC,
+	ATSSTATE_OBJ_ALARMWORK,
+	ATSSTATE_OBJ_LOGICTRACK,
+	ATSSTATE_OBJ_HOST,
+	ATSSTATE_OBJ_EVA,
+	ATSSTATE_OBJ_GAMA,
+	ATSSTATE_OBJ_DCID,
+	ATSSTATE_OBJ_TURNBACK,
+	ATSSTATE_OBJ_CYCLEITEM,
+	ATSSTATE_OBJ_JCW,
+	ATSSTATE_OBJ_MNQ,
+	ATSSTATE_OBJ_GLOBAL,
+	ATSSTATE_OBJ_PLAN,
+	ATSSTATE_OBJ_LC,
+	ATSSTATE_OBJ_CLOCK,
+	ATSSTATE_OBJ_CLIENT,
+	ATSSTATE_OBJ_ISCS,
+	ATSSTATE_OBJ_TRAINBITS,
+	ATSSTATE_OBJ_TRAINDOOR,
+	ATSSTATE_OBJ_TRAINSTATE,
+	ATSSTATE_OBJ_PLANDOCK,
+	ATSSTATE_OBJ_SYSTEM,
+	ATSSTATE_OBJ_TRACKLIMIT,
+	ATSSTATE_OBJ_XXX,
+	ATSSTATE_OBJ_ALARMITEM,
+	ATSSTATE_OBJ_NOTIFY,
+	ATSSTATE_OBJ_REQ,
+	ATSSTATE_OBJ_ZCEVA,
+	ATSSTATE_OBJ_ZCGAMA,
+	ATSSTATE_OBJ_MAP,
+	ATSSTATE_OBJ_TRACKLEN,
+	ATSSTATE_OBJ_TRAINPOS,
+	ATSSTATE_OBJ_USER,
+	ATSSTATE_OBJ_LOGIN,
+	ATSSTATE_OBJ_GWBJ,
+	ATSSTATE_OBJ_YDQ,
+	ATSSTATE_OBJ_SWBJ,
+	ATSSTATE_OBJ_COMMON,
+	ATSSTATE_OBJ_TWND,
+	// 管
+	ATSSTATE_OBJ_SIGNAL_CONFLICT,
+	ATSSTATE_OBJ_PROTECT_SIGNALROUTE,
+	ATSSTATE_OBJ_END,
+};
+
+#define SET_CLASS_KEY2(class_name,class_type)
+SET_CLASS_KEY2(IATSStateObj,ATSSTATE_OBJ_BASE)
+SET_CLASS_KEY2(IATSStateSignal,ATSSTATE_OBJ_SIGNAL)
+SET_CLASS_KEY2(IATSStateSignalConflict,ATSSTATE_OBJ_SIGNAL_CONFLICT)// lyc:新增
+SET_CLASS_KEY2(IATSStateProtectSignalRoute,ATSSTATE_OBJ_PROTECT_SIGNALROUTE)// lyc:新增
+SET_CLASS_KEY2(IATSStateTrack,ATSSTATE_OBJ_TRACK)
+SET_CLASS_KEY2(IATSStateSwitch,ATSSTATE_OBJ_SWITCH)
+SET_CLASS_KEY2(IATSStateZC,ATSSTATE_OBJ_ZC)
+SET_CLASS_KEY2(IATSStateTD,ATSSTATE_OBJ_TD)
+SET_CLASS_KEY2(IATSStateFD,ATSSTATE_OBJ_FD)
+SET_CLASS_KEY2(IATSStateSPK,ATSSTATE_OBJ_SPK)
+SET_CLASS_KEY2(IATSStateDock,ATSSTATE_OBJ_DOCK)
+SET_CLASS_KEY2(IATSStateCycle,ATSSTATE_OBJ_CYCLE)
+SET_CLASS_KEY2(IATSStateStation,ATSSTATE_OBJ_STATION)
+SET_CLASS_KEY2(IATSStateApproach,ATSSTATE_OBJ_APPROACH)
+SET_CLASS_KEY2(IATSStateProtectSwitch,ATSSTATE_OBJ_PROTECTSWITCH)
+SET_CLASS_KEY2(IATSStateProtectTrack,ATSSTATE_OBJ_PROTECTTRACK)
+SET_CLASS_KEY2(IATSStateTrain,ATSSTATE_OBJ_TRAIN)
+SET_CLASS_KEY2(IATSStateTrainBits,ATSSTATE_OBJ_TRAINBITS)
+SET_CLASS_KEY2(IATSStateTrainDoor,ATSSTATE_OBJ_TRAINDOOR)
+SET_CLASS_KEY2(IATSStateTrainState,ATSSTATE_OBJ_TRAINSTATE)
+SET_CLASS_KEY2(IATSStateTrainPlan,ATSSTATE_OBJ_PLANDOCK)
+SET_CLASS_KEY2(IATSStateRoute,ATSSTATE_OBJ_ROUTE)
+SET_CLASS_KEY2(IATSStateParam,ATSSTATE_OBJ_PARAM)
+SET_CLASS_KEY2(IATSStateAlarmWork,ATSSTATE_OBJ_ALARMWORK)
+SET_CLASS_KEY2(IATSStateOverlapBase,ATSSTATE_OBJ_OVERLAPBASE)
+SET_CLASS_KEY2(IATSStateOverlapItem,ATSSTATE_OBJ_OVERLAPITEM)
+SET_CLASS_KEY2(IATSStateLogicTrack,ATSSTATE_OBJ_LOGICTRACK)
+SET_CLASS_KEY2(IATSStateHost,ATSSTATE_OBJ_HOST)
+SET_CLASS_KEY2(IATSStateEVA,ATSSTATE_OBJ_EVA)
+SET_CLASS_KEY2(IATSStateGAMA,ATSSTATE_OBJ_GAMA)
+SET_CLASS_KEY2(IATSStateDcid,ATSSTATE_OBJ_DCID)
+SET_CLASS_KEY2(IATSStateTurnback,ATSSTATE_OBJ_TURNBACK)
+SET_CLASS_KEY2(IATSStateCycleItem,ATSSTATE_OBJ_CYCLEITEM)
+SET_CLASS_KEY2(IATSStateJCW,ATSSTATE_OBJ_JCW)
+SET_CLASS_KEY2(IATSStateMNQ,ATSSTATE_OBJ_MNQ)
+SET_CLASS_KEY2(IATSStateClock,ATSSTATE_OBJ_CLOCK)
+SET_CLASS_KEY2(IATSStatePlan,ATSSTATE_OBJ_PLAN)
+SET_CLASS_KEY2(IATSStateLC,ATSSTATE_OBJ_LC)
+SET_CLASS_KEY2(IATSStateClient,ATSSTATE_OBJ_CLIENT)
+SET_CLASS_KEY2(IATSStateGlobal,ATSSTATE_OBJ_GLOBAL)
+SET_CLASS_KEY2(ISCSStateObj,ATSSTATE_OBJ_ISCS)
+SET_CLASS_KEY2(IATSStateTrackLimit,ATSSTATE_OBJ_TRACKLIMIT)
+SET_CLASS_KEY2(IATSStateAlarmItem,ATSSTATE_OBJ_ALARMITEM)
+SET_CLASS_KEY2(IATSStateNotify,ATSSTATE_OBJ_NOTIFY)
+SET_CLASS_KEY2(IATSStateReq,ATSSTATE_OBJ_REQ)
+SET_CLASS_KEY2(IATSStateZCEVA,ATSSTATE_OBJ_ZCEVA)
+SET_CLASS_KEY2(IATSStateMap,ATSSTATE_OBJ_MAP)
+SET_CLASS_KEY2(IATSStateSystem,ATSSTATE_OBJ_SYSTEM)
+SET_CLASS_KEY2(IATSStateCommon,ATSSTATE_OBJ_COMMON)
+SET_CLASS_KEY2(IATSStateTrackLen,ATSSTATE_OBJ_TRACKLEN)
+SET_CLASS_KEY2(IATSStateTrainPos,ATSSTATE_OBJ_TRAINPOS)
+SET_CLASS_KEY2(IATSStateUser,ATSSTATE_OBJ_USER)
+SET_CLASS_KEY2(IATSStateLogin,ATSSTATE_OBJ_LOGIN)
+SET_CLASS_KEY2(IATSStateGWBJ,ATSSTATE_OBJ_GWBJ)
+SET_CLASS_KEY2(IATSStateYDQ,ATSSTATE_OBJ_YDQ)
+SET_CLASS_KEY2(IATSStateSwBJ,ATSSTATE_OBJ_SWBJ)
+SET_CLASS_KEY2(IATSStateTWnd,ATSSTATE_OBJ_TWND)
+
+typedef std::vector<IATSStateObj*> ARRAY_OBJ;
+typedef std::vector<IATSStateSignal*> ARRAY_SIGNAL;
+typedef std::vector<IATSStateFD*> ARRAY_FD;
+typedef std::vector<IATSStateRoute*> ARRAY_ROUTE;
+typedef std::vector<IATSStateOverlapItem*> ARRAY_OVERLAPITEM;
+typedef std::vector<IATSStateCycle*> ARRAY_CYCLE;
+typedef std::vector<IATSStateCycleItem*> ARRAY_CYCLEITEM;
+typedef std::vector<IATSStateSwitch*> ARRAY_SWITCH;
+typedef std::vector<IATSStateTrack*> ARRAY_TRACK;
+typedef std::vector<IATSStateTrain*> ARRAY_TRRAIN;
+typedef std::vector<IATSStateDock*> ARRAY_DOCK;
+typedef std::vector<IATSStateSPK*> ARRAY_SPK;
+typedef std::vector<IATSStateEVA*> ARRAY_EVA;
+typedef std::vector<IATSStateReq*> ARRAY_REQ;
+typedef std::vector<IATSStateGAMA*> ARRAY_GAMA;
+typedef std::vector<IATSStateZC*>  ARRAY_ZC;
+typedef std::vector<IATSStateZCEVA*>  ARRAY_ZCEVA;
+typedef std::vector<IATSStateStation*> ARRAY_STATION;
+typedef std::vector<IATSStateProtectSwitch*> ARRAY_PROTECTSWITCH;
+typedef std::vector<IATSStateProtectTrack*> ARRAY_PROTECT_TRACK;
+typedef std::vector<IATSStateLogicTrack*>  ARRAY_LOGIC_TRACK;
+typedef std::vector<IATSStateYDQ*>  ARRAY_YDQ;
+
+typedef std::function<void(int code,DWORD data,IATSStateObj*)> FN_UPDATECALL;
+typedef std::function<void(int code,DWORD data,void*,int,IATSStateObj*)>  FN_UPDATESEND;
+
+////////////////////////////////////////////////////////////
+//对象状态管理
+class IATSStateMgr
+{
+public:
+	virtual bool			Init() = 0;
+	virtual void			Release() = 0;
+	virtual void			Add(IATSStateObj*) = 0;
+	virtual int				GetCount(int type=ATSSTATE_OBJ_BASE) = 0;
+	virtual IATSStateObj *	GetAt(int index,int type=ATSSTATE_OBJ_BASE) = 0;
+	virtual IATSStateObj *	Find(LPCTSTR name,int type=ATSSTATE_OBJ_BASE) = 0;
+	virtual IATSStateObj *	FindIf(std::function<bool(IATSStateObj*)>,int type=ATSSTATE_OBJ_BASE) = 0;
+	virtual void			ForEach(std::function<bool(IATSStateObj*)>,int type=ATSSTATE_OBJ_BASE) = 0;
+protected:
+	virtual~IATSStateMgr(){}
+};
+
+class CWSync;
+////////////////////////////////////////////////////////////
+//对象状态服务模块
+class IATSStateService
+{
+public:
+	virtual bool			Init() = 0;
+	virtual void			Release() = 0;
+	virtual void			Reset() = 0;
+	virtual void			InitState() = 0;
+	virtual void			Update(int code,DWORD data) = 0;
+	virtual void			SetSync(CWSync*) = 0;
+	virtual CWSync *		GetSync() = 0;
+	virtual IATSStateMgr *	GetStateMgr() = 0;
+protected:
+	virtual~IATSStateService(){}
+};
+
+typedef SYSTEMTIME time_s;
+
+ATSSTATE_API IATSStateService * GetIATSStateService();
+ATSSTATE_API IATSStateGlobal * GetIATSStateGlobal();
+ATSSTATE_API IATSStateSystem * GetIATSStateSystem();
+ATSSTATE_API void    SetAtsTime(time_t);
+ATSSTATE_API time_t  GetAtsTime();
+ATSSTATE_API time_t  GetRunTime();
+ATSSTATE_API time_s  GetAtsTimeS();
+ATSSTATE_API void    SetAtsPlan(LPCTSTR plan);
+ATSSTATE_API LPCTSTR GetAtsPlan();
+
+#define StateSrv GetIATSStateService()
+#define StateSys StateSrv->GetSync()
+#define StateMgr StateSrv->GetStateMgr()
+#define StateGlo GetIATSStateGlobal()
+#define StateSys GetIATSStateSystem()
+
+template<class T>
+T * CreateStateObj(LPCTSTR name,int id,int sid,int lid)
+{
+	auto obj = new T(name,id,sid,lid);
+	StateMgr->Add(obj);
+	return obj;
+}
+
+#define CREATE_STATEOBJ CreateStateObj
+
+
+template<class T>
+T * CreateStateObj2(LPCTSTR name,int id,IATSStateStation * ptr=nullptr)
+{
+	auto sid = 0,lid = 0;
+	if (ptr)
+	{
+		sid = ptr->GetStationId();
+		lid = ptr->GetInterlockId();
+	}
+	auto obj = new T(name,id,sid,lid);
+	obj->SetStaPtr(ptr);
+	StateMgr->Add(obj);
+	return obj;
+}
+
+#define CREATE_STATEOBJ2 CreateStateObj2
+
+
+#endif // !_ATSSTATEHEAD_H_

@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="410,160" caption="0,0,0,48" roundcorner="0,0" bktrans="false">
+	
+
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\scrollbar.xml" />    
+	<Include source="xml\S1Control.xml" />   
+
+    <VerticalLayout bkcolor="FFF0F0F0" name="ui_frame" bordersize="1" bordercolor="ff000000" inset="1,1,1,1">
+    	
+
+		 <VerticalLayout height="28" bkcolor="FFFFFFFF" >               
+	        <Label name="title" text="弹出式告警" textpadding="3,0,0,0" textcolor="FF000000" align="left" valign="vcenter" fontid="wryh_12"  /> 
+	     </VerticalLayout>      
+
+	     <HorizontalLayout bkcolor="FFF0F0F0" inset="10,10,10,0" >  	  	
+	 	
+	 		 <VerticalLayout width="60" name="ui_vert_timer" >               
+		        <Edit name="ui_label_timer" text="65" float="true" float8="0,0,0" width="48" height="48" fontid="wryh_12" enabled="false" align="center"  /> 
+		     </VerticalLayout>      
+			<LabelMulti name="ui_label_msg" text="2024/04/29 10:36:01 列车 8（车组1108）有车辆相关告警被激活" textpadding="3,0,0,0" textcolor="FF000000" align="left" valign="top" fontid="wryh_16" bkcolor="00FF0000"  /> 	    	 		
+
+	    </HorizontalLayout>  	  	
+
+    	<HorizontalLayout  height="42" >   
+		 	<Button name="okbtn" text="确认"  style="s1_style_btn_确认2" width="64" float="true" float8="0,0,0" />               
+    	</HorizontalLayout  >         
+
+	
+
+	</VerticalLayout>
+
+
+</Window>

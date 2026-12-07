@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="280,280" caption="0,0,0,48" roundcorner="0,0" >  
+	
+
+
+    <HorizontalLayout  bkcolor="FFF0F0F0" name="ui_skin"  inset="2,50,2,2" bordercolor="#ff7b7b7b" bkimage="skin\bk\bklogin.png" > 
+
+
+    	<Include source="occ\OccUIPopupTitle.xml" />  
+
+
+
+
+
+       
+	</HorizontalLayout>
+</Window>
+
+
+
+  <!--RichEdit name="ui_rich_text" textcolor="#FF000000"  inset="2,2,2,2" height="100" bkcolor="FFF0F0F0" text="232323232323232323232323232328" disabledbkcolor="FFFFFFFF" bordercolor="0" bordersize="0,0" multiline="true" autohscroll="true"  autovscroll="true" readonly="true" wantreturn="true" wantctrlreturn="true" menu="true"  bkimage="file='skin\win\winbord.png' corner='2,2,2,2'"  vscrollbar="true" fixedvscrollbar="true" hscrollbar="true"   fixedhscrollbar="true"  vscrollbarstyle="VScrollBarS1" hscrollbarstyle="HScrollBarS1" enabled="true" fontid="黑体_16" text2="ATS软件对应元件编号；ATS对应故障详细名称；电调对应元件编号；电调对应故障详细名称"   /-->  

@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="680,440" caption="0,0,0,48" roundcorner="0,0" >  
+	
+
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\scrollbar.xml" />    
+	<Include source="xml\S1Control.xml" />   
+
+    <VerticalLayout bkcolor="FFE8EBEC" name="ui_frame" bordersize="1,1,1,1" bordercolor="#ff7b7b7b">
+    	
+		<Include source="occ\OccUI_CmdTitle.xml" />             	
+		
+
+		  <VerticalLayout>
+		
+			<List name="ui_list_info" inset="1,1,1,1" vscrollbar="true" itemcheckimgsize="14,14" itemtextpadding="5,0,0,0" hscrollbar="true"  itemalign="center" bkcolor="FFFFFFFF" bordersize="1" bordercolor="FF828790"  itembkcolor="FFFFFFFF" itemhotbkcolor="FFD9EBF9" itemlinecolor="ffE5E5E5" itemtextstyle="center" vscrollbarstyle="VScrollBarS1" hscrollbarstyle="HScrollBarS1">   
+
+	            <ListHeader menu="true" style="style_list_header_3" bordersize="0"  height="24" >    
+	                <ListHeaderItem text="节点名"  width="0" style="style_listheader_s1" />    	                	
+	                <ListHeaderItem text="类型"  width="0" style="style_listheader_s1" />
+	                <ListHeaderItem text="软件版本"  width="180"  style="style_listheader_s1" />      
+	                <ListHeaderItem text="数据版本"  width="0"  style="style_listheader_s1" />			
+	                <ListHeaderItem text="状态"  width="0"  style="style_listheader_s1" />			
+	                <ListHeaderItem text="上次排到时间"  width="0"  style="style_listheader_s1" />			
+	            </ListHeader>
+	        </List>   
+        </VerticalLayout>
+
+		<HorizontalLayout height="48">
+    		<Button name="ui_btn_update" text="刷新"  style="s1_style_btn_确认1" float="true"  float8="0,-60,0"/>
+    		<Button name="closebtn" text="退出"  style="s1_style_btn_确认1" float="true"  float8="0,60,0"/>
+    	</HorizontalLayout>	
+
+	</VerticalLayout>
+</Window>

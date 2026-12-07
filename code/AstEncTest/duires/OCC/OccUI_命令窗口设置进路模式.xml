@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="300,326" caption="0,0,0,48" roundcorner="0,0" >  
+	
+
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\scrollbar.xml" />    
+	<Include source="xml\S1Control.xml" />   
+
+    <VerticalLayout bkcolor="FFE8EBEC" name="ui_frame" bordersize="1,1,1,1" bordercolor="#ff7b7b7b">
+    	
+		<Include source="occ\OccUI_CmdTitle.xml" />              	
+
+		<Include source="occ\OccUI_CmdHead.xml"  />       	
+
+		<VerticalLayout name="tab" inset="10,5,10,0">
+			
+			<List name="ui_list_info" style="xp_style_list" height="0" bkcolor="FFF0F0F0" inset="5,5,0,0" itemselectedtextcolor="FFFFFFFF" itemselectedbkcolor="FF0371E6" bkcolor="0"  itembkcolor="0" itemlinecolor="0" itemcheckimgsize="13,13" itemfontid="宋体_14">
+	            <ListHeader >
+	                <ListHeaderItem text="选择" width="64"  />
+	                <ListHeaderItem text="进路名" width="" />     
+	                <ListHeaderItem text="" width="10" />   
+	            </ListHeader>
+	        </List> 
+      
+
+	        <HorizontalLayout name="ui_pane_hori" height="26" bkcolor="00ff0000">              
+	            <CheckBox name="ui_check_all" style="xp_style_check"  text="全选" width="60" float="true" float8="8,0,0"  fontid="思源黑体_15"/>
+	              
+	        </HorizontalLayout >      
+
+
+		</VerticalLayout>	
+
+
+		<Include source="occ\OccUI_CmdBottom.xml" height="48" />      
+
+	</VerticalLayout>
+</Window>

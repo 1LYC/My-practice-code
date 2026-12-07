@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="320,320" caption="0,0,0,48" roundcorner="0,0" >  
+	
+
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\S1Control.xml" />   
+
+    <VerticalLayout bkcolor="FFFFFFFF" name="ui_frame" bordersize="1" bordercolor="FF000000" groupshow="false" inset="50,50,50,50">
+
+
+    		 <VerticalLayout  bordersize="1" bordercolor="FF000000"  groupshow="true" groupinset="10,0,10,10" grouptextpadding="15,0,0,0">
+
+    		 </VerticalLayout> 	
+
+    	  <Button name="testborder_v2" text="确认"  style="s1_style_btn_确认2" float="true" float8="6,0,0" />
+		
+	
+	
+
+		
+    	
+
+	</VerticalLayout>
+</Window>

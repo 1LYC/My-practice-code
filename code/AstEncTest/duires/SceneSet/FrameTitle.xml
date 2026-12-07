@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window>
+	<FrameTitle name="FrameTitle" height="28" bkimage="file='skin\bk\bk.png' corner='30,0,0,0' inset='28,0,0,0'">  
+		<HorizontalLayout width="74" >	
+			<HeadIcon mouse="false" height="28" width="28" bkcolor="FFffffff" adjust="false" pencolor="FF123456" penwidth="1" bkimage="skin\title\xkicon.png" />
+		</HorizontalLayout>    										
+		<HorizontalLayout >   		
+			<VerticalLayout >  		
+				<Label name="ui_label_title" text="站场线路图" align="center" valign="vcenter" textcolor="FFffffff" font="6"/>					
+			</VerticalLayout>   			 				
+		</HorizontalLayout>   		
+		<HorizontalLayout width="74" inset="0,2,0,0">
+			<Container width="23" height="19" >
+				<Button name="minbtn"  width="23" height="19" normalimage="skin\title\btn_mini_normal.png" hotimage="skin\title\btn_mini_highlight.png" disabledimage="file='skin\title\btn_mini_normal.png'" />
+			</Container>					
+			<Container width="23" height="19">
+				<Button name="maxbtn" width="23" height="19" enabled="true" normalimage="skin\title\btn_max_normal.png" hotimage="skin\title\btn_max_highlight.png" />
+				<Button name="restorebtn" width="23" height="19" visible="false" normalimage="skin\title\btn_restore_normal.png" hotimage="skin\title\btn_restore_highlight.png" />
+			</Container>	
+			<Container width="23" height="19" >		
+				<Button name="closebtn" width="23" height="19" normalimage="skin\title\btn_close_normal.png" hotimage="skin\title\btn_close_highlight.png" />
+			</Container>						
+	</HorizontalLayout>   
+
+	</FrameTitle>		
+</Window >

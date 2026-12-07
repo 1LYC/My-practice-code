@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window>
+	<MsgUnit name="MsgUnit" inset1="5,5,5,5"  >
+		
+		<VerticalLayout width="32">
+
+			<Control name="ui_icon" width="32" height="32" bkimage="atshelper\skin\拨出.png" />		
+
+		</VerticalLayout>	
+
+
+		<VerticalLayout>
+
+			<HorizontalLayout height="24" >		
+				<Label name="ui_obj" align="center" valign="vcenter" autow="true"  text="唯亭站" textcolor="#FF7b7b7b" font="3" />	
+				<Label name="ui_time" align="center"  valign="vcenter"  autow="true"  text="13:00:22" textcolor="#FF0000FF" fontid="wryh_14_1" />
+			</HorizontalLayout >	
+
+			<MyLabel name="ui_text" textpadding="5,5,5,5" align="left" valign="top" text="asdfasdfasdfasdfasdfasdfasdfasdfasdfasdfasdf" width="400" textcolor="#FF7b7b7b" font="3" bordersize="1" bordercolor="009b9b9b" borderround="5,5"  bkcolor="FF98E165" />			
+
+			<Control height="10" />					
+
+		</VerticalLayout>	
+
+			
+				
+			
+		
+	</MsgUnit>		
+</Window >

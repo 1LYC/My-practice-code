@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="320,160" caption="0,0,0,48" roundcorner="0,0" >  
+	
+
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\S1Control.xml" />   
+	<Include source="xml\scrollbar.xml" />  
+    <VerticalLayout bkcolor="FFF0F0F0" inset="10,20,10,10" height="0"   groupshow="true" groupinset="0,0,0,0" grouptext="功能"  groupfontid="宋体_15" grouptextcolor="ff000000" grouptextpadding="5,0,0,0" vscrollbar="true" vscrollbarstyle="VScrollBarS1"  >	
+
+							
+
+		<CheckBox name="ui_check_s1" style="xp_style_check" text="区间最大列车数量扣车使能" width="200"  height="30"/>		
+		<CheckBox name="ui_check_s1" style="xp_style_check" text="区间最大列车数量扣车使能" width="200"  height="30"/>		
+		<CheckBox name="ui_check_s1" style="xp_style_check" text="区间最大列车数量扣车使能" width="200"  height="30"/>		
+		<CheckBox name="ui_check_s1" style="xp_style_check" text="区间最大列车数量扣车使能" width="200"  height="30"/>		
+		<CheckBox name="ui_check_s1" style="xp_style_check" text="区间最大列车数量扣车使能" width="200"  height="30"/>		
+		<CheckBox name="ui_check_s1" style="xp_style_check" text="区间最大列车数量扣车使能" width="200"  height="30"/>		
+		<CheckBox name="ui_check_s1" style="xp_style_check" text="区间最大列车数量扣车使能" width="200"  height="30"/>		
+							
+							
+	</VerticalLayout > 			
+</Window>

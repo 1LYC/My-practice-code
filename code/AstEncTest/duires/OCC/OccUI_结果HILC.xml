@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="280,110" caption="0,0,0,0" roundcorner="0,0" bktrans="false">
+	
+
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\scrollbar.xml" />    
+	<Include source="xml\S1Control.xml" />   
+
+    <VerticalLayout bkcolor="00F0F0F0" name="ui_frame" bordersize="1" bordercolor="ff000000" inset="1,1,1,1">
+    	
+		
+	
+		
+		<VerticalLayout inset="15,20,15,15"  groupboxstyle="xp_style_groupbox" groupboxtext="结果" groupboxfontid="宋体_12" groupboxtextpadding="10,0,0,0"   bkcolor="FF007F7F"  > 		
+			  <RichEdit name="ui_rich_text" textcolor="#FF000000"  inset="2,2,2,2" bkcolor="FFFFFFFF" bordersize="0,0" fontid="楷体_14"  textpadding="5,5,5,5" text="&lt;01&gt;&lt;远程紧急制动缓解&gt;执行成功"  multiline="true" vscrollbar="false" fixedvscrollbar="true" vscrollbarstyle="VScrollBarS1" autovscroll="true" enabled="true"  readonly="true" wantreturn="true" wantctrlreturn="true" menu="true"  bkimage="file='skin\win\winbord.png' corner='2,2,2,2'" textcolor="FFFF0000"  />		
+
+		</VerticalLayout>
+			
+		
+
+	</VerticalLayout>
+
+
+
+</Window>

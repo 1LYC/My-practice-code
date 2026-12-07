@@ -4,17 +4,18 @@
 // UILIB_API导入导出的定义
 // 下面这段宏有问题，
 #ifdef UILIB_EXPORTS
-#if _MSC_VER >= 1500
-#define UILIB_API __declspec(dllexport)
+	#if _MSC_VER >= 1500
+		#define UILIB_API __declspec(dllexport)
+	#else
+		#define UILIB_API
+	#endif
 #else
-#define UILIB_API
-#endif
-#else
-#if _MSC_VER >= 1500
-#define UILIB_API __declspec(dllimport)
-#else
-#define UILIB_API
-#endif
+	#if _MSC_VER >= 1500
+		//#define UILIB_API __declspec(dllimport)
+		#define UILIB_API
+	#else
+		#define UILIB_API
+	#endif
 #endif
 
 // selectany: 允许多处定义，链接期合并成一份（选任意一个）

@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="450,326" caption="0,0,0,48" roundcorner="0,0" >  
+	
+
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\scrollbar.xml" />    
+	<Include source="xml\S1Control.xml" />   
+
+    <VerticalLayout bkcolor="FFF0F0F0" name="ui_frame">
+    	
+		<Include source="occ\Xioa\OccUI_CmdTitleXioa.xml" />              	
+
+		<Include source="occ\Xioa\OccUI_CmdHeadXioa.xml"  />       	
+
+		<VerticalLayout name="tab" inset="10,5,10,0" bkcolor="FFFFFFFF">
+			
+			<List name="ui_list_info" style="style_list_routeXioa" inset="5,0,5,0">
+	            <ListHeader >
+	                <ListHeaderItem text="进路" sepcolor="FFD4D4D4" sepwidth="1" width="0"  />
+	                <ListHeaderItem text="控制状态" sepcolor="FFD4D4D4" sepwidth="1" width="95" />     
+	              
+	            </ListHeader>
+	        </List> 	    
+
+		</VerticalLayout>	
+
+
+		<Include source="occ\Xioa\OccUI_CmdBottomXioa.xml" height="48" />      
+
+	</VerticalLayout>
+</Window>

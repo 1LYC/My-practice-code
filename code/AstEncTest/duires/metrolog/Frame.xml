@@ -1,0 +1,82 @@
+﻿<?xml version="1.0" encoding="utf-8"  ?>
+<Window size="1024,768" caption="0,0,0,30" sizebox="4,4,4,4" roundcorner="0,0" mininfo="1024,768" alpha="255"  >
+    <Font name="微软雅黑" size="16" bold="true" />
+	<Font name="微软雅黑" size="24" bold="true" />
+	<Font name="新宋体"   size="15"  />	
+	<Font name="微软雅黑" size="18" bold="true" />
+
+    <Font name="新宋体"   size="13" bold="true"/>    
+    <Font name="微软雅黑" size="14" bold="true" />  
+    <Font name="微软雅黑" size="16" bold="true" />    
+
+	<!--20-->
+	<Font name="新宋体" size="16" />   
+	<Font name="微软雅黑" size="24" bold="true" />
+
+	
+    <Include source="xml\scrollbar1.xml" />    
+	<Include source="xml\ButtonStyle.xml" />   
+
+
+
+
+	<Style name="style_radio" value="align=&quot;left&quot; valign=&quot;vcenter&quot; width=&quot;72&quot; height=&quot;32&quot; textcolor=&quot;ff7e7e7e&quot; font=&quot;8
+		&quot; padding=&quot;0,0,0,0&quot; textpadding=&quot;32,0,0,0&quot; selectedtextcolor=&quot;FF0000ff			
+		&quot; normalimage=&quot;file='skin\opt\RD1.png' pos8='1,0,0,32,32'
+		&quot; hotimage=&quot;file='skin\opt\RD1.png' pos8='1,0,0,32,32'
+		&quot; pushedimage=&quot;file='skin\opt\RD1.png' pos8='1,0,0,32,32'
+		&quot; disabledimage=&quot;file='skin\opt\RD2.png' pos8='1,0,0,32,32'
+		&quot; selectedimage=&quot;file='skin\opt\RD2.png' pos8='1,0,0,32,32'
+		&quot; selectedhotimage=&quot;file='skin\opt\RD2.png' pos8='1,0,0,32,32'
+		&quot; selectedpushedimage=&quot;file='skin\opt\RD2.png' pos8='1,0,0,32,32'
+		&quot; disselectedimage=&quot;file='skin\opt\check_bkgnd.png' source='0,48,16,64' dest='0,4,15,19'		
+		&quot;" />		
+
+	<VerticalLayout name="ui_frame" >	 
+
+    	<VerticalLayout bkcolor="FF283C9D"  >		
+			<Include source="xml\FrameTitle.xml" />    	
+		    <VerticalLayout bkimage="file='skin\bk\bk_exam.png'" inset="1,1,1,1" >	    	
+				
+
+				<VerticalLayout bkcolor="FFf0f0f0"  >	
+
+					<HorizontalLayout height="60"  bkcolor="FF283C9D" >   
+						<HorizontalLayout  >								
+						</HorizontalLayout>		
+						<Option name="ui_op_ddmldjb" height="48" text="调度命令登记本" width="180" textcolor="ff7e7e7e" selectedtextcolor="FFFFFFFF" font="8" selectedimage="file='Skin\line\hl.png' dest='0,40,120,45'" group="tab" selected="true" />							
+		        		<Option name="ui_op_xcrz" height="48" text="行车日志" width="180" textcolor="ff7e7e7e" selectedtextcolor="FFFFFFFF" font="8" selectedimage="file='Skin\line\hl.png' dest='0,40,120,45'" group="tab"  />	
+		        		<Option name="ui_op_lp" height="48" text="路票" width="180" textcolor="ff7e7e7e" selectedtextcolor="FFFFFFFF" font="8" selectedimage="file='Skin\line\hl.png' dest='0,40,120,45'" group="tab" />	       
+		        		
+		        		<HorizontalLayout  >								
+						</HorizontalLayout>		
+					</HorizontalLayout>   	
+
+					<HorizontalLayout height="50" bordersize="0,0,0,2" bordercolor="FF000000">
+						<HorizontalLayout width = "150">
+							<Control bkimage="skin\logo\xa1.png" />
+						</HorizontalLayout>
+						
+						<HorizontalLayout>
+							<Label padding = "10,0,0,5" align="left" valign="bottom" text="运营记录" textcolor="FF000000" font="0" />
+						</HorizontalLayout>
+						
+						<HorizontalLayout>
+							<Label padding = "0,0,10,5" align="right" valign="bottom" text="行车日志"  textcolor="FF000000" font="0" />
+						</HorizontalLayout>
+					</HorizontalLayout>
+
+					
+					<TabLayout name="tab" selectedid="0"  >
+						<Include source="books\PaneDispatchCmd.xml" />  
+						<Include source="books\PaneTrainLog.xml" /> 						
+						
+						<Include source="books\PaneTicket.xml" />  	
+					</TabLayout>
+					
+				</VerticalLayout>								
+		    			
+			</VerticalLayout>
+		</VerticalLayout>
+	</VerticalLayout >	
+</Window>

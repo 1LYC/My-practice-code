@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="480,340" caption="0,0,0,48" roundcorner="0,0" >  
+	
+
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\S1Control.xml" />   
+    <Include source="xml\scrollbar.xml" />   
+    <VerticalLayout bkcolor="FFF0F0F0" name="ui_frame" bordersize="1,1,1,1" bordercolor="#ff7b7b7b">    	
+		<Include source="occ\OccUIPopupTitle.xml" />  
+    	<VerticalLayout inset="15,0,15,0" > 
+            <HorizontalLayout height="36"  > 
+                <Label text="执行命令描述：" style="s1_style_label_静文本1"   />                                    
+
+            </HorizontalLayout>     
+
+            <!--VerticalLayout  bkimage="file='skin\win\winbord.png' corner='2,2,2,2'" vscrollbar="true" scs="1" keepshowvs="true" hscrollbar="true"   keepshowhs="false"  vscrollbarstyle="VScrollBarS1" hscrollbarstyle="HScrollBarS1" visible="false" > 
+
+
+
+
+                <Label align="left" valign="vcenter" textpadding="5,0,0,0" text="命令：进路设置" textcolor="#FF222222" fontid="思源黑体_16" mouse="false" height="18"  />         
+                <Label align="left" valign="vcenter" textpadding="5,0,0,0" text="始端信号机：章基路南站" textcolor="#FF222222" fontid="思源黑体_16" mouse="false"   height="18"  />        
+                <Label align="left" valign="vcenter" textpadding="5,0,0,0" text="进路：X2106-S2202" textcolor="#FF222222" fontid="思源黑体_16" mouse="false"    height="18"  />        
+             
+
+            </VerticalLayout-->                
+          
+
+            <RichEdit name="ui_rich_text" textcolor="#FF000000"  text="asdfasdfasdfasdfsa"  bkcolor="00880000" bordercolor="0" bordersize="0,0" inset="4,4,4,4" multiline="true" autovscroll="true" readonly="true" wantreturn="true" wantctrlreturn="true" menu="true"  bkimage="file='skin\win\winbord.png' corner='2,2,2,2'"  vscrollbar="true" keepshowvs="true" hscrollbar="true"   keepshowhs="true"  vscrollbarstyle="VScrollBarS1" hscrollbarstyle="HScrollBarS1" enabled="true" fontid="黑体_16" />  
+
+
+    	</VerticalLayout>	
+    	<Include source="occ\OccUIPopupBottom.xml" />  
+	</VerticalLayout>
+</Window>

@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="262,220" caption="0,0,0,48" roundcorner="0,0" >  
+	
+
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\scrollbar.xml" />    
+	<Include source="xml\S1Control.xml" />   
+
+    <VerticalLayout bkcolor="FFE8EBEC" name="ui_frame" bordersize="1,1,1,1" bordercolor="#ff7b7b7b">
+    	
+		<Include source="occ\OccUI_CmdTitle.xml" />              	
+
+		<Include source="occ\OccUI_CmdHead.xml"  />       	
+
+		<TabLayout name="tab" inset="10,5,10,5">
+			<Include source="occ\OccUI_CmdH2Radio.xml"  />     
+			<Include source="occ\OccUI_CmdV2Radio.xml"  />     
+		</TabLayout>	
+
+		<Include source="occ\OccUI_CmdBottom.xml" height="0" />      
+
+	</VerticalLayout>
+</Window>

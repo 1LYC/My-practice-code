@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="300,300" caption="0,0,0,48" roundcorner="0,0" >  
+	
+
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\scrollbar.xml" />    
+	<Include source="xml\S1Control.xml" />   
+
+    <VerticalLayout bkcolor="FFE8EBEC" name="ui_frame" bordersize="1,1,1,1" bordercolor="#ff7b7b7b">
+    	
+		<Include source="occ\OccUI_CmdTitle.xml" />        
+
+		<VerticalLayout >
+
+
+			<Label name="ui_label"  style="s1_style_label_静文本1" text="ITS-500智能列车监控系统" align="center"  valign="center"  font="1"   />		
+
+			<Label name="ui_labe2"  style="s1_style_label_静文本1" text="现地工作站1" align="center"  valign="center"  font="1"   />		
+
+			<Label name="ui_labe3"  style="s1_style_label_静文本1" text="版权所有(C)" align="center"  valign="center"  font="1"   />		
+
+			<Label name="ui_labe4"  style="s1_style_label_静文本1" text="Bsys_iTS_v1.0.0" align="center"  valign="center"  font="1"   />		
+
+			<Label name="ui_labe5"  style="s1_style_label_静文本1" text="V1.0.1(20240606)" align="center"  valign="center"  font="1"   />		
+
+
+
+
+		</VerticalLayout>
+		<Control height="30"/>	
+		<HorizontalLayout height="32">
+
+	    	 <Button name="okbtn" text="确认"  style="s1_style_btn_确认1" float="true"  float8="0,0,0"/>
+	    </HorizontalLayout>	
+
+	</VerticalLayout>
+</Window>

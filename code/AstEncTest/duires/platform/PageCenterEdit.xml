@@ -1,0 +1,168 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window>
+	<PageCenterEdit name="ui_PageCenterEdit">		
+		
+		<!-- 设置信息 -->
+		<HorizontalLayout  height="40" >			
+			<Label name="ui_d" text="设置信息" align="left" valign="vcenter" fontid="wryh_20" width="100" textpadding="10,0,0,0"  />	
+		</HorizontalLayout>
+		<VerticalLayout  height="180"  bkimage="file='skin\platform\white214_round_rect.png' corner='12,12,12,12' " >		
+			<HorizontalLayout height="42" inset="0,18,0,0" bkcolor="00FF0000">
+				<HorizontalLayout  width="420">
+					<Label style="label_edit" text="课程类型：" align="right" width="100" />	
+					<Label name="ui_label_type" text="综合" align="left" valign="vcenter" fontid="wryh_20_1" textcolor="FFFF00FF"  width="100"   />										
+				</HorizontalLayout>
+				<Control />
+			</HorizontalLayout>			
+
+
+			<HorizontalLayout height="42" inset="0,18,0,0"  bkcolor="000000FF">
+				
+				<HorizontalLayout  width="560">
+					<Label style="label_edit" text="课程名称：" align="right" width="100" />	
+					<Edit style="style_edit"  name="ui_edit_name" tipvalue="请输入课程名称"    />										
+				</HorizontalLayout>
+
+
+				<HorizontalLayout width="0" >
+					<Label style="label_edit" text="时刻表：" align="right" width="100" />							
+					<Combo style="style_combo" name="ui_cb_plan" text=""  width="150"   />		
+					<DateTime name="ui_dt_time" style="style_datetime" dftype="time"  fontid="wryh_16" textcolor="ff111111" width="100"   />		
+					<Button name="ui_btn_view"  text="预览" style="btn_round_rect" height="36" width="60" fontid="wryh_14" />			
+				</HorizontalLayout>		
+
+
+				<HorizontalLayout width="0" visible="false" >
+					<Label style="label_edit" text="运行线路：" align="right" width="100" />							
+					<Combo style="style_combo" name="ui_cb_line" text=""  width="150"   />									
+				</HorizontalLayout>		
+				<Control />
+			
+			</HorizontalLayout>			
+
+			<HorizontalLayout  inset="0,18,0,18">
+				<HorizontalLayout  width="560">
+					<Label style="label_edit" text="课程备注：" align="right" valign="top" width="100" height="24" />	
+					   <RichEdit name="ui_re_des" textcolor="#FF000000"  inset="2,2,2,2" bkcolor="FFFFFFFF" bordersize="0,0" fontid="楷体_14" tipvalue="请输入内容"  textpadding="5,5,5,5" text=""  multiline="true" vscrollbar="true" fixedvscrollbar="true" vscrollbarstyle="VScrollBarS1" autovscroll="true" enabled="true"  readonly="false" wantreturn="true" wantctrlreturn="true" menu="true"  bkimage="file='skin\win\winbord.png' corner='2,2,2,2'"   />									
+				</HorizontalLayout>
+				<Control />
+			</HorizontalLayout>			
+		</VerticalLayout>
+
+		<HorizontalLayout>
+
+			<VerticalLayout width="600">
+
+				<!-- 设置线路 -->
+				<VerticalLayout >
+
+					<HorizontalLayout  height="40" >			
+						<Label text="设置线路" align="left" valign="vcenter" fontid="wryh_20" width="100" textpadding="10,0,0,0"  />				
+					</HorizontalLayout>
+					<VerticalLayout  height="0"  bkimage="file='skin\platform\white214_round_rect.png' corner='12,12,12,12' " inset="12,12,12,12" >				
+						
+
+						<HorizontalLayout >	
+
+							<VerticalLayout >
+								<Label text="车站" align="left" valign="vcenter" fontid="wryh_16" height="24"   />				
+								<List name="ui_list_station" style="style_list_1"  itemalign="left" bkcolor="FFFFFFFF" header="false" vscrollbar="true"	bordercolor="FF283C9D" itemfontid="课程表头" itemselectedbkcolor="FFCD7F32" itemhotbkcolor="FF9B9B9B" bordercolor="00283C9D" >	
+							
+								</List>	
+							</VerticalLayout>	
+							
+							<VerticalLayout width="9" >
+							</VerticalLayout>
+
+							<VerticalLayout >
+								<Label text="目的地" align="left" valign="vcenter" fontid="wryh_16" height="24"   />				
+								<List name="ui_list_dcid" style="style_list_1"  itemalign="left" bkcolor="FFFFFFFF" header="false" vscrollbar="true"	bordercolor="FF283C9D" itemfontid="课程表头" itemselectedbkcolor="FFCD7F32" itemhotbkcolor="FF9B9B9B" bordercolor="00283C9D" >								
+								</List>	
+							</VerticalLayout>	
+
+							<VerticalLayout width="50" inset="9,0,9,0">
+								<Control />
+								<Button name="ui_btn_line_xy"  style="button_hover" bkimage="file='skin\platform\向右.png'"  width="32"  height="32" />
+								<Button name="ui_btn_line_xz"  style="button_hover" bkimage="file='skin\platform\向左.png'"  width="32"  height="32" />
+								<Button name="ui_btn_line_yy"  style="button_hover" bkimage="file='skin\platform\右右.png'"  enabled="false" width="32"  height="32" />
+								<Button name="ui_btn_line_zz"  style="button_hover" bkimage="file='skin\platform\左左.png'"  width="32"  height="32" />
+								<Control />
+							</VerticalLayout>
+
+							<VerticalLayout >
+								<Label text="交路" align="left" valign="vcenter" fontid="wryh_16" height="24"   />				
+								<List name="ui_list_line" style="style_list_1"  itemalign="left" bkcolor="FFFFFFFF" header="false" vscrollbar="true"	bordercolor="FF283C9D" itemfontid="课程表头" itemselectedbkcolor="FFCD7F32" itemhotbkcolor="FF9B9B9B" bordercolor="00283C9D" >								
+								</List>	
+							</VerticalLayout>	
+
+
+						</HorizontalLayout>					
+					</VerticalLayout>
+				</VerticalLayout>						
+			
+				<!-- 设置工作站 -->
+				<VerticalLayout >
+
+					<HorizontalLayout  height="40" >			
+						<Label text="设置工作站" align="left" valign="vcenter" fontid="wryh_20" width="160" textpadding="10,0,0,0"  />				
+					</HorizontalLayout>
+					<VerticalLayout  height="0"  bkimage="file='skin\platform\white214_round_rect.png' corner='12,12,12,12' " inset="12,12,12,12" >				
+						
+
+						<HorizontalLayout >													
+						
+							
+							<VerticalLayout   bkcolor="ffffffff" >			
+								<CheckBox style="style_check_wst" name="ui_check_wst" text="全选" />
+								<Control height="2" bkimage="file='skin\line\vl2.png' source='26,0,56,2'"    />
+								<VerticalLayout  vscrollbar="true" name="ui_cont_wst" >		
+								</VerticalLayout>	
+							</VerticalLayout>	
+
+
+							<VerticalLayout width="50" inset="9,0,9,0">
+								<Control />
+								<Button name="ui_btn_band_xy"  style="button_hover" bkimage="file='skin\platform\向右.png'"  width="32"  height="32" />
+								<Button name="ui_btn_band_xz"  style="button_hover" bkimage="file='skin\platform\向左.png'"  width="32"  height="32" />
+								<Button name="ui_btn_band_yy"  style="button_hover" bkimage="file='skin\platform\右右.png'"  width="32"  height="32" />
+								<Button name="ui_btn_band_zz"  style="button_hover" bkimage="file='skin\platform\左左.png'"  width="32"  height="32" />
+								<Control />
+							</VerticalLayout>
+
+
+						</HorizontalLayout>					
+					</VerticalLayout>
+				</VerticalLayout>							
+				
+			</VerticalLayout>
+
+			<!-- 设置故障 -->
+			<VerticalLayout>
+				<HorizontalLayout  height="40" >			
+					<Label text="设置故障" align="left" valign="vcenter" fontid="wryh_20" width="100" textpadding="10,0,0,0"  />				
+				</HorizontalLayout>
+				<VerticalLayout  height="0"  bkimage="file='skin\platform\white214_round_rect.png' corner='12,12,12,12' " inset="12,12,12,12" >				
+
+					
+					<FaultUnitContainer name="ui_vert_fault" vscrollbar="true" bkcolor="FFFFFFFF"  >
+					</FaultUnitContainer>
+					<VerticalLayout  bkcolor="FFF0F0F0" height="60" inset="10,6,10,6" visible="true"  >
+						<Button name="ui_btn_add_fault"  tooltip="添加故障"  style="button_hover" bkimage="file='skin\platform\add.png' pos8='0,0,0,48,48'  " textcolor="FF222222" height="48" width="0" float="true" float8="0,0,0" />	
+					</VerticalLayout>
+
+					
+				</VerticalLayout>					
+
+			</VerticalLayout>
+
+
+		</HorizontalLayout>
+
+		
+
+		<HorizontalLayout height="36" padding="0,30,0,0" > 			
+			<Button name="ui_btn_save"  text="保存" style="btn_round_rect" height="36" width="120" font="6" float="true" float8="0,0,0" />			
+			<Button name="ui_btn_back"  text="关闭" style="btn_round_rect" height="36" width="120" font="6" float="true" float8="0,200,0" />		
+		</HorizontalLayout  >			
+	</PageCenterEdit>		
+</Window >

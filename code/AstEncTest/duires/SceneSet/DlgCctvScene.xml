@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="1024,768s" caption="0,0,0,28" sizebox="4,4,4,4" roundcorner="0,0" alpha1="230" >  
+	
+
+	<Include source="sceneset\Style.xml" />   
+    <Include source="xml\scrollbar.xml" />         	
+    <VerticalLayout bkcolor="ff487391" inset="1,1,1,1" name="ui_frame" bordersize="1,1,1,1" bordercolor="#ff7487391" bkimage1="file='skin\platform\bk3.png'" padding="0,0,0,0" >	   			
+		<Include source="xml\FrameTitle.xml" name="Title" />   
+		<HorizontalLayout bkcolor="ffD6D6D6">
+			<VerticalLayout width="340">
+
+				<List name="ui_list_emer" style="style_list_1" itemalign="center" bkcolor="FFF0F0F0" header="false"  bordercolor="00283C9D" itemfontid="课程表头" itemselectedbkcolor="FFCD7F32"  >	
+
+					<ListHeader height="32" menu="true" bkcolor="FF487391" >							
+						<ListHeaderItem text=""  style="" />			
+					</ListHeader>
+				</List>			
+
+			</VerticalLayout>		
+	        <VerticalLayout bordersize="2,0,2,2" bordercolor="00FFFFFF" inset="2,2,2,2" bkimage="file='skin\win\winbord.png' corner='2,2,2,2'"> 	
+	 
+	 			<Label style="label_edit" name="ui_label_emer" align="center" valign="vcenter" textcolor="FF0000FF" fontid="wryh_24" height="60"   />
+	 			<Control height="2" bkimage="file='skin\line\vl2.png'  " width="0"  />
+				
+			  	<VerticalLayout name="ui_vert_com" inset="0,0,30,0" padding="150,0,150,0" >		 			  	
+			  	</VerticalLayout>
+
+
+			  	<HorizontalLayout height="60" > 			
+					<Button name="okbtn"  text="确定" style="btn_round_rect" width="80" fontid="wryh_14" float="true" float8="0,-60,0" height="24" />			
+					<Button name="closebtn"  text="取消" style="btn_round_rect" width="80" fontid="wryh_14"font="5" float="true" float8="0,60,0" height="24"/>		
+				</HorizontalLayout  >	
+	    	
+	    	</VerticalLayout>	
+
+
+
+	    </HorizontalLayout  >		
+    		
+
+	</VerticalLayout>
+</Window>

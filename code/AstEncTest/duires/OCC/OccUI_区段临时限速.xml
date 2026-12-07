@@ -1,0 +1,62 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="425,350" caption="0,0,0,48" roundcorner="0,0" >  
+	
+
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\scrollbar.xml" />    
+	<Include source="xml\S1Control.xml" />   
+
+    <VerticalLayout bkcolor="FFf0f0f0" name="ui_frame" bordersize="1" bordercolor="ff000000" inset="1,1,1,1">
+    	
+		 <VerticalLayout height="28" bkcolor="FFFFFFFF" >               
+	        <Label name="title" text="设置进路" textpadding="3,0,0,0" textcolor="FF000000" align="left" valign="vcenter" fontid="wryh_12"  /> 
+	     </VerticalLayout>      
+		<VerticalLayout > 
+			
+			<TabLayout name="ui_tab" inset="3,0,3,3" bkcolor="00ff0000" > 		
+				
+				
+				<VerticalLayout  > 			
+					<VerticalLayout   >
+
+
+						<VerticalLayout bkcolor="00007F7F" bordersize="1,1,1,1" bordercolor="#00000000" height="60"  groupboxstyle="xp_style_groupbox" groupboxtext="准备"  > 	
+
+							<HorizontalLayout height="22"  inset="0,0,5,0" float="true" float8="0,0,5">   
+					        	<Label text="操作设备" textpadding="0,0,10,0" textcolor="FF000000" align="right" valign="vcenter" fontid="宋体_14"  width="90" />      
+					           	<Edit name="ui_edit_obj" style="s1_style_edit_编辑框1" text="D0104:1(C)"  width="0" enabled="false" />							                
+					    	</HorizontalLayout  >     
+												
+						</VerticalLayout > 			
+
+						 <Control height="10" />       
+						<VerticalLayout inset="10,20,5,10"  groupboxstyle="xp_style_groupbox" groupboxtext="状态"  > 		
+							   <RichEdit name="ui_rich_text" textcolor="#FF000000"  text=""  bkcolor="00880000" bordercolor="0" bordersize="0,0" inset="4,4,4,4" multiline="true" autovscroll="true" readonly="true" wantreturn="true" wantctrlreturn="true" menu="true"  bkimage="file='skin\win\winbord.png' corner='2,2,2,2'"  vscrollbar="true" keepshowvs="true" hscrollbar="true"   keepshowhs="true"  vscrollbarstyle="VScrollBarS1" hscrollbarstyle="HScrollBarS1" enabled="true" fontid="黑体_16" />  
+
+						</VerticalLayout > 	
+
+
+					</VerticalLayout > 	
+					
+
+
+					
+				</VerticalLayout > 	
+
+
+
+			</TabLayout > 
+
+			<HorizontalLayout  height="42" inset="0,9,5,9" >   
+	          
+	            <Button name="okbtn" text="确认"  style="s1_style_btn_确认2" width="64" float="true"  float8="0,-24,0" />
+	                 
+	            <Button name="closebtn" text="取消" style="s1_style_btn_确认2" width="64" float="true"  float8="5,10,0" />
+	                
+	    	</HorizontalLayout  >         
+
+		</VerticalLayout>  	
+    	
+
+	</VerticalLayout>
+</Window>

@@ -1,0 +1,106 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="1024,800" caption="0,0,0,20" roundcorner="4,4" alpha="255"  >
+    <Font name="微软雅黑" size="13" />    
+    <Font name="微软雅黑" size="16" bold="true" />    
+    <Font name="宋体" size="12" bold="true" />
+    <Font name="宋体" size="13" bold="true" />    
+    <Font name="宋体" size="14" bold="true" /> 
+
+    <Font name="宋体" size="22" bold="true" /> 
+
+    <Font name="宋体" size="22"  /> 
+
+    <Font name="宋体" size="18"  /> 
+
+    <Font name="微软雅黑" size="20" bold="true" /> 
+
+    <Font name="微软雅黑" size="20"   /> 
+
+   <Font name="微软雅黑" size="48" bold="true" /> 
+
+
+	<!-- Include source="xml\S1Font.xml" />   
+	<Include source="xml\scrollbar.xml" />    
+	<Include source="xml\S1Control.xml" /-->   
+
+	<VerticalLayout name="ui_frame" bkcolor="#ff0051A2"  bkcolor3="#FFBCD5EC"   inset="2,2,2,2">	
+		<Include source="xml\FrameTitle.xml" />  
+		<VerticalLayout bkcolor="FFE6E6DC"  >			
+
+			<VerticalLayout height="180"  inset="20,5,20,0">		
+				
+
+				<HorizontalLayout bkcolor="00FF0000" height="22" >	
+					<Label autow="true" text="格式>>  " textcolor="0XFF0000FF"  />
+					<Edit name="ui_edit_text" height="22" bordercolor="#ff969696" bordersize="1" enabled="false" />  
+				</HorizontalLayout >	
+
+				<Control height="2"/>
+				<HorizontalLayout bkcolor="00FF0000" height="22" >	
+					<Label autow="true" text="参数①  "  />
+					<Edit name="ui_edit_input1" height="22" bordercolor="#ff969696" bordersize="1" tooltip="请输入" />  
+				</HorizontalLayout >	
+
+				<Control height="2"/>
+				<HorizontalLayout bkcolor="00FF0000" height="22" >	
+					<Label autow="true" text="参数②  "  />
+					<Edit name="ui_edit_input2" height="22" bordercolor="#ff969696" bordersize="1" tooltip="请输入" />  
+				</HorizontalLayout >	
+
+				<Control height="2"/>
+				<HorizontalLayout bkcolor="00FF0000" height="22" >	
+					<Label autow="true" text="参数③  "  />
+					<Edit name="ui_edit_input3" height="22" bordercolor="#ff969696" bordersize="1" tooltip="请输入" />  
+				</HorizontalLayout >	
+
+				<Control height="2"/>
+				<HorizontalLayout bkcolor="00FF0000" height="22" >	
+					<Label autow="true" text="参数④  "  />
+					<Edit name="ui_edit_input4" height="22" bordercolor="#ff969696" bordersize="1" tooltip="请输入" />  
+				</HorizontalLayout >	
+
+				<Control height="2"/>
+				<HorizontalLayout bkcolor="00FF0000" height="22" >	
+					<Label autow="true" text="参数⑤  "  />
+					<Edit name="ui_edit_input5" height="22" bordercolor="#ff969696" bordersize="1" tooltip="请输入" />  
+				</HorizontalLayout >	
+
+				
+				<HorizontalLayout bkcolor="00FF0000" height="28" inset="0,4,0,4">	
+
+					<Button name="ui_btn_set" text="预 设" style="button_normal" float="true" float8="0,0,0" width="80" height="24" font="0" bordercolor="#ff969696" bordersize="1"  />	
+
+
+					<Button name="ui_btn_cls" text="清 空" style="button_normal" float="true" float8="5,10,0" width="80" height="24" font="0" bordercolor="#ff969696" bordersize="1"  />	
+
+				</HorizontalLayout >	
+
+
+			</VerticalLayout>		
+
+			<VerticalLayout >		
+				 <List name="ui_list_log" style="xp_style_list" >
+	                <ListHeader height="24" menu="true">
+	                    <ListHeaderItem text="序号" width="40" />
+	                    <ListHeaderItem text="参数" width=""/>                  
+	                    <ListHeaderItem text="" width="20" />                        
+	                  
+	                </ListHeader>
+	            </List> 	
+			</VerticalLayout >			
+
+			<HorizontalLayout height="60" >	
+				<Button name="okbtn" text="确 定" style="button_normal" float="true" float8="0,0,0" width="80" height="24" font="0" bordercolor="#ff969696" bordersize="1"  />			
+				
+			</HorizontalLayout>			
+
+
+		</VerticalLayout>		
+		
+
+	
+
+
+	</VerticalLayout>	
+</Window>
+

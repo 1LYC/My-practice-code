@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="400,400" caption="0,0,0,48">
+	
+	<Include source="xml\SuFontStyle.xml" />   
+	<Include source="xml\scrollbar1.xml" />    
+    <VerticalLayout bkcolor="FFF0F0F0"  name="ui_frame" >	
+
+ 		<HorizontalLayout height="48" bkcolor="FF4E6879" inset="0,5,0,0" >             
+            <Label name="ui_title" text="设置进路" textcolor="FFF0F0F0" fontid="宋体_26_1" align="center" valign="top" />
+        </HorizontalLayout>            
+
+        <HorizontalLayout name="ui_body" >      
+        </HorizontalLayout>       
+        <HorizontalLayout  height="60" inset="0,14,0,14" >   
+            <Control />
+            <Button name="okbtn" text="确认" textcolor="FF000000" fontid="xtcd" align="center" valign="vcenter" width="110"  bkcolor="FFCFCFCF" hotbkcolor="FF0000FF" hottextcolor="FFFFFFFF" />
+            <Control />           
+            <Button name="closebtn" text="取消" textcolor="FF000000" fontid="xtcd" align="center" valign="vcenter" width="110" bkcolor="FFCFCFCF" hotbkcolor="FF0000FF" hottextcolor="FFFFFFFF" />
+            <Control />
+        </HorizontalLayout  >         
+		  		
+		
+	</VerticalLayout>
+</Window>

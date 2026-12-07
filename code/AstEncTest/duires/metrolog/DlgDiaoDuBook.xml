@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"  ?>
+<Window size="800,600" caption="0,0,0,30" >
+	<Font name="微软雅黑" size="16" bold="true" />
+	<Font name="微软雅黑" size="24" bold="true" />
+	<Font name="新宋体" size="15"  />
+	<Font name="新宋体" size="12"  />
+	<Font name="新宋体" size="13" bold="true"/>    
+    <Font name="微软雅黑" size="14" bold="false" />  
+    <Font name="微软雅黑" size="16" bold="true" />    
+	
+	<Include source="xml\scrollbar1.xml" />    
+	<Include source="xml\ButtonStyle.xml" />
+	
+	<VerticalLayout name="ui_frame" bkcolor="FF283C9D" inset="1,1,1,1">
+		
+		<Include source="xml\FrameTitle.xml" />
+		<VerticalLayout inset="1,1,1,1" bkcolor="FFFFFFFF" >
+			<Label align="center" valign="vcenter" width="0" text="调  度  命  令" font="1" height="80"  textcolor="FF000000" />
+			<HorizontalLayout padding="50,10,50,10" height="30">
+				<Control />
+				<Edit name="" align="center" width="50" font="2" bordersize="0,0,0,1" bordercolor="FF000000"/>
+				<Label align="center" width="15" text="年" font="5" textcolor="FF000000" />
+				<Edit name="" align="center" width="40" font="2" bordersize="0,0,0,1" bordercolor="FF000000"/>
+				<Label align="center" width="15" text="月" font="5" textcolor="FF000000" />
+				<Edit name="" align="center" width="40" font="2" bordersize="0,0,0,1" bordercolor="FF000000"/>
+				<Label align="center" width="15" text="日" font="5" textcolor="FF000000" />
+				<Edit name="" align="center" width="40" font="2" bordersize="0,0,0,1" bordercolor="FF000000"/>
+				<Label align="center" width="15" text="时" font="5" textcolor="FF000000" />
+				<Edit name="" align="center" width="40" font="2" bordersize="0,0,0,1" bordercolor="FF000000"/>
+				<Label align="center" width="15" text="分" font="5" textcolor="FF000000" />
+				<Control width="20" />
+			</HorizontalLayout>
+			
+			<VerticalLayout bordersize="2" bordercolor="FF000000" padding="0,1,0,0">
+				<HorizontalLayout height="80" padding="2,0,2,0" bordersize="0,0,0,1" bordercolor="FF000000">
+					<Label align="center" text="受令       处所" font="0" multi="true" textcolor="FF000000"  width="50" bordersize="0,0,1,0" bordercolor="FF000000"/>
+					<HorizontalLayout bordersize="0,0,1,0" bordercolor="FF000000">
+						<Edit align="center" text="" font="2" textcolor="FF000000" multi="true" padding="2,2,2,2"/>
+					</HorizontalLayout>
+					<VerticalLayout bordersize="0,0,0,0" bordercolor="FF000000">
+						<HorizontalLayout bordersize="0,0,0,1" bordercolor="FF000000">
+							<Label align="center" text="命 令 号 码" font="0" textcolor="FF000000"  bordersize="0,0,1,0" bordercolor="FF000000"/>
+							<Label align="center" text="行 调 代 码" font="0" textcolor="FF000000" bordersize="0,0,0,0" bordercolor="FF000000"/>
+						</HorizontalLayout>
+						<HorizontalLayout bordersize="0,0,0,0" bordercolor="FF000000">
+							<HorizontalLayout bordersize="0,0,1,0" bordercolor="FF000000">
+								<Edit align="center" text="" font="2" textcolor="FF000000" multi="true" padding="2,2,2,2"/>
+							</HorizontalLayout>
+							<HorizontalLayout bordersize="0,0,0,0" bordercolor="FF000000">
+								<Edit align="center" text="" font="2" textcolor="FF000000" multi="true" padding="2,2,2,2"/>
+							</HorizontalLayout>
+						</HorizontalLayout>
+					</VerticalLayout>
+				</HorizontalLayout>
+				
+				<HorizontalLayout bordersize="0,0,0,0" bordercolor="FF000000" padding="2,0,2,0">
+					<Label align="center" text="命     令     内     容" font="0" width="50" textcolor="FF000000" multi="true" bordersize="0,0,1,0" bordercolor="FF000000"/>
+					<HorizontalLayout bordersize="0,0,0,0" bordercolor="FF000000">
+						<RichEdit align="left" text="" font="2" textcolor="FF000000" padding="10,20,10,20"/>
+					</HorizontalLayout>
+				</HorizontalLayout>
+			</VerticalLayout>
+		</VerticalLayout>
+		
+		<HorizontalLayout bkcolor="FFFFFFFF" height="60">
+			<HorizontalLayout height="40" >
+				<Control width="50"/>
+				<HorizontalLayout bordersize="0,0,0,0" bordercolor="FF000000">
+					<Label align="center" width="0" text="行车专用章" font="0" textcolor="FF000000" />
+					<Edit name="" align="center" width="0" font="2" bordersize="0,0,0,1" bordercolor="FF000000"/>
+				</HorizontalLayout>
+				<Control width="50"/>
+				<HorizontalLayout bordersize="0,0,0,0" bordercolor="FF000000">
+					<Label align="center" width="0" text="行车值班员" font="0" textcolor="FF000000" />
+					<Edit name="" align="center" width="0" font="2" bordersize="0,0,0,1" bordercolor="FF000000"/>
+				</HorizontalLayout>
+				<Control width="50"/>
+				<HorizontalLayout bordersize="0,0,0,0" bordercolor="FF000000">
+					<Label align="center" width="0" text="值班站长" font="0" textcolor="FF000000" />
+					<Edit name="" align="center" width="0" font="2" bordersize="0,0,0,1" bordercolor="FF000000"/>
+				</HorizontalLayout>
+				<Control width="50"/>
+			</HorizontalLayout>
+		</HorizontalLayout>
+
+		<HorizontalLayout height="35" bkcolor="FFFFFFFF">
+			<Control />
+			<Button name="ui_btn_ok"  text="提交" font="0" style="blue_round_button" width="100" />
+			<Control width="50"/>
+			<Button name="ui_btn_close"  text="取消" font="0" style="blue_round_button" width="100" />
+			<Control />
+		</HorizontalLayout>
+	</VerticalLayout>
+</Window>

@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="290,270" caption="0,0,0,48" roundcorner="0,0" >  
+	
+
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\S1Control.xml" />   
+    <Include source="xml\scrollbar.xml" />   
+    <VerticalLayout bkcolor="FFF0F0F0" name="ui_frame" bordersize="1,1,1,1" bordercolor="#ff7b7b7b">    	
+
+		<Include source="occ\OccUI_CmdTitle.xml" />        
+    	<VerticalLayout inset="15,0,15,0" >            
+             <Control />
+            <HorizontalLayout height="28" > 
+                <Label style="s1_style_label_静文本1" align="right" valign="vcenter"  text="用户名：" width="100" />            
+                <Edit name="ui_edit_acc" style="s1_style_edit_编辑框1" text="唯亭站"  enabled="false" />           
+            </HorizontalLayout>  
+            <Control />
+            <HorizontalLayout height="28" > 
+                <Label style="s1_style_label_静文本1" align="right" valign="vcenter"  text="旧密码：" width="100" />            
+                <Edit name="ui_edit_old" style="s1_style_edit_编辑框1" text="" password="true" numberonly="true"  />           
+            </HorizontalLayout>  
+            <Control />
+            <HorizontalLayout height="28" > 
+                <Label style="s1_style_label_静文本1" align="right" valign="vcenter"  text="新密码：" width="100" />            
+                <Edit name="ui_edit_new" style="s1_style_edit_编辑框1" text="" password="true" numberonly="true" />           
+            </HorizontalLayout>  
+            <Control />
+            <HorizontalLayout height="28" > 
+                <Label style="s1_style_label_静文本1" align="right" valign="vcenter"  text="确认新密码：" width="100" />            
+                <Edit name="ui_edit_cfm" style="s1_style_edit_编辑框1" text=""  password="true" numberonly="true"/>           
+            </HorizontalLayout>  
+            <Control />
+
+    	</VerticalLayout>	
+       <Include source="occ\OccUIPopupBottom.xml" />  
+	</VerticalLayout>
+</Window>

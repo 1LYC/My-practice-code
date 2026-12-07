@@ -1,0 +1,143 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="825,570" caption="0,0,0,48" roundcorner="0,0" >  
+	
+
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\scrollbar.xml" />    
+	<Include source="xml\S1Control.xml" />   
+
+    <VerticalLayout bkcolor="FFf0f0f0" name="ui_frame" bordersize="1" bordercolor="ff000000" inset="1,1,1,1">
+    	
+		<VerticalLayout height="28" bkcolor="FFFFFFFF" >               
+	        <Label name="ui_title" text="设置/取消临时限速" textpadding="3,0,0,0" textcolor="FF000000" align="left" valign="vcenter" fontid="Xioa_5"  /> 
+			<Button visible="true" name="closebtn" style="style_button_lyc_clsbtn " float="true" float8="5,5,0" text=""  width="18" height="18"/>	       
+		</VerticalLayout>      
+		
+	    <VerticalLayout name="ui_vert_confirm" visible="false" bkcolor="00007F7F" bordersize="1,1,1,1" bordercolor="#00000000" height="60"  groupboxstyle="xp_style_groupbox" groupboxtext="操作命令"  > 	
+	    	<VerticalLayout inset="10,30,10,0" >    
+	    		<Combo name="ui_combo_cmd" style="xp_style_combo" text="D0104"  width="0" enabled="true"   textcolor="FFFF0000" itemfontid="Xioa_5" height="22" bkcolor="FFF0F0F0"/>  
+	    	 </VerticalLayout>    	
+	    </VerticalLayout>      	
+	   
+		<VerticalLayout bkcolor="00007F7F" bordersize="1,1,1,1" bordercolor="#00000000" height="50"  groupboxstyle="xp_style_groupbox" groupboxtext=""  > 	
+
+		   
+			<HorizontalLayout height="45" padding="10,10,0,0" >  
+				
+				<CheckBox padding="0,10,0,0" name="ui_check_ITC_and_CTC" style="xp_style_radio_Xioa"  text="下达至联锁和区控" width="150"fontid="Xioa_5"/>
+				
+				<CheckBox padding="0,10,0,0" name="ui_check_ITC" style="xp_style_radio_Xioa"  text="下达至联锁" width="120" fontid="Xioa_5"/>
+				
+				<CheckBox padding="0,10,0,0" name="ui_check_CTC" style="xp_style_radio_Xioa"  text="下达至区控" width="120"  fontid="Xioa_5"/>
+				
+				<HorizontalLayout>
+					<Button name="ui_btn_GLB_Compare" enabled="false" text="公里标对照表" style="s1_style_btn_确认2" width="100" float="true" float8="5,100,-5" fontid="Xioa_5"/>	              	                
+				</HorizontalLayout > 
+			</HorizontalLayout >  					
+								
+		</VerticalLayout >	
+
+		<!-- 第一组 -->
+		<VerticalLayout height="200"> 	
+			<HorizontalLayout>
+				<HorizontalLayout width="600" inset="10,10,10,10" bordersize="1,1,1,1" bordercolor="#00000000" groupboxstyle="xp_style_groupbox" groupboxtext=""  > 
+					<VerticalLayout> 	
+						<Label name="ui_combo_label" text="限速数值" textpadding="0,0,0,0" textcolor="FF000000" fontid="Xioa_5"  width="70" height="30"/>     			          
+						<Combo name="ui_combo_value" style="xp_style_combo" text="D0104"  width="150" enabled="true"   itemfontid="Xioa_5" bkcolor="FFF0F0F0"/> 
+					</VerticalLayout >  
+					
+					<VerticalLayout padding="0,10,0,0" inset="10,10,10,0" bkcolor="00007F7F" bordersize="1,1,1,1" bordercolor="#00000000" groupboxstyle="xp_style_groupbox" groupboxtext="起点"  > 	
+						<Label name="ui_combo_label" text="区段" textpadding="0,0,0,0" textcolor="FF000000" fontid="Xioa_5"  height="30"/>     			          
+							<Edit name="ui_edit_track_start" visible="true" style="s1_style_edit_编辑框1" text=""  height="22" width="0" bkcolor="FFFFFFFF" enabled="false" />	
+						<Combo name="ui_combo_track_start" visible="false" enabled="false" style="xp_style_combo" text="D0104"  width="100" enabled="true"   itemfontid="Xioa_5" bkcolor="FFF0F0F0"/> 
+						<Label  text="公里标" textpadding="0,0,0,0" textcolor="FF000000" fontid="Xioa_5"  height="30"/>     			          
+		   				<Edit name="ui_edit_GLB_start" style="s1_style_edit_编辑框1" text=""  height="22" width="0" bkcolor="FFFFFFFF" readonly="true"/>	
+					</VerticalLayout > 	
+					
+					<VerticalLayout padding="0,10,0,0" inset="10,10,10,0" bkcolor="00007F7F" bordersize="1,1,1,1" bordercolor="#00000000" groupboxstyle="xp_style_groupbox" groupboxtext="终点"  > 	
+						<Label name="ui_combo_label" text="区段" textpadding="0,0,0,0" textcolor="FF000000" fontid="Xioa_5"  height="30"/>     			          
+		   					<Edit name="ui_edit_track_end" visible="true" style="s1_style_edit_编辑框1" text=""  height="22" width="0" bkcolor="FFFFFFFF" enabled="false" />	
+						<Combo name="ui_combo_track_end" visible="false" enabled="false" style="xp_style_combo" text="D0104"  width="100" enabled="true"   itemfontid="Xioa_5" bkcolor="FFF0F0F0"/> 
+						<Label  text="公里标" textpadding="0,0,0,0" textcolor="FF000000" fontid="Xioa_5"  height="30"/>     			          
+		   				<Edit name="ui_edit_GLB_end" style="s1_style_edit_编辑框1" text=""  height="22" width="0" bkcolor="FFFFFFFF" readonly="true"/>	
+					</VerticalLayout >
+					
+					<VerticalLayout width="100" inset="10,10,10,10"> 	
+						<Button name="ui_btn_look" text="查看设备" style="s1_style_btn_确认2" width="74" />	              	                
+						<Button padding="0,10,0,0" name="ui_btn_first" text="首次确认" style="s1_style_btn_确认2" width="74" />	              	                
+					</VerticalLayout >
+				</HorizontalLayout >
+				<HorizontalLayout inset="10,20,10,10" bordersize="1,1,1,1" bordercolor="#00000000" groupboxstyle="xp_style_groupbox" groupboxtext="设备列表"  > 
+					<RichEdit name="ui_rich_text" textcolor="#FF000000"  inset="2,2,2,2" bkcolor="#FFC8C8C8"  fontid="Xioa_5"  textpadding="5,5,5,5" text=""  multiline="true" vscrollbar="true" fixedvscrollbar="true"  autovscroll="true" enabled="true"  readonly="true" wantreturn="true" wantctrlreturn="true" menu="true" />		
+				</HorizontalLayout >
+			</HorizontalLayout >
+		</VerticalLayout > 	
+				
+		<!-- 第二组 -->
+		<VerticalLayout height="200"> 	
+			<HorizontalLayout>
+				<HorizontalLayout width="600" inset="10,10,10,10" bordersize="1,1,1,1" bordercolor="#00000000" groupboxstyle="xp_style_groupbox" groupboxtext=""  > 
+					<VerticalLayout> 	
+						<Label name="ui_combo_label2" text="限速数值" textpadding="0,0,0,0" textcolor="FF000000" fontid="Xioa_5"  width="70" height="30"/>     			          
+						<Combo name="ui_combo_value2" style="xp_style_combo" text="D0104"  width="150" enabled="true"   itemfontid="Xioa_5" bkcolor="FFF0F0F0"/> 
+					</VerticalLayout >  
+					
+					<VerticalLayout padding="0,10,0,0" inset="10,10,10,0" bkcolor="00007F7F" bordersize="1,1,1,1" bordercolor="#00000000" groupboxstyle="xp_style_groupbox" groupboxtext="起点"  > 	
+						<Label name="ui_combo_label2" text="区段" textpadding="0,0,0,0" textcolor="FF000000" fontid="Xioa_5"  height="30"/>     			          
+							<Edit name="ui_edit_track_start2" visible="true" style="s1_style_edit_编辑框1" text=""  height="22" width="0" bkcolor="FFFFFFFF" enabled="false" />	
+						<Combo name="ui_combo_track_start2" visible="false" style="xp_style_combo" text="D0104"  width="100" enabled="true"   itemfontid="Xioa_5" bkcolor="FFF0F0F0"/> 
+						<Label  text="公里标" textpadding="0,0,0,0" textcolor="FF000000" fontid="Xioa_5"  height="30"/>     			          
+		   				<Edit name="ui_edit_GLB_start2" style="s1_style_edit_编辑框1" text=""  height="22" width="0" bkcolor="FFFFFFFF" readonly="true"/>	
+					</VerticalLayout > 	
+					
+					<VerticalLayout padding="0,10,0,0" inset="10,10,10,0" bkcolor="00007F7F" bordersize="1,1,1,1" bordercolor="#00000000" groupboxstyle="xp_style_groupbox" groupboxtext="终点"  > 	
+						<Label name="ui_combo_label2" text="区段" textpadding="0,0,0,0" textcolor="FF000000" fontid="Xioa_5"  height="30"/>     			          
+		   					<Edit name="ui_edit_track_end2" visible="true" style="s1_style_edit_编辑框1" text=""  height="22" width="0" bkcolor="FFFFFFFF" enabled="false" />	
+						<Combo name="ui_combo_track_end2"visible="false" style="xp_style_combo" text="D0104"  width="100" enabled="true"   itemfontid="Xioa_5" bkcolor="FFF0F0F0"/> 
+						<Label  text="公里标" textpadding="0,0,0,0" textcolor="FF000000" fontid="Xioa_5"  height="30"/>     			          
+		   				<Edit name="ui_edit_GLB_end2" style="s1_style_edit_编辑框1" text=""  height="22" width="0" bkcolor="FFFFFFFF" readonly="true"/>	
+					</VerticalLayout >
+					
+					<VerticalLayout width="100" inset="10,10,10,10"> 	
+						<Button name="ui_btn_look2" text="查看设备" style="s1_style_btn_确认2" width="74" />	              	                
+						<Button padding="0,10,0,0" name="ui_btn_ok" text="确认发送" style="s1_style_btn_确认2" width="74" />	              	                
+					</VerticalLayout >
+				</HorizontalLayout >
+				<HorizontalLayout inset="10,20,10,10" bordersize="1,1,1,1" bordercolor="#00000000" groupboxstyle="xp_style_groupbox" groupboxtext="设备列表"  > 
+					<RichEdit name="ui_rich_text2" textcolor="#FF000000"  inset="2,2,2,2" bkcolor="#FFC8C8C8"  fontid="Xioa_5"  textpadding="5,5,5,5" text=""  multiline="true" vscrollbar="true" fixedvscrollbar="true" autovscroll="true" enabled="true"  readonly="true" wantreturn="true" wantctrlreturn="true" menu="true" />		
+				</HorizontalLayout >
+			</HorizontalLayout >
+		</VerticalLayout > 	
+
+		<VerticalLayout  height="100" inset="20,9,5,9" >   
+			<!-- 操作提示 -->
+			<HorizontalLayout >  
+				<Label name="ui_label_opr_tip" text="操作提示" textpadding="0,0,10,0" textcolor="ff000001" align="left" valign="vcenter" fontid="Xioa_5"  width="70" height="20" />        
+	           	<Edit name="ui_edit_opr_tip"   text="请下达首次确认命令"  width="620" height="25" enabled="true" readonly="true"/>
+				<Button name="ui_btn_stop" padding="10,0,0,0" text="中止" style="s1_style_btn_确认2" width="74" enabled="false"/>	              	                
+		   </HorizontalLayout  >
+			
+			<!-- 操作状态 -->
+			<HorizontalLayout >  
+				<Label name="ui_label_opr_state" text="操作状态" textpadding="0,0,10,0" textcolor="ff000001" align="left" valign="vcenter" fontid="Xioa_5"  width="70" height="20" />        
+	           	<Edit name="ui_edit_opr_state"   text=""  width="700" height="25" enabled="true" readonly="true"/>
+	        </HorizontalLayout  >
+    	</VerticalLayout  > 
+		
+
+		<HorizontalLayout  height="42" inset="10,9,5,0" visible = "false">   
+
+			<HorizontalLayout >  
+	           	<HorizontalLayout  >  
+	           		<Label name="ui_label_timer" text="倒计时" textpadding="0,0,10,0" textcolor="FF000001" align="left" valign="vcenter" fontid="宋体_14"  width="56" />        
+	           		<Edit name="ui_edit_timer" style="s1_style_edit_编辑框1" text="17"  width="42" enabled="true" />					
+	           	</HorizontalLayout  >      	
+	            <Button name="okbtn" text="确认"  style="s1_style_btn_确认2" width="64" />
+	            <Control width="24"/>
+	        </HorizontalLayout  >
+            <Button name="closebtn" text="取消" style="s1_style_btn_确认2" width="64" />	                
+    	</HorizontalLayout  >         
+
+
+	</VerticalLayout>
+</Window>

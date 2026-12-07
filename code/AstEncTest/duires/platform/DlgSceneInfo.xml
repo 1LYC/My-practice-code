@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="500,400" caption="0,0,0,28" sizebox="4,4,4,4" roundcorner="0,0" alpha1="230" >  
+	
+
+	<Include source="platform\PlatformStyle.xml" />   
+    <Include source="xml\scrollbar.xml" />   
+    <VerticalLayout bkcolor="FFE8EBEC" name="ui_frame" bordersize="1,1,1,1" bordercolor="#ff7b7b7b" bkimage1="file='skin\platform\bk3.png'" padding="0,2,0,0" >	   			
+		<Include source="platform\PlatTitle.xml" />              
+
+        <VerticalLayout bordersize="2,0,2,2" bordercolor="00FFFFFF" inset="2,2,2,2" bkimage="file='skin\win\winbord.png' corner='2,2,2,2'"> 	
+ 
+
+ 			<Label style="label_edit" name="ui_label_emer" align="center" valign="vcenter" textcolor="FF0000FF" fontid="wryh_24" height="60"   />
+
+
+ 			<Control height="2" bkimage="file='skin\line\vl2.png'  " width="0"  />
+			
+		  	<VerticalLayout name="ui_vert_com" inset="0,0,30,0" >		  		
+
+		  	
+		  	</VerticalLayout>
+    	
+    	</VerticalLayout>		
+
+
+    	<HorizontalLayout height="60" > 			
+				<Button name="okbtn"  text="确定" style="btn_round_rect" width="60" font="5" float="true" float8="0,-60,0" height="24" />			
+				<Button name="closebtn"  text="取消" style="btn_round_rect" width="60" font="5" float="true" float8="0,60,0" height="24"/>		
+			</HorizontalLayout  >		
+
+	</VerticalLayout>
+</Window>

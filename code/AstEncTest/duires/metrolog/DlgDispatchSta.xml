@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"  ?>
+<Window size="1024,768" caption="0,0,0,30">
+	<Font name="微软雅黑" size="16" bold="true" />
+	<Font name="微软雅黑" size="24" bold="true" />
+	<Font name="新宋体" size="15"  />
+	<Font name="新宋体" size="12"  />
+	<Font name="新宋体" size="13" bold="true"/>    
+    <Font name="微软雅黑" size="14" bold="true" />  
+    <Font name="微软雅黑" size="16" bold="true" />    
+	
+	<Include source="xml\scrollbar1.xml" />    
+	<Include source="xml\ButtonStyle.xml" />
+	
+	<VerticalLayout name="ui_frame" bkcolor="FF687CCD" inset="1,1,1,1">
+		<VerticalLayout bkcolor="FF283C9D">
+			<Include source="xml\FrameTitle.xml" />
+			<VerticalLayout bkcolor="FFFFFFFF">
+				<VerticalLayout height="50">
+					<HorizontalLayout height="25" padding="0,10,0,0">
+						<Control />
+						<Edit name="" align="center" width="40" font="2" />
+						<Label align="center" width="20" text="年" font="0" textcolor="FF000000" />
+						<Edit name="" align="center" width="30" font="2" />
+						<Label align="center" width="20" text="月" font="0" textcolor="FF000000" />
+						<Edit name="" align="center" width="30" font="2" />
+						<Label align="center" width="20" text="日" font="0" textcolor="FF000000" />
+						<Edit name="" align="center" width="30" font="2" />
+						<Label align="center" width="20" text="时" font="0" textcolor="FF000000" />
+						<Edit name="" align="center" width="30" font="2" />
+						<Label align="center" width="20" text="分" font="0" textcolor="FF000000" />
+					</HorizontalLayout>
+				</VerticalLayout>
+				
+				<HorizontalLayout height="100" bordersize="1,1,1,1" bordercolor="FF000000">
+					<HorizontalLayout width="60" bordersize="0,0,1,0" bordercolor="FF000000">
+						<Label align="center" valign="vcenter" text="受令处所" font="0" multi="true" textcolor="FF000000" />
+					</HorizontalLayout>
+					
+					<HorizontalLayout>
+						<Edit name="" align="center" padding="0,1,0,1" font="2" />
+					</HorizontalLayout>
+					
+					<HorizontalLayout width="450" bordersize="1,0,0,1" bordercolor="FF000000">
+						<VerticalLayout bordersize="0,0,1,0" bordercolor="FF000000">
+							<HorizontalLayout bordersize="0,0,0,1" bordercolor="FF000000">
+								<Label align="center" valign="vcenter" text="行调姓名" font="0" textcolor="FF000000" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout>
+								<Edit name="" align="center" maxchar="255" padding="1,0,1,1" font="2" />
+							</HorizontalLayout>
+						</VerticalLayout>
+						
+						<VerticalLayout bordersize="0,0,1,0" bordercolor="FF000000">
+							<HorizontalLayout bordersize="0,0,0,1" bordercolor="FF000000">
+								<Label align="center" valign="vcenter" text="复诵人" font="0" textcolor="FF000000" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout>
+								<Edit name="" align="center" padding="0,0,1,1" font="2" />
+							</HorizontalLayout>
+						</VerticalLayout>
+						
+						<VerticalLayout>
+							<HorizontalLayout bordersize="0,0,0,1" bordercolor="FF000000">
+								<Label align="center" valign="vcenter" text="命令号码" font="0" textcolor="FF000000" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout>
+								<Edit name="" align="center" padding="0,0,1,1" font="2" />
+							</HorizontalLayout>
+						</VerticalLayout>
+					</HorizontalLayout>
+				</HorizontalLayout>
+				
+				<HorizontalLayout bordersize="1,0,1,1" bordercolor="FF000000">
+					<HorizontalLayout width="60" bordersize="0,0,1,0" bordercolor="FF000000">
+						<Label align="center" valign="vcenter" text="命令内容" font="0" multi="true" textcolor="FF000000" />
+					</HorizontalLayout>
+					
+					<HorizontalLayout inset="5,5,5,5">
+						<RichEdit name="" padding="0,0,1,1" font="2" />
+					</HorizontalLayout>
+				</HorizontalLayout>
+				
+				<HorizontalLayout height="35">
+					<Control />
+					<Button name="ui_btn_ok"  text="提交" style="blue_round_button" width="100" font="0" />
+					<Control />
+					<Button name="ui_btn_close"  text="取消" style="blue_round_button" width="100" font="0" />
+					<Control />
+				</HorizontalLayout>
+			</VerticalLayout>
+			
+		</VerticalLayout>
+	</VerticalLayout>
+</Window>

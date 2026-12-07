@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window >  
+	
+
+    <OccUI_CMD_List name="OccUI_CMD_List" inset="5,5,5,0" height="132" bkcolor="00222222"  >
+      
+
+
+        <List name="ui_list" style="xp_style_list" height="0" bkcolor="FFF0F0F0" inset="5,5,0,0" itemselectedtextcolor="FFFFFFFF" itemselectedbkcolor="FF0371E6" bkcolor="0"  itembkcolor="0" itemlinecolor="0" itemcheckimgsize="13,13" itemfontid="宋体_14">
+            <ListHeader >
+                <ListHeaderItem text="选择" width="64"  />
+                <ListHeaderItem text="进路名" width="" />     
+                <ListHeaderItem text="" width="10" />   
+            </ListHeader>
+        </List>      
+
+
+
+    </OccUI_CMD_List>       
+
+
+</Window>

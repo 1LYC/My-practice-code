@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window>
+  <ItemBook height="50" >
+	<HorizontalLayout name="HITEM" bordersize="0,0,0,1" bordercolor="FF000000">
+		<HorizontalLayout name="item0" bordersize="0,0,1,0" bordercolor="FF000000">
+			<Control width="25"/>
+			<Edit name="" align="center" width="40" font="2" padding="1,1,1,1" />
+			<Label align="center" width="15" text="时" font="2" textcolor="FF000000" />
+			<Edit name="" align="center" width="40" font="2" padding="1,1,1,1" />
+			<Label align="center" width="15" text="分" font="2" textcolor="FF000000" />
+			<Control />
+		</HorizontalLayout>
+		<HorizontalLayout name="item1" bordersize="0,0,1,0" bordercolor="FF000000">
+			<Edit name="itemText1"  align="center" font="2"  padding="2,0,1,1" />
+		</HorizontalLayout>
+		<HorizontalLayout name="item2" bordersize="0,0,1,0" bordercolor="FF000000">
+			<Edit name="itemText2"  align="center" font="2"  padding="0,0,1,1" />
+		</HorizontalLayout>
+		<HorizontalLayout name="item3" bordersize="0,0,1,0" bordercolor="FF000000">
+			<Edit name="itemText3"  align="center" font="2"  padding="0,0,1,1" />
+		</HorizontalLayout>
+		<HorizontalLayout name="item4" bordersize="0,0,1,0" bordercolor="FF000000">
+			<Edit name="itemText4"  align="center" font="2"  padding="0,0,1,1" />
+		</HorizontalLayout>
+		<HorizontalLayout name="item5" bordersize="0,0,1,0" bordercolor="FF000000">
+			<Edit name="itemText5"  align="center" font="2"  padding="0,0,1,1" />
+		</HorizontalLayout>
+		<HorizontalLayout name="item6" bordersize="0,0,1,0" bordercolor="FF000000">
+			<Edit name="itemText6"  align="center" font="2"  padding="0,0,1,1" />
+		</HorizontalLayout>
+		<HorizontalLayout name="item7" bordersize="0,0,1,0" bordercolor="FF000000">
+			<Edit name="itemText7"  align="center" font="2"  padding="0,0,1,1" />
+		</HorizontalLayout>
+	</HorizontalLayout>
+  </ItemBook>
+</Window>

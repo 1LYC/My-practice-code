@@ -1,0 +1,69 @@
+﻿<?xml version="1.0" encoding="utf-8"  ?>
+<Window size="240,160" caption="0,0,0,400" sizebox="4,4,4,4" roundcorner="0,0" alpha="240"  >
+    <Font name="新宋体" size="10" />    
+    <Font name="新宋体" size="11" />    
+    <Font name="新宋体" size="12" />   
+    <Font name="新宋体" size="12" />      
+    <Font name="微软雅黑" size="15"  />    
+	<Font name="微软雅黑" size="18" bold="true" />  
+	<Font name="微软雅黑" size="28" bold="true" />  
+	<Font name="微软雅黑" size="36" bold="true" />     
+	<Font name="微软雅黑" size="12" bold="true" />     
+	
+    <Include source="xml\scrollbar1.xml" />    
+	<Include source="xml\ButtonStyle.xml" />       	
+	<VerticalLayout name="ui_frame" bkcolor="FFFF0000" borderround="0,0" inset="1,1,1,1" keyboard="true" >		
+		<VerticalLayout bkcolor="FF000000"  >	
+			<HorizontalLayout name="ui_hori_head" height="48">
+				<VerticalLayout width="60" bkcolor="ffff0000">				
+
+					<Label name="ui_label_1" align="center" valign="vcenter" text="设置" textcolor="#FFFFFFFF" font="5"/>
+					<Label name="ui_label_2" align="center" valign="vcenter" text="故障" textcolor="#FFFFFFFF" font="5"/>
+				</VerticalLayout >		
+				<VerticalLayout  >	
+					<HorizontalLayout>						
+					</HorizontalLayout>	
+					<Label name="ui_label_device" align="center" valign="vcenter" height="24" text="设置站台故障" textcolor="#FFFFFFFF" font="4"/>
+					<HorizontalLayout>
+					</HorizontalLayout>	
+				</VerticalLayout  >	
+			</HorizontalLayout >						
+			<VerticalLayout inset="1,0,1,1">					
+				<HorizontalLayout width="0" height="32" name="ui_hori_1" >
+					<Button name="ui_btn_fault"  text="绿灯灯丝断丝可重开" style="button_normal_menu"  height="32" textcolor="ff000000" font="4"/>							
+				</HorizontalLayout >	
+				<HorizontalLayout width="0" height="32" name="ui_hori_2" >
+					<Button name="ui_btn_fault"  text="绿灯灯丝断丝可重开" style="button_normal_menu"  height="32" textcolor="ff000000" font="4"/>							
+				</HorizontalLayout >	
+				<HorizontalLayout width="0" height="32" name="ui_hori_3" >
+					<Button name="ui_btn_fault"  text="绿灯灯丝断丝可重开" style="button_normal_menu"  height="32" textcolor="ff000000" font="4"/>							
+				</HorizontalLayout >	
+				<HorizontalLayout width="0" height="32" name="ui_hori_4" >
+					<Button name="ui_btn_fault"  text="绿灯灯丝断丝可重开" style="button_normal_menu"  height="32" textcolor="ff000000" font="4"/>							
+				</HorizontalLayout >	
+				<HorizontalLayout width="0" height="32" name="ui_hori_5" >
+					<Button name="ui_btn_fault"  text="绿灯灯丝断丝可重开" style="button_normal_menu"  height="32" textcolor="ff000000" font="4"/>							
+				</HorizontalLayout >					
+				<HorizontalLayout width="0" height="32" name="ui_hori_6" >
+					<Button name="ui_btn_fault"  text="绿灯灯丝断丝可重开" style="button_normal_menu"  height="32" textcolor="ff000000" font="4"/>							
+				</HorizontalLayout >	
+				<HorizontalLayout width="0" height="32" name="ui_hori_7" >
+					<Button name="ui_btn_fault"  text="绿灯灯丝断丝可重开" style="button_normal_menu"  height="32" textcolor="ff000000" font="4"/>							
+				</HorizontalLayout >	
+				<HorizontalLayout width="0" height="32" name="ui_hori_8" >
+					<Button name="ui_btn_fault"  text="绿灯灯丝断丝可重开" style="button_normal_menu"  height="32" textcolor="ff000000" font="4"/>							
+				</HorizontalLayout >	
+				<HorizontalLayout width="0" height="32" name="ui_hori_9" >
+					<Button name="ui_btn_fault"  text="绿灯灯丝断丝可重开" style="button_normal_menu"  height="32" textcolor="ff000000" font="4"/>							
+				</HorizontalLayout >	
+				<HorizontalLayout width="0" height="32" name="ui_hori_10" >
+					<Button name="ui_btn_fault"  text="绿灯灯丝断丝可重开" style="button_normal_menu"  height="32" textcolor="ff000000" font="4"/>							
+				</HorizontalLayout >							
+				<HorizontalLayout width="0" height="32" name="ui_hori_11" >
+					<Button name="ui_btn_fault"  text="绿灯灯丝断丝可重开" style="button_normal_menu"  height="32" textcolor="ff000000" font="4"/>							
+				</HorizontalLayout >		
+				<Control />					
+			</VerticalLayout>	
+		</VerticalLayout>
+	</VerticalLayout>
+</Window>

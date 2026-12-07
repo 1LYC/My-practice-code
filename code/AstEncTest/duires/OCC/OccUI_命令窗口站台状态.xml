@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="430,300" caption="0,0,0,48" roundcorner="0,0" >  
+	
+
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\scrollbar.xml" />    
+	<Include source="xml\S1Control.xml" />   
+
+    <VerticalLayout bkcolor="FFE8EBEC" name="ui_frame" bordersize="1,1,1,1" bordercolor="#ff7b7b7b">
+    	
+		<Include source="occ\OccUI_CmdTitle.xml" />             	
+		
+
+		  <VerticalLayout>
+		
+			<List name="ui_list_info" inset="1,1,1,1" vscrollbar="true" itemcheckimgsize="14,14" itemtextpadding="5,0,0,0" hscrollbar="true" bkcolor="FFFFFFFF" bordersize="1" bordercolor="FF828790"  itembkcolor="FFFFFFFF" itemhotbkcolor="FFD9EBF9" itemlinecolor="ffE5E5E5" itemtextstyle="center" vscrollbarstyle="VScrollBarS1" hscrollbarstyle="HScrollBarS1">   
+
+	            <ListHeader menu="true" style="style_list_header_3" bordersize="0"  height="24" >    
+	                <ListHeaderItem text="车站"  width="0" style="style_listheader_s1" />    	                	
+	                <ListHeaderItem text="站台"  width="0" style="style_listheader_s1" />
+	                <ListHeaderItem text="上行方向"  width="0"  style="style_listheader_s1" />      
+	                <ListHeaderItem text="下行方向"  width="0"  style="style_listheader_s1" />			
+	            </ListHeader>
+	        </List>   
+        </VerticalLayout>
+		
+
+		<HorizontalLayout height="48">
+    		 <Button name="okbtn" text="退出"  style="s1_style_btn_确认1" float="true"  float8="0,0,0"/>
+    	</HorizontalLayout>	
+
+
+	</VerticalLayout>
+</Window>

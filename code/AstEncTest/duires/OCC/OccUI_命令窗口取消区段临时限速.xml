@@ -1,0 +1,78 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="312,358" caption="0,0,0,48" roundcorner="0,0" bktrans="false">
+	
+
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\scrollbar.xml" />    
+	<Include source="xml\S1Control.xml" />   
+
+    <VerticalLayout bkcolor="00F0F0F0" name="ui_frame" bordersize="1" bordercolor="ff000000" inset="1,1,1,1">
+    	
+		 <VerticalLayout height="28" bkcolor="FFFFFFFF" >               
+	        <Label name="title" text="设置进路" textpadding="3,0,0,0" textcolor="FF000000" align="left" valign="vcenter" fontid="wryh_12"  /> 
+	     </VerticalLayout>      
+		<VerticalLayout bkcolor="FFF0F0F0" > 
+
+			<VerticalLayout inset="5,20,2,0" bkcolor="00007F7F" bordersize="1,1,1,1" bordercolor="#00000000" height="0"  groupboxstyle="xp_style_groupbox" groupboxtext="准备"  > 	
+		       
+					<HorizontalLayout height="24"  >  
+						<Label align="center" valign="vcenter" textpadding="0,0,0,0" text="设置对象：" textcolor="#FF222222" fontid="wryh_14" autow="true" padding="0,0,5,0"/>		
+
+						<CheckBox name="ui_check_cbtc" style="xp_style_check"  text="CBTC限速" width="90"/>	
+
+						<Control width="10"/>  
+						<CheckBox name="ui_check_itc" style="xp_style_check"  text="后备限速" width="90"/>	
+
+					</HorizontalLayout >  	
+
+
+					<HorizontalLayout height="50"  > 
+
+						<VerticalLayout bkcolor="00007F7F" bordersize="1,1,1,1" bordercolor="#00000000" height="0"  groupboxstyle="xp_style_groupbox" groupboxtext="起点"  > 	
+							<Edit name="ui_edit_cr" text="8010"  style="s1_style_edit_编辑框1" enabled="false" float="true" float8="0,0,8" width="120" height="24" />			
+		       			</VerticalLayout > 		
+		       			 <Control width="10"/>  
+
+		       			<VerticalLayout bkcolor="00007F7F" bordersize="1,1,1,1" bordercolor="#00000000" height="0"  groupboxstyle="xp_style_groupbox" groupboxtext="终点"  > 	
+		       				<Edit name="ui_edit_cr" text="8010"  style="s1_style_edit_编辑框1" enabled="false" float="true" float8="0,0,8" width="120" height="24" />			
+		       			</VerticalLayout > 		
+
+					</HorizontalLayout >  		
+
+					<HorizontalLayout  > 
+						 <Button name="ui_btn_look" text="查看设备"  style="s1_style_btn_确认2" width="100" float="true" float8="5,0,0" />
+					</HorizontalLayout  > 	
+
+			</VerticalLayout > 		
+			<VerticalLayout inset="5,20,2,0" bkcolor="00007F7F" bordersize="1,1,1,1" bordercolor="#00000000" height="0"  groupboxstyle="xp_style_groupbox" groupboxtext="状态"  > 	
+
+
+							 
+			   <RichEdit name="ui_rich_text" textcolor="#FF000000"  inset="2,2,2,2"  bordersize="0,0" fontid="楷体_14"  textpadding="5,5,5,5" text="操作命令：&lt;远程紧急制动缓解&gt;操作设备：01"  multiline="true" vscrollbar="true" fixedvscrollbar="true" vscrollbarstyle="VScrollBarS1" autovscroll="true" hscrollbar="true" fixedhscrollbar="true" hscrollbarstyle="HScrollBarS1"  enabled="true"  readonly="true" wantreturn="true" wantctrlreturn="true" menu="true"  bkimage="file='skin\win\winbord.png' corner='2,2,2,2'"   />		
+
+
+
+					
+
+			</VerticalLayout > 			
+
+
+
+			<HorizontalLayout  height="42" inset="10,9,5,9" >   
+				
+		         <Control width="0"/>   	    	
+	            <Button name="okbtn" text="确认"  style="s1_style_btn_确认2" width="64" />
+	            <Control width="74"/>
+            	<Button name="closebtn" text="取消" style="s1_style_btn_确认2" width="64" />	                
+	    	</HorizontalLayout  >       
+
+
+
+		</VerticalLayout>  	  	
+		
+
+	</VerticalLayout>
+
+
+
+</Window>

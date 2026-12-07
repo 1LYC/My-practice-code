@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="350,200" caption="0,0,0,28" roundcorner="4,4" dropenable="false" >
+    <Font name="微软雅黑" size="13" />    
+    <Font name="微软雅黑" size="16" bold="true" />    
+    <Font name="宋体" size="13" bold="true" />
+    <Font name="宋体" size="12" bold="true" />
+    <Font name="宋体" size="12" />
+    <Font name="宋体" size="14" bold="true" />
+    <Font name="宋体" size="22" bold="true" italic="true"/>
+	<Font name="宋体" size="22" bold="true" />
+    <Font name="宋体" size="12" />
+
+    <Include source="ATSHelper\ATSHelperStyle.xml" />   
+    <Include source="ATSHelper\scrollbar.xml" />   
+    <VerticalLayout name="ui_frame" bkcolor="#ff0051A2"  bkcolor3="#FFBCD5EC"   inset="2,2,2,2" bkimage="res='skin\bk\leftdn\左下背景.png' corner='30,0,0,0'" >
+		<Include source="ATSHelper\FrameTitle.xml" />  
+
+		<TabLayout name="ui_tab" selected="0">
+
+			<VerticalLayout bkcolor="#FFE6E6DC" >
+				<Control />
+
+
+				<HorizontalLayout enabled="true" height="22">
+					<Control />			
+					<Text align="center"  valign="vcenter" text="分  组:" width="60" textcolor="#FF000000" font="5"/>
+					<Combo name="ui_comb_group"   tooltip=""  droptype="droplist" textpadding="4,1,1,1"  style="style_combo" width="200" />	
+					<Control />
+				</HorizontalLayout>
+				<Control height="10" />
+				
+				<HorizontalLayout enabled="true" height="22">
+					<Control />			
+					<Text align="center"  valign="vcenter" text="岗  位:" width="60" textcolor="#FF000000" font="5"/>
+					<Combo name="ui_comb_role"   tooltip=""  droptype="droplist" textpadding="4,1,1,1"  style="style_combo" width="200" />	
+					<Control />
+				</HorizontalLayout>
+				<VerticalLayout>
+					<Label name="ui_label_error" align="center" valign="vcenter" textcolor="ffff0000" />
+				</VerticalLayout>	
+				<VerticalLayout height="48" >					
+
+					<Button name="okbtn" float="true" float8="0,-50,0" style="style_button_send_text" width="80" height="24" text="确定" />
+
+
+
+					<Button name="closebtn" float="true" float8="0,50,0" style="style_button_send_text" width="80" height="24" text="关闭" />
+
+				</VerticalLayout>	
+
+			</VerticalLayout >		
+
+			<VerticalLayout bkcolor="#FFE6E6DC" >				
+				<HorizontalLayout >
+					<GifAnim bkimage="ATSHelper\skin\load\01.gif" width="32" height="32" float="true" float8="0,0,0" />
+				</HorizontalLayout>				
+				<VerticalLayout height="48" >		
+					<Button name="ui_btn_undo" float="true" float8="0,0,0" style="style_button_send_text" width="80" height="24" text="取消" />
+				</VerticalLayout>	
+			</VerticalLayout >		
+
+		</TabLayout>	
+	</VerticalLayout>
+</Window>

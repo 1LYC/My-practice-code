@@ -1,0 +1,374 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ButonStyle>	
+
+
+
+	<Style name="style_list_header_1" value="test=&quot;0
+	&quot; height=&quot;24	
+	&quot; menu=&quot;false	
+	&quot; bkcolor=&quot;FF7B7B7B
+	&quot; bkcolor2=&quot;FF282923		
+	&quot;" />		
+
+	<Style name="style_list_header_2" value="test=&quot;0
+	&quot; height=&quot;24	
+	&quot; menu=&quot;false	
+	&quot; bkcolor=&quot;0
+	&quot; bkimage=&quot;file='skin\control\ToolBar_BBkgnd.png' source='264,0,330,72' corner='4,4,4,4'
+	&quot;" />		
+
+	<Style name="style_list_header_3" value="test=&quot;0
+	&quot; height=&quot;24	
+	&quot; menu=&quot;false	
+	&quot; bkcolor=&quot;0
+	&quot; bkimage=&quot;file='skin\control\ToolBar_BBkgnd.png1' source='264,0,330,72' corner='4,4,4,4'
+	&quot;" />		
+
+	<Style name="xp_style_groupbox" value="test=&quot;0
+	&quot; groupbox=&quot;true	
+	&quot; groupboxsize=&quot;2,18,2,2	
+	&quot; groupboxwidth=&quot;1
+	&quot; groupboxpos8=&quot;0,0,0		
+	&quot; groupboxfontid=&quot;宋体_14
+	&quot; groupboxcolor=&quot;FFCCCCCC
+	&quot; groupboxtextpadding=&quot;7,0,0,0
+	&quot; groupboxtextcolor=&quot;ff000000
+	&quot; groupboxtextbkcolor=&quot;ffF0F0F0
+	&quot; groupboxinset=&quot;0,0,0,0	
+	&quot; groupboxbkimage=&quot;file='skin\win\grpbord.png' corner='2,2,2,2'			
+	&quot;" />		
+
+	<Style name="xp_style_groupboxXioa" value="test=&quot;0
+	&quot; groupbox=&quot;true	
+	&quot; groupboxsize=&quot;2,18,2,2	
+	&quot; groupboxwidth=&quot;1
+	&quot; groupboxpos8=&quot;0,0,0		
+	&quot; groupboxfontid=&quot;Xioa_5
+	&quot; groupboxcolor=&quot;FFCCCCCC
+	&quot; groupboxtextpadding=&quot;7,0,0,0
+	&quot; groupboxtextcolor=&quot;ff000000
+	&quot; groupboxtextbkcolor=&quot;ffF0F0F0
+	&quot; groupboxinset=&quot;0,0,0,0	
+	&quot; groupboxbkimage=&quot;file='skin\win\grpbord.png' corner='2,2,2,2'			
+	&quot;" />		
+
+	<Style name="style_list_route" value="test=&quot;0
+	&quot; align=&quot;vcenter
+	&quot; valign=&quot;vcenter
+	&quot; textcolor=&quot;FF000000
+	&quot; font=&quot;3
+	&quot; header=&quot;false
+	&quot; vscrollbar=&quot;true
+	&quot; hscrollbar=&quot;true
+	&quot; bordersize=&quot;1
+	&quot; bordercolor=&quot;FFBAC0C5			
+	&quot; bkcolor=&quot;FF232323
+	&quot; itemtextstyle=&quot;center
+	&quot; itemtextcolor=&quot;FFFFFFFF
+	&quot; itempushedbkcolor=&quot;EE7B7B7B
+	&quot; itemselectedbkcolor=&quot;FF000000				
+	&quot; itemhotbkcolor=&quot;EE7B7B7B	
+	&quot; itemhottextcolor=&quot;FFFFFFFF	
+	&quot; itemselectedtextcolor=&quot;FFFFFFFF			
+	&quot;" />		
+
+	<!-- lyc新增list -->
+	<Style name="style_list_routeXioa" value="test=&quot;0
+	&quot; align=&quot;left
+	&quot; valign=&quot;vcenter
+	&quot; textcolor=&quot;FF000000
+	&quot; font=&quot;Xioa_8
+	&quot; header=&quot;true
+	&quot; vscrollbar=&quot;true
+	&quot; hscrollbar=&quot;true
+	&quot; bordersize=&quot;1
+	&quot; bordercolor=&quot;FF000000			
+	&quot; bkcolor=&quot;FFFFFFFF
+	&quot; itemtextstyle=&quot;left
+	&quot; itemtextcolor=&quot;FF000000
+	&quot; itempushedbkcolor=&quot;FF0371E6
+	&quot; itemselectedbkcolor=&quot;FF0371E6		
+	&quot; itemhotbkcolor=&quot;FFD9EBF9	
+	&quot; itemhottextcolor=&quot;FF000000
+	&quot; itemselectedtextcolor=&quot;FFFFFFFF
+	&quot;" />	
+
+	<!-- lyc新增list2 -->
+	<Style name="style_list_routeXioa2" value="test=&quot;0
+	&quot; align=&quot;left
+	&quot; valign=&quot;vcenter
+	&quot; textcolor=&quot;FF000000
+	&quot; font=&quot;Xioa_8
+	&quot; header=&quot;false
+	&quot; vscrollbar=&quot;true
+	&quot; hscrollbar=&quot;true
+	&quot; bordersize=&quot;1
+	&quot; bordercolor=&quot;FF000000			
+	&quot; bkcolor=&quot;FFFFFFFF
+	&quot; itemtextstyle=&quot;left
+	&quot; itemtextcolor=&quot;FF000000
+	&quot; itempushedbkcolor=&quot;FFE8E8E8
+	&quot; itemselectedbkcolor=&quot;FFE8E8E8		
+	&quot; itemhotbkcolor=&quot;FFFFFFFF	
+	&quot; itemhottextcolor=&quot;FF000000
+	&quot; itemselectedtextcolor=&quot;FF000000		
+	&quot; itemtextpadding=&quot;10,0,0,0
+	&quot;" />	
+
+	<Style name="s1_style_label_静文本1" value="test=&quot;0
+	&quot; align=&quot;center
+	&quot; valign=&quot;vcenter
+	&quot; textcolor=&quot;FF222222
+	&quot; fontid=&quot;思源黑体_15
+	&quot;" />		
+
+	<Style name="Xioa_style_label_静文本1" value="test=&quot;0
+	&quot; align=&quot;center
+	&quot; valign=&quot;vcenter
+	&quot; textcolor=&quot;FF000000
+	&quot; fontid=&quot;Xioa_5
+	&quot;" />
+
+
+	<Style name="s1_style_edit_编辑框1" value="test=&quot;0
+	&quot; align=&quot;left
+	&quot; valign=&quot;vcenter
+	&quot; textcolor=&quot;FF222222
+	&quot; fontid=&quot;思源黑体_15
+	&quot; bordersize=&quot;0
+	&quot; bkimage=&quot;file='skin\win\winbord.png' corner='2,2,2,2'
+	&quot;" />		
+
+	<!-- lyc新增 -->
+	<Style name="Xioa_style_edit_编辑框1" value="test=&quot;0
+	&quot; align=&quot;left
+	&quot; valign=&quot;vcenter
+	&quot; textcolor=&quot;FF000000
+	&quot; fontid=&quot;Xioa_5
+	&quot; bordersize=&quot;1
+	&quot;" />		
+	
+	<Style name="Xioa_style_edit_编辑框2" value="test=&quot;0
+	&quot; align=&quot;left
+	&quot; valign=&quot;vcenter
+	&quot; textcolor=&quot;FF000000
+	&quot; fontid=&quot;Xioa_5
+	&quot; bordersize=&quot;0
+	&quot;" />	
+	
+	<Style name="s1_style_btn_确认1" value="test=&quot;0
+	&quot; align=&quot;center
+	&quot; valign=&quot;vcenter
+	&quot; textcolor=&quot;FF222222
+	&quot; hottextcolor=&quot;FFffffff
+	&quot; pushedtextcolor=&quot;FFffffff		
+	&quot; textpadding=&quot;0,0,0,0
+	&quot; width=&quot;100
+	&quot; height=&quot;24
+	&quot; fontid=&quot;思源黑体_15	
+	&quot; bkcolor=&quot;FFCFCFCF
+	&quot; hotbkcolor=&quot;FF1759EE	
+	&quot; normalimage=&quot;
+	&quot; hotimage=&quot;
+	&quot; pushedimage=&quot;
+	&quot; disabledimage=&quot;
+	&quot;" />		
+
+	<Style name="s1_style_btn_确认2" value="test=&quot;0
+	&quot; width=&quot;100
+	&quot; height=&quot;24
+	&quot; bordersize=&quot;1
+	&quot; bordercolor=&quot;
+	&quot; fontid=&quot;思源黑体_15	
+	&quot; align=&quot;center
+	&quot; valign=&quot;vcenter
+	&quot; textcolor=&quot;FF222222
+	&quot; hottextcolor=&quot;FF222222
+	&quot; pushedtextcolor=&quot;FF222222		
+	&quot; textpadding=&quot;0,0,0,0	
+	&quot; bkcolor=&quot;FFCFCFCF
+	&quot; hotbkcolor=&quot;
+	&quot; hotbordercolor=&quot;FF0078D7	
+	&quot; normalimage=&quot;
+	&quot; hotimage=&quot;
+	&quot; pushedimage=&quot;
+	&quot; disabledimage=&quot;
+	&quot;" />		
+
+
+	<Style name="xp_style_radio" value="test=&quot;0
+	&quot; width=&quot;100
+	&quot; height=&quot;18
+	&quot; bordersize=&quot;0
+	&quot; bordercolor=&quot; 
+	&quot; fontid=&quot;思源黑体_15	
+	&quot; align=&quot;left
+	&quot; valign=&quot;vcenter
+	&quot; textcolor=&quot;FF222222
+	&quot; textpadding=&quot;18,0,0,0
+	&quot; normalimage=&quot;file='skin\win\radio.png' source='0,0,12,12' pos8='1,0,0,12,12'
+	&quot; hotimage=&quot;file='skin\win\radio.png' source='0,0,12,12' pos8='1,0,0,12,12'
+	&quot; disabledimage=&quot;file='skin\win\radio.png' source='0,12,12,24' pos8='1,0,0,12,12'
+	&quot; pushedimage=&quot;file='skin\win\radio.png' source='0,12,12,24' pos8='1,0,0,12,12'
+	&quot; selectedimage=&quot;file='skin\win\radio.png' source='0,24,12,36' pos8='1,0,0,12,12'
+	&quot; selectedhotimage=&quot;file='skin\win\radio.png' source='0,24,12,36' pos8='1,0,0,12,12'
+	&quot; selectedpushedimage=&quot;file='skin\win\radio.png' source='0,36,12,48' pos8='1,0,0,12,12'
+	&quot; disselectedimage=&quot;file='skin\win\radio.png' source='0,36,12,48' pos8='1,0,0,12,12'
+	&quot;" />	
+
+	<!-- lyc：雄安新增单选按钮 -->
+	<Style name="xp_style_radio_Xioa" value="test=&quot;0
+	&quot; width=&quot;100
+	&quot; height=&quot;18
+	&quot; bordersize=&quot;0
+	&quot; bordercolor=&quot; 
+	&quot; fontid=&quot;Xioa_5	
+	&quot; align=&quot;left
+	&quot; valign=&quot;vcenter
+	&quot; textcolor=&quot;FF222222
+	&quot; textpadding=&quot;18,0,0,0
+	&quot; normalimage=&quot;file='skin\win\radio16.png' source='0,0,16,16' pos8='1,0,0,16,16'
+	&quot; hotimage=&quot;file='skin\win\radio16.png' source='0,0,16,16' pos8='1,0,0,16,16'
+	&quot; disabledimage=&quot;file='skin\win\radio16.png' source='0,0,16,16' pos8='1,0,0,16,16'
+	&quot; pushedimage=&quot;file='skin\win\radio16.png' source='0,16,16,32' pos8='1,0,0,16,16'
+	
+	&quot; selectedimage=&quot;file='skin\win\radio16.png' source='0,16,16,32' pos8='1,0,0,16,16'
+	&quot; selectedhotimage=&quot;file='skin\win\radio16.png' source='0,16,16,32' pos8='1,0,0,16,16'
+	&quot; selectedpushedimage=&quot;file='skin\win\radio16.png' source='0,16,16,32' pos8='1,0,0,16,16'
+	
+	&quot; disselectedimage=&quot;file='skin\win\radio16.png' source='0,0,16,16' pos8='1,0,0,16,16'
+	&quot;" />	
+	
+	<Style name="flag_style_radio" value="test=&quot;0
+	&quot; width=&quot;100
+	&quot; height=&quot;18
+	&quot; bordersize=&quot;0
+	&quot; bordercolor=&quot; 
+	&quot; fontid=&quot;思源黑体_15	
+	&quot; align=&quot;left
+	&quot; valign=&quot;vcenter
+	&quot; textcolor=&quot;FF222222
+	&quot; textpadding=&quot;18,0,0,0
+	&quot; normalimage=&quot;file='skin\occ\opt\radio.png' source='0,0,16,16' pos8='1,0,0,16,16'
+	&quot; hotimage=&quot;file='skin\occ\opt\radio.png' source='0,0,16,16' pos8='1,0,0,16,16'
+	&quot; disabledimage=&quot;file='skin\occ\opt\radio.png' source='0,32,16,48' pos8='1,0,0,16,16'
+	&quot; pushedimage=&quot;file='skin\occ\opt\radio.png' source='0,0,16,16' pos8='1,0,0,16,16'
+	&quot; selectedimage=&quot;file='skin\occ\opt\radio.png' source='0,16,16,32' pos8='1,0,0,16,16'
+	&quot; selectedhotimage=&quot;file='skin\occ\opt\radio.png' source='0,16,16,32' pos8='1,0,0,16,16'
+	&quot; selectedpushedimage=&quot;file='skin\occ\opt\radio.png' source='0,16,16,32' pos8='1,0,0,16,16'
+	&quot; disselectedimage=&quot;file='skin\occ\opt\radio.png' source='0,36,12,48' pos8='1,0,0,16,16'
+	&quot;" />	
+
+
+
+	<Style name="xp_style_check" value="test=&quot;0
+	&quot; align=&quot;left
+	&quot; valign=&quot;vcenter
+	&quot; textcolor=&quot;FF000000
+	&quot; fontid=&quot;思源黑体_15
+	&quot; padding=&quot;0,0,0,
+	&quot; textpadding=&quot;15,0,0,0		
+	&quot; normalimage=&quot;file='skin\win\check13.png' source='0,0,13,13' pos8='1,0,0,13,13'
+	&quot; hotimage=&quot;file='skin\win\check13.png' source='0,0,13,13' pos8='1,0,0,13,13'
+	&quot; pushedimage=&quot;file='skin\win\check13.png' source='0,13,13,26' pos8='1,0,0,13,13'
+	&quot; disabledimage=&quot;file='skin\win\check13.png' source='0,13,13,26' 	pos8='1,0,0,13,13'
+	&quot; selectedimage=&quot;file='skin\win\check13.png' source='0,26,13,39' pos8='1,0,0,13,13'
+	&quot; selectedhotimage=&quot;file='skin\win\check13.png' source='0,26,13,39' pos8='1,0,0,13,13'
+	&quot; selectedpushedimage=&quot;file='skin\win\check13.png' source='0,39,13,52' pos8='1,0,0,13,13'
+	&quot; disselectedimage=&quot;file='skin\win\check13.png' source='0,39,13,52' pos8='1,0,0,13,13'
+	&quot;" />			
+
+
+	<Style name="xp_style_list_check" value="test=&quot;0
+	&quot; align=&quot;left
+	&quot; valign=&quot;vcenter
+	&quot; textcolor=&quot;FF000000
+	&quot; fontid=&quot;思源黑体_15
+	&quot; padding=&quot;0,0,0,
+	&quot; textpadding=&quot;15,0,0,0		
+	&quot; normalimage=&quot;file='skin\win\check13.png' source='0,0,13,13' pos8='0,0,0,13,13'
+	&quot; hotimage=&quot;file='skin\win\check13.png' source='0,0,13,13' pos8='0,0,0,13,13'
+	&quot; pushedimage=&quot;file='skin\win\check13.png' source='0,13,13,26' pos8='0,0,0,13,13'
+	&quot; disabledimage=&quot;file='skin\win\check13.png' source='0,13,13,26' 	pos8='0,0,0,13,13'
+	&quot; selectedimage=&quot;file='skin\win\check13.png' source='0,26,13,39' pos8='0,0,0,13,13'
+	&quot; selectedhotimage=&quot;file='skin\win\check13.png' source='0,26,13,39' pos8='0,0,0,13,13'
+	&quot; selectedpushedimage=&quot;file='skin\win\check13.png' source='0,39,13,52' pos8='0,0,0,13,13'
+	&quot; disselectedimage=&quot;file='skin\win\check13.png' source='0,39,13,52' pos8='0,0,0,13,13'
+	&quot;" />			
+
+
+
+	<Style name="xp_style_list_head_item" value="test=&quot;0
+	&quot; align=&quot;center
+	&quot; valign=&quot;vcenter
+	&quot; textcolor=&quot;FF000000
+	&quot; fontid=&quot;思源黑体_12
+	&quot; padding=&quot;0,0,0,
+	&quot; textpadding=&quot;0,0,0,0		
+	&quot; bkcolor=&quot;fff0f0f0
+	&quot; bkimage=&quot;file='skin\win\listhead.png' source='0,0,30,12' corner='2,2,2,2' 
+	&quot; normalimage=&quot;file='skin\win\listhead.png' source='0,0,30,12' corner='2,2,2,2' 
+	&quot; hotimage=&quot;file='skin\win\listhead.png'  source='0,0,30,12' corner='2,2,2,2' 
+	&quot; pushedimage=&quot;file='skin\win\listhead.png'  source='0,12,30,24' corner='2,2,2,2' 
+	&quot; disabledimage=&quot;file='skin\win\listhead.png' source='0,12,30,24' corner='2,2,2,2' 
+	&quot;" />			
+
+
+	<Style name="xp_style_list_head" value="test=&quot;0
+	&quot; height=&quot;24	
+	&quot; bkcolor=&quot;fff0f0f0	
+	&quot;" />			
+
+
+	<Style name="xp_style_list" value="test=&quot;0
+	&quot; align=&quot;center
+	&quot; valign=&quot;vcenter
+	&quot; textcolor=&quot;FF000000
+	&quot; itemfontid=&quot;思源黑体_12
+	&quot; inset=&quot;2,2,2,2	
+	&quot; vscrollbar=&quot;true
+	&quot; vscrollbarstyle=&quot;VScrollBarS1
+	&quot; headerstyle=&quot;xp_style_list_head	
+	&quot; headeritemstyle=&quot;xp_style_list_head_item	
+	&quot; itembkcolor=&quot;FFFFFFFF
+	&quot; itemhotbkcolor=&quot;FFD9EBF9
+	&quot; itemlinecolor=&quot;FFD3D3D3
+	&quot; itemtextpadding=&quot;5,0,0,0
+	&quot; bkimage=&quot;file='skin\win\winbord.png' corner='2,2,2,2' 
+	&quot; normalimage=&quot;file='skin\win\listhead.png' source='0,0,30,12' corner='2,2,2,2,'
+	&quot; hotimage=&quot;file='skin\win\check13.png'  source='0,0,30,12' corner='2,2,2,2,' 
+	&quot; pushedimage=&quot;file='skin\win\check13.png'  source='0,12,30,24' corner='2,2,2,2,' 
+	&quot; disabledimage=&quot;file='skin\win\check13.png' source='0,12,30,24' corner='2,2,2,2,' 
+	&quot;" />			
+
+
+
+	<!--Combo-->
+	<Style name="xp_style_combo" value="test=&quot;0
+	&quot; height=&quot;24	
+	&quot; itemtextpadding=&quot;4,0,0,0
+	&quot; droptype=&quot;droplist
+	&quot; itemfontid=&quot;思源黑体_15
+	&quot; normalimage=&quot;file='skin\win\combo.png' source='0,0,80,24' corner='2,2,20,2'
+	&quot; hotimage=&quot;file='skin\win\combo.png' source='0,0,80,24' corner='2,2,20,2'
+	&quot; pushedimage=&quot;file='skin\win\combo.png' source='0,24,80,48' corner='2,2,20,2'	
+	&quot;" />		
+
+
+	<!-- lyc新增样式关闭按钮样式 -->
+	<Style name="style_button_lyc_clsbtn" value="test=&quot;0
+	&quot; textcolor=&quot;FF000000
+	&quot; textpadding=&quot;0,0,0,0
+	&quot; width=&quot;18
+	&quot; height=&quot;18
+	&quot; fontid=&quot;wryh_14
+	&quot; align=&quot;center
+	&quot; valign=&quot;vcenter	
+	&quot; resimage=&quot;file='skin\button\TopBar_Close_Btn_Normal.png' source='0,0,18,18' corner='2,2,2,2'
+	&quot; normalimage=&quot;from='resimage' 
+	&quot; hotimage=&quot;from='skin\button\TopBar_Close_Btn_Hover.png' fade='180'
+	&quot; pushedimage=&quot;from='skin\button\TopBar_Close_Btn_Click.png' fade='150'
+	&quot; disabledimage=&quot;from='resimage' fade='100'
+	&quot;" />	
+	
+</ButonStyle>

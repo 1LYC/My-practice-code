@@ -1,0 +1,83 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window>
+	<Wirecom name="Wirecom"  >
+		<VerticalLayout height="32" >
+			<Label align="center"  valign="vcenter" text="无线电台" textcolor="#FFFFFFF" font="7" />							
+		</VerticalLayout>
+		<VerticalLayout bkcolor="FFF0F0F0" height="24" padding="2,0,0,0" inset="1,0,0,0">
+			<Button enabled="false" height="24" width="80" style="style_check_ats_call" disabledtextcolor="FF000000" align="left" valign="vcenter" text="列车" textpadding="25,0,0,,0" foreimage="file='atshelper\skin\icon\train1.png' dest='1,2,21,22'" />	
+		</VerticalLayout>
+		<HorizontalLayout >			
+			<List name="Wirecom_ui_list_train" style="style_list_1" bkcolor="ffffffff" itemtextcolor="FF000000" itemselectedbkcolor="ff1E90FF" itemhotbkcolor="ff8799A7" itemhottextcolor="FFFFFFFF" itemselectedtextcolor="FFFFFFFF" >	
+				<ListHeader height="24" menu="true" bkcolor="FF636DDE"  >							
+					<ListHeaderItem text="车组号" width="0"  style="style_info_listheaditem" sepcolor="FF7B7B7B" font="6"/>
+					<ListHeaderItem text="所在站区" width="0" style="style_info_listheaditem" sepcolor="FF7B7B7B" font="6"/>
+					<ListHeaderItem text="车次号" width="0" style="style_info_listheaditem" sepcolor="FF7B7B7B" font="6"/>
+					<ListHeaderItem text="状态" width="0" style="style_info_listheaditem" sepcolor="FF7B7B7B" font="6"/>										
+				</ListHeader>
+			</List>	
+
+			<VerticalLayout width="120" inset="15,0,15,5">
+											
+
+				<Control height="32" />
+				<CheckBox name="Wirecom_ui_check_sj" style="style_check_ats_call60" height="80" align="center" textpadding="0,60,0,0" text="呼叫司机" />	
+
+				<Control height="10" />
+
+				<CheckBox name="Wirecom_ui_check_qx" style="style_check_ats_call60" height="80" align="center" textpadding="0,60,0,0" text="通播组" />	
+				
+
+				<Control height="10" />
+
+				<CheckBox name="Wirecom_ui_check_ls" style="style_check_ats_call60" height="80" align="center" textpadding="0,60,0,0" text="临时工作组2" />	
+				
+
+
+				<Control />
+				<CheckBox name="ui_btn_common_call_out" height="24" padding="15,0,15,0" style="style_check_ats_call" align="center" text="测试" />				
+			</VerticalLayout>
+
+		</HorizontalLayout>
+		<VerticalLayout height="200" visible="false">
+
+			<HorizontalLayout bkcolor="FFF0F0F0" height="24" padding="2,0,0,0" inset="1,0,0,0">
+				<Option style="style_option_train" text="多选1" textpadding="0,0,5,0" group="muiti" />	
+
+				<Option style="style_option_train" text="多选2" textpadding="0,0,5,0" group="muiti" />	
+			</HorizontalLayout>
+			<HorizontalLayout bkcolor="FF636DDE" inset="2,2,2,2" >
+				<VerticalLayout bkcolor="FFFFFFff">
+				</VerticalLayout >
+				<VerticalLayout width="120">
+
+					<Control height="24" />
+					
+					<Button name="ui_btn_train_select_thunder" visible="false" height="24" padding="15,0,15,0" style="style_check_ats_call" foreimage="file='atshelper\skin\icon\thunder.png' dest='20,2,40,22'" />	
+
+					<Control height="10" />
+
+					<Button name="ui_btn_train_list_sel_call" visible="false" height="24" padding="15,0,15,0" style="style_check_ats_call" align="center" text="紧急呼叫" />	
+
+				</VerticalLayout>
+			</HorizontalLayout>
+			
+
+		</VerticalLayout>
+		<VerticalLayout height="200">
+			<VerticalLayout bkcolor="FFF0F0F0" height="24" padding="2,0,0,0" inset="1,0,0,0">
+				<Button enabled="false" height="24" width="100" style="style_check_ats_call" disabledtextcolor="FF000000" text="通话记录" textpadding="0,0,5,0" foreimage="file='atshelper\skin\icon\train1.png' dest='1,2,21,22'" />	
+			</VerticalLayout>
+			<HorizontalLayout >
+
+				<List name="ui_list_call_record" bkcolor="FFFFFFFFF" header="show"  menu="true" vscrollbar="true" inset="1,1,1,1" hscrollbar="true" bordersize="2" bordercolor="ff000000" itemtextstyle="center" itemtextcolor="FFFFFFFF" itemselectedbkcolor="ff1E90FF" itemhotbkcolor="ff8799A7" itemhottextcolor="FFFFFFFF" itemselectedtextcolor="ff3f3f3f" itemselectedtextcolor="FFFFFFFF">								
+					<ListHeader height="24" menu="true" bkcolor="FF636DDE"  >								
+						<ListHeaderItem text="时间" width="0"  style="style_info_listheaditem" sepcolor="FF7B7B7B" font="6"/>
+						<ListHeaderItem text="车组号" width="0" style="style_info_listheaditem" sepcolor="FF7B7B7B" font="6"/>
+						<ListHeaderItem text="车次号" width="0" style="style_info_listheaditem" sepcolor="FF7B7B7B" font="6"/>
+					</ListHeader>
+				</List>	
+			</HorizontalLayout >	
+		</VerticalLayout>		
+	</Wirecom>		
+</Window >

@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="592,516" caption="0,0,0,48" roundcorner="0,0" >  
+	
+
+	<Include source="xml\S1Font.xml" />   
+    <Include source="xml\scrollbar.xml" />    
+    <Include source="xml\S1Control.xml" />   
+    <VerticalLayout bkcolor="FFF0F0F0" name="ui_frame" bordersize="1,1,1,1" bordercolor="#ff7b7b7b">    	
+		<Include source="occ\OccUIPopupTitle.xml" />  
+    	<VerticalLayout inset="5,0,5,0" >            
+
+             <List name="ui_list_area" inset="2,1,1,1" vscrollbar="true" itemcheckimgsize="14,14" itemtextpadding="5,0,0,0" hscrollbar="true" bkcolor="FFFFFFFF" bordersize="1" bordercolor="FF828790"  itembkcolor="FFFFFFFF" itemhotbkcolor="FFD9EBF9" itemlinecolor="ffd3d3d3" itemtextstyle="center" >
+                <ListHeader height="24" menu="true">
+                    <ListHeaderItem text="申请1" sepcolor="FFD4D4D4" sepwidth="1"  style="style_info_listheaditem" width="60" />
+                    <ListHeaderItem text="释放" sepcolor="FFD4D4D4" sepwidth="1"  style="style_info_listheaditem" width="40" />     
+                    <ListHeaderItem text="强制" sepcolor="FFD4D4D4" sepwidth="1"  style="style_info_listheaditem" width="40" />     
+                    <ListHeaderItem text="车站名" sepcolor="FFD4D4D4" sepwidth="1"  style="style_info_listheaditem" width="182" />     
+                    <ListHeaderItem text="控制状态" sepcolor="FFD4D4D4" sepwidth="1"  style="style_info_listheaditem" width="60" />
+                    <ListHeaderItem text="工作站列表" sepcolor="FFD4D4D4" sepwidth="1"  style="style_info_listheaditem"/>
+
+
+                </ListHeader>
+            </List> 
+           
+
+    	</VerticalLayout>	
+        <VerticalLayout  height="84" inset="5,0,5,10"  >               
+            <HorizontalLayout childpadding="5,0"  >   
+                <Button name="ui_btn_qbsq" text="全部申请"  style="s1_style_btn_确认1" width="0" height="0" />
+                <Button name="ui_btn_qxqbsq" text="取消全部申请"  style="s1_style_btn_确认1" width="0" height="0" />
+                <Button name="ui_btn_qbsf" text="全部释放"  style="s1_style_btn_确认1" width="0" height="0" />
+                <Button name="ui_btn_qxqbsf" text="取消全部释放"  style="s1_style_btn_确认1" width="0" height="0" />
+            </HorizontalLayout  >            
+            <Control height="20"/>     
+            <HorizontalLayout childpadding="5,0"  >   
+                <Button name="ui_btn_qbqzfp" text="全部强制分配"  style="s1_style_btn_确认1" width="0" height="0" />
+                <Button name="ui_btn_qxqbqzfp" text="取消全部强制分配"  style="s1_style_btn_确认1" width="0" height="0" />
+                <Button name="ui_btn_apply" text="应用"  style="s1_style_btn_确认1" width="0" height="0" />
+                <Button name="closebtn" text="退出"  style="s1_style_btn_确认1" width="0" height="0" />
+            </HorizontalLayout  >    
+
+        </VerticalLayout  >         
+	</VerticalLayout>
+</Window>

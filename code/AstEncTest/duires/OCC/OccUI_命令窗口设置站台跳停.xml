@@ -1,0 +1,51 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="360,390" caption="0,0,0,48" roundcorner="0,0" >  
+	
+
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\scrollbar.xml" />    
+	<Include source="xml\S1Control.xml" />   
+
+    <VerticalLayout bkcolor="FFE8EBEC" name="ui_frame" bordersize="1,1,1,1" bordercolor="#ff7b7b7b">
+    	
+		<Include source="occ\OccUI_CmdTitle.xml" />              	
+
+		<Include source="occ\OccUI_CmdHead.xml"  />      	 	
+
+
+		 <HorizontalLayout  inset="10,21,10,10" height="170"  groupboxstyle="xp_style_groupbox" groupboxtext="范围"  >    			
+			<VerticalLayout>		
+
+				<Control />
+	            <Option name="ui_op_updock_skip" style="xp_style_radio" text="本站台上行跳停" width="150" group="skip" selected="true"/>
+	            <Control />
+	            <Option name="ui_op_dndock_skip" style="xp_style_radio" text="本站台下行跳停" width="150" group="skip" />
+	            <Control />
+	            <Option name="ui_op_uptrain_skip" style="xp_style_radio" text="指定列车上行跳停" width="150" group="skip" />
+	            <Control />
+	            <Option name="ui_op_dntrain_skip" style="xp_style_radio" text="指定列车下行跳停" width="150" group="skip" />
+	          
+	            <Control />
+			</VerticalLayout>		
+
+			<HorizontalLayout>		
+				 <HorizontalLayout height="24" float="true" float8="7,0,30" > 
+	                <Label align="left" valign="vcenter" textpadding="2,0,0,0" text="车组号" textcolor="#FF222222" fontid="wryh_14" mouse="false"/>    
+	                <Combo name="ui_combo_pvid" style="xp_style_combo" width="100" bkcolor="FFFFFFFF"  enabled="false" textcolor="FFEE2222" />   
+	            </HorizontalLayout  >	
+			</HorizontalLayout>		
+		</HorizontalLayout>		
+
+		<Control height="5" />      
+
+
+		 <HorizontalLayout inset="10,21,10,10" height="60"  groupboxstyle="xp_style_groupbox" groupboxtext="功能"  >    
+		 	<Include source="occ\OccUI_CmdH2Radio.xml" />    				
+		</HorizontalLayout>		
+		
+
+		<Include source="occ\OccUI_CmdBottom.xml" height="0" />      
+
+
+	</VerticalLayout>
+</Window>

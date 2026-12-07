@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window>
+	<BandRole width="120" height="160" inset="0,0,0,0" bordercolor="009B9B9B" bkcolor="FF7B7B7B" >		
+
+	
+
+			<VerticalLayout  >	
+				
+				<Label style="label_edit" name="ui_label_stu" text="唐伯虎"  fontid="wryh_16" height="28" />		
+				<VerticalLayout  height="60"  >	
+
+					<TabLayout name="ui_tab" height="60" width="60" inset="12,12,12,12"  float="true" float8="3,0,0" selectedid="0" bkimage="file='skin\platform\方框.png'"  padding="0,0,0,2" >
+						<HorizontalLayout >				
+							<Button name="ui_btn_add" width="36" height="36" bkimage="file='skin\platform\增加36.png'" />	
+
+						</HorizontalLayout>	
+						<HorizontalLayout >				
+							<Control name="ui_ctr_icon" width="36" height="36" bkimage="file='skin\platform\zby.png'" />	
+							<Button name="ui_btn_del"   width="36" height="36" bkimage="file='skin\platform\移除36.png'" float="true" float8="0,0,0"  />										
+						</HorizontalLayout>			
+
+
+						
+
+					</TabLayout>										
+								
+					<Button name="ui_btn_del3" width="24" height="24" bkimage="file='skin\platform\移除24.png'" float="true" float8="2,0,0" bkcolor="FFFF0000"  />		
+						
+				</VerticalLayout>			
+
+				
+				<Label style="label_edit" name="ui_label_wst" text="调度员工作站1"  fontid="wryh_16" height="28" />		
+
+
+
+			</VerticalLayout>				
+
+		
+
+	</BandRole>		
+</Window >

@@ -1,0 +1,170 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="320,320" caption="0,0,0,48" roundcorner="0,0" >  
+	
+
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\scrollbar.xml" />    
+	<Include source="xml\S1Control.xml" />   
+
+    <VerticalLayout bkcolor="FFE8EBEC" name="ui_frame" bordersize="1,1,1,1" bordercolor="#ff7b7b7b">
+    	
+		<Include source="occ\OccUIPopupTitle.xml" />      	
+        <Control height="5" bkcolor="FFBEC9CF"/>
+
+        <HorizontalLayout>
+			<VerticalLayout inset="5,0,20,0"> 
+				<HorizontalLayout height="28" > 
+					<Label name="ui_label_station"  style="s1_style_label_静文本1" align="left" textpadding="2,0,0,0" text="集中站" />			
+					<Control width="5" />
+					<Label name="ui_label_obj" style="s1_style_label_静文本1" align="left" textpadding="2,0,0,0" text="始端信号机" />		
+				</HorizontalLayout>		
+
+				<HorizontalLayout height="22" > 
+					<Edit name="ui_edit_station" style="s1_style_edit_编辑框1" text="唯亭站"  enabled="false" />			
+					<Control width="5" />
+					<Edit name="ui_edit_obj" style="s1_style_edit_编辑框1" text="X0305"  enabled="false" />
+				</HorizontalLayout>		
+
+				<TabLayout name="ui_tab"> 		
+					<VerticalLayout name="基本命令" > 					
+					</VerticalLayout > 
+					
+					<VerticalLayout name="互斥radio2"> 
+
+						<Option name="ui_op_set"  style="xp_style_radio"  height="16" width="120"  float="true" float8="0,-80,0" text="设置自动通过" fontid="wryh_14"  group="zdtg" selected="true" />
+						<Option name="ui_op_del"  style="xp_style_radio"  height="16" width="120"  float="true" float8="0,80,0" text="取消自动通过" fontid="wryh_14"  group="zdtg" />			
+
+					
+					</VerticalLayout > 				
+					<VerticalLayout name="排列进路" >
+						<HorizontalLayout height="32"  inset="0,5,0,5"> 
+		    				<Label align="left" valign="vcenter" textpadding="2,0,0,0" text="进路列表" textcolor="#FF222222" fontid="wryh_14" mouse="false"/>		   			
+		    				<Control width="5" />
+		    				<HorizontalLayout  > 
+		    					<Button name="ui_btn_expand" float="true" float8="0,0,0" text="收起进路预览" textcolor="FF222222" fontid="wryh_14" align="center" valign="vcenter" width="100" height="22" bkcolor="FFCFCFCF" />
+		    				</HorizontalLayout>	
+		    			</HorizontalLayout>		
+		    			<List name="ui_list_route" style="style_list_route" vscrollbar="true" inset="5,0,0,0" itemalign="left"  itemfontid="wryh_14" itemtextcolor="FF222222" bkcolor="00FFFFFF" bkimage="file='skin\win\winbord.png' corner='2,2,2,2'"   >   
+						
+						</List>   
+					</VerticalLayout > 		
+
+					<VerticalLayout name="查询进路控制状态" > 
+						<List name="ui_list_state" vscrollbar="true" padding="0,5,0,0" inset="5,5,5,5" itemcheckimgsize="13,13" itemtextpadding="5,0,0,0" hscrollbar="true" header="true" bkcolor="00FFFFFF" bordersize="0" bordercolor="FF828790"  itemtextstyle="center"  bkimage="file='skin\win\winbord.png' corner='2,2,2,2'" >
+							<ListHeader height="24" menu="true">
+								<ListHeaderItem text="进路" style="style_info_listheaditem" />
+								<ListHeaderItem text="控制状态" style="style_info_listheaditem" />
+							</ListHeader>
+						</List>
+					</VerticalLayout > 	
+
+
+					<VerticalLayout name="跳停" > 
+						<VerticalLayout inset="10,20,10,10" height="0"   groupshow="true" groupinset="0,0,0,0" grouptext="范围"  groupfontid="宋体_15" grouptextcolor="ff000000" grouptextpadding="5,0,0,0"> 		
+							<Control />
+							<Option name="ui_op_updock_skip" style="xp_style_radion" text="本站台上行跳停" width="150" group="skip" selected="true"/>
+							<Control />
+							<Option name="ui_op_dndock_skip" style="xp_style_radion" text="本站台下行跳停" width="150" group="skip" />
+							<Control />
+							<Option name="ui_op_uptrain_skip" style="xp_style_radion" text="指定列车上行跳停" width="150" group="skip" />
+							<Control />
+							<Option name="ui_op_dntrain_skip" style="xp_style_radion" text="指定列车下行跳停" width="150" group="skip" />
+							<Control />
+
+							<HorizontalLayout width="160" height="24" float="true" float8="6,14,30" > 
+								<Label align="left" valign="vcenter" textpadding="2,0,0,0" text="车组号" textcolor="#FF222222" fontid="wryh_14" mouse="false"/>	
+								<Combo name="ui_combo_pvid" style="xp_style_combo" width="100" />	
+							</HorizontalLayout  >
+						</VerticalLayout > 			
+
+						<HorizontalLayout inset="10,21,10,21" height="60"  groupshow="true" groupinset="0,0,0,0" grouptext="功能"  groupfontid="宋体_15" grouptextcolor="ff000000" grouptextpadding="5,0,0,0"> 		
+							<Control width="32"/>	
+							<Option name="ui_op_skip_set" style="xp_style_radion" text="设置" width="60" group="set_skip" selected="true"/>
+							<Control />
+							<Option name="ui_op_skip_del" style="xp_style_radion" text="取消" width="60" group="set_skip" />
+							<Control width="32"/>					
+						</HorizontalLayout > 
+					</VerticalLayout > 
+
+					<VerticalLayout name="提前发车" > 						
+						<Control />
+						<HorizontalLayout inset="10,21,10,21" height="60"  groupshow="true" groupinset="0,0,0,0" grouptext="功能"  groupfontid="宋体_15" grouptextcolor="ff000000" grouptextpadding="5,0,0,0"> 		
+							<Control width="32"/>	
+							<Option name="ui_op_updock_dep" style="xp_style_radion" text="本站台上行" width="100" group="dep" selected="true"/>
+							<Control />
+							<Option name="ui_op_dndock_dep" style="xp_style_radion" text="本站台下行" width="100" group="dep" />
+							<Control width="32"/>					
+						</HorizontalLayout > 
+						<Control />
+					</VerticalLayout > 
+
+					<HoldEnabled name="自动扣车使能/禁止" > 					
+						
+						<HorizontalLayout inset="10,20,10,20" height="58"  groupshow="true" groupinset="0,0,0,0" grouptext="类型"  groupfontid="宋体_15" grouptextcolor="ff000000" grouptextpadding="5,0,0,0"> 		
+							<Control width="32"/>	
+							<Option name="ui_op_up_kcsd" style="xp_style_radion" text="上行" width="60" group="kcsn" selected="true"/>
+							<Control />
+							<Option name="ui_op_dn_kcsd" style="xp_style_radion" text="下行" width="60" group="kcsn" />
+							<Control width="32"/>					
+						</HorizontalLayout > 
+
+						<VerticalLayout inset="10,20,10,10" height="0"   groupshow="true" groupinset="0,0,0,0" grouptext="功能"  groupfontid="宋体_15" grouptextcolor="ff000000" grouptextpadding="5,0,0,0"  > 		
+
+							<VerticalLayout bkcolor="FFFFFFFF" vscrollbar="true" vscrollbarstyle="VScrollBarS1">
+
+								<CheckBox name="ui_check_s1" style="xp_style_check" text="区间最大列车数量扣车使能" width="200"  height="30"/>		
+								<CheckBox name="ui_check_s1" style="xp_style_check" text="区间最大列车数量扣车使能" width="200"  height="30"/>		
+								<CheckBox name="ui_check_s1" style="xp_style_check" text="区间最大列车数量扣车使能" width="200"  height="30"/>		
+								<CheckBox name="ui_check_s1" style="xp_style_check" text="区间最大列车数量扣车使能" width="200"  height="30"/>		
+								<CheckBox name="ui_check_s1" style="xp_style_check" text="区间最大列车数量扣车使能" width="200"  height="30"/>		
+								<CheckBox name="ui_check_s1" style="xp_style_check" text="区间最大列车数量扣车使能" width="200"  height="30"/>		
+								<CheckBox name="ui_check_s1" style="xp_style_check" text="区间最大列车数量扣车使能" width="200"  height="30"/>		
+							</VerticalLayout > 	
+							
+						</VerticalLayout > 
+					</HoldEnabled > 
+
+					<SetDockTime name="设置停站时间" > 			
+
+
+						<VerticalLayout inset="10,20,10,0" groupshow="true" groupinset="0,0,0,0" grouptext="类型"  groupfontid="宋体_15" grouptextcolor="ff000000" grouptextpadding="5,0,0,0"> 		
+							<Control width="32"/>	
+							<Option name="ui_op_manu" style="xp_style_radion" text="自动" width="72" group="tzsj" selected="true"/>
+							<Control />
+							<Option name="ui_op_auto" style="xp_style_radion" text="全人工" width="72" group="tzsj" />
+							<Control width="32"/>			
+
+
+							<HorizontalLayout width="100" height="24" float="true" float8="7,40,0" > 								
+								<Edit name="ui_edit_time" width="100" />	
+							</HorizontalLayout  >
+
+						</VerticalLayout > 
+
+						<HorizontalLayout inset="10,20,10,10" height="48"  groupshow="true" groupinset="0,0,0,0" grouptext="类型"  groupfontid="宋体_15" grouptextcolor="ff000000" grouptextpadding="5,0,0,0"> 		
+							<Control width="32"/>	
+							<Option name="ui_op_once" style="xp_style_radion" text="一次有效" width="90" group="times" selected="true"/>
+							<Control />
+							<Option name="ui_op_keep" style="xp_style_radion" text="一直有效" width="90" group="times" />
+							<Control width="32"/>					
+						</HorizontalLayout > 
+
+					</SetDockTime > 					
+	
+				</TabLayout > 
+
+				<Include source="occ\OccUIPopupBottom.xml" />  
+
+			</VerticalLayout>		
+			<VerticalLayout name="ui_atsview" visible="false" width="774" inset="10,10,10,10" > 
+
+				<VerticalLayout inset="3,3,3,3" bkimage="file='skin\win\winbord.png' corner='2,2,2,2'"> 
+					
+					<InsetWnd name="ui_wnd_ats"  bkcolor="FF000000" />   		
+				</VerticalLayout > 			
+			</VerticalLayout > 	
+		  </HorizontalLayout>	   	
+    	
+
+	</VerticalLayout>
+</Window>

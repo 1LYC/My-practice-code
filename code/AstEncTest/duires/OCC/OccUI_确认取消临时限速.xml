@@ -1,0 +1,69 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="280,300" caption="0,0,0,48" roundcorner="0,0" bktrans="false">
+	
+
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\scrollbar.xml" />    
+	<Include source="xml\S1Control.xml" />   
+
+    <VerticalLayout bkcolor="00F0F0F0" name="ui_frame" bordersize="1" bordercolor="ff000000" inset="1,1,1,1">
+    	
+		 <VerticalLayout height="28" bkcolor="FFFFFFFF" >               
+	        <Label name="title" text="设置进路" textpadding="3,0,0,0" textcolor="FF000000" align="left" valign="vcenter" fontid="wryh_12"  /> 
+	     </VerticalLayout>      
+		<VerticalLayout bkcolor="FFF0F0F0" > 			
+					
+				
+			<VerticalLayout  > 			
+				<VerticalLayout   >
+					<VerticalLayout bkcolor="00007F7F" bordersize="1,1,1,1" bordercolor="#00000000" height="60"  groupboxstyle="xp_style_groupbox" groupboxtext="操作命令"  > 	
+				         <Combo name="ui_cb_cmd" style="xp_style_combo" text="D0104"  width="236" enabled="true"  float="true" float8="0,0,5" itemfontid="楷体_16" textcolor="FFEE2222" bkcolor="FFF0F0F0"/>  		     
+					</VerticalLayout > 		
+
+
+					<TabLayout name="ui_tab" visible="false">
+
+
+						<VerticalLayout name="ui_vert_obj" bkcolor="00007F7F" bordersize="1,1,1,1" bordercolor="#00000000" height="60"  groupboxstyle="xp_style_groupbox" groupboxtext="操作设备"  > 
+						         <Combo name="ui_cb_obj" style="xp_style_combo" text="D0104"  width="236" enabled="true"  float="true" float8="0,0,5" itemfontid="楷体_16" textcolor="FFEE2222" textbkcolor="FFF0F0F0" />  	  		
+						</VerticalLayout > 		
+						<Include source="occ\OccUI_CmdLSXS.xml" name="ui_lsxs" />    						
+
+					</TabLayout>
+
+
+					<Control height="10" />       
+					<VerticalLayout inset="10,20,5,10"  groupboxstyle="xp_style_groupbox" groupboxtext="状态"  > 		
+						 
+					   <RichEdit name="ui_rich_text" textcolor="#FF000000"  inset="2,2,2,2" bkcolor="FFFFFFFF" bordersize="0,0" fontid="楷体_14"  textpadding="5,5,5,5" text="操作命令：&lt;远程紧急制动缓解&gt;操作设备：01"  multiline="true" vscrollbar="true" fixedvscrollbar="true" vscrollbarstyle="VScrollBarS1" autovscroll="true" enabled="true"  readonly="false" wantreturn="true" wantctrlreturn="true" menu="true"  bkimage="file='skin\win\winbord.png' corner='2,2,2,2'"   />		
+
+
+					</VerticalLayout > 	
+
+				</VerticalLayout > 						
+			</VerticalLayout > 				
+
+		
+
+			<HorizontalLayout  height="42" inset="10,9,5,9" >   
+
+				<HorizontalLayout >  
+		           	<HorizontalLayout >  
+		           		<Label name="ui_label_timer" text="倒计时" textpadding="0,0,10,0" textcolor="FF000001" align="left" valign="vcenter" fontid="宋体_14"  width="56" />        
+		           		<Edit name="ui_edit_timer" style="s1_style_edit_编辑框1" text="17"  width="42" enabled="true" />					
+		           	</HorizontalLayout  >      	
+		            <Button name="okbtn" text="确认"  style="s1_style_btn_确认2" width="64" />
+		            <Control width="24"/>
+		        </HorizontalLayout  >
+	            <Button name="closebtn" text="取消" style="s1_style_btn_确认2" width="64" />	                
+	    	</HorizontalLayout  >         
+		</VerticalLayout>  	  	
+
+
+		
+
+	</VerticalLayout>
+
+
+
+</Window>

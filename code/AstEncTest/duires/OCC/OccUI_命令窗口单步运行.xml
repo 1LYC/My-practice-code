@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="280,200" caption="0,0,0,48" roundcorner="0,0" >  
+	
+
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\S1Control.xml" />   
+
+    <VerticalLayout bkcolor="FFF0F0F0" name="ui_frame" bordersize="1,1,1,1" bordercolor="#ff7b7b7b">
+    	
+		<Include source="occ\OccUI_CmdTitle.xml" />       
+      
+		
+		<Control height="10" />	
+		
+		<HorizontalLayout height="22" inset="0,0,80,0" >	
+			<Label style="s1_style_label_静文本1" text="车组号" align="right"  textpadding="0,0,15,0"   width="80" font="1" />					
+			<Edit name="ui_edit_pvid" style="s1_style_edit_编辑框1"  enabled="false"  />
+		</HorizontalLayout>	
+		
+		<Control height="10" />	
+
+		<HorizontalLayout height="22" inset="0,0,30,0" >	
+			<Label style="s1_style_label_静文本1" text="目的站台" align="right"  textpadding="0,0,15,0"  width="80" font="1" />					
+			<Edit name="ui_edit_dock" style="s1_style_edit_编辑框1"  enabled="false"  />
+		</HorizontalLayout>	
+		<Control height="10" />	
+
+
+		<HorizontalLayout height="22" >	
+			<Label style="s1_style_label_静文本1" text="运行方向" align="right" textpadding="0,0,15,0"  width="80" font="1" />		
+			<Include source="occ\OccUI_CmdRadio.xml"  inset="0,0,30,0" />      					
+		</HorizontalLayout>	
+
+
+		<Control />	
+
+		
+
+
+
+		<Include source="occ\OccUI_CmdBottom.xml" height="42" />         	
+    	
+
+	</VerticalLayout>
+</Window>

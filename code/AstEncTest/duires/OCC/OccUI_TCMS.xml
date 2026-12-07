@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="1680,945" caption="0,0,0,48" roundcorner="0,0" bktrans="false">
+	
+
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\scrollbar.xml" />    
+	<Include source="xml\S1Control.xml" />   
+
+	<Style name="tcms_style_option" value="test=&quot;0
+	&quot; width=&quot;0
+	&quot; height=&quot;0
+	&quot; bordersize=&quot;3
+	&quot; bordercolor=&quot;
+	&quot; fontid=&quot;黑体_16_1
+	&quot; align=&quot;center
+	&quot; valign=&quot;vcenter
+	&quot; textcolor=&quot;FF708391
+	&quot; hottextcolor=&quot;FF222222
+	&quot; pushedtextcolor=&quot;FF222222		
+	&quot; textpadding=&quot;0,0,0,0	
+	&quot; bkcolor=&quot;FFD9D9D9
+	&quot; hotbkcolor=&quot;FF7b7b7b
+	&quot; bordersize=&quot;2
+	&quot; bordercolor=&quot;FF929395
+	&quot; normalimage=&quot;
+	&quot; hotimage=&quot;
+	&quot; pushedimage=&quot;
+	&quot; disabledimage=&quot;
+	&quot;" />		
+
+
+    <VerticalLayout bkcolor="00F0F0F0" name="ui_frame" bordersize="1" bordercolor="ff000000" inset="1,1,1,1">
+		 <HorizontalLayout height="28" bkcolor="FFFFFFFF" >               
+	        <Label name="title" text="" textpadding="3,0,0,0" textcolor="FF000000" align="center" valign="vcenter" fontid="wryh_12" width="70" /> 	       
+	        <Label name="pvid" text="1101" textpadding="3,0,0,0" textcolor="FF000000" align="left" valign="vcenter" fontid="wryh_12"  /> 
+	        <HorizontalLayout inset="0,4,5,0" > 
+	        	<Control />
+	        	<Button name="closebtn" width="23" height="19" normalimage="skin\title\btn_close_normal.png" hotimage="skin\title\btn_close_highlight.png" />
+	        </HorizontalLayout>     
+	     </HorizontalLayout>      
+		<VerticalLayout bkcolor="FFF0F0F0" inset="0,32,0,0" > 
+			<HorizontalLayout  height="60">      
+                <Button name="ui_btn_clyjgj" text="车辆一级告警" style="tcms_style_option"  />
+                <Button name="ui_btn_wghzxx" text="温感火灾信息" style="tcms_style_option"  />
+                <Button name="ui_btn_jjdjxx" text="紧急对讲信息" style="tcms_style_option"    />
+                <Button name="ui_btn_dqgmgb" text="电器柜门+司机台盖板信息"   style="tcms_style_option"     />
+                <Button name="ui_btn_lcebgj" text="列车 EB 告警"   style="tcms_style_option"  />
+            </HorizontalLayout>
+			<VerticalLayout  bkcolor="00ff0000" height="400"> 
+				<HorizontalLayout padding="150,24,150,0" height="60" borderround="60,60" bordersize="0" bordercolor="FF000000" bkcolor="FFE3E3ED" inset="0,15,0,15" >      
+	            	<HorizontalLayout>
+	            		 <Label text="车组号：" textpadding="0,0,0,0" textcolor="FF000000" align="center" valign="vcenter" fontid="黑体_12_1" width="110"  /> 
+
+	            		 <Label name="ui_label_czh" text="8101" textpadding="0,0,0,0" textcolor="FF000000" align="left" valign="vcenter" fontid="wryh_12"  /> 
+
+	            	</HorizontalLayout>
+	            	<Control width="2" bkcolor="FF929395" />
+	            	<HorizontalLayout>
+	            		 <Label text="服务号：" textpadding="0,0,0,0" textcolor="FF000000" align="center" valign="vcenter" fontid="黑体_12_1"  width="110"  /> 
+
+	            		 <Label name="ui_label_fwh" text="8101" textpadding="0,0,0,0" textcolor="FF000000" align="left" valign="vcenter" fontid="wryh_12"  /> 
+
+	            	</HorizontalLayout>
+	            	<Control width="2" bkcolor="FF929395" />
+	            	<HorizontalLayout>
+	            		 <Label text="运行方向：" textpadding="0,0,0,0" textcolor="FF000000" align="center" valign="vcenter" fontid="黑体_12_1"  width="110"  /> 
+
+	            		 <Label name="ui_label_way" text="8101" textpadding="0,0,0,0" textcolor="FF000000" align="left" valign="vcenter" fontid="wryh_12"  /> 
+
+	            	</HorizontalLayout>
+	            	<Control width="2" bkcolor="FF929395" />
+	            	<HorizontalLayout>
+	            		 <Label text="当前站：" textpadding="0,0,0,0" textcolor="FF000000" align="center" valign="vcenter" fontid="黑体_12_1" width="110"  /> 
+
+	            		 <Label name="ui_label_sta" text="8101" textpadding="0,0,0,0" textcolor="FF000000" align="left" valign="vcenter" fontid="wryh_12"  /> 
+
+	            	</HorizontalLayout>	
+	            	<Control width="2" bkcolor="FF929395" />
+	            	<HorizontalLayout>
+	            		 <Label text="下一站：" textpadding="0,0,0,0" textcolor="FF000000" align="center" valign="vcenter" fontid="黑体_12_1"  width="110"  /> 
+
+	            		 <Label name="ui_label_sta_next" text="8101" textpadding="0,0,0,0" textcolor="FF000000" align="left" valign="vcenter" fontid="wryh_12"  /> 
+
+	            	</HorizontalLayout >
+	            	<Control width="2" bkcolor="FF929395" />
+	            	<HorizontalLayout >
+	            		 <Label text="目的地：" textpadding="0,0,0,0" textcolor="FF000000" align="center" valign="vcenter" fontid="黑体_12_1"  width="110"  /> 
+
+	            		 <Label name="ui_label_dcid" text="8101" textpadding="0,0,0,0" textcolor="FF000000" align="left" valign="vcenter" fontid="wryh_12_1"  /> 
+
+	            	</HorizontalLayout>
+
+	            	<Control width="40" />
+				</HorizontalLayout>
+
+				<HorizontalLayout height="30" name="ui_bit" childpadding="3,0" inset="0,2,0,2">
+     		
+			
+				</HorizontalLayout>
+
+
+				<Control />
+
+				<HorizontalLayout height="268" > 
+					<Control  />
+					<VerticalLayout name="ui_door" width="1435" bkcolor="00D1D6DA" bkimage="file='skin\tcms\车厢.png'"> 
+						<Control height="78" />
+
+						<HorizontalLayout name="ui_door1" height="32" bkcolor="00FF0000" padding="110,0,110,0" >		
+							<HorizontalLayout name="ui_up_tc1" width="196" bkcolor="00FF0000" inset="19,0,19,0" childpadding="10,0">									
+							</HorizontalLayout>  	
+							<Control width="8" />
+							<HorizontalLayout name="ui_up_mp1" width="196" bkcolor="00FF0000" inset="19,0,19,0" childpadding="10,0">	
+							</HorizontalLayout>  	
+							<Control width="8" />
+							<HorizontalLayout name="ui_up_m1" width="196" bkcolor="00FF0000" inset="19,0,19,0" childpadding="10,0">		
+							</HorizontalLayout>  	
+							<Control width="8" />
+							<HorizontalLayout name="ui_up_m2" width="196" bkcolor="00FF0000" inset="19,0,19,0" childpadding="10,0">		
+							</HorizontalLayout>  
+							<Control width="8" />
+							<HorizontalLayout name="ui_up_mp2" width="196" bkcolor="00FF0000" inset="19,0,19,0" childpadding="10,0">			
+							</HorizontalLayout>  
+							<Control width="8" />
+							<HorizontalLayout name="ui_up_tc2" width="196" bkcolor="00FF0000" inset="19,0,19,0" childpadding="10,0">	
+							</HorizontalLayout>  
+						</HorizontalLayout>  	
+						<Control />
+						<HorizontalLayout name="ui_door2" height="32" bkcolor="00FF0000" padding="110,0,110,0" >		
+							<HorizontalLayout name="ui_dn_tc1" width="196" bkcolor="00FF0000" inset="19,0,19,0" childpadding="10,0">	
+							</HorizontalLayout>  	
+							<Control width="8" />
+							<HorizontalLayout name="ui_dn_mp1" width="196" bkcolor="00FF0000" inset="19,0,19,0" childpadding="10,0">
+							</HorizontalLayout>  	
+							<Control width="8" />
+							<HorizontalLayout name="ui_dn_m1" width="196" bkcolor="00FF0000" inset="19,0,19,0" childpadding="10,0">		
+							</HorizontalLayout>  	
+							<Control width="8" />
+							<HorizontalLayout name="ui_dn_m2" width="196" bkcolor="00FF0000" inset="19,0,19,0" childpadding="10,0">	
+							</HorizontalLayout>  
+							<Control width="8" />
+							<HorizontalLayout name="ui_dn_mp2" width="196" bkcolor="00FF0000" inset="19,0,19,0" childpadding="10,0">	
+							</HorizontalLayout>  
+							<Control width="8" />
+							<HorizontalLayout name="ui_dn_tc2" width="196" bkcolor="00FF0000" inset="19,0,19,0" childpadding="10,0">		
+							</HorizontalLayout>  
+
+						</HorizontalLayout>  	
+						<Control height="78" />
+
+						<BtnDoor name="ui_door_sjgb1" width="17" height="17" float="true" float8="1,62,0" bkimage="skin\tcms\电气盖板打开.png" mouse="false" />	
+						<BtnDoor name="ui_door_sjgb2" width="17" height="17" float="true" float8="5,62,0" bkimage="skin\tcms\电气盖板打开.png" mouse="false" />	
+
+						<BtnDoor name="ui_door_tsm1" width="16" height="42" float="true" float8="1,0,0" bkimage="skin\tcms\逃生门关闭.png" mouse="false" />		
+						<BtnDoor name="ui_door_tsm2" width="16" height="42" float="true" float8="5,0,0" bkimage="skin\tcms\逃生门关闭.png" mouse="false" />	
+
+					</VerticalLayout>  	
+
+					
+					<Control />
+				</HorizontalLayout>  	
+				
+			</VerticalLayout>      	
+
+
+			<HorizontalLayout height="32">  	
+				<Control />
+				<HorizontalLayout width="1124" bkcolor="0" >  
+					<Label name="ui_hold_jjdj" width="160" textcolor="ffffffff" fontid="思源黑体_16" align="center" valign="vcenter" text="紧急对讲扣车"     bkcolor="0"  />
+					<Control />
+					<Label name="ui_hold_fire" width="160" textcolor="ffffffff" fontid="思源黑体_16" align="center" valign="vcenter" text="列车火灾扣车"     bkcolor="0" />
+					<Control />
+					<Label name="ui_hold_door" width="160" textcolor="ffffffff" fontid="思源黑体_16" align="center" valign="vcenter" text="车门打开失败扣车" bkcolor="0" />
+					<Control />
+					<Label name="ui_hold_cam"  width="160" textcolor="ffffffff" fontid="思源黑体_16" align="center" valign="vcenter" text="自动蠕动模式扣车" bkcolor="0" />
+					<Control />
+				</HorizontalLayout>  		
+				<Control />	
+			</HorizontalLayout>  	
+
+			<VerticalLayout padding="400,50,400,50">      
+				 <Label text="车载信息" textpadding="100,0,0,0" textcolor="FF222222" align="left" valign="vcenter" fontid="黑体_20_1"  height="32"  /> 
+				 <HorizontalLayout bkcolor="FFDBDBDB" inset="50,30,50,30">     
+
+			 		<VerticalLayout>      
+			 			<HorizontalLayout height="40" > 		
+			 				<Label text="预休眠状态：" align="left" valign="vcenter" fontid="黑体_16"  width="140"  /> 	
+			 				<LabelCZXXUI name="ui_label_yxmzt" text="" align="left" valign="vcenter" fontid="黑体_16" userdata="0" /> 				
+						</HorizontalLayout>  	
+						<HorizontalLayout height="40" > 		
+			 				<Label text="请求蠕动模式：" align="left" valign="vcenter" fontid="黑体_16"  width="140"  /> 	
+			 				<LabelCZXXUI name="ui_label_qqrdms" text="" align="left" valign="vcenter" fontid="黑体_16" userdata="1"  /> 				
+						</HorizontalLayout>  	
+						<HorizontalLayout height="40" > 		
+			 				<Label text="确认蠕动模式：" align="left" valign="vcenter" fontid="黑体_16"  width="140"  /> 	
+			 				<LabelCZXXUI name="ui_label_qrrdms" text="" align="left" valign="vcenter" fontid="黑体_16" userdata="2"  /> 				
+						</HorizontalLayout>  	
+						<HorizontalLayout height="40" > 		
+			 				<Label text="自动对位状态：" align="left" valign="vcenter" fontid="黑体_16"  width="140"  /> 	
+			 				<LabelCZXXUI name="ui_label_zddwzt" text="" align="left" valign="vcenter" fontid="黑体_16"  userdata="3" /> 				
+						</HorizontalLayout>  	
+						<HorizontalLayout height="40" > 		
+			 				<Label text="FRM模式：" align="left" valign="vcenter" fontid="黑体_16"  width="140"  /> 	
+			 				<LabelCZXXUI name="ui_label_zfrmms" text="" align="left" valign="vcenter" fontid="黑体_16" userdata="4"  /> 				
+						</HorizontalLayout>  	
+						<HorizontalLayout height="40" > 		
+			 				<Label text="区间停车：" align="left" valign="vcenter" fontid="黑体_16"  width="140"  /> 	
+			 				<LabelCZXXUI name="ui_label_qjtc" text="" align="left" valign="vcenter" fontid="黑体_16" userdata="5"  /> 				
+						</HorizontalLayout>  	
+
+			 		</VerticalLayout> 	
+			 		<VerticalLayout>    
+			 			<HorizontalLayout height="40" > 		
+			 				<Label text="上线自检状态：" align="left" valign="vcenter" fontid="黑体_16"  width="140"  /> 	
+			 				<LabelCZXXUI name="ui_label_sxzjzt" text="" align="left" valign="vcenter" fontid="黑体_16" userdata="6"  /> 				
+						</HorizontalLayout>  	
+						<HorizontalLayout height="40" > 		
+			 				<Label text="运转自检状态：" align="left" valign="vcenter" fontid="黑体_16"  width="140"  /> 	
+			 				<LabelCZXXUI name="ui_label_yzzjzt" text="" align="left" valign="vcenter" fontid="黑体_16" userdata="7"  /> 				
+						</HorizontalLayout>  	
+						<HorizontalLayout height="40" > 		
+			 				<Label text="联合自检状态：" align="left" valign="vcenter" fontid="黑体_16"  width="140"  /> 	
+			 				<LabelCZXXUI name="ui_label_lhzjzt" text="" align="left" valign="vcenter" fontid="黑体_16" userdata="8"  /> 				
+						</HorizontalLayout>  	
+						<HorizontalLayout height="40" > 		
+			 				<Label text="CC重启建议：" align="left" valign="vcenter" fontid="黑体_16"  width="140"  /> 	
+			 				<LabelCZXXUI name="ui_label_cccqjy" text="" align="left" valign="vcenter" fontid="黑体_16" userdata="9"  /> 				
+						</HorizontalLayout>  	
+						<HorizontalLayout height="40" > 		
+			 				<Label text="障碍物或脱轨检测：" align="left" valign="vcenter" fontid="黑体_16"  width="140"  /> 	
+			 				<LabelCZXXUI name="ui_label_zawhtgjc" text="" align="left" valign="vcenter" fontid="黑体_16" userdata="10"  /> 				
+						</HorizontalLayout>  	 
+			 		</VerticalLayout> 
+				</HorizontalLayout>      		
+
+
+			</VerticalLayout>      			
+
+		</VerticalLayout>      			
+
+	</VerticalLayout>
+
+
+</Window>

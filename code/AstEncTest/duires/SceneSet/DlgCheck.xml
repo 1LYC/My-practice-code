@@ -1,0 +1,53 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="720,300" caption="0,0,0,28" sizebox="4,4,4,4" roundcorner="0,0" alpha1="230" >  
+	
+
+	<Style name="style_check" value="test=&quot;0
+	&quot; height=&quot;24	
+	&quot; width=&quot;240		
+	&quot; padding=&quot;5,2,5,0
+	&quot; textpadding=&quot;18,0,0,0
+	&quot; align=&quot;left		
+	&quot; valign=&quot;vcenter		
+	&quot; textcolor=&quot;FF000000
+	&quot; fontid=&quot;wryh_14	
+	&quot; normalimage=&quot;file='SceneSet\bg.png' source='0,16,16,32' corner='2,2,2,2' pos8='1,0,0,16,16' 
+	&quot; hotimage=&quot;file='SceneSet\bg.png' source='0,16,16,32' corner='2,2,2,2' pos8='1,0,0,16,16' 
+	&quot; pushedimage=&quot;file='SceneSet\bg.png' source='0,16,16,32' corner='2,2,2,2' pos8='1,0,0,16,16' 
+	&quot; disabledimage=&quot;file='SceneSet\bg.png' source='0,48,16,64' corner='2,2,2,2' pos8='1,0,0,16,16' 
+	&quot; selectedimage=&quot;file='SceneSet\bg.png' source='0,32,16,48' corner='2,2,2,2' pos8='1,0,0,16,16' 
+	&quot; selectedhotimage=&quot;file='SceneSet\bg.png' source='0,32,16,48' corner='2,2,2,2' pos8='1,0,0,16,16' 
+	&quot; selectedpushedimage=&quot;file='SceneSet\bg.png' source='0,32,16,48' corner='2,2,2,2' pos8='1,0,0,16,16' 
+	&quot; disselectedimage=&quot;file='SceneSet\bg.png' source='0,48,16,64' corner='2,2,2,2' pos8='1,0,0,16,16' 
+	&quot;" />		
+
+
+	<Include source="SceneSet\Style.xml" />   
+        	
+    <VerticalLayout bkcolor="ff487391"  bkcolor="FFF0F0F0" inset="1,1,1,1" name="ui_frame" bordersize="1,1,1,1" bordercolor="#ff7487391" bkimage1="file='skin\platform\bk3.png'" padding="0,0,0,0" >	   			
+		
+    	<Include source="xml\FrameTitle.xml" name="Title" />       
+
+    	 <VerticalLayout name="ui_vert_check" bkcolor="0" inset="10,10,10,0" >
+
+    	 	
+				
+    	 </VerticalLayout>		
+
+    	 <Control height="2" bkimage="SceneSet/vl2.png"/>
+		 <HorizontalLayout height="36" > 			
+
+
+		 	<CheckBox name="ui_check_all" style="style_check" text="全选" width="80"  float="true" float8="1,10,0"/>
+
+		 	<Button name="okbtn"  text="确定" style="btn_round_rect" height="24" width="80" fontid="wryh_14" float="true" float8="0,0,0" />     
+
+
+		 	
+
+				
+		</HorizontalLayout  >		    	
+	    	    		
+
+	</VerticalLayout>
+</Window>

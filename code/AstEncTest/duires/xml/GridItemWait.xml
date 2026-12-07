@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window>
+
+	<GridItemWait name="GridItemWait" bkcolor="f0333333" float="true" >				
+		
+		<Label name="GridItemWait_text" float="true" float8="0,100,0" width="200" align="left"  valign="vcenter" font="6" textcolor="FFff00ff" />
+		<GifAnim bkimage="skin\gif\loading1.gif" float="true" float8="0,-100,0" width="190" height="19"  />
+	</GridItemWait>		
+</Window >

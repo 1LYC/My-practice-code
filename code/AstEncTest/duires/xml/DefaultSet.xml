@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Default >
+	<Font id = "0"  name="微软雅黑" size="13" />    
+    <Font id = "1" name="微软雅黑" size="16" bold="true" />    
+    <Font id = "2" name="宋体" size="13" bold="true" />
+    <Font id = "3" name="宋体" size="12" bold="true" />
+    <Font id = "4" name="微软雅黑" size="20" />
+    <Font id = "5" name="微软雅黑" size="18"  bold="true" />
+    <Font id = "6" name="宋体" size="14" bold="true" />
+    <Font id = "7" name="宋体" size="14"/>
+	<Font id = "8" name="宋体" size="22" bold="true" />
+    <Font id = "9" name="宋体" size="12" />
+
+    <Font id = "10" name="宋体" size="18"  bold="true" />
+
+    <Font id = "11" name="宋体" size="18"  bold="true" />
+    <Font id = "12" name="宋体" size="18"  bold="true" />
+    <Font id = "13" name="宋体" size="18"  bold="true" />
+    <Font id = "14" name="宋体" size="18"  bold="true" />
+    <Font id = "15" name="宋体" size="18"  bold="true" />
+    <Font id = "16" name="微软雅黑" size="28"  bold="true" />
+    <Font id = "17" name="微软雅黑" size="30"  bold="true" />
+
+
+</Default>

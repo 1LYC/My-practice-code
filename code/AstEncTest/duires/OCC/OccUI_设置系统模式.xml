@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="286,290" caption="0,0,0,48" roundcorner="0,0" >  
+	
+
+	<Include source="xml\S1Font.xml" />   
+    <Include source="xml\scrollbar.xml" />   
+	<Include source="xml\S1Control.xml" />   
+   
+    <VerticalLayout bkcolor="FFF0F0F0" name="ui_frame" bordersize="1,1,1,1" bordercolor="#ff7b7b7b">    	
+		<Include source="occ\OccUIPopupTitle.xml" />  
+    	<VerticalLayout inset="10,0,10,0" >       
+            <Label align="left" valign="vcenter" textpadding="0,0,0,0" text="系统模式" textcolor="#FF222222" fontid="wryh_14" height="28"/>       
+
+
+            <VerticalLayout bordersize="1" bordercolor="ff7b7b7b" inset="45,10,0,10" >       
+
+                <Option name="ui_op_auto" style="xp_style_radio" text="自动按图调整模式" height="24" width="160" group="mode"  selected="true" />
+                <Control />      
+                <Option name="ui_op_gap" style="xp_style_radio" text="自动等间隔调整模式" height="24" width="160" group="mode"   />
+                <Control />      
+                <Option name="ui_op_ars" style="xp_style_radio" text="带ARS的人工调整" height="24" width="160" group="mode"   />
+                <Control />      
+                <Option name="ui_op_rm" style="xp_style_radio" text="全人工" height="24" width="160" group="mode" />
+
+
+            </VerticalLayout>          
+
+
+    	</VerticalLayout>	
+        <HorizontalLayout  height="60" inset="0,18,0,18" >   
+            <Control />       
+            <Button name="ui_btn_update" text="确定"  style="s1_style_btn_确认1" width="56" />            
+            <Control />      
+            <Button name="closebtn" text="取消" style="s1_style_btn_确认1" width="56" />
+            <Control />       
+        </HorizontalLayout  >     
+	</VerticalLayout>
+</Window>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window>
+	<WstPaneLog width="0" height="0" inset="0,0,0,0" bordercolor="009B9B9B" bkcolor="007B7B7B" bkimage="file='skin\platform\white214_round_rect.png' corner='12,12,12,12' "  inset="10,10,10,10" >				
+
+		<VerticalLayout  >	
+			
+			<HorizontalLayout height="48" >
+				<HorizontalLayout width="0" inset="0,0,10,0">
+					<Label style="label_edit" text="工作站："  autow="true" />					
+					<Label style="label_edit" name="ui_label_wst" text="--" align="left"  textcolor="FFFF00FF" />								
+									
+				</HorizontalLayout>			
+
+				<HorizontalLayout width="200" inset="0,0,10,0" bkcolor="00FF0000" >
+					<Label style="label_edit" text="学员账号：" autow="true" />					
+					<Label style="label_edit" name="ui_label_acc" text="--" align="left" textcolor="FFFF00FF" />				
+				</HorizontalLayout>			
+
+
+				<HorizontalLayout width="200" inset="0,0,10,0" bkcolor="00FF0000" >
+					<Label style="label_edit" text="学员姓名：" autow="true" />					
+					<Label style="label_edit" name="ui_label_stu" text="--" align="left" textcolor="FFFF00FF" />			
+				</HorizontalLayout>			
+
+
+			</HorizontalLayout>					
+
+			
+			<HorizontalLayout bkcolor="00FFFFFF" >		
+			
+
+				<ListG name="ui_list_log" style="style_list_1"  itemalign="left" bkcolor="ffffffff" header="show" vscrollbar="true"
+							bordercolor="FF283C9D" itemfontid="课程表头" itemselectedbkcolor="FFCD7F32" itemhotbkcolor="FF9B9B9B" bordercolor="00283C9D" >			
+					<ListHeader height="32" menu="true" bkcolor="FF487391" >					
+
+						<ListHeaderItem text="序号"     	style="style_list_header" width="40" />			
+						<ListHeaderItem text="时间"     	style="style_list_header" width="80" />			
+						<ListHeaderItem text="ATS"     	style="style_list_header" width="0" />			
+						<ListHeaderItem text="ISCS"     style="style_list_header" width="0" />											
+					</ListHeader>
+				</ListG>			
+
+
+			</HorizontalLayout>			
+
+		</VerticalLayout>				
+	
+
+	</WstPaneLog>		
+</Window >

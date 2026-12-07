@@ -1,0 +1,87 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="800,600" caption="0,0,0,28" sizebox="4,4,4,4" roundcorner="15,15" >  
+	
+
+	<Include source="platform\PlatformStyle.xml" />   
+    <Include source="xml\scrollbar.xml" />   
+
+    <VerticalLayout name="ui_frame" bkcolor="FFd6d6d6"  inset="2,0,2,2">    	
+	<!--VerticalLayout bkcolor="FFE8EBEC" name="ui_frame" bordersize="1,1,1,1" bordercolor="#ff7b7b7b"  inset="30,30,30,30"-->    		
+    	<Include source="platform\PlatTitle.xml" />        
+      
+    	<VerticalLayout bkcolor="FFF0F0F0" >  
+			<HorizontalLayout   >
+
+				<VerticalLayout bkcolor="FFF0F0F0"  >		 
+
+					
+				
+					<Label text="用户名" align="left" valign="vcenter" fontid="wryh_16" height="24" padding="10,0,0,0"   />			
+
+
+					<VerticalLayout bkcolor="FFF0F0F0"  bkimage="file='skin\platform\white214_round_rect.png' corner='12,12,12,12' " inset="12,12,12,12" >		 
+						<List name="ui_list_user" style="style_list_1"  itemalign="center" bkcolor="FFF0F0F0" header="show" vscrollbar="true"
+						bordercolor="FF283C9D" itemfontid="课程表头" itemselectedbkcolor="FFCD7F32" itemhotbkcolor="FF9B9B9B" bordercolor="00283C9D" >	
+							<ListHeader height="32" menu="true" bkcolor="FF487391" >	
+
+								<ListHeaderItem num="0" text="编号" style="style_list_header" width="42"   />
+								<ListHeaderItem num="1" text="账号" style="style_list_header" width="0"  />
+								<ListHeaderItem num="2" text="姓名" style="style_list_header" width="0" />									
+							</ListHeader>
+						</List>		
+					</VerticalLayout>		
+
+					
+
+
+
+
+		
+				</VerticalLayout >   
+				
+				<Control width="5" bkimage="skin\line\vl1.png"/>
+
+				<VerticalLayout bkcolor="FFF0F0F0" >  
+
+					<Label text="工作站" align="left" valign="vcenter" fontid="wryh_16" height="24" padding="10,0,0,0"   />			
+
+					<VerticalLayout bkcolor="FFF0F0F0"  bkimage="file='skin\platform\white214_round_rect.png' corner='12,12,12,12' " inset="12,12,12,12" >		 
+						<List name="ui_list_wst" style="style_list_1"  itemalign="center" bkcolor="FFF0F0F0" header="show" vscrollbar="true"
+						bordercolor="FF283C9D" itemfontid="课程表头" itemselectedbkcolor="FFCD7F32" itemhotbkcolor="FF9B9B9B" bordercolor="00283C9D" >	
+							<ListHeader height="32" menu="true" bkcolor="FF487391" >	
+
+								<ListHeaderItem num="0" text="编号" style="style_list_header" width="42"   />
+								<ListHeaderItem num="1" text="名称" style="style_list_header" width="0"  />														
+							</ListHeader>
+						</List>		
+					</VerticalLayout>		
+				
+				</VerticalLayout >   					
+
+			</HorizontalLayout>
+			<Control height="5" />
+
+
+			<HorizontalLayout bkcolor="FFF0F0F0" height="26" >		 				
+				
+					<VerticalLayout>
+						<HorizontalLayout  >		
+							<Label text="绑定: " align="right" valign="vcenter" fontid="wryh_16"   />							
+							<Label  name="ui_label_band" text="test-工作站1" align="left" valign="vcenter" fontid="wryh_16"     />	
+						</HorizontalLayout>		
+						<Control height="2" bkimage="skin\line\vl2.png"  />		
+					</VerticalLayout >   	
+					<Control />	
+			</HorizontalLayout >   
+
+			
+
+
+			<HorizontalLayout height="48" > 			
+				<Button name="okbtn"  text="确定" style="btn_round_rect" width="60" font="5" float="true" float8="0,-60,0" height="24" />			
+				<Button name="closebtn"  text="取消" style="btn_round_rect" width="60" font="5" float="true" float8="0,60,0" height="24"/>		
+			</HorizontalLayout  >		
+	    	
+		</VerticalLayout >   
+	</VerticalLayout>
+</Window>

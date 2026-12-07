@@ -1,0 +1,49 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="1024,600" caption="0,0,0,48" roundcorner="0,0" >  
+	
+
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\scrollbar.xml" />    
+	<Include source="xml\S1Control.xml" />   
+
+    <VerticalLayout bkcolor="FFE8EBEC" name="ui_frame" bordersize="1,1,1,1" bordercolor="#ff7b7b7b">
+    	
+		<Include source="occ\OccUIPopupTitle.xml" />      	
+        <Control height="5" bkcolor="FFBEC9CF"/>
+
+        <HorizontalLayout>				
+
+
+			<VerticalLayout width="250" >
+
+				<Include source="occ\OccUI_CMD_Head.xml" name="OccUI_CMD_Head" />      	
+
+				<HorizontalLayout height="32"  inset="5,5,5,5"> 
+    				<Label align="left" valign="vcenter" textpadding="2,0,0,0" text="进路列表" textcolor="#FF222222" fontid="wryh_14" mouse="false"/>		   			
+    				<Control width="5" />
+    				<HorizontalLayout  > 
+    					<Button name="ui_btn_expand" float="true" float8="0,0,0" text="收起进路预览" textcolor="FF222222" fontid="wryh_14" align="center" valign="vcenter" width="100" height="22" bkcolor="FFCFCFCF" />
+    				</HorizontalLayout>	
+    			</HorizontalLayout>		
+    			<List name="ui_list_route" style="style_list_route" vscrollbar="true" inset="5,0,0,0" itemalign="left"  itemfontid="wryh_14" itemtextcolor="FF222222" bkcolor="00FFFFFF" bkimage="file='skin\win\winbord.png' corner='2,2,2,2'"   >   
+				
+				</List>   
+
+				<Include source="occ\OccUIPopupBottom.xml" />  
+			</VerticalLayout > 									
+
+				
+
+		
+			<VerticalLayout name="ui_atsview" visible="false" width="774" inset="10,10,10,10" > 
+
+				<VerticalLayout inset="3,3,3,3" bkimage="file='skin\win\winbord.png' corner='2,2,2,2'"> 
+					
+					<InsetWnd name="ui_wnd_ats"  bkcolor="FF000000" />   		
+				</VerticalLayout > 			
+			</VerticalLayout > 	
+		  </HorizontalLayout>	   	
+    	
+
+	</VerticalLayout>
+</Window>

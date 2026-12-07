@@ -1,0 +1,17 @@
+{
+    "workbench.colorCustomizations": {
+        "activityBar.background": "#033602",
+        "titleBar.activeBackground": "#044C03",
+        "titleBar.activeForeground": "#F1FEF0",
+        "editor.lineHighlightBackground": "#1073cf2d",
+        "editor.lineHighlightBorder": "#9fced11f",
+        "titleBar.inactiveBackground": "#033602",
+        "titleBar.inactiveForeground": "#F1FEF0",
+        "statusBar.background": "#033602",
+        "statusBar.foreground": "#F1FEF0",
+        "statusBar.debuggingBackground": "#033602",
+        "statusBar.debuggingForeground": "#F1FEF0",
+        "statusBar.noFolderBackground": "#033602",
+        "statusBar.noFolderForeground": "#F1FEF0"
+    }
+}

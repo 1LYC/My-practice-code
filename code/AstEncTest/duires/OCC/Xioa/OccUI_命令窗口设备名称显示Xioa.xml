@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="280,300" caption="0,0,0,48" roundcorner="0,0" >  
+	
+
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\scrollbar.xml" />    
+	<Include source="xml\S1Control.xml" />   
+   <VerticalLayout bkcolor="FFF0F0F0" name="ui_frame" bordersize="1" bordercolor="#FFD4D4D4">
+    	
+		<Include source="occ\Xioa\OccUI_CmdTitleXioa.xml" /> 
+		
+		<VerticalLayout inset="15,15,15,0"> 
+			 <List name="ui_list" style="style_list_routeXioa" header="false" inset="1,1,1,1">
+	            <ListHeader >
+	                <ListHeaderItem text="" width="24"  />
+	              	<ListHeaderItem text="" width="0"  />                             
+	            </ListHeader>
+	        </List> 
+		</VerticalLayout>			  
+		
+		<Include source="occ\Xioa\OccUI_CmdBottomXioa.xml" /> 
+    	
+
+	</VerticalLayout>
+</Window>

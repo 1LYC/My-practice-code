@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window>
+	<OccUI_CmdH2Radio name="ui_CmdH2Radio" bkcolor="00222222" >	
+		<HorizontalLayout>
+
+			<HorizontalLayout name="ui_vert_1" >
+				<Option name="ui_op_set"  style="xp_style_radio_Xioa"  height="16" width="120"  float="true" float8="1,0,0" text="设置自动通过" fontid="Xioa_5"  group="h2radio" selected="true" />
+			</HorizontalLayout>
+
+			<HorizontalLayout name="ui_vert_2" >
+				<Option name="ui_op_del"  style="xp_style_radio_Xioa"  height="16" width="120"  float="true" float8="1,0,0" text="取消自动通过" fontid="Xioa_5"  group="h2radio" />				
+			</HorizontalLayout>				
+		</HorizontalLayout>		
+
+	</OccUI_CmdH2Radio>		
+</Window >

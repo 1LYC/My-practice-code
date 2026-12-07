@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="380,240" caption="0,0,0,48" roundcorner="0,0" >  
+	
+
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\S1Control.xml" />   
+    <Include source="xml\scrollbar.xml" />   
+    <VerticalLayout bkcolor="FFF0F0F0" name="ui_frame" bordersize="1" bordercolor="#FFD4D4D4">    	
+		<Include source="occ\Xioa\OccUIPopupTitleXioa.xml" />  
+    	<VerticalLayout inset="115,0,115,0" > 
+			<CheckBox padding="0,50,0,0" name="ui_check_ok_1" style="xp_style_radio_Xioa"  text="添加到限速起点区段" width="150"fontid="Xioa_5"/>
+			<CheckBox padding="0,10,0,0" name="ui_check_ok_2" style="xp_style_radio_Xioa"  text="添加到限速终点区段" width="150" fontid="Xioa_5"/>
+    	</VerticalLayout>	
+    	<Include source="occ\OccUIPopupBottom.xml" />  
+	</VerticalLayout>
+</Window>

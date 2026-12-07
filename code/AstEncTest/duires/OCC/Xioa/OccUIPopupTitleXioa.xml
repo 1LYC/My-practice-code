@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"  ?>
+<Window  >  
+    <VerticalLayout height="32"  bkcolor="FFFFFFFF" inset="5,0,0,0">         
+        <Label name="title" text="设置进路" textcolor="FF000000" fontid="Xioa_5" align="left" valign="center" textpadding="5,0,0,0" />        
+		<Button name="closebtn" text="" style="style_button_lyc_clsbtn" float="true"  float8="5,5,0" />
+		
+    </VerticalLayout>
+
+</Window>

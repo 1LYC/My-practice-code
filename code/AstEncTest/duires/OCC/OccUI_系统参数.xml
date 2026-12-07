@@ -1,0 +1,67 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="470,450" caption="0,0,0,48" roundcorner="0,0" >  
+	
+
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\S1Control.xml" />   
+    <Include source="xml\scrollbar.xml" />   
+    <VerticalLayout bkcolor="FFF0F0F0" name="ui_frame" bordersize="1,1,1,1" bordercolor="#ff7b7b7b">    	
+		<Include source="occ\OccUIPopupTitle.xml" />  
+    	<VerticalLayout inset="10,10,10,10" >            
+           
+            <HorizontalLayout height="20" >      
+                <Option text="公用参数" valign="vcenter" align="center" width="80" height="20" textcolor="FF000000" fontid="宋体_15" normalimage="file='skin\occ\tab\tab_nomal.png' corner='6,6,6,6'" hotimage="file='skin\occ\tab\tab_nomal.png' corner='6,6,6,6'"  pushedimage="file='skin\occ\tab\tab_select.png' corner='6,6,6,6'" selectedimage="file='skin\occ\tab\tab_select.png' corner='6,6,6,6'" group="head" selected="true" />
+                <Option text="车辆到站/离站补偿事件" valign="vcenter" align="center" width="240" height="20" textcolor="FF000000" fontid="宋体_15" normalimage="file='skin\occ\tab\tab_nomal.png' corner='6,6,6,6'" hotimage="file='skin\occ\tab\tab_nomal.png' corner='6,6,6,6'"  pushedimage="file='skin\occ\tab\tab_select.png' corner='6,6,6,6'" selectedimage="file='skin\occ\tab\tab_select.png' corner='6,6,6,6'" group="head" />
+                <Option text="个别参数"   valign="vcenter" align="center" width="80" height="20" textcolor="FF000000" fontid="宋体_15" normalimage="file='skin\occ\tab\tab_nomal.png' corner='6,6,6,6'" hotimage="file='skin\occ\tab\tab_nomal.png' corner='6,6,6,6'"  pushedimage="file='skin\occ\tab\tab_select.png' corner='6,6,6,6'" selectedimage="file='skin\occ\tab\tab_select.png' corner='6,6,6,6'" group="head" />
+            
+    
+            </HorizontalLayout>
+
+            <TabLayout name="head">
+
+                <VerticalLayout bkcolor="FFFF0000">   
+                    <List name="ui_list_commom" inset="1,1,1,1" vscrollbar="true" itemcheckimgsize="14,14" itemtextpadding="5,0,0,0" hscrollbar="true" bkcolor="FFF0F0F0" bordersize="1" bordercolor="FF828790"  itembkcolor="FFFFFFFF" itemhotbkcolor="FFD9EBF9" itemlinecolor="ffE5E5E5" itemtextstyle="center" >
+                        <ListHeader height="24" menu="true">
+                            <ListHeaderItem text="系统参数名" sepcolor="ffE5E5E5" sepwidth="1" width="192" style="style_info_listheaditem" />
+                            <ListHeaderItem text="最小值" sepcolor="ffE5E5E5" sepwidth="1" width="72" style="style_info_listheaditem" />
+                            <ListHeaderItem text="最大值" sepcolor="ffE5E5E5" sepwidth="1" width="72" style="style_info_listheaditem" />
+                            <ListHeaderItem text="当前使用值" sepcolor="ffE5E5E5" sepwidth="1" width="72" style="style_info_listheaditem" />                         
+                            <ListHeaderItem text="" sepcolor="ffE5E5E5" sepwidth="1" style="style_info_listheaditem" />                     
+                        </ListHeader>
+                    </List> 
+                </VerticalLayout>   
+
+                <VerticalLayout bkcolor="FFFF0000">   
+                     <List name="ui_list_assoil" inset="1,1,1,1" vscrollbar="true" itemcheckimgsize="14,14" itemtextpadding="5,0,0,0" hscrollbar="true" bkcolor="FFF0F0F0" bordersize="1" bordercolor="FF828790"  itembkcolor="FFFFFFFF" itemhotbkcolor="FFD9EBF9" itemlinecolor="ffE5E5E5" itemtextstyle="center" >
+                        <ListHeader height="24" menu="true">
+                            <ListHeaderItem text="系统参数名" sepcolor="ffE5E5E5" sepwidth="1" width="192" style="style_info_listheaditem" />
+                            <ListHeaderItem text="最小值" sepcolor="ffE5E5E5" sepwidth="1" width="72" style="style_info_listheaditem" />
+                            <ListHeaderItem text="最大值" sepcolor="ffE5E5E5" sepwidth="1" width="72" style="style_info_listheaditem" />
+                            <ListHeaderItem text="当前使用值" sepcolor="ffE5E5E5" sepwidth="1" width="72" style="style_info_listheaditem" />                         
+                            <ListHeaderItem text="" sepcolor="ffE5E5E5" sepwidth="1" style="style_info_listheaditem" />                     
+                        </ListHeader>
+                    </List> 
+                </VerticalLayout>   
+                 <VerticalLayout bkcolor="FF0000FF">   
+                    <List name="ui_list_indivi" inset="1,1,1,1" vscrollbar="true" itemcheckimgsize="14,14" itemtextpadding="5,0,0,0" hscrollbar="true" bkcolor="FFF0F0F0" bordersize="1" bordercolor="FF828790"  itembkcolor="FFFFFFFF" itemhotbkcolor="FFD9EBF9" itemlinecolor="ffE5E5E5" itemtextstyle="center" >
+                        <ListHeader height="24" menu="true">
+                            <ListHeaderItem text="系统参数名" sepcolor="ffE5E5E5" sepwidth="1" width="192" style="style_info_listheaditem" />
+                            <ListHeaderItem text="最小值" sepcolor="ffE5E5E5" sepwidth="1" width="72" style="style_info_listheaditem" />
+                            <ListHeaderItem text="最大值" sepcolor="ffE5E5E5" sepwidth="1" width="72" style="style_info_listheaditem" />
+                            <ListHeaderItem text="当前使用值" sepcolor="ffE5E5E5" sepwidth="1" width="72" style="style_info_listheaditem" />                         
+                            <ListHeaderItem text="" sepcolor="ffE5E5E5" sepwidth="1" style="style_info_listheaditem" />                     
+                        </ListHeader>
+                    </List> 
+                </VerticalLayout>   
+            </TabLayout>
+    	</VerticalLayout>	
+        <HorizontalLayout  height="30" inset="0,3,0,3" >   
+            <Control width="60"/>
+            <Edit name="ui_edit_src" style="s1_style_edit_编辑框1" text="数据源：服务器"  width="110" readonly="true" fontid="思源黑体_13" /> 
+            <Control width="60"/>
+            <Edit name="ui_edit_mode" style="s1_style_edit_编辑框1" text="数据库更新模式：永久更新"  width="168"  readonly="true" fontid="思源黑体_13" /> 
+            <Control width="60"/>
+        </HorizontalLayout  >         
+       <Include source="occ\OccUI_CmdBottom.xml" height="48" />      
+	</VerticalLayout>
+</Window>

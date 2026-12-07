@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="420,318" caption="0,0,0,48" roundcorner="0,0" >  
+	
+
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\scrollbar.xml" />    
+	<Include source="xml\S1Control.xml" />   
+
+    <VerticalLayout bkcolor="FFf0f0f0" name="ui_frame" bordersize="1" bordercolor="ff000000" inset="1,1,1,1">
+    	
+		 <VerticalLayout height="28" bkcolor="FFFFFFFF" >               
+	        <Label name="title" text="设置进路" textpadding="3,0,0,0" textcolor="FF000000" align="left" valign="vcenter" fontid="wryh_12"  /> 
+	     </VerticalLayout>      
+		<VerticalLayout > 			
+			
+
+			<VerticalLayout bkcolor="00007F7F" bordersize="1,1,1,1" bordercolor="#00000000" height="60"  groupboxstyle="xp_style_groupbox" groupboxtext="对象"  > 	
+
+				<HorizontalLayout   >  
+					<VerticalLayout > 
+						<Option name="ui_op_cr" style="xp_style_radion" text="基本出入库计划" height="24" width="130" group="jihua"  selected="true" />
+						<Edit name="ui_edit_cr" text="8010"  style="s1_style_edit_编辑框1" enabled="false" height="26" />			
+					</VerticalLayout > 
+			
+					<VerticalLayout > 
+						<Option name="ui_op_cr2" style="xp_style_radion" text="在线出入库计划" height="24" width="130" group="jihua"  />
+						<Combo name="ui_cb_cr2" style="xp_style_combo" text="D0104"  enabled="true"  itemfontid="楷体_16" bkcolor="FFFFFFFF"/>  			
+					</VerticalLayout > 
+				</HorizontalLayout >  	
+									
+			</VerticalLayout > 			
+						
+
+
+			<VerticalLayout bkcolor="00007F7F" bordersize="1,1,1,1" bordercolor="#00000000" height="60"  groupboxstyle="xp_style_groupbox" groupboxtext="内容"  > 	
+
+				<HorizontalLayout   >  
+					<VerticalLayout > 
+						<Option name="ui_op_zx" style="xp_style_radion" text="空" height="24" width="50" group="jihua"  selected="true" />
+						<Combo name="ui_cb_zx" style="xp_style_combo" text="D0104"  enabled="true"  itemfontid="楷体_16" bkcolor="FFFFFFFF"/>  	
+					</VerticalLayout > 
+			
+					<VerticalLayout > 
+						<Option name="ui_op_zx2" style="xp_style_radion" text="复制基本出入库计划复制对象" height="24" width="0" group="jihua"  />
+						<Combo name="ui_cb_zx2" style="xp_style_combo" text="D0104"  enabled="true"  itemfontid="楷体_16" bkcolor="FFFFFFFF"/>  			
+					</VerticalLayout > 
+				</HorizontalLayout >  	
+									
+			</VerticalLayout > 			
+
+		
+			<HorizontalLayout  height="42" inset="0,9,5,9" >   
+	            <Control />       
+	            <Button name="okbtn" text="确认"  style="s1_style_btn_确认2" width="64" />
+	            <Control width="24"/>           
+	            <Button name="closebtn" text="取消" style="s1_style_btn_确认2" width="64" />
+	                
+	    	</HorizontalLayout  >         
+
+		</VerticalLayout>  	    	
+
+	</VerticalLayout>
+</Window>

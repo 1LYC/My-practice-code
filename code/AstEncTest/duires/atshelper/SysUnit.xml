@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window>
+	<SysUnit name="SysUnit" inset="5,5,5,5"  >	
+		<VerticalLayout >				
+			<HorizontalLayout >		
+				<Control  width="24" height="24" bkimage="skin\icon\ZBZZ.png" bordersize="1,1,1,1" bordercolor="ff9b9b9b" borderround="2,2"/>
+				<Control  width="10" />
+				<MyLabel name="SysUnit_speech" textpadding="5,5,5,5" align="left" valign="top" text="" width="210" textcolor="#FF7b7b7b" font="3" bordersize="1,1,1,1" bordercolor="ff9b9b9b" borderround="2,2"  bkcolor="FFFFFFFF" />	
+				<Control name="SysUnit_arrow" float="true" float8="2,28,6" width="7" height="13" bkimage="skin\icon\arrow_white1307.png"  />
+			</HorizontalLayout  >		
+			<Label name="SysUnit_time" align="center" valign="top" text="13:00:22" height="22" textcolor="#FF7b7b7b" font="3" />	
+			
+		</VerticalLayout>		
+	</SysUnit>		
+</Window >

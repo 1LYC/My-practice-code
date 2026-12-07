@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window>
+	<OccUI_CMD_V2Radio name="OccUI_CMD_V2Radio" inset="5,0,5,10" height="60" bkcolor="00222222" >
+		
+		<Control />
+		<Option name="ui_op_set"  style="xp_style_radio"  height="16" width="120"  text="设置自动通过" fontid="wryh_14"  group="zdtg" selected="true" />
+		<Control />
+		<Option name="ui_op_del"  style="xp_style_radio"  height="16" width="120"  text="取消自动通过" fontid="wryh_14"  group="zdtg" />			
+		<Control />
+	</OccUI_CMD_V2Radio>		
+</Window >

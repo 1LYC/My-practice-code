@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<UserStyle>	
+
+
+	<Style name="style_combo_right_state" value="textpadding=&quot;4,1,1,1
+	&quot; itemtextpadding=&quot;4,0,0,0&quot; itembordersize=&quot;1&quot; itembordercolor=&quot;ff7b7b7b&quot; itembkcolor=&quot;ffffffff&quot; itemselectedbkcolor=&quot;ff0078D7&quot; itemselectedtextcolor=&quot;ff000000&quot; itemhotbkcolor=&quot;FF0078D7&quot; itemhottextcolor=&quot;ffffffff&quot; itemdisabledtextcolor=&quot;ffA7A6AA
+	&quot; normalimage=&quot;file='skin\occ\combo\combo7.png' source='0,0,100,22' corner='2,2,20,2'&quot; hotimage=&quot;file='skin\occ\combo\combo7.png' source='0,22,100,44' corner='2,2,22,2'&quot; pushedimage=&quot;file='skin\occ\combo\combo7.png' source='0,44,100,66' corner='2,2,22,2'
+	&quot;" />	
+
+
+
+
+
+	<Style name="style_btn_safe" value="valign=&quot;vcenter&quot; align=&quot;center&quot; width=&quot;120&quot; textcolor=&quot;FF222222&quot; font=&quot;6
+	&quot; normalimage=&quot; file='skin\occ\btn\btn1.png' source='0,0,20,20' corner='2,2,2,2' 
+	&quot; hotimage=&quot;file='skin\occ\btn\btn1.png' source='0,20,20,40' corner='2,2,2,2' 
+	&quot; pushedimage=&quot;file='skin\occ\btn\btn1.png' source='0,20,20,40' corner='2,2,2,2' 
+	&quot; selectedimage=&quot;file='skin\occ\btn\btn1.png' source='0,0,20,20' corner='2,2,2,2' 
+	&quot;" />		
+
+
+	
+	
+</UserStyle> 

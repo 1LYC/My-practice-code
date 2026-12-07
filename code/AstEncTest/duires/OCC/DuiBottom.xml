@@ -1,0 +1,95 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="1920,180" >
+
+	
+	<Include source="xml\SuFontStyle.xml" />   
+	
+    <VerticalLayout bkcolor="FFF0F0F0"  name="ui_frame" >	
+
+ 		<HorizontalLayout  height="48" inset="10,4,1,4" >    
+
+            <Button width="56" bkimage="file='skin\occ\登录48.png' pos8='0,0,0,40,40' " name="ui_menu_system" />
+
+            <Button width="56" bkimage="file='skin\occ\设置48.png' pos8='0,0,0,40,40' " name="ui_menu_setting" />
+
+            <Button width="56" bkimage="file='skin\occ\视图48.png' pos8='0,0,0,40,40' " name="ui_menu_view" />
+
+            <Button width="56" bkimage="file='skin\occ\铃铛48.png' pos8='0,0,0,40,40' " name="ui_menu_ld" />
+
+            <Button width="56" bkimage="file='skin\occ\限制48.png' pos8='0,0,0,40,40' " name="ui_menu_limit" />
+
+            <Button width="56" bkimage="file='skin\occ\查询48.png' pos8='0,0,0,40,40' " />
+
+            <Button width="56" bkimage="file='skin\occ\批处48.png' pos8='0,0,0,40,40' " name="ui_menu_batch" />
+
+            <Button width="56" bkimage="file='skin\occ\设备48.png' pos8='0,0,0,40,40' " />
+
+            <Button width="56" bkimage="file='skin\occ\邻站48.png' pos8='0,0,0,40,40' " />
+
+            <Button width="56" bkimage="file='skin\occ\操作48.png' pos8='0,0,0,40,40' " />
+
+            <Button width="56" bkimage="file='skin\occ\回放48.png' pos8='0,0,0,40,40' " />
+
+            <Button width="56" bkimage="file='skin\occ\计划48.png' pos8='0,0,0,40,40' " />
+
+            <Button width="56" bkimage="file='skin\occ\报表48.png' pos8='0,0,0,40,40' " />
+
+            <Button width="56" bkimage="file='skin\occ\问号48.png' pos8='0,0,0,40,40' " />
+
+        </HorizontalLayout>     
+        <Control height="3" bkcolor="FF7B7B7B"/>    
+
+        <HorizontalLayout bkcolor="FF123145" >    
+            <VerticalLayout  width="210" inset="25,0,25,0" > 
+
+                <Control height="25"/>
+                <Button text="A 告警显示/隐藏" bkcolor="FFFF0000" textcolor="FFF0F0F0" fontid="warnx"/>
+                <Control height="18"/>
+                <Button text="B 告警显示/隐藏" bkcolor="ffFF9300" textcolor="FFF0F0F0" fontid="warnx"/>
+                <Control height="18"/>
+                <Button text="C 告警显示/隐藏" bkcolor="ff4ECC8B" textcolor="FFF0F0F0" fontid="warnx"/>
+                <Control height="25"/>
+            </VerticalLayout>   
+
+
+
+            <VerticalLayout  width="160" bordersize="1,1,1,1" bordercolor="00000000" > 
+
+               <CheckBox float="true" float8="7,0,25" width="96" height="32" textpadding="38,0,0,0" text="声音" align="left" valign="vcenter" textcolor="FF6097FF" fontid="sehngyin" bkimage="file='skin\occ\声音32.png' pos8='1,0,0,32,32'" />
+            </VerticalLayout>        
+
+
+             <VerticalLayout  width="110" >               
+                <Control height="32"/>
+                <Label text="轨旁" textcolor="FFF0F0F0" fontid="guipang" align="center" valign="vcenter" />
+                <Control />
+                <Label text="车载" textcolor="FFF0F0F0" fontid="guipang" align="center" valign="vcenter" />
+                <Control height="32"/>
+            </VerticalLayout>     
+
+            <VerticalLayout bkcolor="FFF0F0F0" >        
+
+                <List />
+
+                <Control height="2" bkcolor="FFD7D7D7"/>
+
+                 <List />
+
+            </VerticalLayout  >           
+            <VerticalLayout  width="140" inset="25,0,25,0" >   
+
+                <Control height="25"/>
+                <Button name="ui_hide" text="隐藏菜单" textcolor="FFF0F0F0" fontid="xtcd" textpadding="28,0,0,0" align="left" valign="vcenter"  bkimage="file='skin\occ\菜单32.png' pos8='1,0,0,24,24'"/>
+                <Control height="18"/>
+                <Button name="ui_logout" text="注销角色" textcolor="FFF0F0F0" fontid="xtcd" textpadding="28,0,0,0" align="left" valign="vcenter" bkimage="file='skin\occ\注销32.png' pos8='1,0,0,24,24'"/>
+                <Control height="18"/>
+                <Button name="ui_exit" text="退出系统" textcolor="FFF0F0F0" fontid="xtcd" textpadding="28,0,0,0" align="left" valign="vcenter" bkimage="file='skin\occ\退出32.png' pos8='1,0,0,24,24'"/>
+                <Control height="25"/>                
+
+            </VerticalLayout  >            
+    
+        </HorizontalLayout>     
+		  		
+		
+	</VerticalLayout>
+</Window>

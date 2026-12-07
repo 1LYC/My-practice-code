@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window>
+	<DialogItem name="DialogItem" inset="0,0,0,0" height="38"  >
+
+		<Label name="ui_label" text="车 站:" width="0" />
+
+		<Container name="ui_con" height="22">
+			<Combo name="ui_comb"   tooltip=""  droptype="droplist" textpadding="4,1,1,1"  style="style_combo" />
+
+			<Edit name="ui_edit" width="" height="" bordercolor="#ff969696" bordersize="1" tooltip="" style="style_edit"    />
+		</Container>			
+		
+	</DialogItem>		
+</Window >

@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="280,300" caption="0,0,0,48" roundcorner="0,0" >  
+	
+
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\scrollbar.xml" />    
+	<Include source="xml\S1Control.xml" />   
+    <VerticalLayout bkcolor="FFF0F0F0" name="ui_frame" bordersize="1,1,1,1" bordercolor="#ff7b7b7b" >
+    	
+		<Include source="occ\OccUIPopupTitle.xml" />      	
+        <Control height="4" bkcolor="FFBEC9CF"/>
+		<VerticalLayout inset="15,0,15,0"> 
+			  <List name="ui_list" style="xp_style_list" bkcolor="FFF0F0F0" header="hidden" inset="5,5,0,0" 
+			  itemselectedtextcolor="FFFFFFFF" itemselectedbkcolor="FF0371E6" bkcolor="0"  
+			  itembkcolor="0" itemlinecolor="0" itemcheckimgsize="13,13" itemfontid="宋体_14">
+	            <ListHeader >
+	                <ListHeaderItem text="" width="24"  />
+	              	<ListHeaderItem text="" width="0"  />                             
+	            </ListHeader>
+	        </List> 
+
+		</VerticalLayout>			  
+
+		
+		<HorizontalLayout  height="42" inset="10,9,5,9" >   
+			
+	        <HorizontalLayout>
+	        	<Control />       
+	        	<CheckBox name="ui_check_all" style="xp_style_check"  text="全选" width="60"/>
+	        	<Control />       
+	        </HorizontalLayout >      	
+            <Button name="okbtn" text="确定"  style="s1_style_btn_确认2" width="80" />
+            <HorizontalLayout>       
+            	<Button name="ui_btn_src" text="上大屏"  style="s1_style_btn_确认2"  width="60" float="true" float8="5,0,0" />
+             </HorizontalLayout  >    	 
+    	</HorizontalLayout  >       
+    	
+
+	</VerticalLayout>
+</Window>

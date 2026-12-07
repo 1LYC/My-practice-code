@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window>
+	<PageDevice name="PageDevice" bkimage="file='skin\platform\white240_round_rect.png' corner='12,12,12,12' " inset="20,20,20,20"  >
+		
+
+		<HorizontalLayout  height="40" >			
+			<Label name="ui_d" text="设备列表" align="left" valign="vcenter" fontid="wryh_20" width="100" textpadding="10,0,0,0"  />	
+		</HorizontalLayout>
+
+	
+		<VerticalLayout bkcolor="FFF0F0F0" inset="15,5,15,15" >
+			<VerticalLayout name="PaneDevice_ui_vert_roles" bkcolor="FFF0F0F0"  >			
+			</VerticalLayout>	
+		</VerticalLayout>	
+		
+		
+	</PageDevice>		
+</Window >

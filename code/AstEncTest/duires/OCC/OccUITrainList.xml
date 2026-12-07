@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="1920,160" >
+
+	
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\S1Control.xml" />   
+    <Include source="xml\scrollbar.xml" />   
+
+     <Style name="style_listheader_s1" value="sepcolor=&quot;ffE5E5E5
+    &quot; sepwidth=&quot;1
+    &quot; fontid=&quot;wryh_13
+    &quot;" />  
+	
+    <HorizontalLayout bkcolor="FFf0f0f0" inset="1,0,1,1"  name="ui_frame" >	    				  		
+	
+        <List name="ui_list_train" inset="1,1,1,1" vscrollbar="true" itemcheckimgsize="14,14" itemtextpadding="5,0,0,0" hscrollbar="true" bkcolor="FFFFFFFF" bordersize="1" bordercolor="FF828790"  itembkcolor="FFFFFFFF" itemhotbkcolor="FFD9EBF9" itemlinecolor="ffE5E5E5" itemtextstyle="center" vscrollbarstyle="VScrollBarS1" hscrollbarstyle="HScrollBarS1">   
+
+            <ListHeader menu="true" style="style_list_header_3" bordersize="0"  height="24" >    
+                <ListHeaderItem text=""  width="60" style="style_listheader_s1" />    	                	
+                <ListHeaderItem text="车组号"  width="60" style="style_listheader_s1" />
+                <ListHeaderItem text="单程号"  width="60"  style="style_listheader_s1" />      
+                <ListHeaderItem text="目的地号"  width="60"  style="style_listheader_s1" />		
+                <ListHeaderItem text="服务号"  width="60"  style="style_listheader_s1" />       	                   
+                <ListHeaderItem text="序列号"  width="60"  style="style_listheader_s1" />    
+                <ListHeaderItem text="列车所处轨道区段"  width="60"  style="style_listheader_s1" />               
+                <ListHeaderItem text="驾驶模式"  width="60"  style="style_listheader_s1" />           
+                <ListHeaderItem text="计划偏离"  width="60"  style="style_listheader_s1" />             
+                <ListHeaderItem text="乘务组号" width="60"  style="style_listheader_s1" />                                       
+                <ListHeaderItem text="运行状态"  width="60" style="style_listheader_s1" />      				                                  
+                <ListHeaderItem text="终端计划发车位置时间"  width="120"  style="style_listheader_s1" />  
+                <ListHeaderItem text="所在站台"  width="60"  style="style_listheader_s1" /> 
+                <ListHeaderItem text="计划到点"  width="60"  style="style_listheader_s1" /> 
+                <ListHeaderItem text="计划发点"  width="60"  style="style_listheader_s1" />
+                <ListHeaderItem text="停站时间"  width="60" style="style_listheader_s1" />
+                <ListHeaderItem text="运行等级"  width="60" style="style_listheader_s1" />
+                <ListHeaderItem text="区间停"  width="60" style="style_listheader_s1" />
+                <ListHeaderItem text="确认区"  width="60" style="style_listheader_s1" />
+                <ListHeaderItem text="车门状态"  width="60" style="style_listheader_s1" />
+                <ListHeaderItem text="工况模式"  width="60" style="style_listheader_s1" />
+                <ListHeaderItem text="上线轨"  width="60" style="style_listheader_s1" />
+                <ListHeaderItem text="上线时间"  width="60" style="style_listheader_s1" />
+                <ListHeaderItem text="出库状态"  width="60" style="style_listheader_s1" />
+                <ListHeaderItem text="下行轨"  width="60" style="style_listheader_s1" />
+                <ListHeaderItem text="下线时间"  width="60" style="style_listheader_s1" />
+            </ListHeader>
+        </List>   
+	</HorizontalLayout>
+</Window>

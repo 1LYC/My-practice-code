@@ -1,0 +1,238 @@
+﻿<?xml version="1.0" encoding="utf-8"  ?>
+<Window size="1024,768" sizebox = "1,1,1,1" caption = "0,0,0,30" roundcorner="0,0" alpha="255"  >
+    <Font name="新宋体" size="10" />    
+    <Font name="新宋体" size="11" />    
+    <Font name="新宋体" size="12" />   
+    <Font name="新宋体" size="13" />   
+    <Font name="新宋体" size="13" bold="true"/>    
+    <Font name="微软雅黑" size="14" bold="true" />  
+    <Font name="微软雅黑" size="16" bold="true" />    
+	<Font name="微软雅黑" size="22" bold="true" />  
+	<Font name="微软雅黑" size="24" bold="true" />  
+	<Font name="微软雅黑" size="28" bold="true" />  
+	<Font name="新宋体" size="22" />    
+	<Font name="新宋体" size="24" />   
+	<Font name="新宋体" size="26" /> 
+	<Font name="新宋体" size="28" /> 
+	<Font name="新宋体" size="28" bold="true" /> 
+	<!--15-->
+	<Font name="新宋体" size="32"  />  
+	<Font name="新宋体" size="36"  />  
+	<Font name="新宋体" size="40"  />  
+	<!--18-->
+	<Font name="新宋体" size="15"  />  
+	<Font name="新宋体" size="16"  />  
+
+    <Include source="xml\scrollbar1.xml" />    
+	<Include source="xml\ButtonStyle.xml" />   
+
+
+	
+
+    <VerticalLayout name="ui_frame" bkcolor="FF687CCD" borderround="0,0" inset="1,1,1,1"  >		
+
+    	<VerticalLayout bkcolor="FF283C9D"  >		
+			<Include source="xml\FrameTitle.xml" />
+			<VerticalLayout inset="1,1,1,1" bkcolor="FFFFFFFF" >
+			
+				<HorizontalLayout height="50" bordersize="0,0,0,2" bordercolor="FF000000">
+					<HorizontalLayout width="150">
+						<Control bkimage="skin\logo\xa1.png" />
+					</HorizontalLayout>
+					
+					<HorizontalLayout>
+						<Label padding="10,0,0,5" align="left" valign="bottom" text="运营记录"  font="6" textcolor="FF000000"  />
+					</HorizontalLayout>
+					
+					<HorizontalLayout>
+						<Label padding="0,0,10,5" align="right" valign="bottom" text="行调交接班簿"  font="6" textcolor="FF000000"  />
+					</HorizontalLayout>
+				</HorizontalLayout>
+				
+				<HorizontalLayout height = "50">
+					<Label align="center" valign="vcenter" text="行调交接班簿"  font="8" textcolor="FF000000"  />
+				</HorizontalLayout>
+				
+				<HorizontalLayout height = "20">
+					<Label align="left" valign="bottom" text="XDY/JL-DD-XC-002"  font="6" textcolor="FF000000"  />
+
+					<Label name="ui_tick" align="left" valign="bottom" text="XDY/JL-DD-XC-002"  font="6" textcolor="FF000000"  />
+				</HorizontalLayout>
+				
+				<HorizontalLayout height = "550">
+					<VerticalLayout >
+						<HorizontalLayout height="50"  bordersize="1,1,1,1" bordercolor="FF000000">         
+							<HorizontalLayout width="60" bordersize="1,1,1,1" bordercolor="FF000000">        
+								<Label width="48" align="center" valign="vcenter" text="交接时间" multi="true" font="6" textcolor="FF000000" padding = "8,0,0,0"  />				
+							</HorizontalLayout>
+							<HorizontalLayout bordersize="1,1,1,1" bordercolor="FF000000">        
+								<Control />
+								<VerticalLayout width="200">
+									<Control />
+									<DateTime name="ui_datetime_set" style="style_datetime" align="center" valign="vcenter" width="200" height="22" textcolor="ff000000" dftype="fixed" />	
+									<Control />
+								</VerticalLayout >   
+								<Control />
+							</HorizontalLayout>
+						</HorizontalLayout>
+
+						<HorizontalLayout height="50"  bordersize="1,1,1,1" bordercolor="FF000000">         
+							<HorizontalLayout width="60" bordersize="1,1,1,1" bordercolor="FF000000">        
+								<Label width="48" align="center" valign="vcenter" text="交接人员" multi="true" font="6"  textcolor="FF333333" padding = "8,0,0,0"  />				
+							</HorizontalLayout>
+							<HorizontalLayout>
+								<VerticalLayout bordersize="1,1,1,1" bordercolor="FF000000">
+									<HorizontalLayout bordersize="1,1,1,1" bordercolor="FF000000">
+										<Label align="center" valign="vcenter" text="交接人员"  font="6" textcolor="FF333333"  />
+									</HorizontalLayout>
+									
+									<HorizontalLayout bordersize="1,1,1,1" bordercolor="FF000000">
+										<Edit name="ui_edit_handoverPersen" align="center" font="18" padding = "1,1,1,1" />
+									</HorizontalLayout>
+								</VerticalLayout>
+								
+								<VerticalLayout bordersize="1,1,1,1" bordercolor="FF000000">
+									<HorizontalLayout bordersize="1,1,1,1" bordercolor="FF000000">
+										<Label align="center" valign="vcenter" text="接班人员"  font="6" textcolor="FF333333"  />
+									</HorizontalLayout>
+									
+									<HorizontalLayout bordersize="1,1,1,1" bordercolor="FF000000">
+										<Edit name="ui_edit_takeoverPerson" align="center" font="18" padding = "1,1,1,1" />
+									</HorizontalLayout>
+								</VerticalLayout>
+							</HorizontalLayout>
+						</HorizontalLayout>
+
+						<HorizontalLayout height="250" bordersize="1,1,1,1" bordercolor="FF000000">
+							<HorizontalLayout width="60" bordersize="1,1,1,1" bordercolor="FF000000">
+								<Label width="30" align="center" valign="vcenter" text="运营情况" multi="true" font="6" textcolor="FF333333" padding = "14,0,0,0" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout bordersize="1,1,1,1" bordercolor="FF000000">
+								<VerticalLayout bordersize="1,1,1,1" bordercolor="FF000000">
+									<HorizontalLayout>
+										<HorizontalLayout width="60" bordersize="1,1,1,1" bordercolor="FF000000">
+											<Label width="60" align="center" valign="vcenter" text="信号" multi="true" font="6" textcolor="FF333333"  />
+										</HorizontalLayout>
+										<HorizontalLayout bordersize="1,1,1,1" bordercolor="FF000000">
+											<Edit name="ui_edit_signal" font="18" padding = "1,1,1,1" />
+										</HorizontalLayout>
+									</HorizontalLayout>
+								
+									<HorizontalLayout>
+										<HorizontalLayout width="60" bordersize="1,1,1,1" bordercolor="FF000000">
+											<Label width="60" align="center" valign="vcenter" text="供电" multi="true" font="6" textcolor="FF333333"  />
+										</HorizontalLayout>
+										<HorizontalLayout bordersize="1,1,1,1" bordercolor="FF000000">
+											<Edit name="ui_edit_powerSupply" font="18" padding = "1,1,1,1" />
+										</HorizontalLayout>
+									</HorizontalLayout>
+								
+									<HorizontalLayout>
+										<HorizontalLayout width="60" bordersize="1,1,1,1" bordercolor="FF000000">
+											<Label width="60" align="center" valign="vcenter" text="线路" multi="true" font="6" textcolor="FF333333"  />
+										</HorizontalLayout>
+										<HorizontalLayout bordersize="1,1,1,1" bordercolor="FF000000">
+											<Edit name="ui_edit_way" font="18" padding = "1,1,1,1" />
+										</HorizontalLayout>
+									</HorizontalLayout>
+								
+									<HorizontalLayout>
+										<HorizontalLayout width="60" bordersize="1,1,1,1" bordercolor="FF000000">
+											<Label width="60" align="center" valign="vcenter" text="车辆" multi="true" font="6" textcolor="FF333333"  />
+										</HorizontalLayout>
+										<HorizontalLayout bordersize="1,1,1,1" bordercolor="FF000000">
+											<Edit name="ui_edit_tram" font="18" padding = "1,1,1,1" />
+										</HorizontalLayout>
+									</HorizontalLayout>
+								
+									<HorizontalLayout>
+										<HorizontalLayout width="60" bordersize="1,1,1,1" bordercolor="FF000000">
+											<Label width="60" align="center" valign="vcenter" text="时刻表" multi="true" font="6" textcolor="FF333333"  />
+										</HorizontalLayout>
+										<HorizontalLayout bordersize="1,1,1,1" bordercolor="FF000000">
+											<Edit name="ui_edit_schedule" font="18" padding = "1,1,1,1" />
+										</HorizontalLayout>
+									</HorizontalLayout>
+								</VerticalLayout>
+							</HorizontalLayout>
+						</HorizontalLayout>
+						
+						<HorizontalLayout height="50">
+							<HorizontalLayout width = "60" bordersize="1,1,1,1" bordercolor="FF000000">
+								<Label width="48" align="center" valign="vcenter" text="施工情况" multi="true" font="6" textcolor="FF000000" padding="8,0,0,0"  />	
+							</HorizontalLayout>
+							
+							<HorizontalLayout bordersize="1,1,1,1" bordercolor="FF000000">
+								<Edit name="ui_edit_constructionProgress" font="18" padding="1,1,1,1" />
+							</HorizontalLayout>
+							
+						</HorizontalLayout>
+						
+						<HorizontalLayout height="50">
+							<HorizontalLayout width="60" bordersize="1,1,1,1" bordercolor="FF000000">
+								<Label width="48" align="center" valign="vcenter" text="调度命令" multi="true" font="6" textcolor="FF000000" padding="8,0,0,0"  />	
+							</HorizontalLayout>
+							
+							<HorizontalLayout bordersize="1,1,1,1" bordercolor="FF000000">
+								<Edit name="ui_edit_dispatchCommand" font="18" padding="1,1,1,1" />
+							</HorizontalLayout>
+							
+						</HorizontalLayout>
+						
+						<HorizontalLayout height="80">
+							<HorizontalLayout width="60" bordersize="1,1,1,1" bordercolor="FF000000">
+								<Label width="48" align="center" valign="vcenter" text="列车使用情况" multi="true" font="6" textcolor="FF000000" padding="8,0,0,0"  />	
+							</HorizontalLayout>
+							
+							<HorizontalLayout bordersize="1,1,1,1" bordercolor="FF000000" inset="5,5,5,5">
+								<RichEdit name="ui_edit_trainCondition" font="18" padding="1,1,1,1" />
+							</HorizontalLayout>
+							
+						</HorizontalLayout>
+						
+					</VerticalLayout>
+					<VerticalLayout >
+						<HorizontalLayout height="50">
+							<HorizontalLayout width="60" bordersize="1,1,1,1" bordercolor="FF000000">
+								<Label width="48" align="center" valign="vcenter" text="备品" multi="true" font="6" textcolor="FF000000" padding="8,0,0,0" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout bordersize = "1,1,1,1" bordercolor="FF000000">
+								<Edit name="ui_edit_spare" font="18" padding="1,1,1,1" />
+							</HorizontalLayout>
+						</HorizontalLayout>
+						
+						<HorizontalLayout height="400">
+							<HorizontalLayout width="60" bordersize="1,1,1,1" bordercolor="FF000000">
+								<Label width="48" align="center" valign="vcenter" text="重点交接事项" multi="true" font="6" textcolor="FF000000" padding="8,0,0,0" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout bordersize="1,1,1,1" bordercolor="FF000000" inset="5,5,5,5">
+								<RichEdit name="ui_edit_handoverMatters" font="18" padding="1,1,1,1" />
+							</HorizontalLayout>
+						</HorizontalLayout>
+						
+						<HorizontalLayout height="80">
+							<HorizontalLayout width="60" bordersize="1,1,1,1" bordercolor="FF000000">
+								<Label width="48" align="center" valign="vcenter" text="其他情况" multi="true" font="6" textcolor="FF000000" padding="8,0,0,0" />
+							</HorizontalLayout>
+							
+							<HorizontalLayout bordersize="1,1,1,1" bordercolor="FF000000" inset="5,5,5,5">
+								<RichEdit name="ui_edit_others" font="18" padding="1,1,1,1" />
+							</HorizontalLayout>
+						</HorizontalLayout>
+					</VerticalLayout>
+				</HorizontalLayout>
+				
+				<HorizontalLayout>
+					<Control />
+					<Button name="ui_btn_ok"  text="提交" style="blue_round_button" width="100" font="7" />
+					<Control />
+					<Button name="ui_btn_close"  text="取消" style="blue_round_button" width="100" font="7" />
+					<Control />
+				</HorizontalLayout>
+			</VerticalLayout>
+		</VerticalLayout>
+	</VerticalLayout>
+</Window>

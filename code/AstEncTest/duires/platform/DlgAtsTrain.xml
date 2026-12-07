@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="480,300" caption="0,0,0,28" sizebox="4,4,4,4" roundcorner="0,0" >  
+	
+
+	<Include source="platform\PlatformStyle.xml" />   
+    <Include source="xml\scrollbar.xml" />   
+    <VerticalLayout bkcolor="FFE8EBEC" name="ui_frame" bordersize="1,1,1,1"  bordercolor="#ff7b7b7b">    	
+		
+		<Include source="platform\PlatTitle.xml" />        
+      
+
+      	<HorizontalLayout  height="24" padding="0,20,0,10" >
+			<Label style="label_edit" text="车组号" align="right"  width="100" textpadding="0,0,10,0" />								
+			<Edit style="style_edit"  name="ui_edit_pvid" tipvalue=""  width="200" enabled="true"  />		
+		</HorizontalLayout>				
+
+        <VerticalLayout height="0" borders1ize="2,0,2,2" borde1color="FFFFFFFF" inset="2,2,2,2" padding="1,0,1,0" bkimage="file='skin\win\winbord.png' corner='2,2,2,2'"> 						
+			<HorizontalLayout>
+				<VerticalLayout> 		
+					<CheckBox  name="ui_check_fam" style="style_check_green16" width="80" height="24"  textpadding="18,0,0,0" text="FAM开关" float="true" float8="3,0,10" bkc1olor="ff7b7b7b" />	
+				</VerticalLayout> 
+				<Control width="1" bkcolor="ffd0d0d0"/>
+				<VerticalLayout  name="ui_modes" inset="20,0,0,0" childpadding="0,20" name="ui_pane_mode"  > 		
+					<Option name="ui_op_1"  style="style_radio_32"  padding="0,10,0,0" height="16" width="120"  text="AM" fontid="wryh_14"  group="mode"  />
+					<Option name="ui_op_2"  style="style_radio_32"  padding="0,10,0,0" height="16" width="120"  text="CM" fontid="wryh_14"  group="mode" />
+					<Option name="ui_op_3"  style="style_radio_32"  padding="0,10,0,0" height="16" width="120"  text="AMB" fontid="wryh_14"  group="mode"  />
+					<Option name="ui_op_4"  style="style_radio_32"  padding="0,10,0,0" height="16" width="120"  text="CMB" fontid="wryh_14"  group="mode"  />
+					<Option name="ui_op_5"  style="style_radio_32"  padding="0,10,0,0" height="16" width="120"  text="RM" fontid="wryh_14"  group="mode"  />
+					<Option name="ui_op_6"  style="style_radio_32"  padding="0,10,0,0" height="16" width="120"  text="EUM" fontid="wryh_14"  group="mode"   />
+				</VerticalLayout> 						
+			</HorizontalLayout>					
+		</VerticalLayout>	   	  
+
+
+		<HorizontalLayout  height="48" padding="0,0,0,0" name="ui_pane_speed"  >
+			<Label style="label_edit" text="人工控车" align="right" valign="vcenter"  width="100" textpadding="0,0,10,0" />	
+			<Option name="ui_op_run"  style="style_radio_32"  height="16" width="60"   padding="0,16,0,16" text="发车" fontid="wryh_14"  group="rm" selected="true" />
+			<Option name="ui_op_stop"  style="style_radio_32"  height="16" width="60"   padding="20,16,16" text="停车" fontid="wryh_14"  group="rm" />	
+		</HorizontalLayout>								  	
+ 		
+
+	</VerticalLayout>
+</Window>

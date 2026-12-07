@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="1024,768" caption="0,0,0,30" sizebox="4,4,4,4" roundcorner="0,0" mininfo="1440,900"  > 
+  
+
+
+
+    <Include source="ATSHelper\ATSHelperStyle.xml" />   
+
+	<VerticalLayout name="ui_frame" bkcolor="FF687CCD"  inset="1,1,1,1">		
+
+    	<VerticalLayout bkcolor="FF283C9D"  >		
+			<Include source="xml\FrameTitle.xml" height="28" />  
+			<VerticalLayout bkcolor="FFE9EBEE" >		
+
+				<VerticalLayout>	
+					<List name="ui_list_dialog" header= "hidden" itemtextstyle="cetner" itemtextcolor="FF000000" bordersize="1"  bordercolor="#ff969696"  vscrollbar="true" hscrollbar="true" >
+					
+					</List>	
+				</VerticalLayout>		
+
+
+
+
+
+			</VerticalLayout>	
+		</VerticalLayout>
+	</VerticalLayout>
+</Window>

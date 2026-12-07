@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="360,220" caption="0,0,0,28" sizebox="4,4,4,4" roundcorner="15,15" >  
+	
+
+	<Include source="platform\PlatformStyle.xml" />   
+    <Include source="xml\scrollbar.xml" />   
+
+    <VerticalLayout name="ui_frame" bkcolor="FFd6d6d6"  inset="2,0,2,2">    	
+	<!--VerticalLayout bkcolor="FFE8EBEC" name="ui_frame" bordersize="1,1,1,1" bordercolor="#ff7b7b7b"  inset="30,30,30,30"-->    		
+    	<Include source="platform\PlatTitle.xml" />        
+      
+    	<VerticalLayout bkcolor="FFF0F0F0" >  
+			<VerticalLayout  inset="30,20,30,0"  >
+
+				<HorizontalLayout  height="24" padding="0,15,0,0" >
+					<Label style="label_edit" text="车组号" align="center" width="60" />								
+					<Edit style="style_edit"  name="ui_edit_pvid" tipvalue="输入车组号"    />		
+				</HorizontalLayout>
+
+				<HorizontalLayout  height="24" padding="0,15,0,0" >
+					<Label style="label_edit" text="区段" align="center" width="60" />								
+					<Edit style="style_edit"  name="ui_edit_track" tipvalue="输入区段"    />		
+				</HorizontalLayout>
+
+				<HorizontalLayout  height="24" padding="0,10,0,0" >
+					<Label style="label_edit" text="方  向" align="center" width="60" />								
+					<Combo style="style_combo" name="ui_cb_way"    />			
+				</HorizontalLayout>
+				
+
+			</VerticalLayout>
+
+			<HorizontalLayout height="36" > 			
+				<Button name="okbtn"  text="确定" style="btn_round_rect" width="60" font="5" float="true" float8="0,-40,0" height="24" />			
+				<Button name="closebtn"  text="取消" style="btn_round_rect" width="60" font="5" float="true" float8="0,40,0" height="24"/>		
+			</HorizontalLayout  >		
+	    	
+		</VerticalLayout >   
+	</VerticalLayout>
+</Window>

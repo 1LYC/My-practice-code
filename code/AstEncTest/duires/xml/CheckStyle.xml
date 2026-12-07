@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CheckStyle>	
+
+
+	
+	<Style name="style_check_4444" value="align=&quot;left&quot; valign=&quot;vcenter&quot; textcolor=&quot;FF000000&quot; font=&quot;3
+	&quot; padding=&quot;0,0,0,0&quot; textpadding=&quot;22,0,0,0		
+	&quot; normalimage=&quot;file='skin\button\btn1.png' source='0,0,96,24' 
+	&quot; hotimage=&quot;file='skin\button\btn.png1' source='0,0,96,24' 
+	&quot; pushedimage=&quot;file='skin\button\btn.png1' source='0,0,96,24' 
+	&quot; disabledimage=&quot;file='skin\button\btn1.png' source='0,0,96,24' 
+	&quot; foreimage=&quot;file='skin\control\bf.png' source='20,0,40,20' dest='0,7,20,27' 
+	&quot; selectedforeimage=&quot;file='skin\control\bf.png' source='40,0,60,20' dest='0,7,20,27' 
+	&quot; selectedimage=&quot;file='skin\button\btn1.png' corner='3,3,3,3' source='0,24,96,48'  
+	&quot; selectedhotimage=&quot;file='skin\button\btn1.png' source='0,24,96,48' 
+	&quot; selectedpushedimage=&quot;file='skin\button\btn1.png' source='0,24,96,48' 
+	&quot; disselectedimage=&quot;file='skin\button\btn1.png' source='0,24,96,48' 		
+	&quot;" />		
+
+
+	<Style name="style_check_switch" value="align=&quot;left&quot; valign=&quot;vcenter&quot; textcolor=&quot;FF000000&quot; font=&quot;3
+	&quot; padding=&quot;0,0,0,&quot; textpadding=&quot;0,0,0,0		
+	&quot; normalimage=&quot;file='skin\check\switch.png' source='0,12,30,24' 
+	&quot; hotimage=&quot;file='skin\check\switch.png' source='0,12,30,24' 
+	&quot; pushedimage=&quot;file='skin\check\switch.png' source='0,12,30,24' 
+	&quot; disabledimage=&quot;file='skin\check\switch.png' source='0,12,30,24' 		
+	&quot; selectedimage=&quot;file='skin\check\switch.png' source='0,0,30,12' 
+	&quot; selectedhotimage=&quot;file='skin\check\switch.png' source='0,0,30,12' 
+	&quot; selectedpushedimage=&quot;file='skin\check\switch.png' source='0,0,30,12' 
+	&quot; disselectedimage=&quot;file='skin\check\switch.png' source='0,0,30,12' 
+	&quot;" />		
+
+	
+</CheckStyle>

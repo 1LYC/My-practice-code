@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="460,400" caption="0,0,0,48" roundcorner="0,0" >  
+	
+
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\scrollbar.xml" />    
+	<Include source="xml\S1Control.xml" />   
+
+    <VerticalLayout bkcolor="FFF0F0F0" name="ui_frame" bordersize="1" bordercolor="#FFD4D4D4"> 
+		<Include source="occ\Xioa\OccUI_CmdTitleXioa.xml" />  
+
+		
+		<HorizontalLayout inset="10,10,10,0" >			
+			<HorizontalLayout> 
+				<Label name="ui_label_main_pvid"  style="Xioa_style_label_静文本1" align="left" textpadding="2,0,0,0" text="主控车车组号" width="100"/>						
+				<Edit name="ui_edit_main_pvid" style="Xioa_style_edit_编辑框1" padding="0,5,0,0" text=""  enabled="false" width="80" height="26" valign="center"/>	
+			</HorizontalLayout>					
+			<HorizontalLayout> 
+				<Label name="ui_label_main_line"  style="Xioa_style_label_静文本1" align="left" textpadding="2,0,0,0" text="主控车线路号" width="100"/>				
+				<Edit name="ui_edit_main_line" style="Xioa_style_edit_编辑框1" padding="0,5,0,0"  text=""  enabled="false" width="80" height="26" valign="center"/>
+			</HorizontalLayout>		
+		</HorizontalLayout>	
+		
+		
+		<HorizontalLayout inset="10,5,10,0"  >			
+			<HorizontalLayout> 
+				<Label name="ui_label_follow_pvid"  style="Xioa_style_label_静文本1" align="left" textpadding="2,0,0,0" text="跟随车车组号" width="100"/>						
+				<Edit name="ui_edit_follow_pvid" style="Xioa_style_edit_编辑框1" padding="0,5,0,0" text=""  enabled="false" width="80" height="26" valign="center"/>	
+			</HorizontalLayout>					
+			<HorizontalLayout> 
+				<Label name="ui_label_follow_line"  style="Xioa_style_label_静文本1" align="left" textpadding="2,0,0,0" text="跟随车线路号" width="100"/>				
+				<Edit name="ui_edit_follow_line" style="Xioa_style_edit_编辑框1" padding="0,5,0,0"  text=""  enabled="false" width="80" height="26" valign="center"/>
+			</HorizontalLayout>		
+		</HorizontalLayout>	
+		
+		
+   	 	
+		<HorizontalLayout padding="10,10,10,0"  inset="10,21,10,10" height="240"  groupboxstyle="xp_style_groupbox" groupboxtext="范围"  >    			
+			<VerticalLayout inset="10,10,10,0" width="140" >
+				<Control height="5" />      
+				<Combo name="ui_combo_scope" style="xp_style_combo" text=""  width="120" enabled="false"   itemfontid="Xioa_5" bkcolor="FFF0F0F0"/> 			
+				
+				<Option name="ui_op_up_skip" style="xp_style_radio_Xioa" padding="0,10,0,0" text="上行方向跳停" width="150" group="skip" selected="true"/>
+				
+				<Option name="ui_op_dn_skip" style="xp_style_radio_Xioa" padding="0,10,0,0" text="下行方向跳停" width="150" group="skip" />
+			</VerticalLayout>		
+
+			 <VerticalLayout inset="10,0,10,10">   
+				<List name="ui_list_dock" header="true" fontid="Xioa_5"  inset="1,1,1,1" vscrollbar="true" itemcheckimgsize="14,14" itemtextpadding="50,0,0,0" hscrollbar="true" bkcolor="FFF0F0F0" bordersize="1" bordercolor="FF828790"  itembkcolor="FFFFFFFF" itemhotbkcolor="FFD9EBF9" itemlinecolor="ffE5E5E5" itemtextstyle="center" >
+                    <ListHeader height="24" menu="true">
+                        <ListHeaderItem text="" sepcolor="FFD4D4D4" sepwidth="1" width="10" />
+						<ListHeaderItem text="选择站台" sepcolor="FFD4D4D4" sepwidth="1" />                       
+                    </ListHeader>
+                </List> 
+            </VerticalLayout> 
+		</HorizontalLayout>		
+
+		<Control height="5" />      
+
+		<Include source="occ\Xioa\OccUI_CmdBottomXioa.xml" />  
+			
+	</VerticalLayout>
+</Window>

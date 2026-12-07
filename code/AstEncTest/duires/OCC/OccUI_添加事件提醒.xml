@@ -1,0 +1,88 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="600,480" caption="0,0,0,48" roundcorner="0,0" >  
+	
+
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\S1Control.xml" />   
+    <Include source="xml\scrollbar.xml" />   
+    <VerticalLayout bkcolor="FFF0F0F0" name="ui_frame" bordersize="1,1,1,1" bordercolor="#ff7b7b7b"  >    	
+		<Include source="occ\OccUIPopupTitle.xml" />  
+
+
+        <VerticalLayout inset="20,0,20,0">
+
+            <Control height="15"/>
+            <HorizontalLayout  height="24" inset="0,0,0,0" >            
+                <Label style="s1_style_label_静文本1" align="left" text="标题：" width="100" />                     
+                <Edit name="ui_edit_title" style="s1_style_edit_编辑框1" text=""  />  
+            </HorizontalLayout  >      
+
+            <Control height="5"/>
+            <VerticalLayout bkcolor="00007F7F" bordersize="1,1,1,1" bordercolor="#00000000" height="100"  groupboxstyle="xp_style_groupbox" groupboxtext="时间类型"  >    
+
+               <VerticalLayout padding="2,15,4,4" inset="10,10,10,10">
+                    <Control />
+                    <HorizontalLayout inset="10,0,0,0" height="24"  > 
+                        <Option name="ui_op_1"  style="xp_style_radio"  height="16" width="120"  text="每日一次" fontid="wryh_14"  group="h2radio" selected="true" />
+                        <Control />
+
+                        <Label style="s1_style_label_静文本1" align="left" text="时间选择" width="100" /> 
+
+                         <DateTime name="ui_dt_time" width="160"  dftype="time" textcolor="ff000000"  textpadding="4,0,0,0" fontid="宋体_15" height="20" bkimage="file='skin\win\winbord.png' corner='2,2,2,2'" bkcolor="FFFFFFFF" />  
+
+                    </HorizontalLayout>     
+                    <Control />
+                    <HorizontalLayout inset="10,0,0,0" height="24" > 
+                        <Option name="ui_op_2"  style="xp_style_radio"  height="16" width="120"  text="单只一次" fontid="wryh_14"  group="h2radio"  />
+                        <Control />
+                        <Label style="s1_style_label_静文本1" align="left" text="日期选择" width="100" /> 
+
+                         <DateTime name="ui_dt_date" width="160"  dftype="date" textcolor="ff000000"  textpadding="4,0,0,0" fontid="宋体_15" height="20" bkimage="file='skin\win\winbord.png' corner='2,2,2,2'" bkcolor="FFFFFFFF" />  
+                    </HorizontalLayout   >  
+                    <Control />
+                </VerticalLayout>         
+            </VerticalLayout>       
+
+
+            
+
+            <Label style="s1_style_label_静文本1" align="left" textpadding="2,0,0,0" text="消息内容（不超过256个字符）" height="36" />    
+
+            <VerticalLayout height="60" >
+                <RichEdit name="ui_rich_text" textcolor="#FF000000"  text=""  bkcolor="FFFFFFFF" bordercolor="0" bordersize="0,0" inset="4,4,4,4" multiline="true" autovscroll="true" readonly="false" wantreturn="true" wantctrlreturn="true" menu="true"  bkimage="file='skin\win\winbord.png' corner='2,2,2,2'"  vscrollbar="true" keepshowvs="true" hscrollbar="true"   keepshowhs="true"  vscrollbarstyle="VScrollBarS1" hscrollbarstyle="HScrollBarS1" enabled="true" height="" fontid="黑体_16" />  
+
+            </VerticalLayout>         
+            <Control height="10"  />
+            <HorizontalLayout  height="24">        
+
+                <CheckBox  width="13" height="13" name="ui_check_file" style="xp_style_check" padding="0,2,0,0" />
+                <Label style="s1_style_label_静文本1" align="left" text="使用声音文件提示(U)" width="200" />    
+            </HorizontalLayout  >     
+
+            <HorizontalLayout  height="24" inset="13,0,0,0">        
+                <Label style="s1_style_label_静文本1" align="left" text="提示音频文件：" width="200" />    
+            </HorizontalLayout  >     
+
+            <HorizontalLayout  height="24" inset="13,0,30,0">        
+                <Edit name="ui_edit_file" style="s1_style_edit_编辑框1" text="" enabled="false"  />  
+            </HorizontalLayout  >     
+            <HorizontalLayout  height="24" inset="13,2,30,2">        
+                
+                <Control  />
+
+                <Button name="ui_btn_test" text="试听"  style="s1_style_btn_确认1" width="80" height="20" fontid="思源黑体_13" />
+                <Control width="3"/>
+                <Button name="ui_btn_file" text="浏览..."  style="s1_style_btn_确认1" width="80" height="20" fontid="思源黑体_13" />
+            </HorizontalLayout  >     
+
+            <Control  />
+            <HorizontalLayout  height="42" inset="0,9,0,9" >            
+                <Control />      
+                <Button name="okbtn" text="确认"  style="s1_style_btn_确认1" width="56" height="20" fontid="思源黑体_13" />
+                <Control />      
+                <Button name="closebtn" text="取消" style="s1_style_btn_确认1" width="56" height="20" fontid="思源黑体_13" />
+                <Control />       
+            </HorizontalLayout  >     
+        </VerticalLayout>    
+	</VerticalLayout>
+</Window>

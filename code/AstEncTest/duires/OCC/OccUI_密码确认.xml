@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="300,80" caption="0,0,0,48" roundcorner="0,0" >  
+	
+
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\S1Control.xml" />   
+    <Include source="xml\scrollbar.xml" />   
+    <VerticalLayout bkcolor="00F0F0F0" name="ui_frame" bordersize="1" bordercolor="ff000000" inset="1,1,1,1">
+		 <VerticalLayout height="28" bkcolor="FFFFFFFF" >               
+            <Label text="密码确认" textpadding="3,0,0,0" textcolor="FF000000" align="left" valign="vcenter" fontid="wryh_12"  /> 
+
+
+
+            <Button name="closebtn" width="23" height="19" normalimage="skin\title\btn_close_normal.png" hotimage="skin\title\btn_close_highlight.png" float="true"  float8="5,5,0" />
+
+                    
+
+         </VerticalLayout>      
+
+
+        <VerticalLayout bkcolor="FFF0F0F0" >    
+
+        	<HorizontalLayout height="28" float="true"  float8="0,0,0" inset="0,2,0,2">                           
+             
+                <Label style="s1_style_label_静文本1" align="right" valign="vcenter"  text="密码" width="60"  />     
+                <Control />       
+                <Edit name="ui_edit_pswd" style="s1_style_edit_编辑框1" text="123456" width="140" password="true"  />        
+                <Control />          
+                <Button name="okbtn" text="确认"  style="s1_style_btn_确认2" width="64"  />
+                <Control />       
+        	</HorizontalLayout>	
+        </VerticalLayout>     
+      
+	</VerticalLayout>
+</Window>

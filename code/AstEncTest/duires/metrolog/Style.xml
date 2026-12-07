@@ -1,0 +1,348 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FontStyle>	
+
+	<Font id="0" name="新宋体" size="10" />    
+    <Font id="1" name="新宋体" size="11" />    
+    <Font id="2" name="新宋体" size="12" />   
+    <Font id="3" name="新宋体" size="13" />   
+    <Font id="4" name="新宋体" size="13" bold="true"/>    
+    <Font id="5" name="微软雅黑" size="14" bold="true" />  
+    <Font id="6" name="微软雅黑" size="16" bold="true" />    
+	<Font id="7" name="微软雅黑" size="22" bold="true" />  
+	<Font id="8" name="微软雅黑" size="24" bold="true" />  
+	<Font id="9" name="微软雅黑" size="28" bold="true" />  
+	<Font id="10" name="新宋体" size="22" />    
+	<Font id="11" name="新宋体" size="24" />   
+	<Font id="12" name="新宋体" size="26" /> 
+	<Font id="13" name="新宋体" size="28" /> 
+	<Font id="14" name="新宋体" size="28" bold="true" /> 
+	<!--15-->
+	<Font id="15" name="新宋体" size="32"  />  
+	<Font id="16" name="新宋体" size="36"  />  
+	<Font id="17" name="新宋体" size="40"  />  
+
+
+	<Font id="ss" name="新宋体" size="28"  />  
+	<Font id="a6" name="微软雅黑" size="16" />  
+
+
+	<Font id="wryh_30" name="微软雅黑" size="30"  />  
+	<Font id="zzgf_14" name="造字工房" size="14"  />  
+	<Font id="wryh_14" name="微软雅黑" size="14"  />  
+	<Font id="wryh_12" name="微软雅黑" size="12"  />  
+
+	<Font id="0" name="新宋体" size="10" />    
+
+
+	<Font id="surt" name="Arial Black" size="24" bold="true" italic="true" />  
+	<Font id="lhmi" name="微软雅黑" size="12"  />  
+
+
+	<Font id="S1" name="微软雅黑" size="40"  />  
+	<Font id="LineS1" name="微软雅黑" size="20"  />  
+
+	<Font id="time" name="微软雅黑" size="20"  />  
+	<Font id="date" name="微软雅黑" size="14"  />  
+
+
+	<Font id="warnx" name="微软雅黑" size="16"  />  
+
+
+	<Font id="sehngyin" name="新宋体" size="20"  />  
+
+	<Font id="guipang" name="新宋体" size="32"  />  
+
+
+	<Font id="xtcd" name="微软雅黑" size="14"  />  
+
+	<Font id="user_font" name="微软雅黑" size="13"  />  
+
+
+
+	<Font id="page_text" name="微软雅黑" size="22"  />  
+
+	<Font id="课程表头" name="新宋体" size="16"  />  
+
+
+
+	<Font id="xxbq" name="微软雅黑" size="16"  />  
+
+
+
+
+
+	<Style name="s1_style_btn_确认1" value="test=&quot;0
+	&quot; align=&quot;center
+	&quot; valign=&quot;vcenter
+	&quot; textcolor=&quot;FF222222
+	&quot; hottextcolor=&quot;FFffffff
+	&quot; pushedtextcolor=&quot;FFffffff		
+	&quot; textpadding=&quot;0,0,0,0
+	&quot; width=&quot;100
+	&quot; height=&quot;24
+	&quot; fontid=&quot;思源黑体_15	
+	&quot; bkcolor=&quot;FFCFCFCF
+	&quot; hotbkcolor=&quot;FF1759EE	
+	&quot; normalimage=&quot;
+	&quot; hotimage=&quot;
+	&quot; pushedimage=&quot;
+	&quot; disabledimage=&quot;
+	&quot;" />		
+
+
+
+
+
+	<Style name="style_page_op" value="test=&quot;0
+	&quot; group=&quot;page_op	
+	&quot; align=&quot;left
+	&quot; valign=&quot;vcenter
+	&quot; height=&quot;42
+	&quot; fontid=&quot;page_text	
+	&quot; textpadding=&quot;45,0,0,0	
+	&quot; textcolor=&quot;FFf0f0f0
+	&quot; selectedbkcolor=&quot;00F0F0F0
+	&quot; pushedtextcolor=&quot;00ffffff
+	&quot; hottextcolor=&quot;FFffffff
+	&quot; selectedtextcolor=&quot;FF487391	
+	&quot; selectedallwayforeimage=&quot;file='Skin\s1tch\jt311.png' pos8='5,-8,0,24,24'
+	&quot; selectedimage=&quot;file='Skin\s1tch\page\bk2.png' 				
+	&quot;" />		
+
+
+	<Style name="style_list_header" value="test=&quot;0
+	&quot; textcolor=&quot;FFF0F0F0	
+	&quot; sepwidth=&quot;1	
+	&quot; fontid=&quot;wryh_16
+	&quot; sepcolor=&quot;FFF0F0F0		
+	&quot;" />			
+
+	<Style name="style_list_header_empty" value="test=&quot;0
+	&quot; textcolor=&quot;FFF0F0F0	
+	&quot; sepwidth=&quot;1	
+	&quot; fontid=&quot;wryh_16
+	&quot; sepcolor=&quot;FFF0F0F0		
+	&quot;" />			
+
+
+
+	<Style name="style_list_header111" value="test=&quot;0
+	&quot; textcolor=&quot;FFF0F0F0	
+	&quot; sepwidth=&quot;1	
+	&quot; hotimage=&quot;file='skin\list\list_header_hot.png'
+	&quot; pushedimage=&quot;file='skin\list\list_header_pushed.png'
+	&quot; sepimage=&quot;file='skin\list\list_header_sep.png'
+	&quot;" />			
+
+
+
+
+
+	<Style name="btn_share" value="align=&quot;center&quot; valign=&quot;vcenter&quot; textcolor=&quot;FF000000		
+	&quot; hotimage=&quot;file='skin\button\btn_hot.png' corner='2,2,2,2'
+	&quot; pushedimage=&quot;file='skin\button\btn_push.png' corner='2,2,2,2'	
+	&quot;" />		
+
+
+	<Style name="btn_style" value="align=&quot;center&quot; valign=&quot;vcenter&quot; textcolor=&quot;FF000000		
+	&quot; hotimage=&quot;file='skin\button\btn_hot.png' corner='2,2,2,2'
+	&quot; pushedimage=&quot;file='skin\button\btn_push.png' corner='2,2,2,2'	
+	&quot;" />	
+
+
+		
+	<Style name="btn_round_rect" value="textcolor=&quot;FFfbfbfb
+	&quot; textpadding=&quot;0,0,0,0
+	&quot; width=&quot;128
+	&quot; height=&quot;36
+	&quot; font=&quot;6	
+	&quot; normalimage=&quot;file='skin\platform\btn1.png' corner='10,10,10,10'
+	&quot; hotimage=&quot;file='skin\platform\btn1.png' corner='10,10,10,10' fade='180' 
+	&quot; pushedimage=&quot;file='skin\platform\btn1.png' corner='10,10,10,10' fade='220' 
+	&quot; disabledimage=&quot;file='skin\platform\btn1.png' corner='10,10,10,10' fade='40' 
+	&quot;" />		
+
+
+
+	<Style name="label_edit" value="textcolor=&quot;FF111111
+	&quot; textpadding=&quot;0,0,0,0	
+	&quot; align=&quot;center
+	&quot; valign=&quot;vcenter
+	&quot; fontid=&quot;wryh_16		
+	&quot;" />			
+
+
+
+	<Style name="style_label_courseinfo" value="textcolor=&quot;FF111111
+	&quot; textpadding=&quot;0,0,0,0	
+	&quot; align=&quot;right
+	&quot; valign=&quot;vcenter
+	&quot; textcolor=&quot;FF7B7B7B	
+	&quot; fontid=&quot;wryh_16		
+	&quot; width=&quot;80	
+	&quot;" />			
+
+	<Style name="style_label_courseinfo2" value="textcolor=&quot;FF111111
+	&quot; textpadding=&quot;0,0,0,0	
+	&quot; align=&quot;left
+	&quot; valign=&quot;vcenter
+	&quot; textcolor=&quot;FF487391	
+	&quot; fontid=&quot;wryh_16		
+	&quot;" />			
+
+
+
+	<Style name="设备标题" value="textcolor=&quot;FF111111
+	&quot; textpadding=&quot;0,0,0,0	
+	&quot; align=&quot;center
+	&quot; valign=&quot;vcenter
+	&quot; fontid=&quot;wryh_20_1
+	&quot;" />			
+
+
+
+	<Style name="设备编号" value="test=&quot;0
+	&quot; textpadding=&quot;0,0,0,0	
+	&quot; textcolor=&quot;FF222222
+	&quot; align=&quot;left
+	&quot; valign=&quot;vcenter
+	&quot; autow=&quot;true
+	&quot; fontid=&quot;wryh_14
+	&quot;" />			
+
+
+	<Style name="style_datetime" value="test=&quot;0
+	&quot; dftype=&quot;time	
+	&quot; width=&quot;80
+	&quot; height=&quot;0
+	&quot; valign=&quot;vcenter
+	&quot; align=&quot;left
+	&quot; textpadding=&quot;4,1,1,1
+	&quot; textcolor=&quot;FF000000
+	&quot; bordersize=&quot;1
+	&quot; bordercolor=&quot;FF487391
+	&quot; font=&quot;3
+	&quot;" />	
+
+
+
+
+
+	<Style name="style_edit" value="test=&quot;0
+	&quot; align=&quot;left
+	&quot; valign=&quot;vcenter
+	&quot; textcolor=&quot;FF222222
+	&quot; fontid=&quot;思源黑体_15
+	&quot; bordersize=&quot;0
+	&quot; bkimage=&quot;file='skin\win\winbord.png' corner='2,2,2,2'
+	&quot;" />		
+	
+
+	<Style name="style_combo" value="test=&quot;0
+	&quot; height=&quot;24	
+	&quot; fontid=&quot;wryh_16	
+	&quot; align=&quot;left
+	&quot; valign=&quot;vcenter
+	&quot; textcolor=&quot;FF222222
+	&quot; itemtextpadding=&quot;4,0,0,0
+	&quot; droptype=&quot;droplist
+	&quot; itemfontid=&quot;思源黑体_15
+	&quot; normalimage=&quot;file='skin\win\combo.png' source='0,0,80,24' corner='2,2,20,2'
+	&quot; hotimage=&quot;file='skin\win\combo.png' source='0,0,80,24' corner='2,2,20,2'
+	&quot; pushedimage=&quot;file='skin\win\combo.png' source='0,24,80,48' corner='2,2,20,2'	
+	&quot;" />		
+
+
+
+	<Style name="style_check_pop" value="align=&quot;left&quot; valign=&quot;vcenter&quot; textcolor=&quot;FFDFDFDF&quot; selectedtextcolor=&quot;FFffffff&quot; font=&quot;3
+	&quot; padding=&quot;0,0,0,0&quot; textpadding=&quot;32,0,0,0		
+	&quot; normalimage=&quot;file='skin\platform\关闭32.png' pos8='1,0,0,32,32' 
+	&quot; hotimage=&quot;file='skin\platform\关闭32.png' pos8='1,0,0,32,32' 
+	&quot; pushedimage=&quot;file='skin\platform\关闭32.png' pos8='1,0,0,32,32' 
+	&quot; disabledimage=&quot;file='skin\platform\关闭32.png' pos8='1,0,0,32,32' 	
+	&quot; selectedimage=&quot;file='skin\platform\弹出32.png' pos8='1,0,0,32,32' 
+	&quot; selectedhotimage=&quot;file='skin\platform\弹出32.png' pos8='1,0,0,32,32' 
+	&quot; selectedpushedimage=&quot;file='skin\platform\弹出32.png' pos8='1,0,0,32,32' 
+	&quot; disselectedimage=&quot;file='skin\platform\弹出32.png' pos8='1,0,0,32,32' 
+	&quot;" />		
+
+
+
+	<Style name="button_hover" value="align=&quot;center&quot; valign=&quot;vcenter&quot; textcolor=&quot;FF000000		
+	&quot; hotimage=&quot;file='skin\button\btn_hot.png' corner='3,3,3,3'
+	&quot; pushedimage=&quot;file='skin\button\btn_push.png' corner='3,3,3,3'	
+	&quot;" />		
+
+
+	<Style name="style_button_close" value="test=&quot;0	
+	&quot; normalimage=&quot;file='skin\platform\del.png' source='0,0,24,24' 
+	&quot; hotimage=&quot;file='skin\platform\del.png' source='24,0,48,24' 
+	&quot; pushedimage=&quot;file='skin\platform\del.png' source='48,0,72,24' 
+	&quot; disabledimage=&quot;file='skin\platform\del.png' source='24,0,48,24' 	
+	&quot;" />		
+
+
+
+	<Style name="style_button_close2" value="test=&quot;0	
+	&quot; normalimage=&quot;file='skin\platform\del2.png' source='0,0,25,25' 
+	&quot; hotimage=&quot;file='skin\platform\del2.png'  source='50,0,75,25' 
+	&quot; pushedimage=&quot;file='skin\platform\del2.png' source='25,0,50,25'
+	&quot; disabledimage=&quot;file='skin\platform\del2.png' source='24,0,48,24' 	
+	&quot;" />		
+
+
+
+
+	<Style name="style_radio_32" value="test=&quot;0	
+	&quot; height=&quot;32
+	&quot; padding=&quot;0,0,0,0	
+	&quot; textpadding=&quot;18,0,0,0	
+	&quot; align=&quot;left
+	&quot; valign=&quot;vcenter
+	&quot; fontid=&quot;wryh_16
+	&quot; normalimage=&quot;file='skin\platform\radio16.png' source='0,0,16,16' pos8='1,0,0,16,16' 
+	&quot; hotimage=&quot;file='skin\platform\radio16.png'  source='0,0,16,16' pos8='1,0,0,16,16' 
+	&quot; pushedimage=&quot;file='skin\platform\radio16.png' source='0,0,16,16' pos8='1,0,0,16,16' 
+	&quot; selectedimage=&quot;file='skin\platform\radio16.png' source='0,16,16,32' pos8='1,0,0,16,16' 
+	&quot; selectedhotimage=&quot;file='skin\platform\radio16.png'  source='0,16,16,32' pos8='1,0,0,16,16' 
+	&quot; selectedpushedimage=&quot;file='skin\platform\radio16.png' source='0,16,16,32' pos8='1,0,0,16,16' 	
+	&quot;" />		
+
+
+
+
+	<Style name="style_btn_fault" value="test=&quot;0	
+	&quot; textcolor=&quot;FFfbfbfb
+	&quot; textpadding=&quot;0,-3,0,0
+	&quot; width=&quot;0
+	&quot; height=&quot;36
+	&quot; fontid=&quot;wryh_12
+	&quot; normalimage=&quot;file='skin\button\btn_round_blue.png' source='0,0,115,36' corner='20,14,20,14'
+	&quot; hotimage=&quot;file='skin\button\btn_round_blue.png' source='0,37,115,73' corner='20,14,20,14'
+	&quot; pushedimage=&quot;file='skin\button\btn_round_blue.png' source='0,74,115,110' corner='20,14,20,14'
+	&quot; disabledimage=&quot;file='skin\button\btn_round_blue.png' source='0,111,115,147' corner='20,14,20,14'
+	&quot;" />		
+
+
+
+	<Style name="style_excel" value="test=&quot;0	
+	&quot; bkcolor=&quot;FFFFFFFF	
+	&quot; bordersize=&quot;1,1,1,1
+	&quot; bordercolor=&quot;FF000000
+	&quot; width=&quot;0
+	&quot; height=&quot;0
+	&quot; float=&quot;true
+	&quot; float8=&quot;2,0,0
+	&quot;" />		
+
+
+	<Style name="style_org" org="true" 
+	height="60" 
+	width="200" 
+	align="left" 
+	valign="vcenter" 
+	font="wryh_12" 
+	textcolor="FFFF0000" />	
+
+
+</FontStyle>

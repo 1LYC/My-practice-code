@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window>
+
+	<GridColCombo name="GridColCombo" >	
+		<TabLayout name="GridColCombo_tab" selectedid="0">	
+			<HorizontalLayout>
+				<Button name="GridColCombo_btn_text" align="center" valign="vcenter" text="" font="6"  textcolor="FFFFFFFF" />	
+			</HorizontalLayout>			
+			<HorizontalLayout>				
+				<Combo name="GridColCombo_combo_text" float="true" float8="0,0,0" width="140" height="24" inset="1,1,1,1" droptype="droplist" textpadding="4,1,1,1" tooltip="" normalimage="file='skin/Combo/Combo.png' source='0,0,100,22' corner='2,2,22,2'" hotimage="file='skin/Combo/Combo.png' source='0,22,100,44' corner='2,2,22,2'" pushedimage="file='skin/Combo/Combo.png' source='0,44,100,66' corner='2,2,22,2'" />
+			</HorizontalLayout>
+		</TabLayout>
+	</GridColCombo>		
+</Window >

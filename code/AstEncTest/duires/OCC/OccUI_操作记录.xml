@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="1920,160" >
+
+	
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\S1Control.xml" />   
+	<Include source="xml\scrollbar.xml" />   
+	
+    <HorizontalLayout bkcolor="FFF0F0F0" inset="1,1,1,1"  name="ui_frame" >	    		
+		
+
+         <List name="ui_list_stack" style="xp_style_list" bkcolor="FFF0F0F0" >
+            <ListHeader >
+                <ListHeaderItem text="时间" width="0"  />
+                <ListHeaderItem text="操作命令" width="0" />     
+                            
+                             
+            </ListHeader>
+        </List> 
+
+
+		
+	</HorizontalLayout>
+</Window>

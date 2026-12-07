@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="1600,800" caption="0,0,0,28" sizebox="4,4,4,4" roundcorner="0,0" >  
+	
+
+	<Include source="SceneSet\Style.xml" />   
+    <Include source="xml\scrollbar.xml" />   
+    <VerticalLayout bkcolor="ff487391" inset="1,1,1,1" name="ui_frame" bordersize="1,1,1,1" bordercolor="#ff7487391" bkimage1="file='skin\platform\bk3.png'" padding="0,0,0,0" >               
+        <Include source="xml\FrameTitle.xml" name="Title" />   
+        <VerticalLayout bkcolor="ffD6D6D6">
+        	<HorizontalLayout height="24" padding="0,10,0,10" >
+                <Control />
+                <HorizontalLayout width="200" >
+                   	<Label text="当前时刻表:" width="100" align="center" valign="vcenter" padding="0,0,0,0" fontid="wryh_14" />		
+                    <Label name="ui_label_plan" text="" align="left" valign="vcenter" textpadding="4,0,0,0" font="6" textcolor="FF0000FF" />		
+                </HorizontalLayout>         
+                <HorizontalLayout width="200" >
+                    <Combo style="style_combo" name="ui_combo_plan"  width="0"  /> 
+                    <Button name="ui_btn_load"  text="加载" style="btn_round_rect" width="60" fontid="wryh_14" font="5"  height="24"/>     
+                </HorizontalLayout>         
+                <Control />
+            </HorizontalLayout>     
+	        <HorizontalLayout bordersize="2,0,2,2" bordercolor="FFFFFFFF" inset="2,2,2,2" bkimage="file='skin\win\winbord.png' corner='2,2,2,2'"> 		
+
+				<InsetWnd name="ui_wnd_ats"  bkcolor="FF000000" />   		
+				
+			 </HorizontalLayout>	   	
+    	</VerticalLayout>
+
+	</VerticalLayout>
+</Window>

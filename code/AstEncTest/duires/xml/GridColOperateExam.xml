@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window>
+
+	<GridColOperateExam name="GridColOperateExam" bkcolor="0" childpadding="8,0" inset="0,3,0,3" >				
+		
+		<Control />
+
+		<Button name="GridColOperateExam_recover" tooltip="恢复" style="button_bkimage" width="18" height="18" bkimage="skin\icon\恢复18.png" disabledimage="skin\icon\恢复18.png" font="6" />
+		<Button name="GridColOperateExam_modify"  tooltip="编辑" style="button_bkimage" width="18" height="18" bkimage="skin\icon\编辑18.png" disabledimage="skin\icon\编辑18.png" font="6" />
+		<Button name="GridColOperateExam_delete"  tooltip="移除" style="button_bkimage" width="18" height="18" bkimage="skin\icon\删除18.png" disabledimage="skin\icon\编辑18.png" font="6" />
+		<Control />
+
+	</GridColOperateExam>		
+</Window >

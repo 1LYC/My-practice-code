@@ -1,0 +1,78 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="540,360" caption="0,0,0,48" roundcorner="0,0" >  
+	
+
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\S1Control.xml" />   
+    <Include source="xml\scrollbar.xml" />   
+    <VerticalLayout bkcolor="FFF0F0F0" name="ui_frame" bordersize="1,1,1,1" bordercolor="#ff7b7b7b">    	
+		<Include source="occ\OccUIPopupTitle.xml" />  
+    	<VerticalLayout inset="15,0,15,0" > 
+            <HorizontalLayout inset="10,20,10,10" groupshow="true" groupinset="0,0,0,0" grouptext="日期时间"  groupfontid="宋体_15" grouptextcolor="ff000000" grouptextpadding="5,0,0,0">      
+               
+
+                <HorizontalLayout>
+                    <Label width="80" text="日期" textcolor="ff000000" align="left" valign="vcenter" textpadding="20,0,0,0" fontid="宋体_15" height="20" />
+
+
+                    <DateTime name="ui_dt_day" width="164"  dftype="date" textcolor="ff000000"  textpadding="4,0,0,0" fontid="宋体_15" height="20" bkimage="file='skin\win\winbord.png' corner='2,2,2,2'" />
+                </HorizontalLayout>    
+
+                <VerticalLayout>
+                    <HorizontalLayout>
+                        <Label width="0" text="开始时间" textcolor="ff000000" align="left" valign="vcenter" textpadding="20,0,0,0" fontid="宋体_15" height="20" />
+
+
+                        <DateTime name="ui_dt_begin" width="120"  dftype="time" textcolor="ff000000"  textpadding="4,0,0,0" fontid="宋体_15" height="20" bkimage="file='skin\win\winbord.png' corner='2,2,2,2'" />
+                    </HorizontalLayout>    
+                    <HorizontalLayout>
+                        <Label width="0" text="结束日期" textcolor="ff000000" align="left" valign="vcenter" textpadding="20,0,0,0" fontid="宋体_15" height="20" />
+
+
+                        <DateTime name="ui_dt_end" width="120"  dftype="time" textcolor="ff000000"  textpadding="4,0,0,0" fontid="宋体_15" height="20" bkimage="file='skin\win\winbord.png' corner='2,2,2,2'" />
+                    </HorizontalLayout>    
+
+                </VerticalLayout>         
+
+            </HorizontalLayout > 
+
+            <HorizontalLayout inset="16,25,40,10" groupshow="true" height="58" groupinset="0,0,0,0" grouptext="状态"  groupfontid="宋体_15" grouptextcolor="ff000000" grouptextpadding="5,0,0,0">      
+                <CheckBox name="ui_check_A" style="xp_style_check" text="A" width="36" />
+                <Control />      
+                <CheckBox name="ui_check_B" style="xp_style_check" text="B" width="36" />
+                <Control />      
+                <CheckBox name="ui_check_C" style="xp_style_check" text="C" width="36" />
+               
+            </HorizontalLayout > 
+
+
+            <HorizontalLayout inset="16,25,40,10" groupshow="true" height="58" groupinset="0,0,0,0" grouptext="状态"  groupfontid="宋体_15" grouptextcolor="ff000000" grouptextpadding="5,0,0,0">      
+                <Option name="ui_op_all" style="xp_style_radion" text="所有" width="72" group="tzsj" selected="true"/>
+                <Control />      
+                <Option name="ui_op_not" style="xp_style_radion" text="未确认" width="72" group="tzsj" />
+                <Control />      
+                <Option name="ui_op_has" style="xp_style_radion" text="确认" width="72" group="tzsj" />
+               
+            </HorizontalLayout > 
+
+
+             <VerticalLayout inset="10,20,10,10" groupshow="true" groupinset="0,0,0,0" grouptext="关键字"  groupfontid="宋体_15" grouptextcolor="ff000000" grouptextpadding="5,0,0,0">      
+                 <RichEdit name="ui_rich_text" textcolor="#FF000000"  text="asdfasdfasdfasdfsa"  bkcolor="FFFFFFFF" bordercolor="0" bordersize="0,0" inset="4,4,4,4" multiline="true" autovscroll="true" wantreturn="true" wantctrlreturn="true" menu="true"  bkimage="file='skin\win\winbord.png' corner='2,2,2,2'"   enabled="true" fontid="黑体_16" />  
+
+            </VerticalLayout > 
+
+          
+
+
+    	</VerticalLayout>	
+        <HorizontalLayout  height="60" inset="0,18,0,18" >   
+            <Control />       
+            <Button name="reset" text="重置"  style="s1_style_btn_确认1" />
+             <Control />       
+            <Button name="okbtn" text="确认"  style="s1_style_btn_确认1" />
+            <Control />           
+            <Button name="closebtn" text="取消" style="s1_style_btn_确认1" />
+            <Control />       
+        </HorizontalLayout  >         
+	</VerticalLayout>
+</Window>

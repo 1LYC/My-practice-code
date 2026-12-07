@@ -1,0 +1,119 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="1920,210" >
+
+	
+	<Include source="xml\S1Font.xml" />   
+    <Include source="xml\S1Control.xml" />   
+    <Include source="xml\scrollbar.xml" />   
+    
+	
+    <VerticalLayout bkcolor="FFF0F0F0"  name="ui_frame" >	
+
+        <TabLayout name="ui_tab_menu"height="48" inset="10,4,1,4" >
+            <HorizontalLayout  > 
+                 <Button width="56" bkimage="file='skin\occ\登录48.png' pos8='0,0,0,40,40' " name="ui_menu_login" />
+            </HorizontalLayout>   
+
+     		<HorizontalLayout  >                
+
+                <Button width="56" bkimage="file='skin\occ\设置48.png' pos8='0,0,0,40,40' " name="ui_menu_system" tooltip="系统" />
+
+                <Button width="56" bkimage="file='skin\occ\站场48.png' pos8='0,0,0,40,40' " name="ui_menu_map" tooltip="站场静态图标显示/隐藏" />
+
+                <Button width="56" bkimage="file='skin\occ\告警48.png' pos8='0,0,0,40,40' " name="ui_menu_warn" tooltip="告警视图" />
+
+                <Button width="56" bkimage="file='skin\occ\限速48.png' pos8='0,0,0,40,40' " name="ui_menu_limit" tooltip="临时限速" />
+
+                <Button width="56" bkimage="file='skin\occ\视图48.png' pos8='0,0,0,40,40' " name="ui_menu_view" tooltip="视图" />
+
+                <Button width="56" bkimage="file='skin\occ\批量48.png' pos8='0,0,0,40,40' " name="ui_menu_batch" tooltip="批处理" />
+
+                <Button width="56" bkimage="file='skin\occ\状态48.png' pos8='0,0,0,40,40' " name="ui_menu_state" tooltip="详细设备状态" />
+
+                <Button width="56" bkimage="file='skin\occ\计划48.png' pos8='0,0,0,40,40' " name="ui_menu_plan" tooltip="运行图" />
+
+                <Button width="56" bkimage="file='skin\occ\报告48.png' pos8='0,0,0,40,40' " name="ui_menu_report" tooltip="报告分析" />
+
+                <Button width="56" bkimage="file='skin\occ\回放48.png' pos8='0,0,0,40,40' " />
+
+                <Button width="56" bkimage="file='skin\occ\计划48.png' pos8='0,0,0,40,40' " />
+
+                <Button width="56" bkimage="file='skin\occ\报表48.png' pos8='0,0,0,40,40' " />
+
+                <Button width="56" bkimage="file='skin\occ\问号48.png' pos8='0,0,0,40,40' " />
+
+            </HorizontalLayout>   
+
+        </TabLayout>        
+
+        <HorizontalLayout bkcolor="FF123145" >    
+            <VerticalLayout  width="180" inset="25,0,25,0" > 
+                <Control />
+                <CheckBox name="ui_check_warnA" text="A 告警显示/隐藏" height="28" bkcolor="FFFF0000" textcolor="FF000000" fontid="warnx"/>
+                <Control />
+                <CheckBox name="ui_check_warnB" text="B 告警显示/隐藏" height="28" bkcolor="ffFF9300" textcolor="FF000000" fontid="warnx"/>
+                <Control />
+                <CheckBox name="ui_check_warnC" text="C 告警显示/隐藏" height="28" bkcolor="ff4ECC8B" textcolor="FF000000" fontid="warnx"/>
+                <Control />
+            </VerticalLayout>   
+
+
+
+            <VerticalLayout  width="160" bordersize="1,1,1,1" bordercolor="00000000" > 
+
+               <CheckBox name="ui_check_sound" float="true" float8="7,0,25" width="96" height="32" textpadding="38,0,0,0" text="声音" align="left" valign="vcenter" textcolor="FF6097FF" fontid="sehngyin" normalimage="file='skin\occ\声音32.png'  pos8='1,0,0,32,32' corner='2,2,2,2'" selectedforeimage="file='skin\occ\声音32X.png' pos8='1,0,0,32,32'"   />
+            </VerticalLayout>        
+
+
+             <VerticalLayout  width="110" >               
+                <Control height="32"/>
+                <Label text="轨旁" textcolor="FFF0F0F0" fontid="guipang" align="center" valign="vcenter" />
+                <Control />
+                <Label text="车载" textcolor="FFF0F0F0" fontid="guipang" align="center" valign="vcenter" />
+                <Control height="32"/>
+            </VerticalLayout>     
+
+            <VerticalLayout bkcolor="FFF0F0F0" >        
+
+                  <List name="ui_list_warn_gp" style="xp_style_list" bkcolor="FFF0F0F0" header="hidden"  >
+                    <ListHeader >
+                        <ListHeaderItem text="" width="80"  />
+                        <ListHeaderItem text="时间" width="200" />                                      
+                        <ListHeaderItem text="状态" width="120" />         
+                        <ListHeaderItem text="内容" width="0" />          
+                        <ListHeaderItem text="" width="10" />              
+                    </ListHeader>
+                </List> 
+
+
+                <Control height="2" bkcolor="FFD7D7D7"/>
+
+                  <List name="ui_list_warn_cc" style="xp_style_list" bkcolor="FFF0F0F0" header="hidden"  >
+                    <ListHeader >
+                        <ListHeaderItem text="" width="80"  />
+                        <ListHeaderItem text="时间" width="200" />                                      
+                        <ListHeaderItem text="状态" width="120" />         
+                        <ListHeaderItem text="内容" width="0" />          
+                        <ListHeaderItem text="" width="10" />              
+                    </ListHeader>
+                </List> 
+
+
+            </VerticalLayout  >           
+            <VerticalLayout  width="140" inset="25,0,25,0" >   
+
+                <Control height="25"/>
+                <CheckBox name="ui_btn_menu" text="隐藏菜单" textcolor="FFF0F0F0" fontid="xtcd" textpadding="28,0,0,0" align="left" valign="vcenter"  bkimage="file='skin\occ\菜单32.png' pos8='1,0,0,24,24'"/>
+                <Control height="18"/>
+                <Button name="ui_btn_logout" text="注销角色" textcolor="FFF0F0F0" fontid="xtcd" textpadding="28,0,0,0" align="left" valign="vcenter" bkimage="file='skin\occ\注销32.png' pos8='1,0,0,24,24'"/>
+                <Control height="18"/>
+                <Button name="ui_btn_exit" text="退出系统" textcolor="FFF0F0F0" fontid="xtcd" textpadding="28,0,0,0" align="left" valign="vcenter" bkimage="file='skin\occ\退出32.png' pos8='1,0,0,24,24'"/>
+                <Control height="25"/>                
+
+            </VerticalLayout  >            
+    
+        </HorizontalLayout>     
+		  		
+		
+	</VerticalLayout>
+</Window>

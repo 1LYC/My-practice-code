@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window>   
+  <SceneAttr width="0"  height="26" borderround="5,5,5,5" inset="1,1,1,1" bkcolor="009B9B9B" padding="0,10,0,0">    
+    <Label style="label_edit" name="ui_name" width="100" />
+    <TabLayout name="ui_tab" selected="0" >
+      <VerticalLayout name="Combo" >      
+        <Combo style="style_combo" name="ui_combo"  width="0"  /> 
+      </VerticalLayout>  
+      <VerticalLayout name="Edit" >     
+        <Edit style="style_edit"  name="ui_edit" width="0"  />  
+      </VerticalLayout>  
+      <VerticalLayout name="Label" >     
+         <Label style="label_edit" name="ui_label" width="0" />
+      </VerticalLayout>  
+      <VerticalLayout name="Time" >             
+         <DateTime style="style_datetime" name="ui_time" dftype="time"     /> 
+      </VerticalLayout>  
+      <VerticalLayout name="Date" >             
+         <DateTime style="style_datetime" name="ui_date" dftype="date"     /> 
+      </VerticalLayout>  
+       <VerticalLayout name="Fixed" >             
+         <DateTime style="style_datetime" name="ui_fixed" dftype="fixed"   /> 
+      </VerticalLayout>  
+
+    </TabLayout>     
+  </SceneAttr>
+</Window>

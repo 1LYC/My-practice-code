@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="GB2312" ?>
+<Window>
+
+
+ <GridLE inset="0,8,0,8" >			
+	<Label text="  值班人员：" autow="true" font="2" textcolor="FF000000" float="true" float8="1,0,0"  />							
+	<Edit text="" name="edit"   align="left"  valign="vcenter" font="2"  bordersize="0,0,0,0" float="true" float8="1,100,0"  />		
+  </GridLE>
+
+
+
+
+
+ <GridLE1 inset="0,6,0,6" >	
+	<Label text="  值班时间：" autow="true" font="2" textcolor="FF000000" />		
+
+	<Control />
+	<DateTime dftype="fixed" width="150" />		
+	<Label text="   至   "  autow="true" font="2" textcolor="FF000000" />
+	<DateTime dftype="fixed" width="150" />		
+  </GridLE1>
+
+
+ <GridLE2  >	
+ 	<Button name="ui_btn_sync"  fontid="wryh_15_1" textcolor="FF000000"/>		
+ 	<HorizontalLayout name="ui_btn_pane" visible="false" float="true" float8="0,0,0" >
+ 		<Button name="ui_btn_sync1"  textcolor="FFFF0000" text="×" fontid="wryh_15_1" />	
+ 		<Button name="ui_btn_sync2"  textcolor="FF00FF00" text="√" fontid="wryh_15_1" />	
+ 	</HorizontalLayout >
+  </GridLE2>
+
+
+
+
+ <!--GridLE1 inset="0,8,0,8" >	
+	<Label text="  值班时间：" autow="true" font="2" textcolor="FF000000" />							
+	<Edit name="edit"   align="left"  valign="vcenter" font="2"  width="60"  />	
+	<Label text=" 年 " autow="true" font="2" textcolor="FF000000" />
+	<Edit name="edit"   align="left"  valign="vcenter" font="2"  width="60"  />	
+	<Label text=" 月 " autow="true" font="2" textcolor="FF000000" />
+	<Edit name="edit"   align="left"  valign="vcenter" font="2"  width="60"  />	
+	<Label text=" 日 " autow="true" font="2" textcolor="FF000000" />
+	<Edit name="edit"   align="left"  valign="vcenter" font="2"  width="60"  />	
+	<Label text=" 时 " autow="true" font="2" textcolor="FF000000" />
+	<Edit name="edit"   align="left"  valign="vcenter" font="2"  width="60"  />	
+	<Label text=" 分 " autow="true" font="2" textcolor="FF000000" />
+	<Label text="   至   "  autow="true" font="2" textcolor="FF000000" />
+	<Edit name="edit"   align="left"  valign="vcenter" font="2"  width="60"  />	
+	<Label text=" 年 " autow="true" font="2" textcolor="FF000000" />
+	<Edit name="edit"   align="left"  valign="vcenter" font="2"  width="60"  />	
+	<Label text=" 月 " autow="true" font="2" textcolor="FF000000" />
+	<Edit name="edit"   align="left"  valign="vcenter" font="2"  width="60"  />	
+	<Label text=" 日 " autow="true" font="2" textcolor="FF000000" />
+	<Edit name="edit"   align="left"  valign="vcenter" font="2"  width="60"  />	
+	<Label text=" 时 " autow="true" font="2" textcolor="FF000000" />
+	<Edit name="edit"   align="left"  valign="vcenter" font="2"  width="60"  />	
+	<Label text=" 分 " autow="true" font="2" textcolor="FF000000" />	
+  </GridLE1-->
+
+
+
+
+</Window>

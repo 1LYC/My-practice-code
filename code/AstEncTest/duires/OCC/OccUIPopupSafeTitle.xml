@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"  ?>
+<Window  >  
+
+
+    <VerticalLayout height="26" bkcolor="FFFFFFFF" >         
+      
+        <Label name="title" text="设置进路" textcolor="FF000000" fontid="宋体_24_1" align="left" textpadding="5,0,0,0" valign="vcenter" />            
+
+    </VerticalLayout>
+</Window>

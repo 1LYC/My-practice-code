@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window>
+	<OccUI_CmdAdjust name="ui_CmdAdjust" inset="5,0,5,5" height="54" bkcolor="00222222" >
+		<HorizontalLayout childpadding="5,0" >			
+
+		</HorizontalLayout>		
+	</OccUI_CmdAdjust>		
+</Window >

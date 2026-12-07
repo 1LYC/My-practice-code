@@ -1,0 +1,391 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ButonStyle>	
+
+
+	<Style name="style_btn_menu" value="valign=&quot;vcenter&quot; align=&quot;center&quot; width=&quot;120&quot; textcolor=&quot;FFFFFFFF&quot; font=&quot;6
+	&quot; hotimage=&quot;file='skin\button\btnm.png' source='130,0,195,22' corner='5,5,5,5' mask='#FFFFFFFF'
+	&quot; pushedimage=&quot;file='skin\button\btnm.png' source='65,0,130,22' corner='5,5,5,5' mask='#FFFFFFFF'
+	&quot; selectedimage=&quot;file='skin\button\btnm.png' source='65,0,130,22' corner='5,5,5,5' mask='#FFFFFFFF'
+	&quot;" />		
+	
+	<Style name="device_style_edit" value="height=&quot;22&quot; width=&quot;100&quot; padding=&quot;0,6,0,6&quot; numberonly=&quot;false&quot; maxchar=&quot;2&quot;" />			
+	
+	
+	<Style name="style_datetime" value="dftype=&quot;time&quot; width=&quot;80&quot; height=&quot;0&quot; valign=&quot;vcenter&quot; 
+	align=&quot;left&quot; textpadding=&quot;4,1,1,1&quot; textcolor=&quot;FF000000&quot; bordersize=&quot;1&quot; bordercolor=&quot;FFBAC0C5&quot; font=&quot;3
+	&quot;" />	
+	
+	<Style name="style_panel_label" value="height=&quot;22&quot; autocalcwidth=&quot;true&quot; align=&quot;left&quot; valign=&quot;vcenter&quot; 
+	textpadding=&quot;4,0,0,0&quot; textcolor=&quot;#FF1f1f1f&quot; font=&quot;5
+	&quot;" />			
+	
+	<Style name="style_treenode_1" value="height=&quot;22&quot; bkimage=&quot;skin\tree\treeview_header.png&quot; itemattr=&quot;valign=&quot;vcenter&quot; font=&quot;1&quot; textpadding=&quot;12,0,0,0&quot;
+	&quot; folderattr=&quot;width=&quot;0&quot; float=&quot;true&quot; &quot;"/>	
+	
+	
+	<Style name="style_static_text" value="valign=&quot;vcenter&quot; align=&quot;center&quot; width=&quot;120&quot; autocalcwidth=&quot;true&quot; textcolor=&quot;FF000000&quot; font=&quot;3
+	&quot;" />		
+	
+	<Style name="style_group_text" value="height=&quot;22&quot; valign=&quot;vcenter&quot; align=&quot;left&quot; textcolor=&quot;FF0000FF&quot; font=&quot;4
+	&quot;" />	
+	
+	<Style name="style_combo" value="width=&quot;140&quot; height=&quot;0&quot; droptype=&quot;droplist&quot; textcolor=&quot;FF0000FF&quot; textpadding=&quot;4,1,1,1&quot; font=&quot;0
+	&quot; normalimage=&quot;file='skin\combo\combo.png' source='0,0,100,22' corner='2,2,21,2'&quot; hotimage=&quot;file='skin\combo\combo.png' source='0,22,100,44' corner='2,2,21,2'&quot; pushedimage=&quot;file='skin\combo\combo.png' source='0,44,100,66' corner='2,2,21,2'
+	&quot;" />	
+	
+	<Style name="style_datetime" value="dftype=&quot;time&quot; width=&quot;80&quot; height=&quot;0&quot; valign=&quot;vcenter&quot; 
+	align=&quot;left&quot; textpadding=&quot;4,1,1,1&quot; textcolor=&quot;FF000000&quot; bordersize=&quot;1&quot; bordercolor=&quot;FFBAC0C5&quot; font=&quot;3
+	&quot;" />	
+	
+	<Style name="style_param_item" value="inset=&quot;0,4,0,4&quot; height=&quot;32&quot; " />	
+				
+	<Style name="style_info_listheaditem1" value="textcolor=&quot;FFFFFFFF&quot; hotimage=&quot;file='skin\list\list_header_hot.png'&quot; pushedimage=&quot;file='skin\list\list_header_pushed.png'&quot; sepimage=&quot;file='skin\list\list_header_sep.png'&quot; sepwidth=&quot;1&quot;" />	
+	
+
+	<Style name="style_listheaditem_black" value="textcolor=&quot;FFFFFFFF&quot; hotimage=&quot;file='skin\button\btn_hot.png' corner='2,2,2,2'&quot; pushedimage=&quot;file='skin\button\btn_push.png' corner='2,2,2,2'&quot; sepimage=&quot;file='skin\list\list_header_sep.png'&quot; sepwidth=&quot;1&quot; sepcolor=&quot;FF7B7B7B&quot; font=&quot;2&quot;" />	
+
+	<Style name="style_info_listheaditem" value="textcolor=&quot;FFFFFFFF&quot; sepcolor=&quot;FFFFFFFF&quot; sepwidth=&quot;1&quot;" />	
+	
+	
+	<!--Styles name="EditArrow" stylefile="xml\EditArrow.xml"/-->	
+
+	
+	<Style name="style_option_radio" value="align=&quot;left&quot; valign=&quot;vcenter&quot; width=&quot;72&quot; height=&quot;24&quot; textcolor=&quot;FF000000&quot; font=&quot;3
+	&quot; padding=&quot;0,0,0,0&quot; textpadding=&quot;20,0,0,0		
+	&quot; normalimage=&quot;file='skin\opt\opt_nosel.png' source='0,0,16,16' pos8='1,0,0,16,16'
+	&quot; hotimage=&quot;file='skin\opt\opt_nosel.png' source='0,16,16,32' pos8='1,0,0,16,16'
+	&quot; disabledimage=&quot;file='skin\opt\opt_nosel.png' source='0,48,16,64' pos8='1,0,0,16,16'
+	&quot; pushedimage=&quot;file='skin\opt\opt_nosel.png' source='0,32,16,48' pos8='1,0,0,16,16'
+	&quot; selectedimage=&quot;file='skin\opt\opt_sel.png' source='0,0,16,16' pos8='1,0,0,16,16'
+	&quot; selectedhotimage=&quot;file='skin\opt\opt_sel.png' source='0,16,16,32' pos8='1,0,0,16,16'
+	&quot; selectedpushedimage=&quot;file='skin\opt\opt_sel.png' source='0,32,16,48' pos8='1,0,0,16,16'
+	&quot; disselectedimage=&quot;file='skin\opt\opt_sel.png' source='0,48,16,64' pos8='1,0,0,16,16'
+	&quot;" />	
+
+	<Style name="style_option_radio1" value="align=&quot;left&quot; valign=&quot;vcenter&quot; width=&quot;72&quot; height=&quot;24&quot; textcolor=&quot;FF000000&quot; font=&quot;3
+	&quot; padding=&quot;0,0,0,0&quot; textpadding=&quot;20,0,0,0		
+	&quot; normalimage=&quot;file='skin\opt\opt_nosel.png' source='0,0,16,16' pos8='1,0,0,16,16'
+	&quot; hotimage=&quot;file='skin\opt\opt_nosel.png' source='0,16,16,32' pos8='1,0,0,16,16'
+	&quot; disabledimage=&quot;file='skin\opt\opt_nosel.png' source='0,48,16,64' pos8='1,0,0,16,16'
+	&quot; pushedimage=&quot;file='skin\opt\opt_nosel.png' source='0,32,16,48' pos8='1,0,0,16,16'
+	&quot; selectedimage=&quot;file='skin\opt\opt_nosel.png' source='0,0,16,16' pos8='1,0,0,16,16'
+	&quot; selectedforeimage=&quot;file='skin\opt\fore.png' 
+	&quot; selectedhotimage=&quot;file='skin\opt\opt_nosel.png' source='0,16,16,32' pos8='1,0,0,16,16'
+	&quot; selectedpushedimage=&quot;file='skin\opt\opt_nosel.png' source='0,0,16,16' pos8='1,0,0,16,16'
+	&quot; disselectedimage=&quot;file='skin\opt\opt_sel.png' source='0,48,16,64' pos8='1,0,0,16,16'
+	&quot;" />	
+
+	<Style name="style_option_check" value="align=&quot;left&quot; valign=&quot;vcenter&quot; width=&quot;0&quot; height=&quot;24&quot; textcolor=&quot;FF000000&quot; font=&quot;3
+		&quot; padding=&quot;0,0,0,0&quot; textpadding=&quot;20,0,0,0&quot; textcolor=&quot;FFFFFFFF			
+		&quot; normalimage=&quot;file='skin\opt\check.png' source='0,0,16,16' dest='0,4,16,20'
+		&quot; hotimage=&quot;file='skin\opt\check.png' source='0,16,16,32' dest='0,4,16,20'
+		&quot; pushedimage=&quot;file='skin\opt\check.png' source='0,16,16,32' dest='0,4,16,20'
+		&quot; disabledimage=&quot;file='skin\opt\check.png' source='0,48,16,64' dest='0,4,16,20'
+		&quot; selectedimage=&quot;file='skin\opt\check.png' source='0,32,16,48' dest='0,4,16,20'
+		&quot; selectedhotimage=&quot;file='skin\opt\check.png' source='0,32,16,48' dest='0,4,16,20'
+		&quot; selectedpushedimage=&quot;file='skin\opt\check.png' source='0,32,16,48' dest='0,4,16,20'
+		&quot; disselectedimage=&quot;file='skin\opt\check.png' source='0,48,16,64' dest='0,4,16,20'		
+		&quot;" />		
+		
+	<Style name="style_option_check_green" value="align=&quot;left&quot; valign=&quot;vcenter&quot; width=&quot;72&quot; height=&quot;24&quot; textcolor=&quot;FF000000&quot; font=&quot;3
+		&quot; padding=&quot;0,0,0,0&quot; textpadding=&quot;20,0,0,0		
+		&quot; normalimage=&quot;file='skin\opt\checkgreen.png' source='0,0,16,16' dest='0,4,16,20'
+		&quot; hotimage=&quot;file='skin\opt\checkgreen.png' source='0,0,16,16' dest='0,4,16,20'
+		&quot; pushedimage=&quot;file='skin\opt\checkgreen.png' source='0,0,16,16' dest='0,4,16,20'
+		&quot; disabledimage=&quot;file='skin\opt\checkgreen.png' source='0,48,16,64' dest='0,4,16,20'
+		&quot; selectedimage=&quot;file='skin\opt\checkgreen.png' source='0,32,16,48' dest='0,4,16,20'
+		&quot; selectedhotimage=&quot;file='skin\opt\checkgreen.png' source='0,32,16,48' dest='0,4,16,20'
+		&quot; selectedpushedimage=&quot;file='skin\opt\checkgreen.png' source='0,32,16,48' dest='0,4,16,20'
+		&quot; disselectedimage=&quot;file='skin\opt\checkgreen.png' source='0,64,16,80' dest='0,4,16,20'		
+		&quot;" />
+
+	<Style name="style_option_check1" value="align=&quot;left&quot; valign=&quot;vcenter&quot; width=&quot;72&quot; height=&quot;24&quot; textcolor=&quot;FF000000&quot; font=&quot;3
+		&quot; padding=&quot;0,0,0,0&quot; textpadding=&quot;20,0,0,0		
+		&quot; normalimage=&quot;file='skin\opt\check_bkgnd.png' source='0,15,15,30' dest='0,4,15,19'
+		&quot; hotimage=&quot;file='skin\opt\check_bkgnd.png' source='0,15,15,30' dest='0,4,15,19'
+		&quot; pushedimage=&quot;file='skin\opt\check_bkgnd.png' source='0,15,15,30' dest='0,4,15,19'
+		&quot; disabledimage=&quot;file='skin\opt\check_bkgnd.png' source='0,48,16,64' dest='0,4,15,19'
+		&quot; selectedimage=&quot;file='skin\opt\check_bkgnd.png' source='0,30,15,45' dest='0,4,15,19'
+		&quot; selectedhotimage=&quot;file='skin\opt\check_bkgnd.png' source='0,30,15,45' dest='0,4,15,19'
+		&quot; selectedpushedimage=&quot;file='skin\opt\check_bkgnd.png' source='0,30,15,45' dest='0,4,15,19'
+		&quot; disselectedimage=&quot;file='skin\opt\check_bkgnd.png' source='0,48,16,64' dest='0,4,15,19'		
+		&quot;" />		
+
+	<Style name="blue_round_button" value="textcolor=&quot;FFfbfbfb&quot; textpadding=&quot;0,-3,0,0&quot; width=&quot;128&quot; height=&quot;36&quot; font=&quot;6	
+	&quot; normalimage=&quot;file='skin\button\btn_round_blue.png' source='0,0,115,36' corner='20,14,20,14'
+	&quot; hotimage=&quot;file='skin\button\btn_round_blue.png' source='0,37,115,73' corner='20,14,20,14'
+	&quot; pushedimage=&quot;file='skin\button\btn_round_blue.png' source='0,74,115,110' corner='20,14,20,14'
+	&quot; disabledimage=&quot;file='skin\button\btn_round_blue.png' source='0,111,115,147' corner='20,14,20,14'
+	&quot;" />		
+
+	<Style name="blue_round_button_22" value="textcolor=&quot;FFfbfbfb&quot; textpadding=&quot;0,-3,0,0&quot; width=&quot;128&quot; height=&quot;36
+	&quot; normalimage=&quot;file='skin\button\btn_round_blue.png' source='0,0,115,36' corner='20,11,20,11'
+	&quot; hotimage=&quot;file='skin\button\btn_round_blue.png' source='0,37,115,73' corner='20,11,20,11'
+	&quot; pushedimage=&quot;file='skin\button\btn_round_blue.png' source='0,74,115,110' corner='20,11,20,11'
+	&quot; disabledimage=&quot;file='skin\button\btn_round_blue.png' source='0,111,115,147' corner='20,11,20,11'
+	&quot;" />		
+
+	<Style name="orange_round_button" value="textcolor=&quot;FFfbfbfb&quot; textpadding=&quot;0,-3,0,0&quot; width=&quot;128&quot; height=&quot;36&quot; font=&quot;6	
+	&quot; normalimage=&quot;file='skin\button\btn_round_orange.png' source='0,0,115,36' corner='20,14,20,14'
+	&quot; hotimage=&quot;file='skin\button\btn_round_orange.png' source='0,37,115,73' corner='20,14,20,14'
+	&quot; pushedimage=&quot;file='skin\button\btn_round_orange.png' source='0,74,115,110' corner='20,14,20,14'
+	&quot; disabledimage=&quot;file='skin\button\btn_round_orange.png' source='0,111,115,147' corner='20,14,20,14'
+	&quot;" />		
+
+	<Style name="green_round_button" value="textcolor=&quot;FFfbfbfb&quot; textpadding=&quot;0,-3,0,0&quot; width=&quot;128&quot; height=&quot;36&quot; font=&quot;6	
+	&quot; normalimage=&quot;file='skin\button\btn_round_green.png' source='0,0,115,36' corner='20,14,20,14'
+	&quot; hotimage=&quot;file='skin\button\btn_round_green.png' source='0,37,115,73' corner='20,14,20,14'
+	&quot; pushedimage=&quot;file='skin\button\btn_round_green.png' source='0,74,115,110' corner='20,14,20,14'
+	&quot; disabledimage=&quot;file='skin\button\btn_round_green.png' source='0,111,115,147' corner='20,14,20,14'
+	&quot;" />		
+
+
+	<Style name="button_normal" value="align=&quot;center&quot; valign=&quot;vcenter&quot; textpadding=&quot;5,0,0,0&quot; textcolor=&quot;FF000000	
+	&quot; normalimage=&quot;file='skin\button\btn.png' source='0,0,96,24' corner='3,3,3,3'
+	&quot; hotimage=&quot;file='skin\button\btn.png' source='0,24,96,48' corner='3,3,3,3'
+	&quot; pushedimage=&quot;file='skin\button\btn.png' source='0,48,96,72' corner='3,3,3,3'
+	&quot; disabledimage=&quot;file='skin\button\btn.png' source='0,72,96,96' corner='3,3,3,3'
+	&quot;" />		
+
+	<Style name="button_normal1" value="align=&quot;center&quot; valign=&quot;vcenter&quot; textpadding=&quot;0,0,0,0&quot; textcolor=&quot;FF000000	
+	&quot; normalimage=&quot;file='skin\button\btn.png' source='0,24,96,48' corner='3,3,3,3'
+	&quot; hotimage=&quot;file='skin\button\btn.png' source='0,0,96,24' corner='3,3,3,3' 
+	&quot; pushedimage=&quot;file='skin\button\btn.png' source='0,48,96,72' corner='3,3,3,3'
+	&quot; disabledimage=&quot;file='skin\button\btn.png' source='0,72,96,96' corner='3,3,3,3'
+	&quot;" />		
+
+
+	<Style name="gray_round_button" value="textcolor=&quot;FF000000&quot; textpadding=&quot;0,0,0,0&quot; width=&quot;128&quot; height=&quot;36&quot; font=&quot;6	
+	&quot; normalimage=&quot;file='skin\control\button_bkgnd.png' source='0,0,22,22' corner='2,2,2,2'
+	&quot; hotimage=&quot;file='skin\control\button_bkgnd.png' source='22,0,44,22' corner='2,2,2,2'
+	&quot; pushedimage=&quot;file='skin\control\button_bkgnd.png' source='44,0,66,22' corner='2,2,2,2'
+	&quot; disabledimage=&quot;file='skin\button\btn_round_gray.png' source='0,111,115,147' corner='20,14,20,14'
+	&quot;" />		
+	
+
+	<Style name="blue_round_silver" value="textcolor=&quot;FFfbfbfb&quot; textpadding=&quot;0,-3,0,0&quot; width=&quot;128&quot; height=&quot;36&quot; font=&quot;6	
+	&quot; normalimage=&quot;file='skin\button\btn_round_blue.png' source='0,0,115,36' corner='20,14,20,14'
+	&quot; hotimage=&quot;file='skin\button\btn_round_blue.png' source='0,37,115,73' corner='20,14,20,14'
+	&quot; pushedimage=&quot;file='skin\button\btn_round_blue.png' source='0,74,115,110' corner='20,14,20,14'
+	&quot; disabledimage=&quot;file='skin\button\btn_round_blue.png' source='0,111,115,147' corner='20,14,20,14'
+	&quot;" />		
+
+
+	<Style name="button_bkimage" value="align=&quot;center&quot; valign=&quot;vcenter&quot; textcolor=&quot;FF000000		
+	&quot; hotimage=&quot;file='skin\button\btn_hot.png' corner='3,3,3,3'
+	&quot; pushedimage=&quot;file='skin\button\btn_push.png' corner='3,3,3,3'	
+	&quot;" />		
+
+	<Style name="button_normal_menu" value="align=&quot;left&quot; valign=&quot;vcenter&quot; textpadding=&quot;5,0,0,0&quot; textcolor=&quot;FF000000	
+	&quot; normalimage=&quot;file='skin\button\btn.png' source='0,0,96,24' corner='3,3,3,3'
+	&quot; hotimage=&quot;file='skin\button\btn.png' source='0,24,96,48' corner='3,3,3,3'
+	&quot; pushedimage=&quot;file='skin\button\btn.png' source='0,48,96,72' corner='3,3,3,3'
+	&quot; disabledimage=&quot;file='skin\button\btn.png' source='0,72,96,96' corner='3,3,3,3'
+	&quot;" />		
+
+
+	<Style name="style_button_teach" value="textcolor=&quot;FFfbfbfb&quot; width=&quot;128&quot; height=&quot;36
+	&quot; normalimage=&quot;file='skin\button\btnbk.png' source='0,0,20,24' corner='2,2,2,2'
+	&quot; hotimage=&quot;file='skin\button\btnbk.png' source='0,24,20,48' corner='2,2,2,2'
+	&quot; pushedimage=&quot;file='skin\button\btnbk.png' source='0,48,20,72' corner='2,2,2,2'
+	&quot; disabledimage=&quot;file='skin\button\btnbk.png' source='0,72,20,96' corner='2,2,2,2'
+	&quot;" />		
+
+
+	<!--CheckBox-->
+	<Style name="style_check_for" value="align=&quot;left&quot; valign=&quot;vcenter&quot; textcolor=&quot;FF000000&quot; font=&quot;3
+	&quot; padding=&quot;0,0,0,0&quot; textpadding=&quot;20,0,0,0		
+	&quot; normalimage=&quot;file='skin\button\btn.png' source='0,0,96,24' 
+	&quot; hotimage=&quot;file='skin\button\btn.png' source='0,0,96,24' 
+	&quot; pushedimage=&quot;file='skin\button\btn.png' source='0,0,96,24' 
+	&quot; disabledimage=&quot;file='skin\button\btn.png' source='0,0,96,24' 
+	&quot; selectedimage=&quot;file='skin\button\btn.png' source='0,24,96,48' 
+	&quot; selectedhotimage=&quot;file='skin\button\btn.png' source='0,24,96,48' 
+	&quot; selectedpushedimage=&quot;file='skin\button\btn.png' source='0,24,96,48' 
+	&quot; disselectedimage=&quot;file='skin\button\btn.png' source='0,24,96,48' 		
+	&quot;" />		
+
+
+	<Style name="style_check_font" value="align=&quot;left&quot; valign=&quot;vcenter&quot; textcolor=&quot;FFDFDFDF&quot; selectedtextcolor=&quot;FFffffff&quot; font=&quot;3
+	&quot; padding=&quot;0,0,0,0&quot; textpadding=&quot;22,0,0,0		
+	&quot; normalimage=&quot;file='skin\button\btn1.png' source='0,0,96,24' 
+	&quot; hotimage=&quot;file='skin\button\btn.png1' source='0,0,96,24' 
+	&quot; pushedimage=&quot;file='skin\button\btn.png1' source='0,0,96,24' 
+	&quot; disabledimage=&quot;file='skin\button\btn1.png' source='0,0,96,24' 
+	&quot; foreimage=&quot;file='skin\control\bf.png' source='20,0,40,20' dest='0,7,20,27' 
+	&quot; selectedforeimage=&quot;file='skin\control\bf.png' source='40,0,60,20' dest='0,7,20,27' 
+	&quot; selectedimage=&quot;file='skin\button\btn1.png' corner='3,3,3,3' source='0,24,96,48'  
+	&quot; selectedhotimage=&quot;file='skin\button\btn1.png' source='0,24,96,48' 
+	&quot; selectedpushedimage=&quot;file='skin\button\btn1.png' source='0,24,96,48' 
+	&quot; disselectedimage=&quot;file='skin\button\btn1.png' source='0,24,96,48' 		
+	&quot;" />		
+		
+	<Style name="style_check_font1" value="align=&quot;left&quot; valign=&quot;vcenter&quot; textcolor=&quot;FF000000&quot; font=&quot;3
+	&quot; padding=&quot;0,0,0,0&quot; textpadding=&quot;22,0,0,0		
+	&quot; normalimage=&quot;file='skin\button\btn1.png' source='0,0,96,24' 
+	&quot; hotimage=&quot;file='skin\button\btn.png1' source='0,0,96,24' 
+	&quot; pushedimage=&quot;file='skin\button\btn.png1' source='0,0,96,24' 
+	&quot; disabledimage=&quot;file='skin\button\btn1.png' source='0,0,96,24' 
+	&quot; foreimage=&quot;file='skin\control\bf.png' source='20,0,40,20' dest='0,7,20,27' 
+	&quot; selectedforeimage=&quot;file='skin\control\bf.png' source='40,0,60,20' dest='0,7,20,27' 
+	&quot; selectedimage=&quot;file='skin\button\btn1.png' corner='3,3,3,3' source='0,24,96,48'  
+	&quot; selectedhotimage=&quot;file='skin\button\btn1.png' source='0,24,96,48' 
+	&quot; selectedpushedimage=&quot;file='skin\button\btn1.png' source='0,24,96,48' 
+	&quot; disselectedimage=&quot;file='skin\button\btn1.png' source='0,24,96,48' 		
+	&quot;" />		
+
+	<Style name="button_key" value="textcolor=&quot;FF000000
+	&quot; hottextcolor=&quot;FFFFFFFF
+	&quot; pushedtextcolor=&quot;FFFFFFFF
+	&quot; width=&quot;32
+	&quot; height=&quot;32
+	&quot; font=&quot;2
+	&quot; normalimage=&quot;file='skin\button\btn.png' source='0,0,96,24' corner='3,3,3,3'
+	&quot; hotimage=&quot;file='skin\button\btn.png' source='0,24,96,48' corner='3,3,3,3'
+	&quot; pushedimage=&quot;file='skin\button\btn.png' source='0,48,96,72' corner='3,3,3,3'
+	&quot; disabledimage=&quot;file='skin\button\btn.png' source='0,72,96,96' corner='3,3,3,3'
+	&quot;" />		
+
+
+	<Style name="style_pure_blue" value="align=&quot;left&quot; valign=&quot;vcenter&quot; textcolor=&quot;FF000000&quot; font=&quot;3
+	&quot; padding=&quot;0,0,0,0&quot; textpadding=&quot;22,0,0,0		
+	&quot; normalimage=&quot;file='skin\button\btnbk.png' source='0,0,20,24' 
+	&quot; hotimage=&quot;file='skin\button\btnbk.png' source='0,24,20,48' 
+	&quot; pushedimage=&quot;file='skin\button\btnbk.png' source='0,48,20,72' 
+	&quot; disabledimage=&quot;file='skin\button\btn1.png' source='0,72,20,96' 			
+	&quot;" />		
+
+	<Style name="style_rich_test" value="align=&quot;left&quot; valign=&quot;vcenter&quot; textcolor=&quot;FF000000&quot; font=&quot;3
+	&quot; padding=&quot;0,0,0,0&quot; textpadding=&quot;22,0,0,0&quot; readonly=&quot;false&quot; wantreturn=&quot;true&quot; wantctrlreturn=&quot;true	
+	&quot; multiline=&quot;true&quot; vscrollbar=&quot;true; autovscroll=&quot;true; enabled=&quot;true							
+	&quot; normalimage=&quot;file='skin\control\edit_bkgnd.png' source='100,0,150,23' corner='2,2,2,2'
+	&quot; hotimage=&quot;file='skin\control\edit_bkgnd.png' source='0,0,50,23' corner='2,2,2,2'
+	&quot; pushedimage=&quot;file='skin\button\btnbk.png' source='0,48,20,72' 
+	&quot; focusedimage=&quot;file='skin\control\edit_bkgnd.png' source='50,0,100,23' corner='2,2,2,2' 
+	&quot; disabledimage=&quot;file='skin\button\btn1.png' source='0,72,20,96' 			
+	&quot;" />		
+
+
+	<Style name="style_list_1" value="test=&quot;0
+	&quot; align=&quot;vcenter
+	&quot; valign=&quot;vcenter
+	&quot; textcolor=&quot;FF000000
+	&quot; font=&quot;3
+	&quot; header=&quot;show
+	&quot; vscrollbar=&quot;true
+	&quot; hscrollbar=&quot;true
+	&quot; bordersize=&quot;1
+	&quot; bordercolor=&quot;FF7B7B7B				
+	&quot; bkcolor=&quot;0
+	&quot; bkimage=&quot;file='skin\control\ToolBar_BBkgnd.png' source='264,0,330,72' corner='4,4,4,4'
+	&quot; itemalign=&quot;center
+	&quot; itemvalign=&quot;vcenter	
+	&quot; itemtextstyle=&quot;center
+	&quot; itemtextcolor=&quot;FFFFFFFF
+	&quot; itempushedbkcolor=&quot;EE7B7B7B
+	&quot; itemselectedbkcolor=&quot;0				
+	&quot; itemhotbkcolor=&quot;EE7B7B7B	
+	&quot; itemhottextcolor=&quot;FFFFFFFF	
+	&quot; itemselectedtextcolor=&quot;FFFFFFFF			
+	&quot;" />		
+
+	<Style name="style_list_2" value="test=&quot;0
+	&quot; align=&quot;vcenter
+	&quot; valign=&quot;vcenter
+	&quot; textcolor=&quot;FF000000
+	&quot; font=&quot;3
+	&quot; header=&quot;show
+	&quot; vscrollbar=&quot;true
+	&quot; hscrollbar=&quot;true
+	&quot; bordersize=&quot;1
+	&quot; bordercolor=&quot;FF094163				
+	&quot; bkcolor=&quot;0
+	&quot; bkimage=&quot;file='skin\control\ToolBar_BBkgnd.png1' source='264,0,330,72' corner='4,4,4,4'
+	&quot; itemalign=&quot;center
+	&quot; itemvalign=&quot;vcenter	
+	&quot; itemtextstyle=&quot;center
+	&quot; itemtextcolor=&quot;FFFFFFFF
+	&quot; itempushedbkcolor=&quot;EE7B7B7B
+	&quot; itemselectedbkcolor=&quot;0				
+	&quot; itemhotbkcolor=&quot;EE7B7B7B	
+	&quot; itemhottextcolor=&quot;FFFFFFFF	
+	&quot; itemselectedtextcolor=&quot;FFFFFFFF			
+	&quot;" />		
+
+	<Style name="style_list_header_1" value="test=&quot;0
+	&quot; height=&quot;24	
+	&quot; menu=&quot;false	
+	&quot; bkcolor=&quot;FF7B7B7B
+	&quot; bkcolor2=&quot;FF282923		
+	&quot;" />		
+
+	<Style name="style_list_header_2" value="test=&quot;0
+	&quot; height=&quot;24	
+	&quot; menu=&quot;false	
+	&quot; bkcolor=&quot;0
+	&quot; bkimage=&quot;file='skin\control\ToolBar_BBkgnd.png' source='264,0,330,72' corner='4,4,4,4'
+	&quot;" />		
+
+	<Style name="style_list_header_3" value="test=&quot;0
+	&quot; height=&quot;24	
+	&quot; menu=&quot;false	
+	&quot; bkcolor=&quot;0
+	&quot; bkimage=&quot;file='skin\control\ToolBar_BBkgnd.png1' source='264,0,330,72' corner='4,4,4,4'
+	&quot;" />		
+
+
+
+	<!--Combo-->
+	<Style name="combo_style_blue" value="test=&quot;0
+	&quot; height=&quot;36	
+	&quot; itemtextpadding=&quot;4,0,0,0
+	&quot; droptype=&quot;droplist
+	&quot; itemfont=&quot;10
+	&quot; normalimage=&quot;file='skin\combo\combo.png' source='0,0,100,22' corner='2,2,22,2'
+	&quot; hotimage=&quot;file='skin\combo\combo.png' source='0,22,100,44' corner='2,2,22,2'
+	&quot; pushedimage=&quot;file='skin\combo\combo.png' source='0,44,100,66' corner='2,2,22,2'
+	&quot;" />		
+
+	<Style name="combo_style_blue_36" value="test=&quot;0
+	&quot; height=&quot;36	
+	&quot; itemtextpadding=&quot;4,0,0,0
+	&quot; droptype=&quot;droplist
+	&quot; itemfont=&quot;10
+	&quot; normalimage=&quot;file='skin\combo\combo36.png' source='0,0,100,22' corner='2,2,36,2'
+	&quot; hotimage=&quot;file='skin\combo\combo36.png' source='0,22,100,44' corner='2,2,36,2'
+	&quot; foreimage=&quot;file='skin\combo\ar6332.png' pos8='4,6,0,24,12'
+	&quot; hotforeimage=&quot;file='skin\combo\ar6332.png' pos8='4,6,0,24,12'
+	&quot; pushedforeimage=&quot;file='skin\combo\ar6332.png' pos8='4,6,0,24,12'
+	&quot; pushedimage=&quot;file='skin\combo\combo36.png' source='0,44,100,66' corner='2,2,36,2'
+	&quot;" />		
+
+
+	<Style name="combo_style_black" value="test=&quot;0
+	&quot; height=&quot;36	
+	&quot; itemtextcolor=&quot;FFFFFFFF
+	&quot; itemtextpadding=&quot;4,0,0,0
+	&quot; droptype=&quot;droplist
+	&quot; itemfont=&quot;10
+	&quot; normalimage=&quot;file='skin\combo\combo13.png' source='0,0,100,22' corner='2,2,22,2'
+	&quot; hotimage=&quot;file='skin\combo\combo13.png' source='0,22,100,44' corner='2,2,22,2'
+	&quot; pushedimage=&quot;file='skin\combo\combo13.png' source='0,44,100,66' corner='2,2,22,2'
+	&quot;" />		
+
+
+
+	<Style name="style_label_border" value="align=&quot;center&quot; valign=&quot;vcenter&quot; 
+	textcolor=&quot;#FF7b7b7b&quot; font=&quot;3&quot; bordersize=&quot;1,1,1,1&quot; bordercolor=&quot;FFb0b0b0
+	&quot;" />	
+
+
+	<Style name="black_button" value="textcolor=&quot;FFfbfbfb&quot; disabledtextcolor=&quot;FFfbfbfb&quot; textpadding=&quot;0,-3,0,0&quot; width=&quot;128&quot; height=&quot;36&quot; font=&quot;6	
+	&quot; align=&quot;center&quot; valign=&quot;vcenter 
+	&quot; normalimage=&quot;file='skin\control\ToolBar_BBkgnd.png' source='264,0,330,72' corner='4,4,4,4'
+	&quot; hotimage=&quot;file='skin\control\ToolBar_BBkgnd.png' source='66,0,132,72' corner='4,4,4,4'
+	&quot; pushedimage=&quot;file='skin\control\ToolBar_BBkgnd.png' source='0,0,66,72' corner='4,4,4,4'
+	&quot; disabledimage=&quot;file='skin\control\ToolBar_BBkgnd.png' source='198,0,264,72' corner='4,4,4,4'
+	&quot;" />		
+
+
+	
+</ButonStyle>

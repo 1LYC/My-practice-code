@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="400,300" caption="0,0,0,0" roundcorner="0,0" bktrans="false">
+	
+
+
+    <VerticalLayout bkcolor="00FF0000" name="ui_frame" bordersize="1" bordercolor="ffFF0000" inset="1,1,1,1" bkimage="skin\occ\che1.png" menu="true">
+    			
+		
+
+	</VerticalLayout>
+
+
+
+</Window>

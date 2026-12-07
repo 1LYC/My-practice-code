@@ -37,9 +37,106 @@
 #endif // _AFX_NO_AFXCMN_SUPPORT
 
 #include <functional>
-#include "../utils/common/Singleton.h"
 #include "../utils/common/WAfx.h"
-#include "../utils/common/WThread.h"
 #include "../utils/common/WSync.h"
+#include "../utils/common/WThread.h"
+#include "../utils/common/WFunc.h"
 
-//#include "../utils/ats/ATSDLL.h"
+#include "../utils/ats/ATSDLL.h"
+#include "../utils/ats/ATSHead.h"
+#include "../utils/ats/db_struct_s1.h"
+
+#include "../utils/network/msg.h"
+#include "../utils/network/msg_ats.h"
+
+#include "../ATSState/ATSStateInclude.h"
+
+#include "../3rdpart/SyncTrain32/include/linkage_datatype.h"
+#include "../3rdpart/wxlnt/wxlnthead.h"
+
+#define  LYC_XIOA_ATS
+class IATSStateObj;
+typedef CFuncUpdate_T<IATSStateObj> CFuncUpdate;// 重命名批量回调容器名
+
+
+// SP_MSGHEAD是MsgHead*
+template<class H, class D>
+D* Create_MSG_DATA( SP_MSGHEAD &sp, LPCTSTR name, int id, int type )
+{
+	// 总大小 = 报文头H + 报文数据D
+	int size = sizeof(H)+sizeof(D);
+	// 一次性申请一整块连续字节数组（原始内存）
+	auto buf = new BYTE[size];
+	memset(buf,0,size);
+
+	// ========== 第一次定位new：在buf起始位置构造报文头H ==========
+	auto packet = new (&buf[0]) H;
+	packet->_$size_ = size;
+
+	// ========== 第二次定位new：在H后面紧接着构造D (packet+1 等价于 (BYTE*)packet + sizeof(H)) ==========
+	auto pData = new (packet+1) D;
+
+	pData->type = type;
+	//pData->id = id;
+	_tcscpy_s(pData->name,name);
+
+	// 当引用计数降到 0 时，不执行默认 delete，而是调用你给的这个删除器函数 / lambda
+	// 托管地址，定制删除器
+	sp.reset(packet,[&](H* ptr)
+	{
+		delete[]((BYTE*)ptr);
+	});
+	return pData;
+}
+
+template<class H, class D>
+D* ALLOC_HEAD_DATA( SP_MSGHEAD &sp, LPCTSTR name, int type)
+{
+	int size = sizeof(H)+sizeof(D);
+	auto buf = new BYTE[size];        // 一次性分配整块连续字节内存
+	auto head = new (&buf[0]) H;      // placement new：在缓冲区开头构造报文头 H
+	head->_$size_ = size;
+	auto data = new (head+1) D;       // placement new：紧跟H后面构造数据体 D
+	data->type = type;
+	_tcscpy_s(data->name,name);
+	sp.reset(head,[&](H* ptr)
+	{
+		delete[]((BYTE*)ptr);        // 自定义删除器，释放整块BYTE数组
+	});
+	return data;
+}
+
+
+// 报文头 H + 后面一段**可变长度原始字节数据 (变长包)**
+template<class H>
+H * ALLOC_HEAD_SIZE(SP_MSGHEAD &sp,int len)
+{
+    // 总大小 = 头部结构体大小 + 后面变长数据的字节长度 len
+    int size = len+sizeof(H);
+    // 一次性分配整块连续内存
+    auto buf = new BYTE[size];
+    memset(buf,0,size); // 整块清零
+    auto head = new (&buf[0]) H;
+    head->_$size_ = size;
+    sp.reset(head,[&](H* ptr)
+    {
+        delete[]((BYTE*)ptr);
+    });
+    return head;
+}
+
+//整块内存就刚好是一个 H 对象，没有后面的变长区、也没有固定 D 结构体
+template<class H>
+H * ALLOC_SIZE(SP_MSGHEAD &sp)
+{
+    int size = sizeof(H);
+    auto buf = new BYTE[size];
+    memset(buf,0,size);
+    auto head = new (&buf[0]) H;
+    sp.reset((MsgHead*)head,[&](MsgHead* ptr)
+    {
+        delete[]((BYTE*)ptr);
+    });
+    sp->_$size_ = size;
+    return head;
+}

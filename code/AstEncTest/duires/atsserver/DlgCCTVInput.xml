@@ -1,0 +1,148 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="1024,800" caption="0,0,0,20" roundcorner="4,4" alpha="255"  >
+    <Font name="微软雅黑" size="13" />    
+    <Font name="微软雅黑" size="16" bold="true" />    
+    <Font name="宋体" size="12" bold="true" />
+    <Font name="宋体" size="13" bold="true" />    
+    <Font name="宋体" size="14" bold="true" /> 
+
+    <Font name="宋体" size="22" bold="true" /> 
+
+    <Font name="宋体" size="22"  /> 
+
+    <Font name="宋体" size="18"  /> 
+
+    <Font name="微软雅黑" size="20" bold="true" /> 
+
+    <Font name="微软雅黑" size="20"   /> 
+
+   <Font name="微软雅黑" size="48" bold="true" /> 
+
+
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\scrollbar.xml" />    
+	<Include source="xml\S1Control.xml" />   
+
+
+	<Style name="style_combo1" value="width=&quot;140&quot; height=&quot;0&quot; droptype=&quot;droplist&quot; textcolor=&quot;FF0000FF&quot; textpadding=&quot;4,1,1,1&quot; font=&quot;0
+	&quot; normalimage=&quot;file='atsserver\combo.png' source='0,0,100,22' corner='2,2,21,2'&quot; hotimage=&quot;file='atsserver\combo.png' source='0,22,100,44' corner='2,2,21,2'&quot; pushedimage=&quot;file='atsserver\combo.png' source='0,44,100,66' corner='2,2,21,2'
+	&quot;" />	
+	
+
+	<Style name="style_page_op" value="test=&quot;0	
+	&quot; align=&quot;left
+	&quot; valign=&quot;vcenter
+	&quot; height=&quot;16
+	&quot; fontid=&quot;宋体_12	
+	&quot; textpadding=&quot;20,0,0,0	
+	&quot; textcolor=&quot;FF000000		
+	&quot; bkimage=&quot;file='atsserver\radio.png' source='0,0,16,16' pos8='1,0,0,16,16'
+	&quot; selectedforeimage=&quot;file='atsserver\radio.png' source='0,16,16,32' pos8='1,0,0,16,16'
+	&quot;" />		
+
+
+
+
+	<VerticalLayout name="ui_frame" bkcolor="#ff0051A2"  bkcolor3="#FFBCD5EC"   inset="2,2,2,2">	
+		<Include source="xml\FrameTitle.xml" />  
+		<VerticalLayout bkcolor="FFE6E6DC"  >			
+
+			<VerticalLayout height="180"  inset="20,5,20,0">		
+				
+
+
+
+				<HorizontalLayout bkcolor="00FF0000" height="22" >	
+					<Label autow="true" text="格式>>  " textcolor="0XFF0000FF"  />
+					<Edit name="ui_edit_text" height="22" bordercolor="#ff969696" bordersize="1" readonly="true" />  
+				</HorizontalLayout >	
+
+
+				<Control height="2"/>
+				<HorizontalLayout bkcolor="00FF0000" height="22" >	
+		
+					<Label text="消息头▲" width="350" align="right" textpadding="0,0,20,0" />					
+					<Edit name="ui_edit_fstID" height="22" bordercolor="#ff969696" bordersize="1" text="10000"  width="200" />  
+					<Control width="10"/>
+
+					<Edit name="ui_edit_sndID" height="22" bordercolor="#ff969696" bordersize="1" text="200"  width="200"/>  
+
+				</HorizontalLayout >	
+
+				<Control height="2"/>
+				<HorizontalLayout bkcolor="00FF0000" height="22" >	
+					<Label text="参数①" width="50"  />
+					<Container width="300" >
+						<Include source="atsserver\paneradio.xml" name="ui_radio_param1" />  	
+					</Container>
+					<Edit name="ui_edit_input1" height="22" bordercolor="#ff969696" bordersize="1" tooltip="请输入" />  
+				</HorizontalLayout >	
+
+				<Control height="2"/>
+				<HorizontalLayout bkcolor="00FF0000" height="22" >	
+					<Label text="参数②"  width="50"  />
+					<Container width="300" >
+						<Include source="atsserver\paneradio.xml" name="ui_radio_param2" />  	
+					</Container>
+					<Edit name="ui_edit_input2" height="22" bordercolor="#ff969696" bordersize="1" tooltip="请输入" />  
+				</HorizontalLayout >	
+
+				<Control height="2"/>
+				<HorizontalLayout bkcolor="00FF0000" height="22" >	
+					<Label text="参数③"  width="50"  />
+					<Container width="300" >
+						<Include source="atsserver\paneradio.xml" name="ui_radio_param3" />  	
+					</Container>
+					<Edit name="ui_edit_input3" height="22" bordercolor="#ff969696" bordersize="1" tooltip="请输入" />  
+				</HorizontalLayout >	
+
+				<Control height="2"/>
+				<HorizontalLayout bkcolor="00FF0000" height="22" >	
+					<Label text="参数④"  width="50"  />
+					<Container width="300" >
+						<Include source="atsserver\paneradio.xml" name="ui_radio_param4" />  	
+					</Container>
+					<Edit name="ui_edit_input4" height="22" bordercolor="#ff969696" bordersize="1" tooltip="请输入" />  
+				</HorizontalLayout >	
+
+				<Control height="2"/>
+				<HorizontalLayout bkcolor="00FF0000" height="22" >	
+					<Label text="参数⑤"  width="50"  />
+					<Container width="300" >
+						<Include source="atsserver\paneradio.xml" name="ui_radio_param5" />  	
+					</Container>
+					<Edit name="ui_edit_input5" height="22" bordercolor="#ff969696" bordersize="1" tooltip="请输入" />  
+				</HorizontalLayout >				
+
+
+			</VerticalLayout>		
+
+			<VerticalLayout >		
+				 <List name="ui_list_log" style="xp_style_list" >
+	                <ListHeader height="24" menu="true">
+	                    <ListHeaderItem text="序号" width="40" />
+	                    <ListHeaderItem text="参数" width=""/>                  
+	                    <ListHeaderItem text="" width="20" />                        
+	                  
+	                </ListHeader>
+	            </List> 	
+			</VerticalLayout >			
+
+			<HorizontalLayout height="60" >	
+				<Button name="okbtn" text="设 置" style="button_normal" float="true" float8="0,-120,0" width="80" height="24" font="0" bordercolor="#ff969696" bordersize="1"  />	
+
+
+				<Button name="closebtn" text="关 闭" style="button_normal" float="true" float8="0,120,0" width="80" height="24" font="0" bordercolor="#ff969696" bordersize="1"  />			
+				
+			</HorizontalLayout>			
+
+
+		</VerticalLayout>		
+		
+
+	
+
+
+	</VerticalLayout>	
+</Window>
+

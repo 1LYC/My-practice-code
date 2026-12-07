@@ -1,0 +1,94 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window>
+	<VerticalLayout name="PaneCourse" >
+	
+		
+			<HorizontalLayout  height="40" >			
+				<Label text="编辑" textcolor="#FFFFFFFF" align="left" valign="vcenter" fontid1="编辑标签" width="100" textpadding="10,0,0,0" font="21" />	
+
+			</HorizontalLayout>
+			<HorizontalLayout  height="60" bkcolor="FF0D1232">			
+
+				<Label text="课程名称：" textcolor="#FFFFFFFF" align="center" valign="vcenter" fontid="编辑标签" width="100" />	
+
+
+				<HorizontalLayout width="400">
+					<Label name="PaneCenter_ui_label_create_name" text="计轴红光带故障处置" textcolor="#FFFFFFFF" align="left" valign="vcenter" fontid="编辑标签" autow="true" />		
+					<VerticalLayout width="36">		
+						<Button width="36" height="36" bkimage="file='skin\icon\s1\修改.png'" float="true" float8="1,0,0"  width="36" height="36"  />
+					</VerticalLayout>				
+				</HorizontalLayout>
+
+
+				<HorizontalLayout width="400" inset="0,0,10,0">
+					<Label text="时刻表：" textcolor="#FFFFFFFF" align="right" valign="vcenter" fontid="编辑标签" width="100" />	
+					<HorizontalLayout >
+						<Label name="PaneCenter_ui_label_create_plan" text="平日计划" textcolor="#FFFFFFFF" align="left" valign="vcenter" fontid="编辑标签" autow="true" />								
+					</HorizontalLayout>							
+				</HorizontalLayout>		
+
+
+				<HorizontalLayout width="200" inset="0,0,10,0">
+					<Label text="运行时间：" textcolor="#FFFFFFFF" align="right" valign="vcenter" fontid="编辑标签" width="100" />	
+					<HorizontalLayout >
+						<DateTime name="PaneCenter_ui_dt_create_time" style="style_datetime" dtype="time" textcolor="ffffffff" float="true" float8="1,0,0"  width="80" height="24"  />			
+					</HorizontalLayout>							
+				</HorizontalLayout>				
+
+
+				<HorizontalLayout width="200" inset="0,0,10,0">
+					<Label text="运行时间：" textcolor="#FFFFFFFF" align="right" valign="vcenter" fontid="编辑标签" width="100" />	
+					<HorizontalLayout >
+						<DateTime name="PaneCenter_ui_dt_create_time" style="style_datetime" dtype="time" textcolor="ffffffff" float="true" float8="1,0,0"  width="80" height="24"  />			
+					</HorizontalLayout>							
+				</HorizontalLayout>			
+
+			</HorizontalLayout>
+
+			<VerticalLayout height="1" >
+				
+			</VerticalLayout>
+
+			<HorizontalLayout height="60" inset="0,6,0,6" bkcolor="FF0D1232" >   
+				<Control  />
+				<Option name="ui_op_env" height="48" text="环境预设"  width="120" textcolor="ff7e7e7e" selectedtextcolor="FFFFFFFF" font="8" selectedimage="file='Skin\line\h13.png' dest='0,40,120,45'" group="ui_tab" selected="true"/>		
+				<Option name="ui_op_test" height="48" text="作业流程" width="120" textcolor="ff7e7e7e" selectedtextcolor="FFFFFFFF" font="8" selectedimage="file='Skin\line\h13.png' dest='0,40,120,45'" group="ui_tab" />		    	
+	    		<Control  />   	
+			</HorizontalLayout>   	
+
+
+			<VerticalLayout  >										
+				<TabLayout name="ui_tab" selectedid="0" > 		
+					<VerticalLayout bkcolor="ffF0F0F0" >
+
+						<List name="PaneCenter_ui_list_scene" style="style_list_1" header="false" itemalign="center" bkcolor="00F0F0F0" itemhotbkcolor="0" itempushedbkcolor="0" bordercolor="00283C9D" >	
+							
+						</List>			
+
+					</VerticalLayout>										 	
+					<HorizontalLayout bkcolor="ffF0F0F0" >
+						<VerticalLayout width="200">
+							<Label text="作业对象" align="center" valign="vcenter" textcolor="FF222222" bkcolor="00656565" height="36" fontid="编辑标签" />
+							<List name="PaneCenter_ui_list_role" style="style_list_1" itemalign="left" bkcolor="FF787878"  header="false" itemtextpadding="20,0,0,0" itemselectedbkcolor="FFCD7F32" bordercolor="00283C9D" >		
+													
+							</List>			
+						</VerticalLayout>
+						<VerticalLayout>
+							
+							<Label text="流程编辑" align="center" valign="vcenter" textcolor="FF222222" bkcolor="00656565" height="36"  fontid="编辑标签" />	
+							<List name="PaneCenter_ui_list_step" style="style_list_1" itemalign="center" bkcolor="ffF0F0F0" itemhotbkcolor="0" itempushedbkcolor="0"  >	
+							
+							</List>			
+							
+						</VerticalLayout>
+
+						
+
+					</HorizontalLayout>			
+				</TabLayout > 	
+			</VerticalLayout>			
+			
+		
+		
+	</VerticalLayout>		
+</Window >

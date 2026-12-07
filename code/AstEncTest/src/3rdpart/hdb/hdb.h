@@ -32,16 +32,15 @@ HDB_API void         HDB_Delete(HDB_HANDLE&);
 HDB_API void         HDB_Encode(HDB_HANDLE,const char* charset);
 HDB_API int          HDB_query(HDB_HANDLE,const char*);
 
-//设置事务方式
+
 HDB_API bool         HDB_autocommit(HDB_HANDLE,bool);
-//启动事务
 HDB_API bool         HDB_begintrans(HDB_HANDLE);
-//回滚事务
+
 HDB_API bool         HDB_rollback(HDB_HANDLE);
-//提交事务
+
 HDB_API bool         HDB_commit(HDB_HANDLE);
 
-//成功0，失败-1
+
 HDB_API int          HDB_Connect(HDB_HANDLE,const char *host, const char *user, const char * passwd, const char * db, unsigned int port);
 HDB_API int          HDB_Execute(HDB_HANDLE,const char *parameters, ...);
 HDB_API int          HDB_ExecuteProcedure(HDB_HANDLE,const char *proc, const char *parameters, ...);

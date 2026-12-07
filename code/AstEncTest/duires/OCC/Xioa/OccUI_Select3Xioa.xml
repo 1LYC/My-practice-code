@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window>
+
+	<!-- <OccUI_GridCombo name="GridColCombo" >	 -->
+	<OccUI_Select3Xioa name="Select3Xioa" >	
+		
+		<VerticalLayout padding="10,0,0,0">				
+			<Option name="ui_check_1" style="xp_style_check" fontid="Xioa_5" padding="0,0,0,0" text="aaaaaaaa" />
+			<Option name="ui_check_2" style="xp_style_check" fontid="Xioa_5" padding="0,0,0,0" text="bbbbbb" />
+			<Option name="ui_check_3" style="xp_style_check" fontid="Xioa_5" padding="0,0,0,0" text="ccccc" />
+		</VerticalLayout>
+		
+	</OccUI_Select3Xioa>		
+</Window >

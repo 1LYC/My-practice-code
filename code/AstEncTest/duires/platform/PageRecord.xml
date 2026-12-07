@@ -1,0 +1,274 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window>
+	<PageRecord name="PageRecord" bkimage="file='skin\platform\white240_round_rect.png' corner='12,12,12,12' " inset="20,20,20,20"  >
+	
+		<TabLayout name="ui_tab_record" selectedid="0">
+			<VerticalLayout>
+				<HorizontalLayout  height="40" >			
+					<Label text="记录列表" align="left" valign="vcenter" fontid="wryh_20" width="100" textpadding="10,0,0,0"  />	
+				</HorizontalLayout>
+
+
+				<HorizontalLayout  height="60"  bkimage="file='skin\platform\white214_round_rect.png' corner='12,12,12,12' " inset="20,0,20,0" >	
+
+				
+
+					<HorizontalLayout width="250" >			
+						<Label text="开始：" width="50" align="center" valign="vcenter" padding="0,0,0,0" font="6"/>		
+						<DateTime name="ui_dt_start" style="style_datetime" padding="0,18,0,18"  fontid="wryh_16" align="left" valign="vcenter" width="0" height="24" dftype="fixed" />	
+					</HorizontalLayout>	
+					<Control width="20" />
+					<HorizontalLayout width="250" >			
+						<Label text="结束：" width="50" align="center" valign="vcenter" padding="0,0,0,0" font="6"/>		
+						<DateTime name="ui_dt_end" style="style_datetime" padding="0,18,0,18"    fontid="wryh_16" align="left" valign="vcenter" width="0" height="24" dftype="fixed" />	
+					</HorizontalLayout>					
+
+
+					<Control width="20" />			
+					<Button name="ui_btn_query"  text="查询" style="btn_round_rect" height="36" width="120" font="6" padding="0,12,0,12" />			
+					<Control width="20" />			
+					<Button name="ui_btn_today"  text="显示今天" style="btn_round_rect" height="36" width="120" font="6" padding="0,12,0,12" />		
+					<Control width="20" />		
+					<Button name="ui_btn_week"   text="显示本周" style="btn_round_rect" height="36" width="120" font="6" padding="0,12,0,12" />	
+					<Control width="20" />		
+					<Button name="ui_btn_month"   text="显示本月" style="btn_round_rect" height="36" width="120" font="6" padding="0,12,0,12" />	
+					<Button name="ui_btn_afc"  text="客流信息表" style="btn_round_rect" float="true" float8="4,12,12" height="36" width="120" font="6" />
+					<Button name="ui_btn_cctv"  text="训练录像" style="btn_round_rect" float="true" float8="4,152,12" height="36" width="120" font="6" />			
+				</HorizontalLayout>
+
+
+
+				<VerticalLayout bkimage="file='skin\platform\white214_round_rect1.png' corner='12,12,12,12' " inset="12,12,12,12" >								
+
+					<ListG name="ui_list_record" style="style_list_1"  itemalign="center" bkcolor="FFF0F0F0" header="show" vscrollbar="true"
+					bordercolor="FF283C9D" itemfontid="课程表头" itemselectedbkcolor="FFCD7F32" itemhotbkcolor="FF9B9B9B" bordercolor="00283C9D" >	
+						<ListHeader height="32" menu="true" bkcolor="FF487391" >					
+							<ListHeaderItem text="序号"  style="style_list_header" width="60" />	
+							<ListHeaderItem text="编号"  style="style_list_header" width="80" />
+							<ListHeaderItem text="课程编号"  style="style_list_header" width="80" />	
+							<ListHeaderItem text="课程名称"  style="style_list_header" width="300" />									
+							<ListHeaderItem text="时刻表"  style="style_list_header" width="120" />	
+							<ListHeaderItem text="仿真时间"  style="style_list_header" width="80"/>								
+							<ListHeaderItem text="开始时间"   style="style_list_header" width="180"/>		
+							<ListHeaderItem text="结束时间"   style="style_list_header" width="180"/>			
+							<ListHeaderItem text="工作站"  style="style_list_header" width="0"/>		
+							<ListHeaderItem text=""   width="40" />		
+							<ListHeaderItem text=""   width="10" />		
+						</ListHeader>
+					</ListG>					
+				</VerticalLayout  >		
+			</VerticalLayout>		
+			<VerticalLayout>
+				 <HorizontalLayout height="46" bkcolor="FFFFFFFF" visible="false" >
+		      		<Label name="ui_label_name" style="style_label_courseinfo" text="平日计划" align="center" fontid="wryh_18_1" width="0" textcolor="FF0000FF"  />	      		
+		        </HorizontalLayout>	
+
+
+		        <HorizontalLayout  height="40" >			
+					<Label text="课程记录" align="left" valign="vcenter" fontid="wryh_20" width="100" textpadding="10,0,0,0"  />	
+				</HorizontalLayout>	
+
+					
+				<HorizontalLayout  height="60"  bkimage="file='skin\platform\white214_round_rect.png' corner='12,12,12,12' " >						
+
+					<HorizontalLayout width="36" padding="0,0,0,0">									
+						<Button name="ui_btn_detail" float="true" float8="0,0,0" style="style_btn_bkimage"  width="36" height="36" bkimage="skin\platform\详情36.png" />											
+					</HorizontalLayout>			
+
+					<HorizontalLayout width="420" inset="0,0,10,0">
+						<Label style="label_edit" text="课程名称：" align="right" width="100" />					
+						<Button name="ui_btn_name" align="left" valign="vcenter" hottextunderline="true" text="计轴红光带故障处置123" autocalcwidth="true" textcolor="#FF1E5494" hottextcolor="#FF0000FF" fontid="wryh_18"/>											
+					</HorizontalLayout>			
+				
+					<HorizontalLayout width="0" inset="0,0,10,0">
+						<Label style="label_edit" text="时刻表：" align="right"  width="100" />				
+						<Label style="label_edit" name="ui_label_plan" text="平日计划" align="left" autow="true" />				
+					</HorizontalLayout>							
+					
+
+					<HorizontalLayout width="0" inset="0,0,10,0">
+						<Label  style="label_edit" text="仿真时间：" align="right" width="100" />				
+						<Label style="label_edit" name="ui_label_runtime" text="08:36:00" align="left" autow="true" />				
+										
+					</HorizontalLayout>				
+
+
+					<HorizontalLayout width="0" inset="0,0,10,0">
+						<Label  style="label_edit" text="发布时间：" align="right" width="100" />				
+						<Label style="label_edit" name="ui_label_rlstime" text="2025/4/10 08:36:00" align="left" autow="true" />											
+					</HorizontalLayout>			
+
+					<HorizontalLayout width="0" inset="0,0,10,0">
+						<Label  style="label_edit" text="时长：" align="right" width="100" />				
+						<Label style="label_edit" name="ui_label_usetime" text="00:20:00" align="left" autow="true" />											
+					</HorizontalLayout>								
+				
+				</HorizontalLayout>
+
+
+
+				<HorizontalLayout  height="40" >			
+					<Label text="工作站" align="left" valign="vcenter" fontid="wryh_20" width="100" textpadding="10,0,0,0"  />	
+				</HorizontalLayout>
+				<VerticalLayout  height="136"  bkimage="file='skin\platform\white214_round_rect.png' corner='12,12,12,12' " >		
+
+					<HorizontalLayout  name="ui_wstband" height="124"  width="0" float="true" float8="0,0,0"   hscrollbarstyle="HScrollBarS1" autohscroll="true"  >			
+						<Control />						
+						<Control />
+					</HorizontalLayout>	
+
+					<Label name="ui_label_empty" text="未设置工作站" textpadding="80,0,0,0"  textcolor="FFA0A0A0" width="200" fontid="wryh_20" align="left" valign="vcenter" bkimage="file='skin\platform\缺少643.png' fade='180' pos8='1,0,0,64,64' " float="true" float8="0,0,0"   />
+
+				</VerticalLayout>
+							
+						
+
+
+		        <Control  bkimage="file='skin\line\vl2.png' pos8='0,0,0,500,2' " height="2" padding="0,5,0,5" />
+
+		        <HorizontalLayout bkcolor="FFFFFFFF" inset="5,5,5,5" >
+		        	
+					<VerticalLayout  width="0"  >		
+
+
+						<Label text="故障记录" align="left" valign="vcenter" fontid="wryh_16" height="24"  textpadding="5,0,0,0"  />			
+						<VerticalLayout  bkimage="file='skin\platform\white214_round_rect.png' corner='12,12,12,12' "  inset="10,10,10,10" bkcolor="00FFFFFF" >							
+
+							<HorizontalLayout height="48" >
+								<HorizontalLayout width="0" inset="0,0,10,0" height="24" float="true" float8="1,0,0">
+									<Label style="label_edit" text="筛选："  width="100" />										
+									<CheckBox style="style_check_green16" name="style_check_nor" text="ATS " fontid="wryh_16"  width="70" />	
+									<Control width="10"/>							
+									<CheckBox style="style_check_green16" name="style_check_nor" text="ISCS" fontid="wryh_16"   width="70" />											
+								</HorizontalLayout>			
+							</HorizontalLayout>					
+
+						
+							<ListG name="ui_list_fault" style="style_list_1"  itemalign="center" bkcolor="ffffffff" header="show" vscrollbar="true"
+							bordercolor="FF283C9D" itemfontid="课程表头" itemfontid="wryh_12" itemselectedbkcolor="FFCD7F32" itemhotbkcolor="FF9B9B9B" bordercolor="00283C9D" >			
+								<ListHeader height="32" menu="true" bkcolor="FF487391" >					
+									<ListHeaderItem text="序号"  style="style_list_header" width="50" sepwidth="1"/>	
+									<ListHeaderItem text="触发"  style="style_list_header"  width="140" sepwidth="1"/>							
+									
+									<ListHeaderItem text="内容"  style="style_list_header" width="0" sepwidth="1"/>		
+									<ListHeaderItem text=""  style="style_list_header" width="10" sepwidth="1"/>	
+
+								</ListHeader>
+							</ListG>
+						</VerticalLayout>
+
+					</VerticalLayout>
+
+
+					<VerticalLayout  width="0"  >		
+						<HorizontalLayout height="24" >							
+							<Label text="操作记录" align="left" valign="vcenter" fontid="wryh_16" height="24"  textpadding="5,0,0,0"  />	
+						</HorizontalLayout>	
+
+											
+						<Include source="platform\WstPaneLog.xml" name="ui_wst_pane" />
+						
+
+
+						
+					</VerticalLayout>			
+		        </HorizontalLayout>		
+
+		        <HorizontalLayout height="36" > 			
+
+		        	<Button name="ui_btn_jhpl"  text="计划偏离报告" style="btn_round_rect" height="36" width="120" font="6" float="true" float8="0,0,0" />		
+			
+					
+					<Button name="ui_btn_back4"   text="返回" style="btn_round_rect" height="36" width="120" font="6" float="true" float8="5,30,0" />		
+				</HorizontalLayout  >			
+			</VerticalLayout>
+			<VerticalLayout>
+				<HorizontalLayout  height="40" >			
+					<Label text="课程信息" align="left" valign="vcenter" fontid="wryh_20" width="100" textpadding="10,0,0,0"  />	
+				</HorizontalLayout>	
+				<HorizontalLayout  height="60"  bkimage="file='skin\platform\white214_round_rect.png' corner='12,12,12,12' " inset="20,0,20,0" >	
+					<HorizontalLayout width="420" inset="0,0,10,0">
+						<Label style="label_edit" text="课程名称：" align="right" width="100" />						
+						<Label style="label_edit" name="ui_label_name" text="计轴红光带故障处置123" align="left" autow="true" />												
+					</HorizontalLayout>			
+
+					<HorizontalLayout width="0" inset="0,0,10,0">
+						<Label style="label_edit" text="时刻表：" align="right"  width="100" />				
+						<Label style="label_edit" name="ui_label_plan" text="平日计划" align="left" autow="true" />				
+					</HorizontalLayout>							
+					
+
+					<HorizontalLayout width="0" inset="0,0,10,0">
+						<Label  style="label_edit" text="仿真时间：" align="right" width="100" />				
+						<Label style="label_edit" name="ui_label_runtime" text="08:36:00" align="left" autow="true" />				
+										
+					</HorizontalLayout>				
+
+
+					<HorizontalLayout width="0" inset="0,0,10,0">
+						<Label  style="label_edit" text="发布时间：" align="right" width="100" />				
+						<Label style="label_edit" name="ui_label_rlstime" text="2025/4/10 08:36:00" align="left" autow="true" />											
+					</HorizontalLayout>			
+
+					<HorizontalLayout width="0" inset="0,0,10,0">
+						<Label  style="label_edit" text="时长：" align="right" width="100" />				
+						<Label style="label_edit" name="ui_label_rlstime" text="00:20:00" align="left" autow="true" />											
+					</HorizontalLayout>			
+							
+						
+				
+				</HorizontalLayout>
+
+
+				<HorizontalLayout  >			
+
+					<VerticalLayout width="500" >
+
+						<HorizontalLayout  height="40" >			
+							<Label text="学员岗位" align="left" valign="vcenter" fontid="wryh_20" width="100" textpadding="10,0,0,0"  />				
+						</HorizontalLayout>
+						<VerticalLayout  height="0"  bkimage="file='skin\platform\white214_round_rect.png' corner='12,12,12,12' " inset="12,12,12,12" >				
+						
+							<ListG name="ui_list_wst" style="style_list_1"  itemalign="center" itemfontid="wryh_12"  bkcolor="FFF0F0F0" header="show" bordercolor="FF283C9D" itemfontid="课程表头" itemselectedbkcolor="FFCD7F32" itemhotbkcolor="FF9B9B9B"    bordercolor="00283C9D" >	
+								<ListHeader height="32" menu="true" bkcolor="FF487391" >												
+									<ListHeaderItem text="账号"  style="style_list_header" width="150" />									
+									<ListHeaderItem text="岗位"  style="style_list_header" width="150" />	
+									<ListHeaderItem text="工作台"  style="style_list_header" width="200"/>										
+								</ListHeader>
+							</ListG>		
+						</VerticalLayout>
+					</VerticalLayout>			
+
+
+					<VerticalLayout >
+
+						<HorizontalLayout  height="40" >			
+							<Label text="操作记录" align="left" valign="vcenter" fontid="wryh_20" width="100" textpadding="10,0,0,0"  />				
+						</HorizontalLayout>
+						<VerticalLayout  height="0"  bkimage="file='skin\platform\white214_round_rect.png' corner='12,12,12,12' " inset="12,12,12,12" >				
+						
+							<ListG name="ui_list_log" style="style_list_1"  itemalign="center" bkcolor="FFF0F0F0" header="show" bordercolor="FF283C9D" itemfontid="课程表头" itemselectedbkcolor="FFCD7F32" itemhotbkcolor="FF9B9B9B"    bordercolor="00283C9D" >	
+								<ListHeader height="32" menu="true" bkcolor="FF487391" >					
+									<ListHeaderItem text="序号"  style="style_list_header" width="100" />	
+									<ListHeaderItem text="操作内容"  style="style_list_header" width="0" />										
+									<ListHeaderItem text="操作时间"  style="style_list_header" width="160" />	
+									<ListHeaderItem text="操作结果"  style="style_list_header" width="160"/>										
+								</ListHeader>
+							</ListG>		
+						</VerticalLayout>
+					</VerticalLayout>			
+
+
+
+				</HorizontalLayout>		
+
+		
+
+				
+
+			</VerticalLayout>	
+		</TabLayout>
+
+
+	</PageRecord>		
+</Window >

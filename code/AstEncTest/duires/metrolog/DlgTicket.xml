@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"  ?>
+<Window size="500,450" caption="0,0,0,30"  >
+	<Font name="微软雅黑" size="16" bold="true" />
+	<Font name="微软雅黑" size="24" bold="true" />
+	<Font name="新宋体" size="15"  />	
+	<Font name="微软雅黑" size="18" bold="true" />
+
+    <Font name="新宋体" size="13" bold="true"/>    
+    <Font name="微软雅黑" size="16" bold="true" />  
+    <Font name="微软雅黑" size="20" bold="true" />  
+	<Font name="微软雅黑" size="28" bold="true" />
+	<Font name="微软雅黑" size="32" bold="true" />
+
+	<Include source="xml\scrollbar1.xml" />    
+	<Include source="xml\ButtonStyle.xml" />
+
+	<Style name="style_check" value="align=&quot;left&quot; valign=&quot;vcenter&quot; width=&quot;14&quot; height=&quot;14&quot; textcolor=&quot;FF000000&quot; font=&quot;3
+		&quot; padding=&quot;0,0,0,0&quot; textpadding=&quot;20,0,0,0		
+		&quot; normalimage=&quot;file='skin\check\check_normal.png'
+		&quot; hotimage=&quot;file='skin\check\check_normal.png'
+		&quot; pushedimage=&quot;file='skin\check\check_normal.png'
+		&quot; disabledimage=&quot;file='skin\check\check_normal.png'
+		&quot; selectedimage=&quot;file='skin\check\checked_normal.png'
+		&quot; selectedhotimage=&quot;file='skin\check\checked_normal.png'
+		&quot; selectedpushedimage=&quot;file='skin\check\checked_normal.png'
+		&quot; disselectedimage=&quot;file='skin\check\checked_normal.png'
+		&quot;" />
+	
+	<VerticalLayout name="ui_frame" inset="1,1,1,1">
+		<VerticalLayout bkcolor="FF283C9D">
+			<Include source="xml\FrameTitle.xml" />
+			
+			<VerticalLayout name="ui_bkground"  inset="10,10,10,10" bkcolor="FF96CDCD">
+				<VerticalLayout inset="1,1,1,1" bordersize="1,1,1,1" bordercolor="FF000000">
+					<Control height="20" />
+					<HorizontalLayout height="80" >
+						<HorizontalLayout height="80" >
+							<Control />
+							<Control name="ui_png_way" height="80" width = "80" bkimage="skin\logo\xa1.png" />
+							<Label  name="ui_label_way" height="60" width="80" align="center" valign="vcenter" text="上行" font="8" textcolor="FFFF0000" />
+						</HorizontalLayout>
+						<Label width="80" height="60" align="center" valign="vcenter" text="路 票" font="7" textcolor="FF000000" padding="20,0,20,0" />
+						<Label name="ui_label_number" height="60" valign="vcenter"  text="NO:" font="6" textcolor="FFFF0000" />
+					</HorizontalLayout>
+					<Control />
+					<HorizontalLayout height="40">
+						<Control />
+						<HorizontalLayout width="500" >
+							<Control />
+							<Label align="center" autow="true" valign="vcenter" text="电话记录第"  font="0" textcolor="FF000000" />
+							<Edit name="" width="120" align="center" font="2" bkcolor="0096CDCD" bordersize="0,0,0,1" bordercolor="FF000000" />
+							<Label align="left" valign="vcenter" autow="true" text="号，车次"  font="0" textcolor="FF000000" />
+							<Edit name="" width="120" align="center"  font="2" bkcolor="0096CDCD" bordersize="0,0,0,1" bordercolor="FF000000" />
+							<Control />
+						</HorizontalLayout>
+					</HorizontalLayout>
+					<HorizontalLayout name="ui_check_way" height="40"  padding="0,20,0,0">		
+						<Control />
+						<HorizontalLayout width="400">
+							<VerticalLayout height="40" width="14">
+								<Control />
+								<CheckBox name="" width="14" height="14" bkcolor="0096CDCD" bordersize="0,0,0,1" bordercolor="FF000000" style="style_check" group="ui_tab_page" />
+								<Control />
+							</VerticalLayout>
+							<Label autow="true" valign="vcenter" text="上行"  font="0" textcolor="FF000000" padding="5,0,0,0"/>
+							<Control width="30" />
+							<VerticalLayout height="40" width="14">
+								<Control />
+								<CheckBox name="" width="14" height="14" bkcolor="0096CDCD" bordersize="0,0,0,1" bordercolor="FF000000" style="style_check" group="ui_tab_page" />
+								<Control />
+							</VerticalLayout>
+							<Label autow="true" valign="vcenter" text="下行"  font="0" textcolor="FF000000" padding="5,0,0,0"/>	
+						</HorizontalLayout>	
+					</HorizontalLayout>
+					<Control />
+					<HorizontalLayout  height="40"  >		
+						<Control />
+						<HorizontalLayout width="400" >
+							<Edit name="" width="100" align="center"  font="2" bkcolor="0096CDCD" bordersize="0,0,0,1" bordercolor="FF000000" />
+							<Label autow="true" valign="vcenter" text="至"  font="0" textcolor="FF000000" />
+							<Edit name="" width="100" align="center"  font="2" bkcolor="0096CDCD" bordersize="0,0,0,1" bordercolor="FF000000" />
+							<Label autow="true" valign="vcenter" text="站（"  font="0" textcolor="FF000000" />	
+							<Edit name="" width="70" align="center"  font="2" bkcolor="0096CDCD" bordersize="0,0,0,1" bordercolor="FF000000" />
+							<Label autow="true" valign="vcenter" text="线/道）"  font="0" textcolor="FF000000" />	
+						</HorizontalLayout>							
+					</HorizontalLayout>
+					
+					<Control />
+					<HorizontalLayout height="40"  >	
+						<Control />
+						<HorizontalLayout width="420" >
+							<Label width="200"  valign="vcenter" autow="true"  text="行车专用章"  font="0" textcolor="FF000000" />
+							<Control />
+							<HorizontalLayout  width="200" >
+								<Label valign="vcenter" autow="true"  text="值班员"  font="0" textcolor="FF000000" />
+								<Edit name="" width="120" align="center" font="2" bkcolor="0096CDCD" bordersize="0,0,0,1" bordercolor="FF000000" />
+							</HorizontalLayout>
+						</HorizontalLayout>	
+					</HorizontalLayout>
+
+					<Control />
+					<HorizontalLayout height="40"  >
+						<Control />
+						<Include source="MetroLog\CtrlDate.xml"  height="24"/>    
+						<Control width="30" />
+					</HorizontalLayout>
+
+				
+					<Control />
+
+					<VerticalLayout name="ui_vert_zyz" visible="false" float="true" float8="8,20,2" width="200" height="70" bkimage="skin\icon\zyz.png" inset="15,15,15,15">
+							<Label name="ui_label_zyz" align="center" valign="vcenter" text="行车专用章"  font="3" textcolor="FFFF0000"  />	
+							<Label align="center" valign="vcenter" text="行 车 专 用 章"  font="3" textcolor="FFFF0000"  />				
+					</VerticalLayout>	
+					
+				</VerticalLayout>	
+				<Control height="5"/>
+				<HorizontalLayout height="35" >
+					<HorizontalLayout>
+						<Button name="ui_btn_zyz" text="专用章" align="center" valign="vcenter" textcolor="FFFF0000" bordersize="1,1,1,1" bordercolor="FFFF0000" width="70" font="0" />
+					</HorizontalLayout>	
+					<Button name="ui_btn_ok" text="提交" style="blue_round_button" width="100" font="0" />
+					<Control />
+					<Button name="ui_btn_close" text="取消" style="blue_round_button" width="100" font="0" />
+					<Control />
+				</HorizontalLayout>
+			</VerticalLayout>
+		</VerticalLayout>
+	</VerticalLayout>
+</Window>

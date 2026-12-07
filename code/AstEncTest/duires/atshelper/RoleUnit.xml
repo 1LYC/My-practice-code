@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window>
+	<RoleUnit name="RoleUnit"  height="32" >
+						
+		<HorizontalLayout >		
+			<Container width="32" width="32">
+				<Control float="true" float8="0,0,0"  height="28" width="28"  bkimage="skin\icon\ZBZZ.png" />
+			</Container>	
+
+			<VerticalLayout >
+				<HorizontalLayout >		
+					<Label name="RoleUnit_role" text="电调" textcolor="FF004040" autow="true"  />
+					<Label name="RoleUnit_type" text="(ATS)" textcolor="000080" autow="true"  />
+				</HorizontalLayout  >	
+				
+				<Label name="RoleUnit_host" text="192.168.0.122" textcolor="ff8080FF" />
+			</VerticalLayout >			
+
+		</HorizontalLayout  >			
+		
+	</RoleUnit>		
+</Window >

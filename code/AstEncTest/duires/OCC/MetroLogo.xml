@@ -1,0 +1,139 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="100,70" >
+    <Font name="宋体" size="12"  />
+    <Font name="宋体" size="13"  />    
+    <Font name="宋体" size="14"  />  
+	<Font name="宋体" size="15"  />  
+	<Font name="宋体" size="16"  />  
+	<Font name="宋体" size="17"  />  
+	<Font name="SimSun" size="18" bold="true" />  
+	<Font name="宋体" size="22"  />  	
+	<Font name="Times New Roman" size="15"  />  		
+
+
+	<Style name="style_lcw_buttn" value="bkcolor=&quot;FFE1E1E1
+	&quot; hotbkcolor=&quot;FFE5F1FB
+	&quot; pushedbkcolor=&quot;FFCCE4F7
+	&quot; selectedbkcolor=&quot;FFCCE4F7
+	&quot; disabledbkcolor=&quot;FFBFBFBF
+	&quot; bordersize=&quot;1
+	&quot; bordercolor=&quot;FFADADAD
+	&quot; hotbordercolor=&quot;FF0078D7
+	&quot; pushedbordercolor=&quot;FF005499
+	&quot; selectedbordercolor=&quot;FF005499
+	&quot;" />	
+	
+	<Include source="xml\scrollbar1.xml" />    
+	<Include source="xml\UserStyle.xml" />   
+    <VerticalLayout bkcolor="FFFFFFFF" inset="1,0,1,1" >		
+		
+		<TabLayout name="head" selectedid="0" bordersize="1" bordercolor="FFD9D9D9" inset="2,2,2,2" >
+			<VerticalLayout >	
+				<List name="ui_list_stack" inset="1,1,1,1" vscrollbar="true" itemcheckimgsize="14,14" itemtextpadding="5,0,0,0" hscrollbar="true" bkcolor="FFFFFFFF" bordersize="1" bordercolor="FF828790"  itembkcolor="FFFFFFFF" itemhotbkcolor="FFD9EBF9" itemlinecolor="ffE5E5E5" itemtextstyle="center" >
+					<ListHeader height="24" menu="true">
+						<ListHeaderItem text="" sepcolor="ffE5E5E5" sepwidth="1" width="30" style="style_info_listheaditem" />
+						<ListHeaderItem text="操作时间" sepcolor="ffE5E5E5" sepwidth="1" width="200" style="style_info_listheaditem" />
+						<ListHeaderItem text="集中站" sepcolor="ffE5E5E5" sepwidth="1" width="120" style="style_info_listheaditem" />
+						<ListHeaderItem text="设备对象" sepcolor="ffE5E5E5" sepwidth="1" width="120" style="style_info_listheaditem" />
+						<ListHeaderItem text="类型" sepcolor="ffE5E5E5" sepwidth="1" width="120" style="style_info_listheaditem" />
+						<ListHeaderItem text="结果(时间)" sepcolor="ffE5E5E5" sepwidth="1" width="300" style="style_info_listheaditem" />
+						<ListHeaderItem text="失败原因" sepcolor="ffE5E5E5" sepwidth="1" width="120" style="style_info_listheaditem" />
+						<ListHeaderItem text="失败来源" sepcolor="ffE5E5E5" sepwidth="1" width="120" style="style_info_listheaditem" />						
+					</ListHeader>
+				</List>	
+			</VerticalLayout>
+			<VerticalLayout >	
+				<List name="ui_list_train" inset="1,1,1,1" vscrollbar="true" itemcheckimgsize="14,14" itemtextpadding="5,0,0,0" hscrollbar="true" bkcolor="FFFFFFFF" bordersize="1" bordercolor="FF828790"  itembkcolor="FFFFFFFF" itemhotbkcolor="FFD9EBF9" itemlinecolor="ffE5E5E5" itemtextstyle="center" >
+					<ListHeader height="24" menu="true">
+						<ListHeaderItem text="" sepcolor="ffE5E5E5" sepwidth="1" width="30" style="style_info_listheaditem" />
+						<ListHeaderItem text="Pvid" sepcolor="ffE5E5E5" sepwidth="1" width="100" style="style_info_listheaditem" />
+						<ListHeaderItem text="Tid" sepcolor="ffE5E5E5" sepwidth="1" width="100" style="style_info_listheaditem" />
+						<ListHeaderItem text="Trip" sepcolor="ffE5E5E5" sepwidth="1" width="100" style="style_info_listheaditem" />
+						<ListHeaderItem text="区段" sepcolor="ffE5E5E5" sepwidth="1" width="100" style="style_info_listheaditem" />
+						<ListHeaderItem text="驾驶模式" sepcolor="ffE5E5E5" sepwidth="1" width="100" style="style_info_listheaditem" />
+						<ListHeaderItem text="速度" sepcolor="ffE5E5E5" sepwidth="1" width="100" style="style_info_listheaditem" />
+						<ListHeaderItem text="早晚点" sepcolor="ffE5E5E5" sepwidth="1" width="100" style="style_info_listheaditem" />			
+						<ListHeaderItem text="早晚点时间" sepcolor="ffE5E5E5" sepwidth="1" width="100" style="style_info_listheaditem" />		
+						<ListHeaderItem text="目的地码" sepcolor="ffE5E5E5" sepwidth="1" width="100" style="style_info_listheaditem" />	
+					</ListHeader>
+				</List>	
+			</VerticalLayout>
+			<VerticalLayout inset="0,0,10,0" >	
+				<List name="ui_list_dock" inset="1,1,1,1" vscrollbar="true" itemcheckimgsize="14,14" itemtextpadding="5,0,0,0" hscrollbar="true" bkcolor="FFFFFFFF" bordersize="1" bordercolor="FF828790"  itembkcolor="FFFFFFFF" itemhotbkcolor="FFD9EBF9" itemlinecolor="ffE5E5E5" itemtextstyle="center" >
+					<ListHeader height="24" menu="true">
+						<ListHeaderItem text="" sepcolor="ffE5E5E5" sepwidth="1" width="30" style="style_info_listheaditem" />
+						<ListHeaderItem text="站台名" sepcolor="ffE5E5E5" sepwidth="1" width="150" style="style_info_listheaditem" />
+						<ListHeaderItem text="是否上行扣车" sepcolor="ffE5E5E5" sepwidth="1" width="100" style="style_info_listheaditem" />
+						<ListHeaderItem text="是否下行扣车" sepcolor="ffE5E5E5" sepwidth="1" width="100" style="style_info_listheaditem" />
+						<ListHeaderItem text="停站列车车门状态" sepcolor="ffE5E5E5" sepwidth="1" width="150" style="style_info_listheaditem" />
+						<ListHeaderItem text="跳停状态" sepcolor="ffE5E5E5" sepwidth="1" width="100" style="style_info_listheaditem" />
+						<ListHeaderItem text="是否紧急关闭按钮打开" sepcolor="ffE5E5E5" sepwidth="1" width="200" style="style_info_listheaditem" />
+						<ListHeaderItem text="是否屏蔽门故障" sepcolor="ffE5E5E5" sepwidth="1" width="120" style="style_info_listheaditem" />			
+						<ListHeaderItem text="是否屏蔽门旁路" sepcolor="ffE5E5E5" sepwidth="1" width="120" style="style_info_listheaditem" />		
+						<ListHeaderItem text="是否屏蔽门打开" sepcolor="ffE5E5E5" sepwidth="1" width="120" style="style_info_listheaditem" />	
+						<ListHeaderItem text="倒计时" sepcolor="ffE5E5E5" sepwidth="1" width="120" style="style_info_listheaditem" />	
+						<ListHeaderItem text="是否有车停稳" sepcolor="ffE5E5E5" sepwidth="1" width="120" style="style_info_listheaditem" />	
+						<ListHeaderItem text="制动力等级" sepcolor="ffE5E5E5" sepwidth="1" width="120" style="style_info_listheaditem" />	
+					</ListHeader>
+				</List>	
+			</VerticalLayout>
+			<PaneWarning name="ui_page_warn">	
+				<List name="ui_li_info" menu="true" inset="1,1,1,1" vscrollbar="true" itemcheckimgsize="14,14" itemtextpadding="5,0,0,0" hscrollbar="true" bkcolor="FFFFFFFF" bordersize="1" bordercolor="FF828790"  itembkcolor="FFA9A9A9" itemselectedtextcolor="FFFFFFFF" itemhotbkcolor="00D9EBF9" itemlinecolor="ffE5E5E5" itemtextstyle="center" itemselectedbkcolor="FF3399FF">
+					<ListHeader height="24" menu="true">
+						<ListHeaderItem text="" sepcolor="ffE5E5E5" sepwidth="1" width="30" style="style_info_listheaditem" />
+						<ListHeaderItem text="时间" sepcolor="ffE5E5E5" sepwidth="1" width="150" style="style_info_listheaditem" />
+						<ListHeaderItem text="报警类别" sepcolor="ffE5E5E5" sepwidth="1" width="80" style="style_info_listheaditem" />
+						<ListHeaderItem text="等级" sepcolor="ffE5E5E5" sepwidth="1" width="80" style="style_info_listheaditem" />
+						<ListHeaderItem text="设备" sepcolor="ffE5E5E5" sepwidth="1" width="80" style="style_info_listheaditem" />
+						<ListHeaderItem text="区域" sepcolor="ffE5E5E5" sepwidth="1" width="80" style="style_info_listheaditem" />
+						<ListHeaderItem text="描述" sepcolor="ffE5E5E5" sepwidth="1" width="200" style="style_info_listheaditem" />
+						<ListHeaderItem text="状态" sepcolor="ffE5E5E5" sepwidth="1" width="80" style="style_info_listheaditem" />			
+						<ListHeaderItem text="恢复时间" sepcolor="ffE5E5E5" sepwidth="1" width="150" style="style_info_listheaditem" />		
+						<ListHeaderItem text="操作员" sepcolor="ffE5E5E5" sepwidth="1" width="80" style="style_info_listheaditem" />	
+						<ListHeaderItem text="工作站" sepcolor="ffE5E5E5" sepwidth="1" width="80" style="style_info_listheaditem" />	
+						<ListHeaderItem text="确认时间" sepcolor="ffE5E5E5" sepwidth="1" width="150" style="style_info_listheaditem" />	
+					</ListHeader>
+				</List>	
+				<HorizontalLayout height="50" inset="0,8,0,8" >	
+					<Control />	
+					<HorizontalLayout height="32" width="700">
+						<Control />				
+						<Label name="ui_label_record_count" padding="0,4,0,4" align="right" valign="vcenter" text="共 0 条记录" width="120" textcolor="#FF000000" font="0" />										
+						<Control width="5" />	
+						<Button name="ui_btn_first_page" text="首页" style="style_button_win7" padding="0,5,0,6" font="0"/>		
+						<Control width="5" />	
+						<Button name="ui_btn_previous_page" text="上一页" style="style_button_win7" padding="0,5,0,6" font="0"/>	
+						<Control width="5" />	
+						<Button name="ui_btn_next_page" text="下一页" style="style_button_win7" padding="0,5,0,6" font="0"/>	
+						<Control width="5" />	
+						<Button name="ui_btn_last_page" text="尾页" style="style_button_win7" padding="0,5,0,6" font="0"/>		
+						<Control width="5" />	
+						<Label name="ui_label_current_page" padding="0,4,0,4" align="right" valign="vcenter" text="1/1" width="48" textcolor="#FF000000" font="0" />	
+						<Label padding="0,4,0,4" align="center" valign="vcenter" text=" 页" autocalcwidth="true" textcolor="#FF000000" font="0" />	
+						<Control width="5" />				
+						<Edit name="ui_edit_input" padding="0,6,0,6" width="36" numberonly="true"/>	
+						<Label padding="0,4,0,4" align="center" valign="vcenter" text=" 条记录/页" autocalcwidth="true" textcolor="#FF000000" font="0" />	
+						<Control width="5" />			
+						<Label padding="0,4,0,4" align="center" valign="vcenter" text="转" autocalcwidth="true" textcolor="#FF000000" font="0" />	
+						<Combo name="ui_combo_skip" padding="5,5,5,5" droptype="droplist" width="60" style="style_combo_right_state" />	
+						<Label padding="0,4,0,4" align="center" valign="vcenter" text="页" autocalcwidth="true" textcolor="#FF000000" font="0" />	
+						<Control width="5" />	
+						<Label name="ui_label_max_page_item" visible="false" padding="0,4,0,4" align="center" valign="vcenter" text="每页最多显示50条记录." autocalcwidth="true" textcolor="#FF000000" font="0"/>			
+						<Control width="5" />	
+						<Button name="ui_btn_skip_page" visible="false" padding="0,6,0,6" width="22" text="Go" font="3" textcolor="FF386382" hottextcolor="FFDDDDDD" normalimage="res='skin\button\btn.png' source='0,0,96,24' corner='2,2,2,2'" hotimage="res='skin\button\btn.png' source='0,24,96,48' corner='2,2,2,2'" pushedimage="res='skin\button\btn.png' source='0,48,96,72' corner='2,2,2,2'" />
+						<Control />	
+					</HorizontalLayout>
+					<Control />	
+				</HorizontalLayout>
+			</PaneWarning>
+		</TabLayout>	
+		<HorizontalLayout height="20" >		
+			<Option text="操作堆栈" valign="vcenter" align="center" width="68" height="20" textcolor="FF000000" font="1" normalimage="file='skin\ats\tab_nomal.png' corner='6,6,6,6'" hotimage="file='skin\ats\tab_nomal.png' corner='6,6,6,6'"  pushedimage="file='skin\ats\tab_select.png' corner='6,6,6,6'" selectedimage="file='skin\ats\tab_select.png' corner='6,6,6,6'" group="head" selected="true" />
+			<Option text="列车信息" valign="vcenter" align="center" width="68" height="20" textcolor="FF000000" font="1" normalimage="file='skin\ats\tab_nomal.png' corner='6,6,6,6'" hotimage="file='skin\ats\tab_nomal.png' corner='6,6,6,6'"  pushedimage="file='skin\ats\tab_select.png' corner='6,6,6,6'" selectedimage="file='skin\ats\tab_select.png' corner='6,6,6,6'" group="head" />
+			<Option text="站信息"   valign="vcenter" align="center" width="68" height="20" textcolor="FF000000" font="1" normalimage="file='skin\ats\tab_nomal.png' corner='6,6,6,6'" hotimage="file='skin\ats\tab_nomal.png' corner='6,6,6,6'"  pushedimage="file='skin\ats\tab_select.png' corner='6,6,6,6'" selectedimage="file='skin\ats\tab_select.png' corner='6,6,6,6'" group="head" />
+			<Option text="警告信息" valign="vcenter" align="center" width="68" height="20" textcolor="FF000000" font="1" normalimage="file='skin\ats\tab_nomal.png' corner='6,6,6,6'" hotimage="file='skin\ats\tab_nomal.png' corner='6,6,6,6'"  pushedimage="file='skin\ats\tab_select.png' corner='6,6,6,6'" selectedimage="file='skin\ats\tab_select.png' corner='6,6,6,6'" group="head" />
+		
+	
+		</HorizontalLayout>
+	</VerticalLayout>
+</Window>

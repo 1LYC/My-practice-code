@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window>
+  
+
+  <DeviceUnit width="320"  height="120" borderround="5,5,5,5" inset="1,1,1,1" bkcolor="ff9B9B9B" padding="0,10,0,0">
+      <VerticalLayout  borderround="5,5,5,5" inset="5,5,5,5" bkcolor="fff0f0f0">
+      	<HorizontalLayout >	
+      		<HorizontalLayout width="48">  			
+      			<Control  name="ui_screen" float="true" float8="0,0,0" width="48"  height="48" pencolor="FF9B9B9B" penwidth="1" bkimage="skin\platform\zdact32.png" />
+      		</HorizontalLayout>
+      		<VerticalLayout inset="20,0,0,0">	
+      		    <Include source="platform\DeviceUnitHead.xml" name="DeviceUnit_Title" /> 
+              <Include source="platform\DeviceUnitInfo.xml" name="DeviceUnit_Device" />   
+              <Include source="platform\DeviceUnitInfo.xml" name="DeviceUnit_Power" />             
+
+              <Label name="DeviceUnit_State" text="考试中32323" textcolor="#FFffffff" align="left" valign="vcenter" fontid="设备编号" autow="true"  bkcolor="FF222222" padding="0,5,0,5" visible="false" /> 
+
+
+              <Button name="DeviceUnit_Switch" text="开机"  visible="false" float="true" float8="4,5,5" width="60" height="24" textcolor="FF222222" fontid="编辑标签" bkimage="file='skin\button\btn_hot.png' corner='2,2,2,2' "  visible="false" /> 
+
+      		</VerticalLayout>
+           <Control name="DeviceUnit_Eye"  float="true" float8="6,0,0" width="36" height="24" bkimage="skin\platform\闭眼.png" visible="false" />         
+        </HorizontalLayout>	     
+
+     </VerticalLayout>         
+
+  </DeviceUnit>
+</Window>

@@ -1,14 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <ItemGroup>
-    <Filter Include="源文件">
-      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
-      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
-    </Filter>
-    <Filter Include="头文件">
-      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
-      <Extensions>h;hpp;hxx;hm;inl;inc;xsd</Extensions>
-    </Filter>
     <Filter Include="资源文件">
       <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
       <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
@@ -25,6 +17,15 @@
     <Filter Include="utils\common">
       <UniqueIdentifier>{3dfb6249-1ebc-4cd5-8a2a-8b048366d028}</UniqueIdentifier>
     </Filter>
+    <Filter Include="A系统">
+      <UniqueIdentifier>{35f4388d-1ed2-4368-82aa-a80421f7666a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="B命令">
+      <UniqueIdentifier>{32ab9c2c-1f5f-4fc0-9ba7-b543110672c1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="C场景">
+      <UniqueIdentifier>{dcaf13b4-17e7-461e-a7b8-f83f70aa14e2}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <None Include="ReadMe.txt" />
@@ -36,18 +37,6 @@
     </None>
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="ATSServer.h">
-      <Filter>头文件</Filter>
-    </ClInclude>
-    <ClInclude Include="ATSServerDlg.h">
-      <Filter>头文件</Filter>
-    </ClInclude>
-    <ClInclude Include="targetver.h">
-      <Filter>头文件</Filter>
-    </ClInclude>
-    <ClInclude Include="Resource.h">
-      <Filter>头文件</Filter>
-    </ClInclude>
     <ClInclude Include="stdafx.h" />
     <ClInclude Include="..\utils\common\WAfx.h">
       <Filter>utils\common</Filter>
@@ -79,17 +68,17 @@
     <ClInclude Include="..\utils\common\WDBAide.h">
       <Filter>utils\common</Filter>
     </ClInclude>
+    <ClInclude Include="ATSLogicWnd.h">
+      <Filter>A入口</Filter>
+    </ClInclude>
+    <ClInclude Include="..\utils\ats\ATSDLL.h">
+      <Filter>utils\ats</Filter>
+    </ClInclude>
+    <ClInclude Include="Resource.h">
+      <Filter>A系统</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="ATSServer.cpp">
-      <Filter>源文件</Filter>
-    </ClCompile>
-    <ClCompile Include="ATSServerDlg.cpp">
-      <Filter>源文件</Filter>
-    </ClCompile>
-    <ClCompile Include="stdafx.cpp">
-      <Filter>源文件</Filter>
-    </ClCompile>
     <ClCompile Include="ThreadMgr.cpp">
       <Filter>A入口</Filter>
     </ClCompile>
@@ -110,6 +99,15 @@
     </ClCompile>
     <ClCompile Include="..\utils\common\WDBAide.cpp">
       <Filter>utils\common</Filter>
+    </ClCompile>
+    <ClCompile Include="ATSLogicApp.cpp">
+      <Filter>A入口</Filter>
+    </ClCompile>
+    <ClCompile Include="ATSLogicWnd.cpp">
+      <Filter>A入口</Filter>
+    </ClCompile>
+    <ClCompile Include="stdafx.cpp">
+      <Filter>A系统</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>

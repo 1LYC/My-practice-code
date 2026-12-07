@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"  ?>
+<Window size="600,600" caption="0,0,0,0" sizebox="4,4,4,4" roundcorner="7,7" mininfo="1024,768" alpha="255"  >
+	
+  
+    <VerticalLayout name="ui_frame" bkcolor="FF000000">	    	
+
+        <Label name="ui_label_show" textcolor="FFFFFFFF" fontid="wryh_68_1"  text="LATS完全故障" align="center" valign="vcenter" />
+	</VerticalLayout>
+</Window>

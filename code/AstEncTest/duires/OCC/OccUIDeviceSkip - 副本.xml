@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="530,350" caption="0,0,0,48" roundcorner="0,0" >  
+	
+	
+	<Include source="xml\SuFontStyle.xml" />   
+    <VerticalLayout bkcolor="FFF0F0F0" name="ui_frame">
+		<Include source="occ\OccUIPopupTitle.xml" />  
+
+    	<VerticalLayout> 
+
+
+    	</VerticalLayout>	
+    	<Include source="occ\OccUIPopupBottom.xml" />  
+
+	</VerticalLayout>
+</Window>

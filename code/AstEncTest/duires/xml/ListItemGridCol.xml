@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window>
+  <ListItemGridCol>
+	<Container name="vector" inset="2,2,2,2" >
+		<Label  name="label_text" visible="true" align="center" valign="vcenter" textcolor="#FF000000" font="3"/>
+	</Container >					
+	<Control width="1" visible="false" bkimage="skin\list\list_header_sep.png"/>		
+  </ListItemGridCol>
+</Window>

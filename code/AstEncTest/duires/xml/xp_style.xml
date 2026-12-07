@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<XPStyle>	
+
+
+
+	<Style name="xp_style_check_1" value="align=&quot;left&quot; valign=&quot;vcenter&quot; width=&quot;60&quot; height=&quot;13&quot; textcolor=&quot;FF000000
+	&quot; padding=&quot;0,0,0,0&quot; textpadding=&quot;18,0,0,0		
+	&quot; normalimage=&quot;file='skin\check\check.png' source='0,0,13,13' pos8='1,0,0,13,13'
+	&quot; hotimage=&quot;file='skin\check\check.png' source='13,0,26,13' pos8='1,0,0,13,13'
+	&quot; pushedimage=&quot;file='skin\check\check.png' source='26,0,39,13' pos8='1,0,0,13,13'
+	&quot; disabledimage=&quot;file='skin\check\check.png' source='39,0,52,13' pos8='1,0,0,13,13'
+	&quot; selectedimage=&quot;file='skin\check\check.png' source='52,0,65,13' pos8='1,0,0,13,13'
+	&quot; selectedhotimage=&quot;file='skin\check\check.png' source='65,0,78,13' pos8='1,0,0,13,13'
+	&quot; selectedpushedimage=&quot;file='skin\check\check.png' source='78,0,91,13' pos8='1,0,0,13,13'
+	&quot; disselectedimage=&quot;file='skin\check\check.png' source='91,0,104,13' pos8='1,0,0,13,13'	
+	&quot;" />	
+
+	
+</XPStyle>

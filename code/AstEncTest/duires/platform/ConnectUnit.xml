@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window>
+  
+
+  <ConnectUnit width="280"  height="48" borderround="5,5,5,5" inset="1,1,1,1" bkcolor="ff487391" >
+      <HorizontalLayout  borderround="5,5,5,5" inset="10,8,5,8" bkcolor="fff0f0f0">
+     
+      		<Control  name="ui_screen" width="32"  height="32" pencolor="FF9B9B9B" penwidth="1" bkimage="skin\platform\zdact32.png" />
+
+          <Control width="10"/>
+
+          <Label name="ui_label" text="服务器" align="left" valign="vcenter" fontid="wryh_16" autow="true" /> 
+
+          <Label name="ui_online" text="(在线)" textcolor="#FF00FF00" align="left" valign="vcenter" fontid="wryh_16" autow="true" textcolor="ff00ff00" /> 
+
+
+      </HorizontalLayout>
+  </ConnectUnit>
+</Window>

@@ -1,0 +1,134 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="1680,490" caption="0,0,0,48" roundcorner="0,0" bktrans="false">
+	
+
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\scrollbar.xml" />    
+	<Include source="xml\S1Control.xml" />   
+
+
+
+
+	<Style name="bbbb" value="test=&quot;0
+	&quot; align=&quot;center
+	&quot; valign=&quot;vcenter
+	&quot; textcolor=&quot;FF222222
+	&quot; pushedtextcolor=&quot;FFffffff		
+	&quot; textpadding=&quot;0,0,0,0
+	&quot; width=&quot;200
+	&quot; height=&quot;36
+	&quot; fontid=&quot;微软雅黑_15	
+	&quot; bkcolor=&quot;fff0f0f0
+	&quot; mouse=&quot;false
+	&quot;" />		
+
+
+
+    <VerticalLayout bkcolor="ffF0F0F0" name="ui_frame" bordersize="1" bordercolor="ff000000" inset="1,1,1,1">
+    	
+		  
+	      <HorizontalLayout height="28" bkcolor="FFFFFFFF" >               
+	        <Label name="title" text="TCMS-RSALARM" textpadding="3,0,0,0" textcolor="FF000000" align="left" valign="vcenter" fontid="wryh_12" width="100" /> 	       	       
+	        <HorizontalLayout inset="0,4,5,0" > 
+	        	<Control />
+	        	<Button name="closebtn" width="23" height="19" normalimage="skin\title\btn_close_normal.png" hotimage="skin\title\btn_close_highlight.png" />
+	        </HorizontalLayout>     
+	     </HorizontalLayout>      
+
+     	<HorizontalLayout height="50">							 
+		</HorizontalLayout>
+		
+
+		<HorizontalLayout inset="60,0,60,0" > 						
+
+			<VerticalLayout>
+				<HorizontalLayout height="30" name="ui_bit_xh" childpadding="3,0" inset="0,2,0,2">
+     		
+			
+				</HorizontalLayout>
+
+
+				<Label text="信号触发EB" textcolor="FF333333" align="left" valign="vcenter" fontid="wryh_20_1" width="300" height="48" /> 	 
+
+				<VerticalLayout name="ui_tl_signal_eb" columns="8" inset="30,30,30,0" childpadding="0,30" height="330" bkcolor="ffdbdbdb" >
+					<HorizontalLayout childpadding="30,0" > 
+					 	<Button userdata="0"  name="ui_cmztds" style="bbbb"  text="车门状态丢失" />
+					 	<Button userdata="5"  name="ui_psdwsb" style="bbbb"  text="PSD未锁闭" />
+					 	<Button userdata="10" name="ui_kcxlcyd" style="bbbb" text="扣车下列车移动" />
+					</HorizontalLayout > 
+
+					<HorizontalLayout childpadding="30,0" > 
+					  	<Button userdata="1"  name="ui_lccs" style="bbbb"  text="列车超速" />
+					 	<Button userdata="6"  name="ui_mjxhj" style="bbbb"  text="冒进信号机" />
+					 	<Button userdata="11" name="ui_zdgz" style="bbbb" text="重大故障" />
+					</HorizontalLayout > 	
+					<HorizontalLayout childpadding="30,0" > 
+					  	<Button userdata="2"  name="ui_bczdwzcsj" style="bbbb"  text="保持制动未正常施加" />
+					 	<Button userdata="7"  name="ui_lcdl" style="bbbb"  text="列车倒溜" />
+					 	<Button userdata="12" name="ui_lcwmsxyd" style="bbbb" text="列车无模式下移动" />
+					</HorizontalLayout > 	
+
+					<HorizontalLayout childpadding="30,0" > 
+					  	<Button userdata="3"  name="ui_ycjjqq" style="bbbb"  text="远程禁制请求" />
+					 	<Button userdata="8"  name="ui_cccq" style="bbbb"  text="CC重启" />
+					 	<Button userdata="13" name="ui_lhzj" style="bbbb" text="联合自检" />
+					</HorizontalLayout > 	
+					<HorizontalLayout childpadding="30,0" > 
+					  	<Button userdata="4"  name="ui_famc5m" style="bbbb"  text="FAM过停超5米" />
+					 	<Button userdata="9"  name="ui_famc1m" style="bbbb"  text="FAM过停超1米" />
+					 	<Button userdata="14" name="ui_fammsxmvbsqtx" style="bbbb" text="FAM模式下MVB失去通信" />
+					</HorizontalLayout > 	
+
+				</VerticalLayout>	
+
+			</VerticalLayout>		
+
+
+			<Control width="50"/>
+			<VerticalLayout>
+				<HorizontalLayout height="30" name="ui_bit_cl" childpadding="3,0" inset="0,2,0,2">
+     		
+			
+				</HorizontalLayout>
+				<Label text="车辆触发EB" textcolor="FF333333" align="left" valign="vcenter" fontid="wryh_20_1" width="300" height="48"  /> 	     
+				<VerticalLayout name="ui_tl_train_eb" columns="8" inset="30,30,30,0" childpadding="0,30" height="330" bkcolor="ffdbdbdb" >
+
+					<HorizontalLayout childpadding="30,0" > 
+					 	<Button userdata="0"  name="ui_jjzdan" style="bbbb"  text="紧制制动按钮" />
+					 	<Button userdata="5"  name="ui_drmjtsbsd" style="bbbb"  text="DMR（警惕手柄）失电" />
+					 	<Button userdata="9"  name="ui_zfgyld" style="bbbb" text="主风管压力低" />
+					</HorizontalLayout > 
+
+					<HorizontalLayout childpadding="30,0" > 
+					  	<Button userdata="1"  name="ui_ebcbjzhldlqdk" style="bbbb"  text="EBCB（紧制回路断路器）断开" />
+					 	<Button userdata="6"  name="ui_ldsjstsjh" style="bbbb"  text="两端司机室同时激活" />
+					 	<Button userdata="10"  name="ui_wsjs" style="bbbb" text="无司机室" />
+					</HorizontalLayout > 	
+					<HorizontalLayout childpadding="30,0" > 
+					  	<Button userdata="2"  name="ui_fxsbgb" style="bbbb"  text="方向手柄改变" />
+					 	<Button userdata="7"  name="ui_bdzawtc" style="bbbb"  text="被动障碍物探测" />
+					 	<Button userdata="11"  name="ui_tgjczz" style="bbbb" text="脱轨检测装置" />
+					</HorizontalLayout > 	
+
+					<HorizontalLayout childpadding="30,0" > 
+					  	<Button userdata="3"  name="ui_lccs2" style="bbbb"  text="列车超速" />
+					 	<Button userdata="8"  name="ui_tsbdk" style="bbbb"  text="逃生门打开" />
+					 	<Button userdata="12"  name="ui_bmyy" style="bbbb" text="不明原因" />
+					</HorizontalLayout > 	
+					<HorizontalLayout childpadding="30,0" > 
+					  	<Button userdata="4"  name="ui_zdzdgz" style="bbbb"  text="制动重大故障" />			 	
+					</HorizontalLayout > 	
+
+				</VerticalLayout>	
+			</VerticalLayout>		
+
+
+
+
+		</HorizontalLayout>      	
+		
+
+	</VerticalLayout>
+
+
+</Window>

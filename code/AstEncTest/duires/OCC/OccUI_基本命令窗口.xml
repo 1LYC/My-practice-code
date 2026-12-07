@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="280,113" caption="0,0,0,48" roundcorner="0,0" >  
+	
+
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\scrollbar.xml" />    
+	<Include source="xml\S1Control.xml" />   
+
+    <VerticalLayout bkcolor="FFE8EBEC" name="ui_frame" bordersize="1,1,1,1" bordercolor="#ff7b7b7b">
+    	
+		<Include source="occ\OccUIPopupTitle.xml" />      	
+        <Control height="5" bkcolor="FFBEC9CF"/>
+        <VerticalLayout name="ui_vert_pane">			
+							
+
+		</VerticalLayout>					
+    	<Include source="occ\OccUIPopupBottom.xml" />  
+
+	</VerticalLayout>
+</Window>

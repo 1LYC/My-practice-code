@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window >  
+	
+
+   <OccUI_CMD_SKIP name="OccUI_CMD_SKIP" height="220" width="360"> 
+       
+
+
+
+        <VerticalLayout inset="10,20,10,10"  bkcolor="00007F7F" bordersize="1,1,1,1" bordercolor="#00000000" groupboxstyle="xp_style_groupbox" groupboxtext="范围"  >     
+
+
+            <Control />
+            <Option name="ui_op_updock_skip" style="xp_style_radio" text="本站台上行跳停" width="150" group="skip" selected="true"/>
+            <Control />
+            <Option name="ui_op_dndock_skip" style="xp_style_radio" text="本站台下行跳停" width="150" group="skip" />
+            <Control />
+            <Option name="ui_op_uptrain_skip" style="xp_style_radio" text="指定列车上行跳停" width="150" group="skip" />
+            <Control />
+            <Option name="ui_op_dntrain_skip" style="xp_style_radio" text="指定列车下行跳停" width="150" group="skip" />
+            <Control />
+
+            <HorizontalLayout width="160" height="24" float="true" float8="6,14,30" > 
+                <Label align="left" valign="vcenter" textpadding="2,0,0,0" text="车组号" textcolor="#FF222222" fontid="wryh_14" mouse="false"/>    
+                <Combo name="ui_combo_pvid" style="xp_style_combo" width="100" bkcolor="FFFFFFFF"  enabled="false" />   
+            </HorizontalLayout  >
+        </VerticalLayout >          
+
+        <HorizontalLayout inset="10,21,10,21" bkcolor="00007F7F" bordersize="1,1,1,1" bordercolor="#00000000" height="60"  groupboxstyle="xp_style_groupbox" groupboxtext="功能"  >     
+          
+            <Control width="32"/>   
+            <Option name="ui_op_skip_set" style="xp_style_radio" text="设置" width="60" group="set_skip" selected="true"/>
+            <Control />
+            <Option name="ui_op_skip_del" style="xp_style_radio" text="取消" width="60" group="set_skip" />
+            <Control width="32"/>                   
+        </HorizontalLayout > 
+
+
+
+    </OccUI_CMD_SKIP > 
+
+
+
+</Window>

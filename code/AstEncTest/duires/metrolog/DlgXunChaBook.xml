@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"  ?>
+<Window size="1440,900" caption="0,0,0,30" >
+	<Font name="微软雅黑" size="16" bold="true" />
+	<Font name="微软雅黑" size="24" bold="true" />
+	<Font name="新宋体" size="12"  />
+	<Font name="新宋体" size="13"  />
+	<Font name="新宋体" size="15" bold="true"/>    
+    <Font name="微软雅黑" size="11" bold="false" />  
+    <Font name="微软雅黑" size="16" bold="true" />    
+	
+	<Style name="style_check" value="align=&quot;left&quot; valign=&quot;vcenter&quot; width=&quot;14&quot; height=&quot;14&quot; textcolor=&quot;FF000000&quot; font=&quot;3
+		&quot; padding=&quot;0,0,0,0&quot; textpadding=&quot;20,0,0,0		
+		&quot; normalimage=&quot;file='skin\check\check_normal.png'
+		&quot; hotimage=&quot;file='skin\check\check_normal.png'
+		&quot; pushedimage=&quot;file='skin\check\check_normal.png'
+		&quot; disabledimage=&quot;file='skin\check\check_normal.png'
+		&quot; selectedimage=&quot;file='skin\check\checked_normal.png'
+		&quot; selectedhotimage=&quot;file='skin\check\checked_normal.png'
+		&quot; selectedpushedimage=&quot;file='skin\check\checked_normal.png'
+		&quot; disselectedimage=&quot;file='skin\check\checked_normal.png'
+		&quot;" />
+		
+	<Include source="xml\scrollbar1.xml" />    
+	<Include source="xml\ButtonStyle.xml" />
+	
+	<VerticalLayout name="ui_frame" bkcolor="FF283C9D" inset="1,1,1,1">
+		
+		<Include source="xml\FrameTitle.xml" />
+		<HorizontalLayout inset="1,1,1,1" bkcolor="FFFFFFFF">
+			<VerticalLayout bordersize="2" bordercolor="FF000000" padding="10,20,10,20">
+				<HorizontalLayout height="250" bordersize="0,0,0,1" bordercolor="FF000000">
+					<Label align="center" width="100" text="消防（控制室）值班记录" multi="true" font="2" textcolor="FF000000" bordersize="0,0,1,0" bordercolor="FF000000"/>
+					<VerticalLayout bordersize="0,0,0,0" bordercolor="FF000000">
+						<HorizontalLayout height="50"  bordersize="0,0,0,1" bordercolor="FF000000">
+							<HorizontalLayout width="400"  bordersize="0,0,1,0" bordercolor="FF000000">
+								<Label align="center" text="值班人员：" font="2" padding="0,0,0,1"  width="70" bordersize="0,0,0,0" bordercolor="FF000000"/>
+								<Edit align="center" text="" font="2" textcolor="FF000000"  padding="2,2,2,2" width="0" bordersize="0,0,0,0" bordercolor="FF000000"/>
+							</HorizontalLayout>
+							<HorizontalLayout width="0"  bordersize="0,0,0,0" bordercolor="FF000000">
+								<Label align="center" text="值班时间：" font="2" padding="0,0,0,1"  width="70" bordersize="0,0,0,0" bordercolor="FF000000"/>
+								<HorizontalLayout width="0"  padding="2,2,2,2" bordersize="0,0,0,0" bordercolor="FF000000">
+									<Control />
+									<Edit name="" align="center" width="50" font="2" bordersize="0,0,0,0" bordercolor="FF000000"/>
+									<Label align="center" width="15" text="年" font="2" textcolor="FF000000" />
+									<Edit name="" align="center" width="40" font="2" bordersize="0,0,0,0" bordercolor="FF000000"/>
+									<Label align="center" width="15" text="月" font="2" textcolor="FF000000" />
+									<Edit name="" align="center" width="40" font="2" bordersize="0,0,0,0" bordercolor="FF000000"/>
+									<Label align="center" width="15" text="日" font="2" textcolor="FF000000" />
+									<Edit name="" align="center" width="40" font="2" bordersize="0,0,0,0" bordercolor="FF000000"/>
+									<Label align="center" width="15" text="时" font="2" textcolor="FF000000" />
+									<Edit name="" align="center" width="40" font="2" bordersize="0,0,0,0" bordercolor="FF000000"/>
+									<Label align="center" width="15" text="分" font="2" textcolor="FF000000" />
+									<Control />
+									<Label align="center" width="15" text="至" font="2" textcolor="FF000000" />
+									<Control />
+									<Edit name="" align="center" width="50" font="2" bordersize="0,0,0,0" bordercolor="FF000000"/>
+									<Label align="center" width="15" text="年" font="2" textcolor="FF000000" />
+									<Edit name="" align="center" width="40" font="2" bordersize="0,0,0,0" bordercolor="FF000000"/>
+									<Label align="center" width="15" text="月" font="2" textcolor="FF000000" />
+									<Edit name="" align="center" width="40" font="2" bordersize="0,0,0,0" bordercolor="FF000000"/>
+									<Label align="center" width="15" text="日" font="2" textcolor="FF000000" />
+									<Edit name="" align="center" width="40" font="2" bordersize="0,0,0,0" bordercolor="FF000000"/>
+									<Label align="center" width="15" text="时" font="2" textcolor="FF000000" />
+									<Edit name="" align="center" width="40" font="2" bordersize="0,0,0,0" bordercolor="FF000000"/>
+									<Label align="center" width="15" text="分" font="2" textcolor="FF000000" />
+									<Control width="200" />
+								</HorizontalLayout>
+							</HorizontalLayout>
+						</HorizontalLayout>
+						<HorizontalLayout bordersize="0,0,0,0" bordercolor="FF000000">
+							<Label align="center" text="工作情况" font="2" width="200" textcolor="FF000000" multi="true" bordersize="0,0,1,0" bordercolor="FF000000"/>
+							<Label align="center" text="消防设施运行情况" font="2" width="100" textcolor="FF000000" multi="true" bordersize="0,0,1,0" bordercolor="FF000000"/>
+							<HorizontalLayout bordersize="0,0,1,0" bordercolor="FF000000">
+								<RichEdit align="left" text="" font="2" textcolor="FF000000" padding="10,20,10,20"/>
+							</HorizontalLayout>
+							<Label align="center" text="故障及排除情况" font="2" width="150" textcolor="FF000000" multi="true" bordersize="0,0,1,0" bordercolor="FF000000"/>
+							<HorizontalLayout width="200" bordersize="0,0,1,0" bordercolor="FF000000">
+								<RichEdit align="left" text="" font="2" textcolor="FF000000" padding="10,20,10,20"/>
+							</HorizontalLayout>
+							<Label align="center" text="其他情况" font="2" width="120" textcolor="FF000000" multi="true" bordersize="0,0,1,0" bordercolor="FF000000"/>
+							<HorizontalLayout width="300" bordersize="0,0,0,0" bordercolor="FF000000">
+								<RichEdit align="left" text="" font="2" textcolor="FF000000" padding="10,20,10,20"/>
+							</HorizontalLayout>
+						</HorizontalLayout>
+					</VerticalLayout>
+				</HorizontalLayout>
+				<HorizontalLayout height="0" bordersize="0,0,0,0" bordercolor="FF000000">
+					<Label align="center" text="防火巡查记录" multi="true" font="2" textcolor="FF000000"  width="100" bordersize="0,0,1,0" bordercolor="FF000000"/>
+					<VerticalLayout bordersize="0,0,0,0" bordercolor="FF000000">
+						<HorizontalLayout height="50" bordersize="0,0,0,1" bordercolor="FF000000">
+							<VerticalLayout width="200" bordersize="0,0,1,0" bordercolor="FF000000">
+								<Label align="right" text="巡查内容" font="2" padding="20,10,20,0" textcolor="FF000000" bordersize="0,0,0,0" bordercolor="FF000000"/>
+								<Label align="left" text="巡查时间" font="2" padding="50,0,20,0" textcolor="FF000000" bordersize="0,0,0,0" bordercolor="FF000000"/>
+							</VerticalLayout>
+							<Label align="center" text="用火用电" font="2" width="100" textcolor="FF000000" multi="true" bordersize="0,0,1,0" bordercolor="FF000000"/>
+							<HorizontalLayout bordersize="0,0,1,0" bordercolor="FF000000">
+								<Label align="center" text="安全出口疏散通道" font="2" width="0" textcolor="FF000000" multi="true" bordersize="0,0,1,0" bordercolor="FF000000"/>
+								<Label align="center" text="消防设施、器材和消防安全意识" font="2" width="0" textcolor="FF000000" multi="true" bordersize="0,0,0,0" bordercolor="FF000000"/>
+							</HorizontalLayout>
+							<Label align="center" text="防火门和防火卷帘门" font="2" width="150" textcolor="FF000000" multi="true" bordersize="0,0,1,0" bordercolor="FF000000"/>
+							<Label align="center" text="消防重点部位人员在岗情况" font="2" width="200" textcolor="FF000000" multi="true" bordersize="0,0,1,0" bordercolor="FF000000"/>
+							<Label align="center" text="备用间易燃易爆品" font="2" width="120" textcolor="FF000000" multi="true" bordersize="0,0,1,0" bordercolor="FF000000"/>
+							<HorizontalLayout width="300" bordersize="0,0,0,0" bordercolor="FF000000">
+								<Label align="center" text="巡查人员" font="2" width="0" textcolor="FF000000" multi="true" bordersize="0,0,1,0" bordercolor="FF000000"/>
+								<Label align="center" text="主管人员" font="2" width="150" textcolor="FF000000" multi="true" bordersize="0,0,1,0" bordercolor="FF000000"/>
+							</HorizontalLayout>
+						</HorizontalLayout>
+						<HorizontalLayout name="ui_list_height" bordersize="0,0,0,1" bordercolor="FF000000">
+							<List name="ui_list_book" minwidth="12" minheight="33" vscrollbar="false" padding="0,0,0,0" bordersize="0,0,1,0" bordercolor="FF000000" itemselectedbkcolor="FFFFFFFF" itemhotbkcolor="FFFFFFFF">
+								<ListHeader visible="false" >
+									<ListHeaderItem width="200"   bordersize="1,0,1,1" bordercolor="FF000000"/>
+									<ListHeaderItem width="100"   bordersize="1,0,1,1" bordercolor="FF000000"/>
+									<HorizontalLayout bordersize="0,0,1,0" bordercolor="FF000000">
+										<ListHeaderItem width="0" bordersize="0,0,1,0" bordercolor="FF000000"/>
+										<ListHeaderItem width="0" bordersize="0,0,1,0" bordercolor="FF000000"/>
+									</HorizontalLayout>
+									<ListHeaderItem width="150" bordersize="0,0,1,0" bordercolor="FF000000"/>
+									<ListHeaderItem width="200"  bordersize="0,0,1,0" bordercolor="FF000000"/>
+									<ListHeaderItem width="120"  bordersize="0,0,1,0" bordercolor="FF000000"/>
+									<ListHeaderItem width="150"  bordersize="0,0,1,0" bordercolor="FF000000"/>				
+								</ListHeader>
+							</List>
+							<HorizontalLayout width="150" bordersize="0,0,0,0" bordercolor="FF000000">
+								<Edit align="center" text="" font="2" textcolor="FF000000" multi="true" padding="5,5,5,5" bordersize="0,0,0,0" bordercolor="FF000000"/>
+							</HorizontalLayout>
+						</HorizontalLayout>
+						<HorizontalLayout height="0" bordersize="0,0,0,0" bordercolor="FF000000">
+							<Label align="center" text="备注：" font="2" width="50" height="30" textcolor="FF000000" multi="true" bordersize="0,0,0,0" bordercolor="FF000000"/>
+							<RichEdit align="left" text="" font="2" textcolor="FF000000" padding="10,20,10,20"/>
+						</HorizontalLayout>
+					</VerticalLayout>
+				</HorizontalLayout>
+			</VerticalLayout>
+		</HorizontalLayout>
+		<HorizontalLayout height="35" bkcolor="FFFFFFFF">
+			<Control />
+			<Button name="ui_btn_ok"  text="提交" font="0" style="blue_round_button" width="100" />
+			<Control width="50"/>
+			<Button name="ui_btn_close"  text="取消" font="0" style="blue_round_button" width="100" />
+			<Control />
+		</HorizontalLayout>
+	</VerticalLayout>
+</Window>

@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="1600,600" caption="0,0,0,48" roundcorner="0,0" bktrans="false">
+	
+
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\scrollbar.xml" />    
+	<Include source="xml\S1Control.xml" />   
+
+    <VerticalLayout bkcolor="00F0F0F0" name="ui_frame" bordersize="1" bordercolor="ff000000" inset="1,1,1,1">
+    	
+		 <VerticalLayout height="28" bkcolor="FFFFFFFF" >               
+	        <Label name="title" text="修改运行等级" textpadding="3,0,0,0" textcolor="FF000000" align="left" valign="vcenter" fontid="wryh_12"  /> 
+	     </VerticalLayout>      
+		<VerticalLayout bkcolor="FFF0F0F0" inset="10,10,10,10" > 
+			
+			<List name="ui_list_info" style="xp_style_list" height="0" bkcolor="FFFFFFFF" inset="0,0,0,0" itemselectedtextcolor="FFFFFFFF" itemselectedbkcolor="FF0371E6" itembkcolor="0" itemlinecolor="0" itemcheckimgsize="13,13" itemfontid="宋体_14">
+	            <ListHeader >
+	                <ListHeaderItem text="起始站" width="0"  />
+	                <ListHeaderItem text="起始站台" width="0" />     
+	                <ListHeaderItem text="终到站" width="0" />
+	                <ListHeaderItem text="终到站台" width="0" />   
+	                <ListHeaderItem text="方向" width="0" />   
+	                <ListHeaderItem text="距离" width="0" />   
+	                <ListHeaderItem text="等级一" width="0" />   
+	                <ListHeaderItem text="等级二" width="0" />   
+	                <ListHeaderItem text="等级三" width="0" />   
+	                <ListHeaderItem text="等级四" width="0" />   
+	                <ListHeaderItem text="等级五" width="0" />   	               
+	            </ListHeader>
+	        </List>      	    		
+
+
+			<HorizontalLayout  height="42" inset="10,9,5,9" >   
+				<Control />     
+		        <Button name="okbtn" text="保存"  style="s1_style_btn_确认2" width="80" />
+		        <Control width="50"/>     
+	            <Button name="closebtn" text="取消" style="s1_style_btn_确认2" width="80" />	     
+	            <Control />           
+	    	</HorizontalLayout  >         
+		</VerticalLayout>  	  			
+
+	</VerticalLayout>
+
+
+
+</Window>

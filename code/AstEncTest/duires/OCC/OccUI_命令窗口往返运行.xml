@@ -1,0 +1,49 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="307,288" caption="0,0,0,48" roundcorner="0,0" >  
+	
+
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\scrollbar.xml" />    
+	<Include source="xml\S1Control.xml" />   
+
+    <VerticalLayout bkcolor="FFE8EBEC" name="ui_frame" bordersize="1,1,1,1" bordercolor="#ff7b7b7b">
+    	
+		<Include source="occ\OccUI_CmdTitle.xml" />       
+		<HorizontalLayout  inset="5,0,0,0" height="50" > 	
+			<VerticalLayout > 
+				<Label align="left"  text="车组号" />		
+		            <Edit name="ui_edit_pvid" style="s1_style_edit_编辑框1"  height="22"  enabled="false"  />
+			</VerticalLayout>		
+			<Control />      
+		</HorizontalLayout  >		
+		<HorizontalLayout  inset="5,0,0,0" inset="5,0,0,0" height="50" > 
+			<VerticalLayout > 
+
+				<Label align="left"  text="服务号" />						
+		            <Edit name="ui_edit_fwh" style="s1_style_edit_编辑框1"  height="22"    />
+		      		
+			</VerticalLayout>		
+
+			<Control />      
+		</HorizontalLayout  >		
+
+
+		<Include source="occ\OccUI_CmdHead.xml"  />      	 		
+
+		<VerticalLayout height="50" inset="10,0,10,0" > 	
+			<Control />   
+			<HorizontalLayout  height="16" >		
+				<CheckBox name="ui_check_fxyx1" style="xp_style_check"  text="反向运行" width="90"/>
+				<Control />   
+				<CheckBox name="ui_check_fxyx2" style="xp_style_check"  text="反向运行" width="90"/>
+			</HorizontalLayout  >	
+			<Control />      
+		</VerticalLayout  >		 
+
+
+
+		<Include source="occ\OccUI_CmdBottom.xml" height="0" />      
+
+
+	</VerticalLayout>
+</Window>

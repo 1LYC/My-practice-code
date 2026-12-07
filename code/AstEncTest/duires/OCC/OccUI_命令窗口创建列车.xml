@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="280,210" caption="0,0,0,48" roundcorner="0,0" >  
+	
+
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\scrollbar.xml" />    
+	<Include source="xml\S1Control.xml" />   
+
+    <VerticalLayout bkcolor="FFE8EBEC" name="ui_frame" bordersize="1,1,1,1" bordercolor="#ff7b7b7b">
+    	    	
+		<Include source="occ\OccUI_CmdTitle.xml" />       
+		<HorizontalLayout  inset="5,0,0,0" > 	
+
+			<VerticalLayout > 
+
+				<Label align="left"  text="轨道区段" />					              
+		                  
+		        <Edit name="ui_edit_track" style="s1_style_edit_编辑框1"  height="22"  enabled="false"  />
+		      		
+			</VerticalLayout>		
+
+			<Control />      
+		</HorizontalLayout  >		
+		
+
+		<HorizontalLayout inset="10,21,10,10" height="60"  groupboxstyle="xp_style_groupbox" groupboxtext="类型" padding="0,5,0,0" >    
+		 	<Include source="occ\OccUI_CmdH2Radio.xml" name="ui_way" />    				
+		</HorizontalLayout>			
+
+		
+
+	
+		<Include source="occ\OccUI_CmdBottom.xml" height="0" />      
+
+	</VerticalLayout>
+</Window>

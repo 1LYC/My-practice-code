@@ -1,0 +1,89 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="1920,160" >
+
+	
+	<Include source="xml\SuFontStyle.xml" />   
+	
+    <HorizontalLayout bkcolor="FF123145" inset="1,0,1,1"  name="ui_frame" >	
+
+    	<VerticalLayout width="180" bordersize="1,1,1,1" bordercolor="FF2B5074">  	
+
+    		<HorizontalLayout >  
+
+    			<Control float="true" float8="0,-40,0" width="60" height="60" bkimage="file='skin\occ\logo.png'"/>
+    			<Label float="true" float8="0,30,0" align="left" valign="vcenter" text="SURT" width="80" height="60"  fontid="surt" textcolor="FFFFFFFF"/>
+    		</HorizontalLayout>  	
+    		<VerticalLayout>  		
+
+    			<HorizontalLayout  bkimage="file='skin\occ\rd.png' pos8='3,0,0,140,0' corner='18,18,18,18' " >  
+    				<Label float="true" float8="0,-30,0" align="right" valign="vcenter" text="S1" width="60" height="60"  fontid="S1" textcolor="FFFFFFFF"/>
+
+
+    				<Label float="true" float8="0,30,-10" align="left" valign="vcenter" text="号线" width="60" height="30"  fontid="LineS1" textcolor="FFFFFFFF"/>
+
+    				<Label float="true" float8="0,30,10" align="right" valign="vcenter" text="LineS1" width="60" height="30"  fontid="LineS1" textcolor="FFFFFFFF"/>
+    		
+	    		</HorizontalLayout>  	
+
+	    		<VerticalLayout height="20">  
+	    			<Label align="center" valign="vcenter" text="LHMI操作系统" fontid="lhmi" textcolor="FFFFFFFF"/>
+	    			<Control height="4" />
+	    		</VerticalLayout>  	
+
+    		</VerticalLayout>  		
+    	</VerticalLayout>  			
+    	
+    	<VerticalLayout >  		
+    		<HorizontalLayout bordersize="1,1,1,1" bordercolor="FF2B5074">  
+
+    			<StationLine name="ui_line" inset="30,0,60,0"/>			
+    		</HorizontalLayout>  		
+
+    		<HorizontalLayout bordersize="1,1,1,1" bordercolor="FF2B5074"  >  	
+
+    			<HorizontalLayout inset="40,20,0,20" childpadding="5,0">
+    				<Control width="40"  bkimage="file='skin\occ\appstate.png' pos8='0,0,0,32,20' " bkcolor="FF04BC9B" />
+    				<Control width="40"  bkimage="file='skin\occ\appstate.png' pos8='0,0,0,32,20' " bkcolor="FF04BC9B" />
+    			</HorizontalLayout>	
+
+    			<Control />
+    			<VerticalLayout inset="5,10,5,10" width="100"> 
+
+	    			<Label align="right" valign="vcenter" text="操作员：" fontid="user_font" textcolor="FFFFFFFF"/>
+	    			<Label align="right" valign="vcenter" text="操作台：" fontid="user_font" textcolor="FFFFFFFF"/>
+	    		</VerticalLayout>  	
+
+    		</HorizontalLayout>  		
+    	</VerticalLayout>  		  
+
+    	<VerticalLayout width="160" >  		
+    		<HorizontalLayout bordersize="1,1,1,1" bordercolor="FF2B5074"> 
+    			<Label name="ui_time" float="true" float8="3,0,0" align="center" valign="bottom" text="16:53:00" height="45"  fontid="time" textcolor="FFFFFFFF"/>
+    			<Label name="ui_date" float="true" float8="7,0,0" align="center" valign="top" text="2023/08/14  星期一" height="30"  fontid="date" textcolor="FFFFFFFF"/>
+    		</HorizontalLayout>  		
+
+    		<VerticalLayout bordersize="1,1,1,1" bordercolor="FF2B5074" inset="5,10,0,10"> 
+
+    			<Label name="ui_user" align="left" valign="vcenter" text="root" fontid="user_font" textcolor="FFFFFFFF"/>
+    			<Label name="ui_station" align="left" valign="vcenter" text="现地控制工作站1" fontid="user_font" textcolor="FFFFFFFF"/>
+    		</VerticalLayout>  		
+    	</VerticalLayout>  		    		
+		  		
+		<VerticalLayout width="160" >  		
+    		<HorizontalLayout bordersize="1,1,1,1" bordercolor="FF2B5074" bkimage="file='skin\occ\ksklogo1.png' pos8='0,0,0,135,60'">  			
+    		</HorizontalLayout>  		
+
+    		<VerticalLayout bordersize="1,1,1,1" bordercolor="FF2B5074"> 
+    			<Label  align="center" valign="vcenter" text="当前连接:LATS视图" height="20"  fontid="lhmi" textcolor="FFFFFFFF"/>
+
+    			<HorizontalLayout >  			
+
+    				<HeartBeat name="ui_heart" />
+    			</HorizontalLayout>  
+
+    		</VerticalLayout>  		
+    	</VerticalLayout>  		    		
+		  		
+		
+	</HorizontalLayout>
+</Window>

@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="300,100" caption="0,0,0,40" sizebox="4,4,4,4"roundcorner="0,0" >   
+    <Font name="宋体" size="12" bold="false" />
+    <Font name="宋体" size="13" bold="false" />    
+    <Font name="宋体" size="14" bold="true" />  
+	<Font name="宋体" size="15" bold="true" />  
+	<Font name="宋体" size="16" bold="true" />  
+	<Font name="宋体" size="14"  />  
+	<Font name="宋体" size="15"  />  
+	<Font name="宋体" size="22" bold="true" />  
+	<Font name="微软雅黑" size="13" />    
+	<Font name="微软雅黑" size="16" />    
+    <Font name="微软雅黑" size="16" bold="true" />    	
+
+
+
+
+
+	<VerticalLayout name="ui_frame" bkcolor="FF0A111A" borderround="0,0" inset="1,1,1,1"  >			
+		<VerticalLayout >			
+			<Include source="xml\FrameTitle.xml" />  
+
+		    <VerticalLayout bkcolor="FF000000" >						
+				
+				<List name="ui_list" menu="true"  visible="false" vscrollbar="true" vscrollbarstyle="VScrollBar4" padding="0,0,0,0" inset="1,1,1,1" itemcheckimgsize="14,14" itemfont="5" itemselectedtextcolor="FF00FF00" itemhottextcolor="FF00FF00" itemtextpadding="5,0,0,0" hscrollbar="true" itemselectedbkcolor="FF787878" itemhotbkcolor="FF3E3E3E" bkcolor="FF000000" bordersize="1" bordercolor="FF000000"  itembkcolor="FF000000" itemtextcolor="FF00ff00" itemlinecolor="FF000000" itemtextstyle="center" itemdisabledtextcolor="FFC0C0C0" >
+					<ListHeader height="24" >
+						<ListHeaderItem text="系统" sepcolor="FF000000" sepwidth="0" width="200" normalcolor="FF000000" hotcolor="FF000000" pushedcolor="FF000000" focusedcolor="FF000000" textcolor="FFffffff" />		
+						<ListHeaderItem text="地址" sepcolor="FF000000" sepwidth="0" width="100" normalcolor="FF000000" hotcolor="FF000000" pushedcolor="FF000000" focusedcolor="FF000000" textcolor="FFffffff" />						
+						<ListHeaderItem text="端口" sepcolor="FF000000" sepwidth="0" width="60" normalcolor="FF000000" hotcolor="FF000000" pushedcolor="FF000000" focusedcolor="FF000000" textcolor="FFffffff" />		
+						<ListHeaderItem text="状态" sepcolor="FF000000" sepwidth="0" width="100" normalcolor="FF000000" hotcolor="FF000000" pushedcolor="FF000000" focusedcolor="FF000000" textcolor="FFffffff" />		
+						<ListHeaderItem text="" sepcolor="FF000000" sepwidth="0" width="" normalcolor="FF000000" hotcolor="FF000000" pushedcolor="FF000000" focusedcolor="FF000000" textcolor="FFffffff" />				
+					</ListHeader>
+				</List>	
+				
+				<Label name="" text="运行中……" align="center" valign="vcenter" textcolor="FF00ff00" font="6"/>	
+				
+			</VerticalLayout>
+		</VerticalLayout>
+	</VerticalLayout>
+</Window>

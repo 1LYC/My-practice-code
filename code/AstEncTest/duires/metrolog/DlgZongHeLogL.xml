@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"  ?>
+<Window>
+	<VerticalLayout width="0" inset="1,1,1,1" bkcolor="FFFFFFFF"  >
+		<HorizontalLayout height="50">
+			<HorizontalLayout padding="10,0,0,0">
+				<Edit name="" align="center" width="40" font="2" />
+				<Label align="center" width="20" text="月" font="0" textcolor="FF000000" />
+				<Edit name="" align="center" width="40" font="2" />
+				<Label align="center" width="20" text="日" font="0" textcolor="FF000000" />
+			</HorizontalLayout>
+			<HorizontalLayout >
+				<VerticalLayout width="14">
+					<Control />
+					<CheckBox name="" width="14" height="14" bkcolor="0096CDCD" bordersize="0,0,0,1" bordercolor="FF000000" style="style_check" group="ui_tab_page" />
+					<Control />
+				</VerticalLayout>
+				<Label autow="true" valign="vcenter" text="白班"  font="0" textcolor="FF000000" padding="5,0,0,0"/>
+				<Control width="30" />
+				<VerticalLayout width="14">
+					<Control />
+					<CheckBox name="" width="14" height="14" bkcolor="0096CDCD" bordersize="0,0,0,1" bordercolor="FF000000" style="style_check" group="ui_tab_page" />
+					<Control />
+				</VerticalLayout>
+				<Label autow="true" valign="vcenter" text="夜班"  font="0" textcolor="FF000000" padding="5,0,0,0"/>	
+			</HorizontalLayout>	
+			<HorizontalLayout >
+				<Label align="right" valign="vcenter" width="100" text="记录人:" font="0" textcolor="FF000000" />
+				<Edit name="" align="center" width="80" font="2" />
+			</HorizontalLayout>
+			<HorizontalLayout width="0">
+				<Label align="right" valign="vcenter" width="50" text="天气:" font="0" textcolor="FF000000" />
+				<Edit name="" align="center" width="50" font="2" />
+			</HorizontalLayout>
+			
+		</HorizontalLayout>
+		
+		<HorizontalLayout bordersize="2" bordercolor="FF000000">
+			<Label align="center" valign="vcenter" width="50" text="交  接  班  记  录" multi="true" font="3" textcolor="FF000000" bordersize="0,0,1,0" bordercolor="FF000000"/>
+			<VerticalLayout width="0" bordersize="0,0,1,0" bordercolor="FF000000">
+				<HorizontalLayout bordersize="0,0,0,1" bordercolor="FF000000">
+					<Label align="center" valign="vcenter" width="40" text="交  班  内  容" multi="true" font="2" textcolor="FF000000" bordersize="0,0,1,0" bordercolor="FF000000"/>
+					<HorizontalLayout bordersize="0,0,0,0" bordercolor="FF000000">
+						<RichEdit align="left" text="" font="2" textcolor="FF000000" padding="10,20,10,20"/>
+					</HorizontalLayout>
+				</HorizontalLayout>
+				<HorizontalLayout height="300" bordersize="0,0,0,1" bordercolor="FF000000">
+					<Label align="center" valign="vcenter" width="40" text="安  全  预  想" multi="true" font="2" textcolor="FF000000" bordersize="0,0,1,0" bordercolor="FF000000"/>
+					<HorizontalLayout bordersize="0,0,0,0" bordercolor="FF000000">
+						<RichEdit align="left" text="" font="2" textcolor="FF000000" padding="10,20,10,20"/>
+					</HorizontalLayout>
+				</HorizontalLayout>
+				<HorizontalLayout height="50" bordersize="0,0,0,0" bordercolor="FF000000">
+					<Label align="center" valign="vcenter" width="40" text="签  字" multi="true" font="2" textcolor="FF000000" bordersize="0,0,1,0" bordercolor="FF000000"/>
+					<Label align="center" valign="vcenter" width="150" text="交班" multi="true" font="2" textcolor="FF000000" bordersize="0,0,1,0" bordercolor="FF000000"/>
+					<HorizontalLayout width="0" bordersize="0,0,1,0" bordercolor="FF000000">
+						<Edit name="" align="center" font="2" padding="5,2,5,2"/>
+					</HorizontalLayout>
+					<Label align="center" valign="vcenter" width="150" text="接班" multi="true" font="2" textcolor="FF000000" bordersize="0,0,1,0" bordercolor="FF000000"/>
+					<HorizontalLayout width="0">
+						<Edit name="" align="center" font="2" padding="5,2,5,2"/>
+					</HorizontalLayout>
+				</HorizontalLayout>
+			</VerticalLayout>
+			
+		</HorizontalLayout>
+		
+		<Control height="20" />
+	</VerticalLayout>
+</Window>

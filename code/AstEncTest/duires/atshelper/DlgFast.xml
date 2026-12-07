@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"  ?>
+<Window size="120,22" caption="0,0,0,0" sizebox="4,4,4,4" roundcorner="0,0" alpha="255"  >
+    <Font name="新宋体" size="10" />    
+    <Font name="新宋体" size="11" />    
+    <Font name="新宋体" size="12" />   
+    <Font name="新宋体" size="13" />   
+    <Font name="新宋体" size="13" bold="true"/>    
+    <Font name="微软雅黑" size="14" bold="true" />  
+    <Font name="微软雅黑" size="16" bold="true" />    
+	<Font name="微软雅黑" size="22" bold="true" />  
+	<Font name="微软雅黑" size="24" bold="true" />  
+	<Font name="微软雅黑" size="28" bold="true" />  
+	<Font name="微软雅黑" size="36" bold="true" />     
+	<Font name="微软雅黑" size="12" bold="true" />     
+	
+    <Include source="xml\scrollbar1.xml" />    
+	<Include source="ATSHelper\ATSHelperStyle.xml" />        	
+	<VerticalLayout name="ui_frame" bkcolor="7B333333" bkcolor2="7Bffffff" borderround="0,0" inset="1,1,1,1"  >		
+	
+		<Label name="ui_label_text" text="操作太快" align="center" valign="vcenter" textcolor="FFF0F0F0" font="3" />	
+					
+	</VerticalLayout>
+</Window>

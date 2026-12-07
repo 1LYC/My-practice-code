@@ -1,0 +1,55 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="1024,640" caption="0,0,0,48" roundcorner="0,0" >  
+	
+
+	<Include source="xml\S1Font.xml" />   
+    <Include source="xml\scrollbar.xml" />   
+	<Include source="xml\S1Control.xml" />   
+   
+    <VerticalLayout bkcolor="FFF0F0F0" name="ui_frame" bordersize="1,1,1,1" bordercolor="#ff7b7b7b">    	
+		<Include source="occ\OccUIPopupTitle.xml" />  
+    	<HorizontalLayout inset="30,0,30,0" >       
+
+            <VerticalLayout  inset="10,0,10,0" >
+                <Label align="left" valign="vcenter" textpadding="0,0,0,0" text="请选择等间隔类型" textcolor="#FF222222" fontid="wryh_14" height="28"/>       
+
+
+                <VerticalLayout bordersize="1" bordercolor="ff7b7b7b" inset="10,0,10,0" >
+
+                    <CheckBox name="ui_op_auto" style="xp_style_check" text="唯亭站-花桥站站后等间隔" height="24"  width="0" />
+                    <CheckBox name="ui_op_auto" style="xp_style_check" text="城铁阳澄湖站-金融界站等间隔" height="24" width="0" />
+                    <CheckBox name="ui_op_auto" style="xp_style_check" text="唯亭站-花桥站站前等间隔" height="24" width="0" />
+                </VerticalLayout>
+
+            </VerticalLayout>
+
+             <Control width="15" />       
+            <VerticalLayout bordersize="1" bordercolor="ff7b7b7b" inset="10,0,10,0" >
+                <Label align="left" valign="vcenter" textpadding="0,0,0,0" text="等间隔交路详情" textcolor="#FF222222" fontid="wryh_14" height="28"/>       
+
+                <Control height="0" bkcolor="FFFFFFFF" />      
+
+                <Control height="10" />     
+                <Control height="0" bkcolor="FFFFFFFF" />     
+                <Control height="10" />     
+                <HorizontalLayout  height="30" >  
+                 <Button name="ui_btn_advice" text="查询建议间隔" style="s1_style_btn_确认1" width="100" float="true" float8="5,0,0" />
+                </HorizontalLayout> 
+            </VerticalLayout>          
+
+
+
+    	</HorizontalLayout>	
+        <HorizontalLayout  height="24"  inset="40,0,0,0" >  
+            <CheckBox name="ui_op_auto" style="xp_style_check" text="当系统计算列车数量和当前设置不一致时，弹出警告" height="24" width="0" />
+        </HorizontalLayout  >     
+
+        <HorizontalLayout  height="60" inset="0,18,0,18" >   
+            <Control />       
+            <Button name="ui_btn_update" text="确定"  style="s1_style_btn_确认1" width="56" />            
+            <Control />      
+            <Button name="closebtn" text="取消" style="s1_style_btn_确认1" width="56" />
+            <Control />       
+        </HorizontalLayout  >     
+	</VerticalLayout>
+</Window>

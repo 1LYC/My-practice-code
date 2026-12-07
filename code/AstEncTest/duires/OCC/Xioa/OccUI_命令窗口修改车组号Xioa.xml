@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="500,300" caption="0,0,0,28" roundcorner="0,0" >  
+
+	<Include source="xml\S1Font.xml" /> 
+	<Include source="xml\scrollbar.xml" />    
+	<Include source="xml\S1Control.xml" />
+	
+	<VerticalLayout bkcolor="FFf0f0f0" name="ui_frame">
+		<VerticalLayout height="28" bkcolor="FFFFFFFF" >
+			<Label name="ui_title" text="修改车组号" textpadding="3,0,0,0" textcolor="FF000000" align="left" valign="vcenter" fontid="Xioa_5"  />
+			<Button visible="true" name="closebtn" style="style_button_lyc_clsbtn " float="true" float8="5,5,0" text=""  width="18" height="18"/>
+		</VerticalLayout>
+		
+		<Control height="10"/>
+		
+		<VerticalLayout height="100" groupboxstyle="xp_style_groupbox" groupboxtext="主控车">
+			<HorizontalLayout inset = "10,20,10,0">
+				<Label name="ui_label_mt_pvid"  padding="10,5,10,5" text="原车组号" textpadding="0,0,10,0" textcolor="FF000001" fontid="Xioa_5"  width="70" height="20"/> 
+				<Edit name="ui_edit_mt_pvid" padding="0,0,10,5" style="Xioa_style_edit_编辑框1" text=""  valign="vcenter" width="130" height="30" enabled="false" />					
+				
+				<Label name="ui_label_mt_line"  padding="10,5,10,5" text="原车组号" textpadding="0,0,10,0" textcolor="FF000001" fontid="Xioa_5"  width="70" height="20"/> 
+				<Edit name="ui_edit_mt_line" padding="0,0,10,5" style="Xioa_style_edit_编辑框1" text=""  valign="vcenter" width="130" height="30" enabled="false" />					
+			</HorizontalLayout  > 
+			
+			<HorizontalLayout inset = "10,20,10,0">
+				<Label name="ui_label_mt_pvid_new"  padding="10,5,10,5" text="原车组号" textpadding="0,0,10,0" textcolor="FF000001" fontid="Xioa_5"  width="70" height="20"/> 
+				<Edit name="ui_edit_mt_pvid_new" padding="0,0,10,5" style="Xioa_style_edit_编辑框1" text=""  valign="vcenter" width="130" height="30" enabled="false" />					
+				
+				<Label name="ui_label_mt_line_new"  padding="10,5,10,5" text="原车组号" textpadding="0,0,10,0" textcolor="FF000001" fontid="Xioa_5"  width="70" height="20"/> 
+				<Edit name="ui_edit_mt_line_new" padding="0,0,10,5" style="Xioa_style_edit_编辑框1" text=""  valign="vcenter" width="130" height="30" enabled="false" />					
+			</HorizontalLayout  > 
+		</VerticalLayout > 
+		
+		<Control height="10"/>
+		
+		<VerticalLayout height="100" groupboxstyle="xp_style_groupbox" groupboxtext="主控车">
+			<HorizontalLayout inset = "10,20,10,0">
+				<Label name="ui_label_ft_pvid"  padding="10,5,10,5" text="原车组号" textpadding="0,0,10,0" textcolor="FF000001" fontid="Xioa_5"  width="70" height="20"/> 
+				<Edit name="ui_edit_ft_pvid" padding="0,0,10,5" style="Xioa_style_edit_编辑框1" text=""  valign="vcenter" width="130" height="30" enabled="false" />					
+				
+				<Label name="ui_label_ft_line"  padding="10,5,10,5" text="原车组号" textpadding="0,0,10,0" textcolor="FF000001" fontid="Xioa_5"  width="70" height="20"/> 
+				<Edit name="ui_edit_ft_line" padding="0,0,10,5" style="Xioa_style_edit_编辑框1" text=""  valign="vcenter" width="130" height="30" enabled="false" />					
+			</HorizontalLayout  > 
+			
+			<HorizontalLayout inset = "10,20,10,0">
+				<Label name="ui_label_ft_pvid_new"  padding="10,5,10,5" text="原车组号" textpadding="0,0,10,0" textcolor="FF000001" fontid="Xioa_5"  width="70" height="20"/> 
+				<Edit name="ui_edit_ft_pvid_new" padding="0,0,10,5" style="Xioa_style_edit_编辑框1" text=""  valign="vcenter" width="130" height="30" enabled="false" />					
+				
+				<Label name="ui_label_ft_line_new"  padding="10,5,10,5" text="原车组号" textpadding="0,0,10,0" textcolor="FF000001" fontid="Xioa_5"  width="70" height="20"/> 
+				<Edit name="ui_edit_ft_line_new" padding="0,0,10,5" style="Xioa_style_edit_编辑框1" text=""  valign="vcenter" width="130" height="30" enabled="false" />					
+			</HorizontalLayout  > 
+		</VerticalLayout >
+		
+		<VerticalLayout height = "45">
+			<Button name="okbtn" text="确认" style="s1_style_btn_确认2" float="true" float8="0,-100,0"/>
+			<Button name="closebtn" text="取消" style="s1_style_btn_确认2" float="true" float8="0,100,0" /> 
+		</VerticalLayout>	
+	
+	</VerticalLayout>
+	
+</Window>
+	
+			

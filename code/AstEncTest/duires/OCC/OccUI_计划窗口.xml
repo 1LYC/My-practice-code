@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="1024,600" caption="0,0,0,48" roundcorner="0,0" >  
+	
+
+	
+
+
+    <VerticalLayout bkcolor="FFE8EBEC" name="ui_frame" bordersize="1,1,1,1" bordercolor="#ff7b7b7b">
+    	<Include source="xml\FrameTitle.xml" />     
+
+
+
+    	
+  		<VerticalLayout name="ui_vert2"> 			
+      		<InsetWnd name="ui_wnd_ats"  bkcolor="FF000000" />   	
+		</VerticalLayout>		
+		
+     
+    	
+
+
+	</VerticalLayout>
+</Window>

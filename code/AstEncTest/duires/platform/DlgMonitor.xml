@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+	<Window size="1920,1080" caption="0,0,0,28" sizebox="4,4,4,4" roundcorner="15,15" >  
+
+	<Style name="ItemFlow_style_text" value="align=&quot;center&quot; valign=&quot;vcenter&quot; 
+	textcolor=&quot;#FF7b7b7b&quot; font=&quot;3&quot; bordersize=&quot;1,1,1,1&quot; bordercolor=&quot;FFb0b0b0
+	&quot;" />	
+
+
+	<Style name="ItemFlow_style_orange" value="textcolor=&quot;FFfbfbfb&quot; textpadding=&quot;0,-3,0,0&quot; width=&quot;128&quot; height=&quot;36
+	&quot; normalimage=&quot;file='skin\button\btn_round_orange.png' source='0,0,115,36' corner='20,14,20,14'
+	&quot; hotimage=&quot;file='skin\button\btn_round_orange.png' source='0,37,115,73' corner='20,14,20,14'
+	&quot; pushedimage=&quot;file='skin\button\btn_round_orange.png' source='0,74,115,110' corner='20,14,20,14'
+	&quot; foreimage=&quot;file='skin\icon\cw.png' pos8='0,0,0,20,20' 
+	&quot; hotforeimage=&quot;file='skin\icon\cw.png' pos8='0,0,0,20,20' 
+	&quot; pushedforeimage=&quot;file='skin\icon\cw.png' pos8='0,0,0,20,20' 
+	&quot; disabledimage=&quot;file='skin\button\btn_round_orange.png' source='0,111,115,147' corner='20,14,20,14'
+	&quot;" />		
+
+	<Style name="ItemFlow_style_green" value="textcolor=&quot;FFfbfbfb&quot; textpadding=&quot;0,-3,0,0&quot; width=&quot;128&quot; height=&quot;36
+	&quot; normalimage=&quot;file='skin\button\btn_round_white.png' source='0,0,115,36' corner='20,14,20,14'	
+	&quot; hotimage=&quot;file='skin\button\btn_round_white.png' source='0,37,115,73' corner='20,14,20,14'
+	&quot; pushedimage=&quot;file='skin\button\btn_round_white.png' source='0,74,115,110' corner='20,14,20,14'
+	&quot; foreimage=&quot;file='skin\icon\ZQ.png' pos8='0,0,0,20,20' 
+	&quot; hotforeimage=&quot;file='skin\icon\ZQ.png' pos8='0,0,0,20,20' 
+	&quot; pushedforeimage=&quot;file='skin\icon\ZQ.png' pos8='0,0,0,20,20' 
+	&quot; disabledimage=&quot;file='skin\button\btn_round_green.png' source='0,111,115,147' corner='20,14,20,14'
+	&quot;" />		
+
+	<Style name="ItemFlow_style_error" value="textcolor=&quot;FFfbfbfb&quot; textpadding=&quot;0,-3,0,0&quot; width=&quot;128&quot; height=&quot;36
+	&quot; normalimage=&quot;file='skin\button\btn_round_white.png' source='0,0,115,36' corner='20,14,20,14'	
+	&quot; hotimage=&quot;file='skin\button\btn_round_white.png' source='0,37,115,73' corner='20,14,20,14'
+	&quot; pushedimage=&quot;file='skin\button\btn_round_white.png' source='0,74,115,110' corner='20,14,20,14'
+	&quot; foreimage=&quot;file='skin\icon\cw.png' pos8='0,0,0,20,20' 
+	&quot; hotforeimage=&quot;file='skin\icon\cw.png' pos8='0,0,0,20,20' 
+	&quot; pushedforeimage=&quot;file='skin\icon\cw.png' pos8='0,0,0,20,20' 
+	&quot; disabledimage=&quot;file='skin\button\btn_round_blue.png' source='0,111,115,147' corner='20,14,20,14'
+	&quot;" />		
+
+
+
+
+	<Style name="style_check_green1116" value="test=&quot;0
+	&quot; height=&quot;24	
+	&quot; width=&quot;24		
+	&quot; normalimage=&quot;file='skin\platform\opt\bg.png' source='0,16,16,32' corner='2,2,2,2' pos8='1,0,0,16,16' 
+	&quot; hotimage=&quot;file='skin\platform\opt\bg.png' source='0,16,16,32' corner='2,2,2,2' pos8='1,0,0,16,16' 
+	&quot; pushedimage=&quot;file='skin\platform\opt\bg.png' source='0,16,16,32' corner='2,2,2,2' pos8='1,0,0,16,16' 
+	&quot; disabledimage=&quot;file='skin\platform\opt\bg.png' source='0,48,16,64' corner='2,2,2,2' pos8='1,0,0,16,16' 
+	&quot; selectedimage=&quot;file='skin\platform\opt\bg.png' source='0,32,16,48' corner='2,2,2,2' pos8='1,0,0,16,16' 
+	&quot; selectedhotimage=&quot;file='skin\platform\opt\bg.png' source='0,32,16,48' corner='2,2,2,2' pos8='1,0,0,16,16' 
+	&quot; selectedpushedimage=&quot;file='skin\platform\opt\bg.png' source='0,32,16,48' corner='2,2,2,2' pos8='1,0,0,16,16' 
+	&quot; disselectedimage=&quot;file='skin\platform\opt\bg.png' source='0,48,16,64' corner='2,2,2,2' pos8='1,0,0,16,16' 
+	&quot;" />		
+
+	<Style name="style_check_green16" value="test=&quot;0
+	&quot; height=&quot;24	
+	&quot; width=&quot;24		
+	&quot; normalimage=&quot;file='skin\platform\opt\bg.png' source='0,16,16,32' corner='2,2,2,2' pos8='1,0,0,16,16' 
+	&quot; hotimage=&quot;file='skin\platform\opt\bg.png' source='0,16,16,32' corner='2,2,2,2' pos8='1,0,0,16,16' 
+	&quot; pushedimage=&quot;file='skin\platform\opt\bg.png' source='0,16,16,32' corner='2,2,2,2' pos8='1,0,0,16,16' 
+	&quot; disabledimage=&quot;file='skin\platform\opt\bg.png' source='0,48,16,64' corner='2,2,2,2' pos8='1,0,0,16,16' 
+	&quot; selectedimage=&quot;file='skin\platform\opt\bg.png' source='0,32,16,48' corner='2,2,2,2' pos8='1,0,0,16,16' 
+	&quot; selectedhotimage=&quot;file='skin\platform\opt\bg.png' source='0,32,16,48' corner='2,2,2,2' pos8='1,0,0,16,16' 
+	&quot; selectedpushedimage=&quot;file='skin\platform\opt\bg.png' source='0,32,16,48' corner='2,2,2,2' pos8='1,0,0,16,16' 
+	&quot; disselectedimage=&quot;file='skin\platform\opt\bg.png' source='0,48,16,64' corner='2,2,2,2' pos8='1,0,0,16,16' 
+	&quot;" />		
+
+
+
+	<Include source="platform\PlatformStyle.xml" />   
+    <Include source="xml\scrollbar.xml" />   
+
+    <VerticalLayout name="ui_frame" bkcolor="FFd6d6d6"  inset="2,0,2,2" bkimage="file='skin\platform\bk3.png'">    		
+    	<Include source="platform\PlatTitle.xml" />      
+		<VerticalLayout >
+			<HorizontalLayout bkcolor="00282923"  height="60" inset="5,0,0,0" bordersize="1" bordercolor="FF7B7B7B">		
+
+			
+
+				<VerticalLayout width="120" inset="5,0,0,0">	
+					<Control />		
+					<CheckBox name="PaneMoniter_ui_check_all" style="style_check_green16" width="60" text="全部" height="24" font="6" textcolor="FFFFFFFF" /> 
+					
+				</VerticalLayout>	
+
+
+				<VerticalLayout width="80" inset="14,0,0,0">	
+					<Control />		
+					<CheckBox name="PaneMoniter_ui_check_group_A" style="style_check_green16" width="60" text="A组" height="24" font="6" textcolor="FFFFFFFF" /> 					
+				</VerticalLayout>	
+
+
+				<VerticalLayout width="80" inset="14,0,0,0">	
+					<Control />		
+					<CheckBox name="PaneMoniter_ui_check_group_B" style="style_check_green16" width="60" text="B组" height="24" font="6" textcolor="FFFFFFFF" /> 					
+				</VerticalLayout>	
+
+
+				<VerticalLayout width="80" inset="14,0,0,0">	
+					<Control />		
+					<CheckBox name="PaneMoniter_ui_check_group_C" style="style_check_green16" width="60" text="C组" height="24" font="6" textcolor="FFFFFFFF" /> 					
+				</VerticalLayout>	
+
+				<VerticalLayout width="80" inset="14,0,0,0">	
+					<Control />		
+					<CheckBox name="PaneMoniter_ui_check_group_D" style="style_check_green16" width="60" text="D组" height="24" font="6" textcolor="FFFFFFFF" /> 					
+				</VerticalLayout>	
+					
+											
+				<Button name="PaneMoniter_ui_btn_openall" text="开机" visible="false" style="green_round_button" width="120" height="36" textcolor="ffffffff" padding="0,12,0,12" font="6" />		
+
+				<Button name="PaneMoniter_ui_btn_closeall" text="关机" visible="false" style="orange_round_button" width="120" height="36" textcolor="ffffffff" padding="0,12,0,12" font="6" />		
+
+
+				<Button name="PaneMoniter_ui_btn_menu" tooltip="菜单功能" float="true" float8="2,10,2" width="32" height="32" style="style_btn_bkimage" bkimage="file='skin\platform\menu32.png'"   />
+				
+
+			</HorizontalLayout>	
+
+			<HorizontalLayout>		
+				<VerticalLayout>	
+				
+
+					<ListG name="PaneMoniter_ui_list_client" style="style_list_1"  itemalign="center" bkcolor="FFF0F0F0" header="show" vscrollbar="true"
+					bordercolor="FF283C9D" itemfontid="课程表头" itemselectedbkcolor="FFCD7F32" itemhotbkcolor="FF9B9B9B" bordercolor="00283C9D" >	
+						<ListHeader height="32" menu="true" bkcolor="FF487391" >							
+
+
+							<ListHeaderItem num="0" text="选择" style="style_list_header" width="42"   />
+							<ListHeaderItem num="1" text="序号" style="style_list_header" width="42"  />
+							<ListHeaderItem num="2" text="组别" style="style_list_header" width="150" />
+							<ListHeaderItem num="3" text="标签" style="style_list_header" width="150" />
+							<ListHeaderItem num="4" text="主机" 	style="style_list_header" width="150" />
+							<ListHeaderItem num="5" text="监控" 	style="style_list_header" width="42"  />
+							<ListHeaderItem num="6" text="锁屏" style="style_list_header" 	width="42"  />
+							<ListHeaderItem num="7" text="演示" style="style_list_header" 	width="42"  />
+							<ListHeaderItem num="8" text="防扰" 	style="style_list_header" width="42"  />
+							<ListHeaderItem num="9" text="" 	width="60"  />									
+						</ListHeader>
+					</ListG>		
+
+					
+				</VerticalLayout>					
+
+				<VerticalLayout width="900" bkcolor="FF282923"  inset="1,1,1,1" bordersize="1" bordercolor="FF7B7B7B">		
+					<HorizontalLayout >		
+						<Monitor name="ui_monitor1"  />		
+						<Control width="1" bkcolor="FF687CCD" />	
+						<Monitor name="ui_monitor2"/>										
+					</HorizontalLayout>		
+					<Control height="1" bkcolor="FF687CCD"/>	
+					<HorizontalLayout >		
+						<Monitor name="ui_monitor3"/>	
+						<Control width="1" bkcolor="FF687CCD" />	
+						<Monitor name="ui_monitor4"/>											
+					</HorizontalLayout>		
+				</VerticalLayout>		
+
+			</HorizontalLayout>		
+
+			
+
+			<HorizontalLayout height="48" inset="0,6,0,6">	
+				
+			</HorizontalLayout>	
+			
+		</VerticalLayout>	
+	</VerticalLayout>		
+</Window >

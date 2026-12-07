@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"  ?>
+<Window size="830,1000" caption="0,0,0,30"  >
+	<Font name="微软雅黑" size="16" bold="true" />
+	<Font name="微软雅黑" size="24" bold="true" />
+	<Font name="新宋体" size="15"  />	
+	<Font name="微软雅黑" size="18" bold="true" />
+
+    <Font name="新宋体" size="13" bold="true"/>    
+    <Font name="微软雅黑" size="16" bold="true" />  
+    <Font name="微软雅黑" size="20" bold="true" />  
+	<Font name="微软雅黑" size="28" bold="true" />
+	<Font name="微软雅黑" size="32" bold="true" />
+
+	<Include source="xml\scrollbar1.xml" />    
+	<Include source="xml\ButtonStyle.xml" />
+	
+	<VerticalLayout name="ui_frame" bkcolor="FF283C9D" inset="1,1,1,1">
+		
+		<Include source="xml\FrameTitle.xml" />
+		<VerticalLayout inset="4,2,4,2" bkcolor="FFFFFFFF" >
+		
+		
+			<VerticalLayout bordersize="2" bordercolor="FF000000">
+				<HorizontalLayout height="40" bordersize="0,0,0,1" bordercolor="FF000000">
+					<Label width="150" align="center" valign="vcenter" text="日期" font="2" textcolor="FF000000" bordersize="0,0,1,0" bordercolor="FF000000"/>
+					<HorizontalLayout width="0" bordersize="0,0,1,0" bordercolor="FF000000">
+						<Edit name="" align="center" font="2" padding="2,2,2,2"/>
+					</HorizontalLayout>
+					<Label width="150" align="center" valign="vcenter" text="作业名称" font="2" textcolor="FF000000" bordersize="0,0,1,0" bordercolor="FF000000"/>
+					<HorizontalLayout width="0" bordersize="0,0,0,0" bordercolor="FF000000">
+						<Edit name="" align="center" font="2" padding="2,2,2,2"/>
+					</HorizontalLayout>
+				</HorizontalLayout>
+				<HorizontalLayout height="40" bordersize="0,0,0,1" bordercolor="FF000000">
+					<Label width="150" align="center" valign="vcenter" text="作业范围" font="2" textcolor="FF000000" bordersize="0,0,1,0" bordercolor="FF000000"/>
+					<HorizontalLayout width="0" bordersize="0,0,0,0" bordercolor="FF000000">
+						<Edit name="" align="center" font="2" padding="2,2,2,2"/>
+					</HorizontalLayout>
+				</HorizontalLayout>
+				<HorizontalLayout height="40" bordersize="0,0,0,1" bordercolor="FF000000">
+					<Label width="150" align="center" valign="vcenter" text="交出时设备状态" font="2" textcolor="FF000000" bordersize="0,0,1,0" bordercolor="FF000000"/>
+					<HorizontalLayout width="0" bordersize="0,0,0,0" bordercolor="FF000000">
+						<Label width="150" align="center" padding="10,0,0,0" valign="vcenter" text="1、正常 2、不正常：" font="2" textcolor="FF000000" bordersize="0,0,0,0" bordercolor="FF000000"/>
+						<HorizontalLayout  bordersize="0,0,0,0" bordercolor="FF000000">
+							<Edit name="" align="center" font="2" padding="2,2,2,5" bordersize="0,0,0,1" bordercolor="FF000000"/>
+						</HorizontalLayout>
+						<Control width="50" />
+					</HorizontalLayout>
+				</HorizontalLayout>
+				<HorizontalLayout height="0" bordersize="0,0,0,1" bordercolor="FF000000">
+					<Label width="150" align="center" valign="vcenter" text="操作要求" font="2" textcolor="FF000000" bordersize="0,0,1,0" bordercolor="FF000000"/>
+					<VerticalLayout width="0" bordersize="0,0,0,0" bordercolor="FF000000">
+						<Label align="left" padding="10,0,0,0" valign="vcenter" text="1、接收方人员需要使用本人账号登录操作。" font="2" textcolor="FF000000" bordersize="0,0,0,0" bordercolor="FF000000"/>
+						<Label align="left" padding="10,0,0,0" valign="vcenter" text="2、所有操作不能超出作业内容及作业范围，严禁违章操作。" font="2" textcolor="FF000000" bordersize="0,0,0,0" bordercolor="FF000000"/>
+						<Label align="left" padding="10,0,0,0" valign="vcenter" text="3、接收方人员必须保证施工作业安全，负责作业全过程的安全责任。" font="2" textcolor="FF000000" bordersize="0,0,0,0" bordercolor="FF000000"/>
+						<Label align="left" padding="10,0,0,0" valign="vcenter" text="4、调试作业过程中发现异常立即报告OCC相关调度，并妥善处置，消除或" font="2" textcolor="FF000000" bordersize="0,0,0,0" bordercolor="FF000000"/>
+						<Label align="left" padding="10,0,0,0" valign="vcenter" text="尽力降低对设备功能及使用造成的影响" font="2" textcolor="FF000000" bordersize="0,0,0,0" bordercolor="FF000000"/>
+						<HorizontalLayout bordersize="0,0,0,0" bordercolor="FF000000">
+							<Label align="left" padding="10,0,0,0" width="100" valign="vcenter" text="5、注意事项：" font="2" textcolor="FF000000" bordersize="0,0,0,0" bordercolor="FF000000"/>
+							<Edit name="" align="left" font="2" padding="2,2,2,5" bordersize="0,0,0,1" bordercolor="FF000000"/>
+							<Control width="50" />
+						</HorizontalLayout>
+						<HorizontalLayout  bordersize="0,0,0,0" bordercolor="FF000000">
+							<Control width="10" />
+							<Edit name="" align="left" font="2" padding="2,2,2,5" bordersize="0,0,0,1" bordercolor="FF000000"/>
+							<Control width="50" />
+						</HorizontalLayout>
+						<Label align="left" padding="10,0,0,0" valign="vcenter" text="6、接收方人员同意以上条款后，签字接收控制权。" font="2" textcolor="FF000000" bordersize="0,0,0,0" bordercolor="FF000000"/>
+					</VerticalLayout>
+				</HorizontalLayout>
+				<HorizontalLayout height="40" bordersize="0,0,0,1" bordercolor="FF000000">
+					<Label width="150" align="center" valign="vcenter" text="OCC交出人" font="2" textcolor="FF000000" bordersize="0,0,1,0" bordercolor="FF000000"/>
+					<HorizontalLayout width="0" bordersize="0,0,1,0" bordercolor="FF000000">
+						<Edit name="" align="center" font="2" padding="2,2,2,2"/>
+					</HorizontalLayout>
+					<Label width="150" align="center" valign="vcenter" text="交出时间" font="2" textcolor="FF000000" bordersize="0,0,1,0" bordercolor="FF000000"/>
+					<HorizontalLayout width="0" bordersize="0,0,0,0" bordercolor="FF000000">
+						<Edit name="" align="center" font="2" padding="2,2,2,2"/>
+					</HorizontalLayout>
+				</HorizontalLayout>
+				<HorizontalLayout height="40" bordersize="0,0,0,1" bordercolor="FF000000">
+					<Label width="150" align="center" valign="vcenter" text="作业方接收人：" font="2" textcolor="FF000000" bordersize="0,0,1,0" bordercolor="FF000000"/>
+					<HorizontalLayout width="0" bordersize="0,0,0,0" bordercolor="FF000000">
+						<Edit name="" align="center" font="2" padding="2,2,2,2"/>
+					</HorizontalLayout>
+				</HorizontalLayout>
+			</VerticalLayout>
+			
+			
+			
+			<VerticalLayout bordersize="2" bordercolor="FF000000">
+				<HorizontalLayout height="0" bordersize="0,0,0,1" bordercolor="FF000000">
+					<Label width="150" align="center" valign="vcenter" text="作业方接收人：" font="2" textcolor="FF000000" bordersize="0,0,1,0" bordercolor="FF000000"/>
+					<VerticalLayout width="0" bordersize="0,0,0,0" bordercolor="FF000000">
+						<HorizontalLayout height="40" bordersize="0,0,0,1" bordercolor="FF000000">
+							<Label width="150" align="left" padding="10,0,0,0" valign="vcenter" text="1、正常 2、不正常：" font="2" textcolor="FF000000" bordersize="0,0,0,0" bordercolor="FF000000"/>
+							<HorizontalLayout  bordersize="0,0,0,0" bordercolor="FF000000">
+								<Edit name="" align="center" font="2" padding="2,2,2,5" bordersize="0,0,0,1" bordercolor="FF000000"/>
+							</HorizontalLayout>
+							<Control width="50" />
+						</HorizontalLayout>
+						<VerticalLayout height="0" bordersize="0,0,0,1" bordercolor="FF000000">
+							<Label align="left" padding="10,0,0,0" valign="vcenter" text="软件及功能是否有改变：（如改变请注明改变内同）" font="2" textcolor="FF000000" bordersize="0,0,0,0" bordercolor="FF000000"/>
+							<HorizontalLayout width="0" bordersize="0,0,0,0" bordercolor="FF000000" >
+								<RichEdit align="left" text="" font="2" textcolor="FF000000" padding="10,2,10,2"/>
+							</HorizontalLayout>
+						</VerticalLayout>
+						<VerticalLayout height="0" bordersize="0,0,0,1" bordercolor="FF000000">
+							<Label align="left" padding="10,0,0,0" valign="vcenter" text="销点前所有设备是否恢复正常，符合运行要求：" font="2" textcolor="FF000000" bordersize="0,0,0,0" bordercolor="FF000000"/>
+							<HorizontalLayout width="0" bordersize="0,0,0,0" bordercolor="FF000000" >
+								<RichEdit align="left" text="" font="2" textcolor="FF000000" padding="10,2,10,2"/>
+							</HorizontalLayout>
+						</VerticalLayout>
+						<VerticalLayout height="0" bordersize="0,0,0,1" bordercolor="FF000000">
+							<Label align="left" padding="10,0,0,0" valign="vcenter" text="设备操作有无改变，有何注意事项：" font="2" textcolor="FF000000" bordersize="0,0,0,0" bordercolor="FF000000"/>
+							<HorizontalLayout width="0" bordersize="0,0,0,0" bordercolor="FF000000" >
+								<RichEdit align="left" text="" font="2" textcolor="FF000000" padding="10,2,10,2"/>
+							</HorizontalLayout>
+						</VerticalLayout>
+						<VerticalLayout height="0" bordersize="0,0,0,0" bordercolor="FF000000">
+							<Label align="left" padding="10,0,0,0" valign="vcenter" text="是否有其他需要OCC配合的后续事项：" font="2" textcolor="FF000000" bordersize="0,0,0,0" bordercolor="FF000000"/>
+							<HorizontalLayout width="0" bordersize="0,0,0,0" bordercolor="FF000000" >
+								<RichEdit align="left" text="" font="2" textcolor="FF000000" padding="10,2,10,2"/>
+							</HorizontalLayout>
+						</VerticalLayout>
+					</VerticalLayout>
+				</HorizontalLayout>
+				<HorizontalLayout height="40" bordersize="0,0,0,1" bordercolor="FF000000">
+					<Label width="150" align="center" valign="vcenter" text="作业方交出人" font="2" textcolor="FF000000" bordersize="0,0,1,0" bordercolor="FF000000"/>
+					<HorizontalLayout width="0" bordersize="0,0,1,0" bordercolor="FF000000">
+						<Edit name="" align="center" font="2" padding="2,2,2,2"/>
+					</HorizontalLayout>
+					<Label width="150" align="center" valign="vcenter" text="交回时间" font="2" textcolor="FF000000" bordersize="0,0,1,0" bordercolor="FF000000"/>
+					<HorizontalLayout width="0" bordersize="0,0,0,0" bordercolor="FF000000">
+						<Edit name="" align="center" font="2" padding="2,2,2,2"/>
+					</HorizontalLayout>
+				</HorizontalLayout>
+				<HorizontalLayout height="40" bordersize="0,0,0,1" bordercolor="FF000000">
+					<Label width="150" align="center" valign="vcenter" text="OCC接收人" font="2" textcolor="FF000000" bordersize="0,0,1,0" bordercolor="FF000000"/>
+					<HorizontalLayout width="0" bordersize="0,0,0,0" bordercolor="FF000000">
+						<Edit name="" align="center" font="2" padding="2,2,2,2"/>
+					</HorizontalLayout>
+				</HorizontalLayout>
+			</VerticalLayout>
+			
+			
+			
+			<Label align="center" height="40" text="填写要求：1、设备状态请选择相应的序号打钩，如果选择不正常则罗列出不正常情况" font="2" textcolor="FF000000" />
+			<Control height="20"/>
+		</VerticalLayout>
+		
+		<HorizontalLayout height="35" bkcolor="FFFFFFFF">
+			<Control />
+			<Button name="ui_btn_ok"  text="提交" font="0" style="blue_round_button" width="100" />
+			<Control width="50"/>
+			<Button name="ui_btn_close"  text="取消" font="0" style="blue_round_button" width="100" />
+			<Control />
+		</HorizontalLayout>
+	</VerticalLayout>
+</Window>

@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="240,120" caption="0,0,0,0" roundcorner="0,0" >   
+    <VerticalLayout  bkcolor="FF000000"  >
+    	 <Control name="ui_bk" bkimage="file='skin\bk\404131.jpg'" />    			
+   </VerticalLayout>
+</Window>

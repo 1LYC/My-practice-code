@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="400,390" caption="0,0,0,48" roundcorner="0,0" >  
+	
+
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\scrollbar.xml" />    
+	<Include source="xml\S1Control.xml" />   
+
+    <VerticalLayout bkcolor="FFF0F0F0" name="ui_frame" bordersize="1" bordercolor="#FFD4D4D4">    	
+    	<Include source="occ\Xioa\OccUIPopupTitleXioa.xml" />             			
+
+		 <VerticalLayout  >       
+	        <HorizontalLayout inset="20,10,20,0" >            
+	            <VerticalLayout>
+	                <Label text="站台列表" style="s1_style_label_静文本1" height="26" align="left"  />                 
+	                <List name="ui_list" style="style_list_routeXioa" itemcheckimgsize="13,13" itemaltbk="true">
+	                    <ListHeader >
+							<ListHeaderItem text="" width="12"  />
+	                        <ListHeaderItem text="站台名称" width="200" sepcolor="FFD4D4D4" sepwidth="1" />
+	                        <ListHeaderItem text="扣车方向" width="0" sepcolor="FFD4D4D4" sepwidth="1" />     
+	                    </ListHeader>
+	                </List> 
+	            </VerticalLayout>
+	        </HorizontalLayout> 
+	    </VerticalLayout > 
+
+    	<Include source="occ\OccUIPopupBottom.xml" />  
+	</VerticalLayout>
+</Window>

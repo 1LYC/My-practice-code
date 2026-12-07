@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="480,340" caption="0,0,0,48" roundcorner="0,0" >  
+	
+
+	<Include source="xml\S1Font.xml" />   
+    <Include source="xml\scrollbar.xml" />   
+	<Include source="xml\S1Control.xml" />     
+    <VerticalLayout bkcolor="FFF0F0F0" name="ui_frame"  bordercolor="#ff7b7b7b" vscrollbar="false" scs="1" keepshowvs="true" bkimage="file='skin\win\winbord.png' corner='2,2,2,2'"  hscrollbar="true"   keepshowhs="false"  vscrollbarstyle="VScrollBarS1" hscrollbarstyle="HScrollBarS1" > 
+
+
+
+    	 <Button name="ShowModal" text="ShowModal" style="s1_style_btn_确认1" float="true" float8="3,0,10" />
+
+
+    	<Button name="ShowWindow" text="ShowWindow" style="s1_style_btn_确认1" float="true" float8="3,0,40" />
+
+
+    	<Button name="CmdSafe" text="CmdSafe" style="s1_style_btn_确认1" float="true" float8="3,0,70" />
+
+
+
+    	<Button name="TestBorder" text="TestBorder" style="s1_style_btn_确认1" float="true" float8="3,0,100" />
+
+
+
+    	<Button name="TestBorder1" text="TestBorder1" style="s1_style_btn_确认1" float="true" float8="2,0,10"/>
+
+        <Button name="TestScroll" text="TestScroll" style="s1_style_btn_确认1" float="true" float8="2,0,10"/>
+
+
+
+        <HorizontalLayout height="24" float="true" float8="7,0,20">
+
+            <Label text="xml测试:" textpadding="0,0,10,0" textcolor="FF000000" align="right" valign="vcenter" fontid="宋体_14"  width="80" />      
+                                
+            <Edit name="ui_edit_input" style="s1_style_edit_编辑框1" text="OccUI_操作设备反馈确认"  width="260" enabled="true" />           
+            <Button name="TestXML" text="执行" style="s1_style_btn_确认1" width="80" />
+
+        </HorizontalLayout>   
+
+
+
+        <Include source="Occ\OccUI_命令控件设置跳停.xml" />   
+		
+	</VerticalLayout>
+</Window>

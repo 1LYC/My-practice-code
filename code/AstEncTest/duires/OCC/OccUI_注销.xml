@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="300,200" caption="0,0,0,48" roundcorner="0,0" >  
+	
+
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\scrollbar.xml" />    
+	<Include source="xml\S1Control.xml" />   
+
+    <VerticalLayout bkcolor="FFE8EBEC" name="ui_frame" bordersize="1,1,1,1" bordercolor="#ff7b7b7b">
+    	
+		<Include source="occ\OccUI_CmdTitle.xml" />        
+
+		<VerticalLayout >
+
+			<Label name="ui_label"  style="s1_style_label_静文本1" text="注销系统，确定？" align="center"  valign="center"  font="1"   />			
+
+		</VerticalLayout>	
+		<Include source="occ\OccUI_CmdBottom.xml"  />      
+
+	</VerticalLayout>
+</Window>

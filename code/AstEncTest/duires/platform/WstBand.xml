@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window>
+
+	<Style name="style_1" value="test=&quot;0	
+    &quot; bkimage=&quot;file='skin\platform\zby64.png'       		
+	&quot; hotimage=&quot;file='skin\platform\斜三角1.png'  pos8='6,0,0,24,24'
+	&quot; pushedimage=&quot;file='skin\platform\斜三角1.png'  pos8='6,0,0,24,24'
+	&quot; disabledimage=&quot;file='skin\button\斜三角1.png'  pos8='6,0,0,24,24'
+	&quot; selectedimage=&quot;file='skin\platform\zby64d.png' 
+	&quot; selectedhotimage=&quot;file='skin\platform\zby64d.png' 
+	&quot; selectedpushedimage=&quot;file='platform\zby64d.png' 
+	&quot; selectedbkcolor=&quot;FFFF0000
+	&quot; disselectedimage=&quot;file='skin\button\btn.png' source='0,24,96,48' 		
+	&quot;" />		
+
+	<WstBand width="180" height="124" inset="0,0,0,0" bordercolor="009B9B9B" bkcolor="007B7B7B" >			
+
+			<VerticalLayout  >	
+
+				
+				<HorizontalLayout height="24" padding="0,0,0,2">				
+					<Label style="label_edit" name="ui_label_stu" text=""  fontid="wryh_14" />								
+					<Button name="ui_btn_add" width="24" height="24" bkimage="file='skin\platform\增加24.png'" float="true" float8="0,0,0"  visible="false" />						
+				</HorizontalLayout>					
+
+				
+				<VerticalLayout  height="68"  >	
+
+					<VerticalLayout name="ui_rect" height="68" width="68"  float="true" float8="3,0,0" selectedid="0" bkimage="file='skin\platform\直方框36.png' cornner='3,3,3,3' "  padding="0,0,0,2" bkcolor="002CB3B3" >
+						<Option  name="ui_ctr_icon" bkimage="file='skin\platform\zby64.png'" style="style_1" height="56" width="56" float="true" float8="0,0,0" mouse="false" />							
+						<Button name="ui_btn_del" width="24" height="24" bkimage="file='skin\platform\关闭24_1.png'" float="true" float8="4,0,0" visible="false"   />	
+						<Button name="ui_btn_get" width="24" height="24" bkimage="file='skin\platform\详情24.png'" float="true" float8="4,0,0" visible="false"   />	
+					</VerticalLayout>									
+								
+				
+				</VerticalLayout>			
+
+
+				<VerticalLayout height="28"  >	
+
+					<Label style="label_edit" name="ui_label_wst" text="调度员工作站1"  fontid="wryh_14"/>		
+					<Control name="ui_ctr_icon2" width="24" height="24" bkimage="file='skin\platform\正确24.png'"    float="true" float8="3,0,0" visible="false"   />		
+				</VerticalLayout  >		
+
+
+			</VerticalLayout>				
+
+		
+
+	</WstBand>		
+</Window >

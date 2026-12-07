@@ -22,6 +22,9 @@
       <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
       <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
     </Filter>
+    <Filter Include="ATSDraw">
+      <UniqueIdentifier>{6c0b5427-8428-4f06-90d5-d1feadaea793}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <None Include="ReadMe.txt" />
@@ -41,6 +44,9 @@
     </ClCompile>
     <ClCompile Include="..\utils\common\WSync.cpp">
       <Filter>utils\common</Filter>
+    </ClCompile>
+    <ClCompile Include="..\ATSDraw\ATSDrawObj.cpp">
+      <Filter>ATSDraw</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
@@ -68,6 +74,15 @@
     <ClInclude Include="stdafx.h" />
     <ClInclude Include="..\utils\ats\ATSDLL.h">
       <Filter>utils\ats</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ATSDraw\ATSDrawBase.h">
+      <Filter>ATSDraw</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ATSDraw\ATSDrawObj.h">
+      <Filter>ATSDraw</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ATSDraw\ATSDrawHead.h">
+      <Filter>ATSDraw</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>

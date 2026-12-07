@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="400,400" caption="0,0,0,0">
+	
+	<Include source="xml\SuFontStyle.xml" />   
+	<Include source="xml\scrollbar1.xml" />    
+    <VerticalLayout bkcolor="FFFF00FF"  name="ui_frame" >	
+
+        <Control height="100" />
+ 		<Edit name="ui_edit_b11"    width="100"  height="22" bordersize="1,1,1," bordercolor="FFFF0000"  />   
+		  		
+		
+	</VerticalLayout>
+</Window>

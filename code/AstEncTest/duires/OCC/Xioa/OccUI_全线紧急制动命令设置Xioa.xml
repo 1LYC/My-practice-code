@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="300,330" caption="0,0,0,48" roundcorner="0,0" >  
+	
+
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\scrollbar.xml" />    
+	<Include source="xml\S1Control.xml" />   
+
+    <VerticalLayout bkcolor="FFf0f0f0" name="ui_frame" bordersize="1" bordercolor="ff000000" inset="1,1,1,1">
+    	
+		<VerticalLayout height="28" bkcolor="FFFFFFFF" >  
+			<HorizontalLayout>    
+				<Label name="ui_title" text="全线紧急制动命令设置" textpadding="3,0,0,0" textcolor="FF000000" align="left" valign="vcenter" fontid="wryh_12"  /> 
+				<Button visible="true" name="closebtn" style="style_button_lyc_clsbtn " float="true" float8="5,5,0" text=""  width="18" height="18"/>	       
+			</HorizontalLayout>    
+		</VerticalLayout>      
+		
+		<VerticalLayout height="28">  
+				<Label name="ui_title" text="集中站" textpadding="3,0,0,0" textcolor="FF000000" align="left" valign="vcenter" fontid="wryh_12"  /> 
+		</VerticalLayout>      
+		
+		<VerticalLayout inset="15,0,15,0"> 
+			<List name="ui_list" style="xp_style_list" bkcolor="FFFFFFFF" header="hidden" inset="5,5,0,0" itemselectedtextcolor="FFFFFFFF" itemselectedbkcolor="FF0371E6" itembkcolor="0" itemlinecolor="0" itemcheckimgsize="13,13" itemfontid="宋体_14">
+	            <ListHeader >
+	                <ListHeaderItem text="" width="24"  />
+	              	<ListHeaderItem text="" width="0"  />                             
+	            </ListHeader>
+	        </List> 
+
+		</VerticalLayout>	
+		
+		<HorizontalLayout  height="42" inset="10,9,5,9" >  
+			<Button name="okbtn" text="确认"  style="s1_style_btn_确认2" width="64" float="true" float8="5,10,0"/>
+		
+		</HorizontalLayout>	
+		
+	</VerticalLayout>
+</Window>

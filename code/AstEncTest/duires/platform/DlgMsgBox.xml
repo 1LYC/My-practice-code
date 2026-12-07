@@ -1,0 +1,74 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="320,160" caption="0,0,0,40" sizebox="4,4,4,4" roundcorner="0,0" alpha="255"  > 
+	<Font name="新宋体" size="10" />    
+    <Font name="新宋体" size="11" />    
+    <Font name="新宋体" size="12" />   
+    <Font name="新宋体" size="13" />   
+    <Font name="新宋体" size="13" bold="true"/>    
+    <Font name="微软雅黑" size="14" />  
+    <Font name="微软雅黑" size="16" bold="true" />    
+	<Font name="微软雅黑" size="22" bold="true" />  
+	<Font name="微软雅黑" size="24" bold="true" />  
+	<Font name="微软雅黑" size="28" bold="true" />  
+	<Font name="微软雅黑" size="36" bold="true" />     
+	<Font name="微软雅黑" size="14" bold="true" />     
+	
+	<Include source="platform\PlatformStyle.xml" />   
+    <Include source="xml\scrollbar.xml" />   
+  	<VerticalLayout name="ui_frame" bkcolor="FF687CCD" borderround="0,0" inset="1,1,1,1"  >		 	
+  		<VerticalLayout bkcolor="FF283C9D"  >		
+			<Include source="xml\FrameTitle.xml" />  
+			<VerticalLayout inset="1,0,1,1">
+				<Control height="20" />
+				<HorizontalLayout height="60" >	
+
+					<Control width="30"/>
+					
+					<Container name="ui_cont_icons" width="32" height="32">	
+						<VerticalLayout>
+							
+							<Control name="ui_icon" width="32" height="32" bkimage="skin\icon\XX1.png"/>										
+							
+						</VerticalLayout>								
+					</Container>							
+					
+					<RichEdit name="ui_re_text" textcolor="#FFffffff"  font="5" inset="4,4,4,4" multiline="true" vscrollbar="true" autovscroll="true" mouse="false" enabled="true"  readonly="true" wantreturn="true" wantctrlreturn="true" menu="true"  normalimage="file='skin\control\edit_bkgnd1.png' source='100,0,150,23' corner='2,2,2,2'" hotimage="file='skin\control\edit_bkgnd.png' source='0,0,50,23' corner='2,2,2,2'" focusedimage="file='skin\control\edit_bkgnd.png' source='50,0,100,23' corner='2,2,2,2'"  />		
+
+					<Control width="20"/>
+				</HorizontalLayout >		
+				<Control height="15"/>
+				<TabLayout name="ui_tab_flag" inset="0,5,0,0">	
+					<HorizontalLayout name="MB_OK">  	
+						<Control />				
+						<Button name="btn_ok_ok"  text="确定" style="button_normal" width="60" height="24" textcolor="ff000000" font="2"/>			
+						<Control />
+					</HorizontalLayout>  	
+					<HorizontalLayout name="MB_OKCANCEL">  	
+						<Control />
+						<Button name="btn_okcancel_ok"  text="确定" style="button_normal" width="60" height="24" textcolor="ff000000" font="2"/>	
+						<Control width="20"/>
+						<Button name="btn_okcancel_cancel"  text="取消" style="button_normal" width="60" height="24" textcolor="ff000000" font="2"/>			
+						<Control />
+					</HorizontalLayout>  		
+					<HorizontalLayout name="MB_YESNO">  	
+						<Control />
+						<Button name="btn_yesno_yes"  text="是" style="button_normal" width="60" height="24" textcolor="ff000000" font="2"/>	
+						<Control width="20"/>
+						<Button name="btn_yesno_no"  text="否" style="button_normal" width="60" height="24" textcolor="ff000000" font="2"/>				
+						<Control />
+					</HorizontalLayout>  			
+					<HorizontalLayout name="MB_YESNOCANCEL">  	
+						<Control />
+						<Button name="btn_yesnocancel_yes"  text="是" style="button_normal" width="60" height="24" textcolor="ff000000" font="2"/>	
+						<Control width="20"/>
+						<Button name="btn_yesnocancel_no"  text="否" style="button_normal" width="60" height="24" textcolor="ff000000" font="2"/>	
+						<Control width="20"/>
+						<Button name="btn_yesnocancel_cancel"  text="取消" style="button_normal" width="60" height="24" textcolor="ff000000" font="2"/>						
+						<Control />
+					</HorizontalLayout>  					
+				</TabLayout>			
+
+			</VerticalLayout>	
+		</VerticalLayout>    	
+	</VerticalLayout>
+</Window>

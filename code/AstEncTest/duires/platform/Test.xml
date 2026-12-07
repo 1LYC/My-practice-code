@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="1920,1080" caption="0,0,0,40" sizebox="4,4,4,4" roundcorner="0,0" >   
+  
+
+    
+
+	<Include source="platform\PlatformStyle.xml" />   
+    <Include source="xml\scrollbar.xml" />   
+		
+
+	<VerticalLayout name="ui_frame"  bkcolor="FF000000"  >			
+
+		 <Label name="ui_label_show" textcolor="FFFFFFFF" fontid="wryh_48_1" />
+	</VerticalLayout  >	    	 
+
+</Window>

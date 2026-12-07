@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="300,500" caption="0,0,0,0" sizebox="0,0,0,0" roundcorner="5,5" bktran1s="true111" >   
+  
+
+    
+
+   
+	<Style name="style_button_teach" value="textcolor=&quot;FFfbfbfb&quot; width=&quot;128&quot; height=&quot;36
+	&quot; normalimage=&quot;file='skin\button\btnbk.png' source='0,0,20,24' corner='2,2,2,2'
+	&quot; hotimage=&quot;file='skin\button\btnbk.png' source='0,24,20,48' corner='2,2,2,2'
+	&quot; pushedimage=&quot;file='skin\button\btnbk.png' source='0,48,20,72' corner='2,2,2,2'
+	&quot; disabledimage=&quot;file='skin\button\btnbk.png' source='0,72,20,96' corner='2,2,2,2'
+	&quot;" />		
+
+
+
+
+    <Style name="style_123" value="test=&quot;0	
+    &quot; bkimage=&quot;file='skin\platform\zby64.png'       		
+	&quot; hotimage=&quot;file='skin\platform\斜三角.png'  pos8='6,0,0,24,24'
+	&quot; pushedimage=&quot;file='skin\platform\斜三角.png' 
+	&quot; disabledimage=&quot;file='skin\button\btn.png' source='0,0,96,24' 
+	&quot; selectedimage=&quot;file='skin\platform\斜三角.png' pos8='6,0,0,24,24'
+	&quot; selectedhotimage=&quot;file='skin\platform\斜三角2.png' 
+	&quot; selectedpushedimage=&quot;file='platform\斜三角2.png' 
+	&quot; disselectedimage=&quot;file='skin\button\btn.png' source='0,24,96,48' 		
+	&quot;" />		
+
+
+
+	<VerticalLayout name="ui_frame" bkcolor="00d6d6d6" bkimage="file='skin\platform\bk3.png'"   >    	
+
+
+
+		<OptionWst style="style_123" width="64" height="64" text="ASDFASDFASDF" bkcolor="FFFF0000"  />	 	 
+
+		<!--Include source="platform\WstBand.xml" /-->  	
+	</VerticalLayout  >	    	 
+
+</Window>

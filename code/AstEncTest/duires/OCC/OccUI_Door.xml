@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window>
+	<OccUI_Door name="ui_OccUIDoor" width="32" height="48" >		 
+		
+		<Label name="ui_label_up" text="1-1" textpadding="0,0,0,0" textcolor="FF000000" align="center" valign="vcenter" fontid="wryh_12"  /> 
+  		<Button name="ui_icon" bkimage="file='skin\tcms\车门关闭.png'" padding="8,0,8,0" width="16" height="16" foreimage="file='skin\tcms\锁闭.png' pos8='0,0,0,12,12' " />		
+		<Label name="ui_label_dn" text="1-1" textpadding="0,0,0,0" textcolor="FF000000" align="center" valign="vcenter" fontid="wryh_12"  /> 			 
+	</OccUI_Door>		
+</Window >

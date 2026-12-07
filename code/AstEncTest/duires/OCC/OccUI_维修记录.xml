@@ -1,0 +1,122 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="346,380" caption="0,0,0,48" roundcorner="0,0" >  
+	
+
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\S1Control.xml" />   
+
+    <VerticalLayout bkcolor="FFF0F0F0" name="ui_frame" bordersize="1,1,1,1" bordercolor="#ff7b7b7b">
+    	
+		<Include source="occ\OccUIPopupTitle.xml" />      	
+        <Control height="4" bkcolor="FFBEC9CF"/>
+		<VerticalLayout inset="15,0,15,0"> 
+
+			<HorizontalLayout   >  
+				<VerticalLayout > 
+					<Label align="left" valign="vcenter" textpadding="0,0,0,0" text="编组号" textcolor="#FF222222" fontid="wryh_14" mouse="false"/>		
+					<Edit name="ui_edit_bzh" text="8010"  style="s1_style_edit_编辑框1" enabled="false" height="24" />			
+				</VerticalLayout > 
+		
+				<VerticalLayout > 
+					
+				</VerticalLayout > 
+			</HorizontalLayout >  	
+
+			<HorizontalLayout  >  
+				<VerticalLayout > 
+					<Label align="left" valign="vcenter" textpadding="0,0,0,0" text="车厢号1" textcolor="#FF222222" fontid="wryh_14" mouse="false"/>		
+					<Edit name="ui_edit_cxh1" text="8010"  style="s1_style_edit_编辑框1" height="24" />					
+				</VerticalLayout > 
+		
+				<VerticalLayout > 
+					<Label align="left" valign="vcenter" textpadding="0,0,0,0" text="车厢号2" textcolor="#FF222222" fontid="wryh_14" mouse="false"/>		
+					<Edit name="ui_edit_cxh2" text="8010"  style="s1_style_edit_编辑框1" height="24" />			
+				</VerticalLayout > 
+
+				<VerticalLayout > 
+					<Label align="left" valign="vcenter" textpadding="0,0,0,0" text="车厢号3" textcolor="#FF222222" fontid="wryh_14" mouse="false"/>		
+					<Edit name="ui_edit_cxh3" text="8010"  style="s1_style_edit_编辑框1" height="24" />			
+				</VerticalLayout > 
+
+				<VerticalLayout > 
+					<Label align="left" valign="vcenter" textpadding="0,0,0,0" text="车厢号4" textcolor="#FF222222" fontid="wryh_14" mouse="false"/>		
+					<Edit name="ui_edit_cxh4" text="8010"  style="s1_style_edit_编辑框1" height="24" />			
+				</VerticalLayout > 
+
+			</HorizontalLayout >  		
+
+			<HorizontalLayout  >  
+				<VerticalLayout > 
+					<Label align="left" valign="vcenter" textpadding="0,0,0,0" text="车厢号5" textcolor="#FF222222" fontid="wryh_14" mouse="false"/>		
+					<Edit name="ui_edit_cxh5" text="8010"  style="s1_style_edit_编辑框1" height="24" />				
+				</VerticalLayout > 
+		
+				<VerticalLayout > 
+					<Label align="left" valign="vcenter" textpadding="0,0,0,0" text="车厢号6" textcolor="#FF222222" fontid="wryh_14" mouse="false"/>		
+					<Edit name="ui_edit_cxh6" text="8010"  style="s1_style_edit_编辑框1" height="24" />			
+				</VerticalLayout > 
+
+				<VerticalLayout > 
+					<Label align="left" valign="vcenter" textpadding="0,0,0,0" text="车厢号7" textcolor="#FF222222" fontid="wryh_14" mouse="false"/>		
+					<Edit name="ui_edit_cxh7" text="8010"  style="s1_style_edit_编辑框1" height="24" />			
+				</VerticalLayout > 
+
+				<VerticalLayout > 
+					<Label align="left" valign="vcenter" textpadding="0,0,0,0" text="车厢号8" textcolor="#FF222222" fontid="wryh_14" mouse="false"/>		
+					<Edit name="ui_edit_cxh8" text="8010"  style="s1_style_edit_编辑框1" height="24" />			
+				</VerticalLayout > 
+
+			</HorizontalLayout >  		
+
+			<HorizontalLayout  >  
+				<HorizontalLayout width="130" > 
+					<Label align="left" valign="vcenter" textpadding="0,0,0,0" text="厂修" textcolor="#FF222222" fontid="wryh_14" mouse="false" width="42" />		
+					<Edit name="ui_edit_cx" text="8010"  style="s1_style_edit_编辑框1" height="24" />			
+				</HorizontalLayout > 					
+
+				 <CheckBox name="ui_check_cx" style="xp_style_check"  text="重新设置修程" width="120"/>	
+
+			</HorizontalLayout >  		
+
+			<HorizontalLayout  >  
+				<HorizontalLayout width="130" > 
+					<Label align="left" valign="vcenter" textpadding="0,0,0,0" text="架修" textcolor="#FF222222" fontid="wryh_14" mouse="false" width="42" />		
+					<Edit name="ui_edit_jx" text="8010"  style="s1_style_edit_编辑框1" height="24" />				
+				</HorizontalLayout > 					
+
+				 <CheckBox name="ui_check_jx" style="xp_style_check"  text="重新设置修程" width="120"/>	
+
+			</HorizontalLayout >  		
+
+
+			<HorizontalLayout  >  
+				<HorizontalLayout width="130" > 
+					<Label align="left" valign="vcenter" textpadding="0,0,0,0" text="定修" textcolor="#FF222222" fontid="wryh_14" mouse="false" width="42" />		
+					<Edit name="ui_edit_dx" text="8010"  style="s1_style_edit_编辑框1"height="24" />				
+				</HorizontalLayout > 					
+
+				 <CheckBox name="ui_check_dx" style="xp_style_check"  text="重新设置修程" width="120"/>	
+
+			</HorizontalLayout >  		
+
+
+			<HorizontalLayout  >  
+				<HorizontalLayout width="130" > 
+					<Label align="left" valign="vcenter" textpadding="0,0,0,0" text="月修" textcolor="#FF222222" fontid="wryh_14" mouse="false" width="42" />		
+					<Edit name="ui_edit_yx" text="8010"  style="s1_style_edit_编辑框1"height="24" />			
+				</HorizontalLayout > 					
+
+				 <CheckBox name="ui_check_yx" style="xp_style_check"  text="重新设置修程" width="120"/>	
+
+			</HorizontalLayout >  		
+
+
+
+
+			<Include source="occ\OccUIPopupBottom.xml" />  
+
+		</VerticalLayout>			    	
+    	
+
+	</VerticalLayout>
+</Window>

@@ -1,0 +1,72 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window>
+	<PageRecord name="PageRecord" bkimage="file='skin\platform\white240_round_rect.png' corner='12,12,12,12' " inset="20,20,20,20"  >
+	
+		<HorizontalLayout  height="40" >			
+			<Label text="记录列表" align="left" valign="vcenter" fontid="wryh_20" width="100" textpadding="10,0,0,0"  />	
+		</HorizontalLayout>
+
+
+		<HorizontalLayout  height="60"  bkimage="file='skin\platform\white214_round_rect.png' corner='12,12,12,12' " inset="20,0,20,0" >	
+
+		
+
+			<HorizontalLayout width="250" >			
+				<Label text="开始：" width="50" align="center" valign="vcenter" padding="0,0,0,0" font="6"/>		
+				<DateTime name="ui_dt_start" style="style_datetime" padding="0,18,0,18"  fontid="wryh_16" align="left" valign="vcenter" width="0" height="24" dftype="fixed" />	
+			</HorizontalLayout>	
+			<Control width="20" />
+			<HorizontalLayout width="250" >			
+				<Label text="结束：" width="50" align="center" valign="vcenter" padding="0,0,0,0" font="6"/>		
+				<DateTime name="ui_dt_end" style="style_datetime" padding="0,18,0,18"    fontid="wryh_16" align="left" valign="vcenter" width="0" height="24" dftype="fixed" />	
+			</HorizontalLayout>					
+
+
+			<Control width="20" />			
+		
+
+			<Button name="ui_btn_query"  text="查询" style="btn_round_rect" height="36" width="120" font="6" padding="0,12,0,12" />							
+
+
+
+			<Control width="20" />			
+
+			<Button name="ui_btn_today"  text="显示今天" style="btn_round_rect" height="36" width="120" font="6" padding="0,12,0,12" />						
+
+			<Button name="ui_btn_afc"  text="客流信息表" style="btn_round_rect" float="true" float8="4,20,0" height="36" width="120" font="6" />	
+
+			<!-- <VerticalLayout  > -->
+				<!-- <!--CheckBox name="PaneExamStaAts_ui_check_show" float="true" float8="6,50,0" height="22" width="120" align="center" valign="vcenter" text="显示筛选"  bordersize="1,1,1,0" bordercolor="FFD9DAE0" textcolor="#FF9b9b9b" selectedbkcolor="FF585858" hotbkcolor="FF585858" font="3"/ -->	 -->
+				<!-- <!-- <CheckBox name="PaneExamStaAts_ui_check_show" float="true" float8="6,50,0" height="22" width="120" align="center" valign="vcenter" text="显示筛选"  bordersize="1,1,1,0" bordercolor="FFD9DAE0" textcolor="#FF9b9b9b" selectedbkcolor="FF585858" hotbkcolor="FF585858" font="3"   --> -->
+				<!-- <!-- foreimage="file='Skin\icon\展开24.png' pos8='1,2,0,24,24'" hotforeimage="file='Skin\icon\展开24.png' pos8='1,2,0,24,24'" pushedforeimage="file='Skin\icon\展开24.png' pos8='1,2,0,24,24'" selectedforeimage="file='Skin\icon\收缩24.png' pos8='1,2,0,24,24'" selectedhotforeimage="file='Skin\icon\收缩24.png' pos8='1,2,0,24,24'" selectedpushedforeimage="file='Skin\icon\收缩24.png' pos8='1,2,0,24,24'" />	 --> -->
+
+
+			<!-- </VerticalLayout  >		 -->
+			
+			<!-- <Button name="PaneExamStaAts_ui_btn_exportrecord" tooltip="导出记录" float="true" float8="5,5,0" style="button_bkimage" width="32" height="32" bkimage="skin\icon\导出32_1.png" font="6" />															 -->
+
+
+		</HorizontalLayout>
+
+
+
+		<VerticalLayout bkimage="file='skin\platform\white214_round_rect1.png' corner='12,12,12,12' " inset="12,12,12,12" >
+				
+			<ListG name="ui_list_record" style="style_list_1"  itemalign="center" bkcolor="FFF0F0F0" header="show" bordercolor="FF283C9D" itemfontid="课程表头" itemselectedbkcolor="FFCD7F32" itemhotbkcolor="FF9B9B9B"    bordercolor="00283C9D" >	
+
+				<ListHeader height="32" menu="true" bkcolor="FF487391" >					
+					<ListHeaderItem text="编号"  style="style_list_header" width="100" />	
+					<ListHeaderItem text="课程名称"  style="style_list_header" width="400" />									
+					<ListHeaderItem text="时刻表"  style="style_list_header" width="160" />	
+					<ListHeaderItem text="仿真时间"  style="style_list_header" width="160"/>								
+					<ListHeaderItem text="开始时间"   style="style_list_header" width="260"/>			
+					<ListHeaderItem text="结束时间"   style="style_list_header" width="260"/>			
+					<ListHeaderItem text=""   width="40" />		
+					<ListHeaderItem text=""   width="80" />	
+					<ListHeaderItem text=""   />				
+				</ListHeader>
+			</ListG>					
+		</VerticalLayout  >					
+		
+	</PageRecord>		
+</Window >

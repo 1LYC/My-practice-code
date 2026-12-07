@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="600,800" caption="0,0,0,48" roundcorner="0,0" >  
+	
+
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\S1Control.xml" />   
+    <Include source="xml\scrollbar.xml" />   
+    <VerticalLayout bkcolor="FFF0F0F0" name="ui_frame" bordersize="1,1,1,1" bordercolor="#ff7b7b7b">    	
+		
+           
+       
+       <List name="ui_list_info" style="xp_style_list" >
+            <ListHeader >
+                <ListHeaderItem text="车次号" width="0"  />
+                <ListHeaderItem text="状态" width="0"  />
+                <ListHeaderItem text="" width="0"  /> 
+            </ListHeader>
+        </List> 
+
+    	
+	</VerticalLayout>
+</Window>

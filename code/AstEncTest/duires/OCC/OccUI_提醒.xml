@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="460,280" caption="0,0,0,48" roundcorner="0,0" >  
+	
+
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\S1Control.xml" />   
+    <Include source="xml\scrollbar.xml" />   
+    <VerticalLayout bkcolor="FFE7EBEC" name="ui_frame" bordersize="1,1,1,1" bordercolor="#ff7b7b7b">    	
+		<Include source="occ\OccUI_CmdTitle.xml" />          
+    	<VerticalLayout inset="15,10,15,0" > 
+          
+          
+
+            <HorizontalLayout >
+               <HorizontalLayout width="120">
+
+                <Label fontid="宋体_48_1" textcolor="FF000000" text="15" align="center" valign="top"/>
+
+               </HorizontalLayout>
+               <RichEdit name="ui_rich_text" textcolor="#FF000000"  text="当前列车处于接近站台区域，如果继续执行下列命令，可能导致列车停车失败，请在倒计时时间内确认是否继续执行？"  bkcolor="00880000" bordercolor="0" bordersize="0,0" inset="4,4,4,4" multiline="true" autovscroll="true" readonly="true" wantreturn="true" wantctrlreturn="true" menu="true"  width="315" fontid="黑体_16" />  
+
+            </HorizontalLayout>         
+
+            <HorizontalLayout height="60" inset="0,19,0,19">
+                <Label fontid="宋体_15" textcolor="FF000000" text="命令：" align="right" valign="vcenter" width="120" />
+                <Edit name="ui_edit_time" style="s1_style_edit_编辑框1" text="2019-01-24 02:31:59 取消跳停"  enabled="false" />
+                <Control width="30"/>
+            </HorizontalLayout>    
+    	</VerticalLayout>	
+        <Control height="1" bkcolor="FFAFB0B4"/>
+    	<Include source="occ\OccUI_CmdBottom.xml" />  
+	</VerticalLayout>
+</Window>

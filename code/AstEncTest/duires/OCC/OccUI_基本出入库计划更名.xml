@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="348,208" caption="0,0,0,48" roundcorner="0,0" >  
+	
+
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\scrollbar.xml" />    
+	<Include source="xml\S1Control.xml" />   
+
+    <VerticalLayout bkcolor="FFf0f0f0" name="ui_frame" bordersize="1" bordercolor="ff000000" inset="1,1,1,1">
+    	
+		 
+    	<Include source="occ\OccUIPopupTitle.xml" />  
+    	
+
+		<VerticalLayout inset="15,10,15,0"> 					
+
+			
+			<HorizontalLayout height="24" > 
+				<Label text="基本出入库计划" textpadding="0,0,15,0" textcolor="FF000000" align="right" valign="vcenter" fontid="wryh_14" width="115" /> 
+				<Combo name="ui_cb_table" style="xp_style_combo" text="D0104"  enabled="true"  itemfontid="楷体_16" bkcolor="FFFFFFFF"/>  			
+			</HorizontalLayout > 
+			<Control height="15"/> 
+			<HorizontalLayout height="24" > 
+				<Label text="新名称" textpadding="0,0,15,0" textcolor="FF000000" align="right" valign="vcenter" fontid="wryh_14"  width="115" /> 
+				<Edit name="ui_edit_name" text="8010"  style="s1_style_edit_编辑框1" height="26" />			
+			</HorizontalLayout > 
+		
+			
+
+
+	
+			 <Control />    
+			<HorizontalLayout  height="42" inset="0,9,5,9" >   
+	            <Control />       
+	            <Button name="okbtn" text="执行"  style="s1_style_btn_确认2" width="64" />
+	            <Control width="24"/>           
+	            <Button name="closebtn" text="取消" style="s1_style_btn_确认2" width="64" />
+	                
+	    	</HorizontalLayout  >         
+
+		</VerticalLayout>  	    	
+
+	</VerticalLayout>
+</Window>

@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window>
+	<OccUI_StationButton name="ui_StationButton" bkcolor="00222222" >	
+		
+
+			
+		<HeadIcon name="ui_btn"  style="xp_style_radio"  height="16" width="120"  float="true" float8="1,0,0" text="设置自动通过" fontid="wryh_14"  group="h2radio" selected="true" />			
+		
+	</OccUI_StationButton>		
+</Window >

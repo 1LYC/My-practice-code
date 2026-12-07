@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window>
+	<OccUI_CMD_Head name="OccUI_CMD_Head" inset="5,0,5,10" height="60" bkcolor="00222222" >
+		<HorizontalLayout >			
+			<VerticalLayout > 
+				<Label name="ui_label_station"  style="s1_style_label_静文本1" align="left" textpadding="2,0,0,0" text="集中站" />						
+				<Edit name="ui_edit_station" style="s1_style_edit_编辑框1" text="唯亭站"  enabled="false" height="24" />	
+			</VerticalLayout>		
+			<Control width="5" />
+			<VerticalLayout > 
+				<Label name="ui_label_obj"  style="s1_style_label_静文本1" align="left" textpadding="2,0,0,0" text="集中站" />			
+				
+				<Edit name="ui_edit_obj" style="s1_style_edit_编辑框1" text="X0305"  enabled="false" height="24" />
+			</VerticalLayout>		
+		</HorizontalLayout>		
+	</OccUI_CMD_Head>		
+</Window >

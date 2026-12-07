@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window>
+	<OccUI_CmdRadio name="ui_CmdRadio" >
+		<TabLayout name="ui_tab_radio" selected="0">
+			<HorizontalLayout>
+				<HorizontalLayout>
+					<Option name="ui_op_hset"  style="xp_style_radio"  height="16" width="120"  float="true" float8="1,0,0" text="设置自动通过" fontid="wryh_14"  group="h2radio" selected="true" />
+				</HorizontalLayout>
+				<HorizontalLayout>
+					<Option name="ui_op_hdel"  style="xp_style_radio"  height="16" width="120"  float="true" float8="1,0,0" text="取消自动通过" fontid="wryh_14"  group="h2radio" />				
+				</HorizontalLayout>			
+			</HorizontalLayout>		
+			<VerticalLayout>			
+				<VerticalLayout>
+					<Option name="ui_op_vset"  style="xp_style_radio"  height="16" width="0"  text="设置自动通过" fontid="wryh_14"  group="v2radio" selected="true" float="true" float8="1,0,0" />
+				</VerticalLayout>
+				<VerticalLayout>
+					<Option name="ui_op_vdel"  style="xp_style_radio"  height="16" width="0"  text="取消自动通过" fontid="wryh_14"  group="v2radio" float="true" float8="1,0,0" />
+				</VerticalLayout>
+			</VerticalLayout>		
+		</TabLayout>	 
+	</OccUI_CmdRadio>		
+</Window >

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"  ?>
+<Window>
+	<VerticalLayout width="0" inset="1,1,1,1" bkcolor="FFFFFFFF"  >
+		<Control height="50" />
+
+		<HorizontalLayout bordersize="2" bordercolor="FF000000">
+			<Label align="center" valign="vcenter" width="50" text="生  产  情  况  记  录" multi="true" font="3" textcolor="FF000000" bordersize="0,0,1,0" bordercolor="FF000000"/>
+			<VerticalLayout padding="0,0,2,1">
+				<HorizontalLayout bordersize="0,0,0,1" bordercolor="FF000000" >
+					<Label align="center" valign="vcenter" width="150" text="时间" multi="true" font="2" textcolor="FF000000" bordersize="0,0,1,0" bordercolor="FF000000"/>
+					<Label align="center" valign="vcenter" width="0" text="简要事项" multi="true" font="2" textcolor="FF000000" bordersize="0,0,1,0" bordercolor="FF000000"/>
+					<Label align="center" valign="vcenter" width="150" text="记录人" multi="true" font="2" textcolor="FF000000" bordersize="0,0,0,0" bordercolor="FF000000"/>
+				</HorizontalLayout>
+				<List name="ui_list_book"  minwidth="20" minheight="40" vscrollbar="false" >
+					<ListHeader visible="false" height="50" >
+						<ListHeaderItem width="150"  text="时间" bordersize="0,0,1,1" bordercolor="FF000000"/>
+						<ListHeaderItem width="0" text="简要事项" bordersize="0,0,1,1" bordercolor="FF000000"/>
+						<ListHeaderItem width="150" text="记录人" bordersize="0,0,1,1" bordercolor="FF000000"/>
+					</ListHeader>
+				</List>
+			</VerticalLayout>
+		</HorizontalLayout>
+		
+		<Control height="20" />
+	</VerticalLayout>
+</Window>

@@ -1,0 +1,134 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="500,48" caption="0,0,0,0" sizebox="4,4,4,4" roundcorner="0,0" bktran1s="true111" >   
+  
+
+    
+
+	<Include source="platform\PlatformStyle.xml" />   
+    <Include source="xml\scrollbar.xml" />   
+		
+     <Include source="xml\ButtonStyle.xml" />   
+
+
+     <Style name="style_check_for" value="test=&quot;0	
+	&quot; normalimage=&quot;file='skin\occ\向右展.png' 
+	&quot; hotimage=&quot;file='skin\occ\向右展.png' 
+	&quot; pushedimage=&quot;file='skin\occ\向右展.png' 
+	&quot; disabledimage=&quot;file='skin\button\btn.png' source='0,0,96,24' 
+	&quot; selectedimage=&quot;file='skin\occ\向左展.png' 
+	&quot; selectedhotimage=&quot;file='skin\occ\向左展.png' 
+	&quot; selectedpushedimage=&quot;file='occ\向左展.png' 
+	&quot; disselectedimage=&quot;file='skin\button\btn.png' source='0,24,96,48' 		
+	&quot;" />		
+
+
+
+	 <VerticalLayout name="ui_frame" bkcolor="00d6d6d6" bkimage="file='skin\platform\bk3.png'"  >    	
+
+
+
+	 	
+
+	 	 <TabLayout  selectedid="0" padding="0,0,0,0" >
+
+
+	 	 	 <HorizontalLayout bkcolor="00FF0000"  >
+
+	 	 	 	<HeadIcon width="48" height="48"  bkimage="skin\occ\普通学生灰.png" bkcolor="0" penwidth="1" pencolor="FFD2D2D2" />
+	 	 	 	
+
+	 	 	 	 <TabLayout  name="ui_tab_page" selectedid="0" padding="0,0,0,0" width="0" >
+	 	 	 	 	<HorizontalLayout>
+
+			 	 	 	<HorizontalLayout padding="0,8,0,8" >
+			 	 	 	 	<HorizontalLayout width="0">							
+								<Label align="left"   valign="vcenter" text="  工号 " autow="true" textcolor="#FFFFFFFF" fontid="wryh_14" textcolor="FF222222" />						
+								<Edit name="ui_edit_user" style="style_edit" padding="0,5,0,5" maxchar="18" tipvalue=""/>					
+							</HorizontalLayout>			
+							<Control width="10" />
+							<HorizontalLayout width="0">							
+								<Label align="left"   valign="vcenter" text="  密码 " autow="true" textcolor="#FFFFFFFF" fontid="wryh_14" textcolor="FF222222" />									
+								<Edit name="ui_edit_pswd" style="style_edit" padding="0,5,0,5" maxchar="18" tipvalue=""/>					
+							</HorizontalLayout>			
+						</HorizontalLayout>	
+
+
+						<Control width="10" />
+						<Button  name="ui_btn_login" style="style_button_teach"  padding="0,12,0,12" width="60" height="24" text="登录" />								
+						
+					</HorizontalLayout>
+
+					<HorizontalLayout>
+						<HorizontalLayout width="0" padding="0,8,0,8" >
+			 	 	 	 	<HorizontalLayout width="0">							
+								<Label align="left"   valign="vcenter" text="  工号 " autow="true" textcolor="#FFFFFFFF" fontid="wryh_14" textcolor="FF222222" />						
+								<Label name="ui_label_user"  align="left" valign="vcenter" textcolor="ff0000FF"  fontid="wryg_18" text="200535687" />					
+							</HorizontalLayout>			
+							<Control width="10" />
+							<HorizontalLayout width="0">							
+								<Label align="left"   valign="vcenter" text="  姓名 " autow="true"  textcolor="#FFFFFFFF" fontid="wryh_14" textcolor="FF222222" />									
+								<Label name="ui_label_name" align="left" valign="vcenter" textcolor="ff0000FF"  fontid="wryg_18" text="张三" />		
+							</HorizontalLayout>			
+						</HorizontalLayout>	
+
+						<Button  name="ui_btn_logout" style="style_button_teach"  padding="0,12,0,12" width="60" height="24" text="注销" />		
+					</HorizontalLayout>	
+
+						<HorizontalLayout>
+						<HorizontalLayout width="0" padding="0,8,0,8" >
+			 	 	 	 	
+						</HorizontalLayout>	
+
+						<Button  name="ui_btn_again" style="style_button_teach"  padding="0,12,0,12" width="60" height="24" text="重试" />		
+					</HorizontalLayout>	
+
+				 </TabLayout>
+				<Control width="20" />
+				<CheckBox  name="ui_btn_shrink" style="style_check_for" width="17" height="0" float="true" float8="6,0,0" />
+
+
+
+	 	 	  </HorizontalLayout>
+
+	 	 	 <VerticalLayout bkcolor="FF000000">
+
+	 	 	 	 <Label name="ui_label_show" textcolor="FFFFFFFF" fontid="wryh_68_1"  text="LATS完全故障" align="center" valign="vcenter" />
+	 	 	  </VerticalLayout>
+	 	 	 <VerticalLayout>
+				<HorizontalLayout  visible="false"    >			
+
+					<Include source="platform\WstBand.xml" name="ui_connectunit_iscs" />
+
+
+					<Include source="platform\WstBand.xml" name="ui_connectunit_iscs2" />
+
+				</HorizontalLayout     >		
+
+				<HorizontalLayout    >			
+
+					<Include source="platform\WstPaneLog.xml" name="ui_connectunit_iscs" />			
+
+				</HorizontalLayout     >		
+
+				<HorizontalLayout    >			
+
+					<ListG name="ui_list_log" style="style_list_1"  itemalign="left" bkcolor="FFF0F0F0" header="show" vscrollbar="true"
+								bordercolor="FF283C9D" itemfontid="课程表头" itemselectedbkcolor="FFCD7F32" itemhotbkcolor="FF9B9B9B" bordercolor="00283C9D" >			
+						<ListHeader height="32" menu="true" bkcolor="FF487391" >					
+
+							<ListHeaderItem text="序号"     	style="style_list_header" width="40" />			
+							<ListHeaderItem text="时间"     	style="style_list_header" width="80" />			
+							<ListHeaderItem text="ATS"     	style="style_list_header" width="0" />			
+							<ListHeaderItem text="ISCS"     style="style_list_header" width="0" />											
+						</ListHeader>
+					</ListG>			
+
+				</HorizontalLayout     >		
+			 </VerticalLayout>
+		
+		</TabLayout>	
+
+
+	</VerticalLayout  >	    	 
+
+</Window>

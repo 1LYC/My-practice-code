@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window>
+	<PagePlanReal name="PagePlanReal"  >
+	
+		<InsetWnd name="ui_wnd_ats"  bkcolor="FF000000" />   		
+
+	</PagePlanReal>		
+</Window >

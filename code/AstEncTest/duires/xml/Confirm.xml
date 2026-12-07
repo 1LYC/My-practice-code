@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="240,120" caption="0,0,0,30" roundcorner="4,4" >
+    <Font name="微软雅黑" size="13" />    
+    <Font name="微软雅黑" size="16" bold="true" />    
+    <Font name="宋体" size="12" bold="true" />
+    <Font name="宋体" size="13" bold="true" />    
+    <Font name="宋体" size="14" bold="true" />
+  
+    <VerticalLayout  bkimage="file='skin\bk\bbk.png' source='5,5,485,565' corner='5,30,5,30' ">
+		<HorizontalLayout enabled="true" height="30">  			
+			<Control width="5" />    			
+			<Label name="title" text="fffffffff" align="left"  valign="vcenter" width="50" textcolor="#FFdddddd" font="2"/>
+            <Control />
+			<HorizontalLayout width="30">
+                 <Button name="closebtn" float="true" pos="0,5,0,0" enabled="true" width="25" height="25" normalimage="file='skin\title\CLS1.png' source='0,0,25,25'" hotimage="file='skin\title\CLS1.png' source='25,0,50,25'" pushedimage="file='skin\title\CLS1.png' source='50,0,75,25'"/>
+            </HorizontalLayout>	                   		
+        </HorizontalLayout>    	
+	<VerticalLayout >		
+		<Control height="10" />    
+		<HorizontalLayout height="30">
+			<Control width="20" />    			
+			<Control width="30" bkimage="skin\tip\hits.png" />    		
+			<Control width="10" /> 
+			<Text name="describe" text="您确定要关闭" align="left"  valign="vcenter" textcolor="#FF000000" font="2"/>
+			<Control width="5" /> 
+        </HorizontalLayout>  
+		<Control height="10"/>   
+	</VerticalLayout >	          				
+	<HorizontalLayout enabled="true" height="30">
+		<Control />		
+		<HorizontalLayout width="150" inset="0,4,0,4">
+			<Button name="OK" width="70" text="是" font="2" textcolor="FFDDDDDD" normalimage="res='skin\button\btnm.png' source='0,0,65,24' corner='3,3,3,3'" hotimage="res='skin\button\btnm.png' source='195,0,260,24' corner='3,3,3,3'" pushedimage="res='skin\button\btnm.png' source='65,0,130,24' corner='3,3,3,3'" />
+			<Control width="5"/>	
+			<Button name="NO" width="70" text="否" font="2" textcolor="FFDDDDDD" normalimage="res='skin\button\btnm.png' source='0,0,65,24' corner='3,3,3,3'" hotimage="res='skin\button\btnm.png' source='195,0,260,24' corner='3,3,3,3'" pushedimage="res='skin\button\btnm.png' source='65,0,130,24' corner='3,3,3,3'" />
+		</HorizontalLayout>  
+		<Control />		
+	</HorizontalLayout>	
+	<Control height="5"/>		
+</VerticalLayout>
+</Window>

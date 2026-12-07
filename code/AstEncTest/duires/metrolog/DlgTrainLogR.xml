@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"  ?>
+<Window >	
+	<VerticalLayout width="0" inset="1,1,1,1" bkcolor="FFFFFFFF" >
+		<Control height="50" />
+		
+		<VerticalLayout bordersize="2" bordercolor="FF000000">
+			<HorizontalLayout height="0" bordersize="0,0,0,1" bordercolor="FF000000" padding="2,0,2,0">
+				<VerticalLayout bordersize="0,0,1,0" bordercolor="FF000000">
+					<Label align="center" text="上行" font="0" textcolor="FF000000"  height="30" bordersize="0,0,0,1" bordercolor="FF000000"/>
+					
+					<HorizontalLayout height="0" bordersize="0,0,0,1" bordercolor="FF000000">
+						<Label align="center" text="车次" font="2" textcolor="FF000000"  width="70" bordersize="0,0,1,0" bordercolor="FF000000"/>
+						
+						<VerticalLayout>
+							<HorizontalLayout height="30" bordersize="0,0,0,1" bordercolor="FF000000">
+								<Label align="center" text="到达" font="2" textcolor="FF000000" bordersize="0,0,1,0" bordercolor="FF000000" />
+								<Label align="center" text="出发" font="2" textcolor="FF000000" bordersize="0,0,1,0" bordercolor="FF000000"/>
+							</HorizontalLayout>
+							<HorizontalLayout>
+								<HorizontalLayout>
+									<Label align="center" text="电话记  录号码" font="2" multi="true" textcolor="FF000000" bordersize="0,0,1,0" bordercolor="FF000000"/>
+									<Label align="center" text="同意闭  塞时间" font="2" multi="true" textcolor="FF000000" bordersize="0,0,1,0" bordercolor="FF000000" />
+									<Label align="center" text="邻站发出" font="2" multi="true" textcolor="FF000000" bordersize="0,0,1,0" bordercolor="FF000000" />
+									<Label align="center" text="本站到达" font="2" multi="true" textcolor="FF000000" bordersize="0,0,1,0" bordercolor="FF000000" />
+								</HorizontalLayout>
+								<HorizontalLayout>
+									<Label align="center" text="电话记  录号码" font="2" multi="true" textcolor="FF000000" bordersize="0,0,1,0" bordercolor="FF000000" />
+									<Label align="center" text="同意闭  塞时间" font="2" multi="true" textcolor="FF000000" bordersize="0,0,1,0" bordercolor="FF000000" />
+									<Label align="center" text="本站发出" font="2" multi="true" textcolor="FF000000" bordersize="0,0,1,0" bordercolor="FF000000" />
+									<Label align="center" text="邻站到达" font="2" multi="true" textcolor="FF000000" bordersize="0,0,1,0" bordercolor="FF000000" />
+								</HorizontalLayout>
+							</HorizontalLayout>
+						</VerticalLayout>
+						
+						<Label align="center" text="附注" font="2" multi="true" textcolor="FF000000" width="70"/>
+					</HorizontalLayout>
+				</VerticalLayout>
+					
+				<VerticalLayout>
+					<Label align="center" text="下行" textcolor="FF000000" font="0"  height="30" bordersize="0,0,0,1" bordercolor="FF000000"/>
+					
+					<HorizontalLayout height="0" bordersize="0,0,0,1" bordercolor="FF000000">
+						<Label align="center" text="车次" textcolor="FF000000" font="2" width="70" bordersize="0,0,1,0" bordercolor="FF000000"/>
+						
+						<VerticalLayout bordersize="0,0,1,0" bordercolor="FF000000">
+							<Label align="center" text="到达" textcolor="FF000000" font="2" height="30" bordersize="0,0,0,1" bordercolor="FF000000"/>
+							<HorizontalLayout >
+								<Label align="center" text="电话记  录号码" font="2" multi="true" textcolor="FF000000" bordersize="0,0,1,0" bordercolor="FF000000"/>
+								<Label align="center" text="同意闭  塞时间" font="2" multi="true" textcolor="FF000000" bordersize="0,0,1,0" bordercolor="FF000000"/>
+								<Label align="center" text="邻站发出" font="2" multi="true" textcolor="FF000000" bordersize="0,0,1,0" bordercolor="FF000000"/>
+								<Label align="center" text="本站到达" font="2" multi="true" textcolor="FF000000" bordersize="0,0,0,0" bordercolor="FF000000"/>
+							</HorizontalLayout>
+						</VerticalLayout>
+						
+						<VerticalLayout bordersize="0,0,1,0" bordercolor="FF000000">
+							<Label align="center" text="出发" textcolor="FF000000" font="2" height="30" bordersize="0,0,0,1" bordercolor="FF000000"/>							
+							<HorizontalLayout >
+								<Label align="center" text="电话记  录号码" font="2" multi="true" textcolor="FF000000" bordersize="0,0,1,0" bordercolor="FF000000"/>
+								<Label align="center" text="同意闭  塞时间" font="2" multi="true" textcolor="FF000000" bordersize="0,0,1,0" bordercolor="FF000000"/>
+								<Label align="center" text="本站发出" font="2" multi="true" textcolor="FF000000" bordersize="0,0,1,0" bordercolor="FF000000"/>
+								<Label align="center" text="邻站到达" font="2" multi="true" textcolor="FF000000" bordersize="0,0,1,0" bordercolor="FF000000"/>
+							</HorizontalLayout>
+						</VerticalLayout>
+						
+						<Label align="center" text="附注"  width="70" font="2" multi="true" textcolor="FF000000" />
+					</HorizontalLayout>
+				</VerticalLayout>
+			</HorizontalLayout>
+		
+		
+		
+			<List name="ui_list_book" minwidth="19" minheight="39"  vscrollbar="true" padding="2,0,2,2">
+				<ListHeader visible="false" >
+					<HorizontalLayout >
+						<ListHeaderItem width="70"   bordersize="0,0,1,1" bordercolor="FF000000"/>
+						
+						<HorizontalLayout >
+							<ListHeaderItem width="0"   bordersize="0,0,1,1" bordercolor="FF000000"/>
+							<ListHeaderItem width="0"   bordersize="0,0,1,1" bordercolor="FF000000"/>
+							<ListHeaderItem width="0"   bordersize="0,0,1,1" bordercolor="FF000000"/>
+							<ListHeaderItem width="0"   bordersize="0,0,1,1" bordercolor="FF000000"/>
+						</HorizontalLayout>
+						
+						<HorizontalLayout >
+							<ListHeaderItem width="0"   bordersize="0,0,1,1" bordercolor="FF000000"/>
+							<ListHeaderItem width="0"   bordersize="0,0,1,1" bordercolor="FF000000"/>
+							<ListHeaderItem width="0"   bordersize="0,0,1,1" bordercolor="FF000000"/>
+							<ListHeaderItem width="0"   bordersize="0,0,1,1" bordercolor="FF000000"/>
+						</HorizontalLayout>
+						
+						<ListHeaderItem width="70"   bordersize="0,0,1,1" bordercolor="FF000000"/>
+					</HorizontalLayout>
+					
+					<HorizontalLayout >
+						<ListHeaderItem width="70"   bordersize="0,0,1,1" bordercolor="FF000000"/>
+						
+						<HorizontalLayout >
+							<ListHeaderItem width="0"   bordersize="0,0,1,1" bordercolor="FF000000"/>
+							<ListHeaderItem width="0"   bordersize="0,0,1,1" bordercolor="FF000000"/>
+							<ListHeaderItem width="0"   bordersize="0,0,1,1" bordercolor="FF000000"/>
+							<ListHeaderItem width="0"   bordersize="0,0,1,1" bordercolor="FF000000"/>
+						</HorizontalLayout>
+						
+						<HorizontalLayout >
+							<ListHeaderItem width="0"   bordersize="0,0,1,1" bordercolor="FF000000"/>
+							<ListHeaderItem width="0"   bordersize="0,0,1,1" bordercolor="FF000000"/>
+							<ListHeaderItem width="0"   bordersize="0,0,1,1" bordercolor="FF000000"/>
+							<ListHeaderItem width="0"   bordersize="0,0,1,1" bordercolor="FF000000"/>
+						</HorizontalLayout>
+						
+						<ListHeaderItem width="70"   bordersize="0,0,0,1" bordercolor="FF000000"/>
+					</HorizontalLayout>
+				</ListHeader>
+			</List>
+	
+		</VerticalLayout>
+		
+		<Control height="20" />
+	</VerticalLayout>
+</Window>

@@ -1,0 +1,262 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="480,320" caption="0,0,0,28" sizebox="4,4,4,4" roundcorner="15,15" >  
+	
+
+	<Include source="platform\PlatformStyle.xml" />   
+    <Include source="xml\scrollbar.xml" />   
+
+    <VerticalLayout name="ui_frame" bkcolor="FFd6d6d6"  inset="2,0,2,2">    	
+	<!--VerticalLayout bkcolor="FFE8EBEC" name="ui_frame" bordersize="1,1,1,1" bordercolor="#ff7b7b7b"  inset="30,30,30,30"-->    		
+    	<Include source="platform\PlatTitle.xml" />        
+
+      
+    	<VerticalLayout bkcolor="FFF0F0F0" >    	
+	    	<TabLayout name="ui_tab" selectedid="0" >
+	    		<AddDepartment name="部门编辑" title="" bkcolor="0"  inset="30,0,30,0" size="300,120">    	
+					<HorizontalLayout  height="24" padding="0,15,0,0" >
+						<Label style="label_edit" text="部 门" align="center" width="60" />								
+						<Edit style="style_edit"  name="ui_edit_name" tipvalue="输入部门"    />		
+					</HorizontalLayout>
+				</AddDepartment>
+
+				<AddRole name="岗位编辑" bkcolor="0"  inset="30,0,30,0" size="420,200">    						
+
+					<HorizontalLayout  height="24" padding="0,15,20,0"     >
+						<Label style="label_edit" text="岗 位" align="center" width="120" />				
+						<Edit style="style_edit"  name="ui_edit_name" tipvalue=""    />												
+					</HorizontalLayout>			
+					<HorizontalLayout  height="24" padding="0,0,20,0"   >
+						<Label style="label_edit" text="部 门" align="center" width="120" />								
+						<Combo style="style_combo" name="ui_cb_department" />			
+					</HorizontalLayout>		
+
+
+				</AddRole>
+				<AddWorkstation name="工作站编辑" bkcolor="0"  inset="30,0,30,0" size="420,200">    	  					
+					<HorizontalLayout  height="24" padding="0,15,20,0"     >
+						<Label style="label_edit" text="名 称" align="center" width="120" />				
+						<Edit style="style_edit"  name="ui_edit_name" tipvalue=""    />						
+						<Combo style="style_combo" name="ui_cb_role"   visible="false" />			
+					</HorizontalLayout>			
+					<HorizontalLayout  height="24" padding="0,0,20,0"   >
+						<Label style="label_edit" text="终 端" align="center" width="120" />								
+						<Combo style="style_combo" name="ui_cb_worktype"   />			
+					</HorizontalLayout>			
+					<HorizontalLayout  name="hori_station" visible="false" height="24" padding="0,0,20,0"   >
+						<Label style="label_edit" text="车 站" align="center" width="120" />								
+						<Combo style="style_combo" name="ui_cb_station"   />			
+					</HorizontalLayout>		
+				</AddWorkstation>
+				<AddATS name="ATS编辑" bkcolor="0"  inset="30,0,30,0" size="420,200">    					
+					<HorizontalLayout  height="24" padding="0,15,20,0"   >
+						<Label style="label_edit" text="账 号" align="center" width="120" />				
+						<Edit style="style_edit"  name="ui_edit_user" tipvalue=""    />												
+					</HorizontalLayout>					
+					<HorizontalLayout  height="24" padding="0,0,20,0"   >
+						<Label style="label_edit" text="工作站" align="center" width="120" />								
+						<Combo style="style_combo" name="ui_cb_workstation"   />			
+					</HorizontalLayout>			
+				</AddATS>
+
+
+				<AddISCS name="ISCS编辑" bkcolor="0"  inset="30,0,30,0" size="420,200">    					
+					<HorizontalLayout  height="24" padding="0,15,20,0"   >
+						<Label style="label_edit" text="账 号" align="center" width="120" />				
+						<Edit style="style_edit"  name="ui_edit_user" tipvalue=""    />												
+					</HorizontalLayout>					
+					<HorizontalLayout  height="24" padding="0,0,20,0"   >
+						<Label style="label_edit" text="工站组" align="center" width="120" />								
+						<Edit style="style_edit"  name="ui_edit_usergroup" tipvalue=""    />			
+					</HorizontalLayout>				
+
+
+					<HorizontalLayout  height="24" padding="0,0,20,0"   >
+						<Label style="label_edit" text="工作站" align="center" width="120" />								
+						<Combo style="style_combo" name="ui_cb_workstation"   />			
+					</HorizontalLayout>		
+
+
+				</AddISCS>
+
+
+
+				<AddStudent name="学员编辑" bkcolor="0"  inset="100,0,100,30" size="480,360">    		
+					<HorizontalLayout  height="24" padding="0,15,0,0" >
+						<Label style="label_edit" text="账 号" align="center" width="60" />								
+						<Edit style="style_edit"  name="ui_edit_user" tipvalue="输入账号"    />		
+					</HorizontalLayout>
+
+					<HorizontalLayout  height="24" padding="0,10,0,0" >
+						<Label style="label_edit" text="工 号" align="center" width="60" />								
+						<Edit style="style_edit"  text="360202501001" name="ui_edit_post_number" tipvalue=""    />		
+					</HorizontalLayout>
+
+					<HorizontalLayout  height="24" padding="0,10,0,0" >
+						<Label style="label_edit" text="部 门" align="center" width="60" />								
+						<Combo style="style_combo" name="ui_cb_department"    />			
+					</HorizontalLayout>
+					
+					<HorizontalLayout  height="24" padding="0,10,0,0" >
+						<Label style="label_edit" text="岗 位" align="center" width="60" />								
+						<Combo style="style_combo" name="ui_cb_post"    />			
+					</HorizontalLayout>
+
+					<Control height="1" bkcolor="FFdbdbdb" padding="10,10,10,10" />			   
+					<HorizontalLayout  height="24" padding="0,0,0,0" >
+						<Label style="label_edit" text="姓 名" align="center" width="60" />								
+						<Edit style="style_edit"  name="ui_edit_name" tipvalue=""    />		
+					</HorizontalLayout>
+
+					<HorizontalLayout  height="24" padding="0,10,0,0" >
+						<Label style="label_edit" text="电 话" align="center" width="60" />								
+						<Edit style="style_edit"  name="ui_edit_telephone" tipvalue=""    />		
+					</HorizontalLayout>
+				</AddStudent>
+				<AddTeacher name="教员编辑" bkcolor="0"  inset="100,0,100,30" size="480,320">    		
+					<HorizontalLayout  height="24" padding="0,15,0,0" >
+						<Label style="label_edit" text="账 号" align="center" width="60" />								
+						<Edit style="style_edit"  name="ui_edit_user" tipvalue="输入姓名"    />		
+					</HorizontalLayout>				
+					<Control height="1" bkcolor="FFdbdbdb" padding="10,10,10,10" />		
+					<HorizontalLayout  height="24" padding="0,0,0,0" >
+						<Label style="label_edit" text="姓 名" align="center" width="60" />								
+						<Edit style="style_edit"  name="ui_edit_name" tipvalue=""    />		
+					</HorizontalLayout>
+					<HorizontalLayout  height="24" padding="0,10,0,0" >
+						<Label style="label_edit" text="电 话" align="center" width="60" />								
+						<Edit style="style_edit"  name="ui_edit_telephone" tipvalue=""    />		
+					</HorizontalLayout>
+				</AddTeacher>
+				<AddLesson name="课程编辑" bkcolor="0"  inset="20,0,20,30" size="480,320">    	
+					<HorizontalLayout  height="24" padding="0,20,0,0" >
+						<Label style="label_edit" text="名称  " align="right"  width="100" />								
+						<Edit style="style_edit"  name="ui_edit_name" tipvalue="输入姓名"    />		
+					</HorizontalLayout>
+					<HorizontalLayout  height="24" padding="0,10,0,0" >
+						<HorizontalLayout  >
+							<Label style="label_edit" text="类型  " align="right"  width="100" />								
+							<Combo style="style_combo" name="ui_cb_type"    />			
+						</HorizontalLayout>
+						<HorizontalLayout width="150" padding="10,0,0,0">
+					</HorizontalLayout>
+					</HorizontalLayout>	
+					<HorizontalLayout  height="24" padding="0,10,0,0" >
+						<HorizontalLayout  >
+							<Label style="label_edit" text="计划  " align="right"  width="100" />							
+							<Combo style="style_combo"  name="ui_cb_plan" tipvalue=""    />		
+						</HorizontalLayout>
+						<HorizontalLayout width="150" padding="10,0,0,0">
+							<Label style="label_edit" text="运行时间  " align="right"  width="80" />								
+							<DateTime style="style_datetime"  name="ui_dt_time"  dftype="time" tipvalue=""    />		
+						</HorizontalLayout>
+					</HorizontalLayout>	
+					<HorizontalLayout  height="160" padding="0,10,0,10" >
+						<Label style="label_edit" text="备注  " align="right" width="100" height="24" />								
+						<RichEdit name="ui_re_mark" textcolor="#FF000000"  bordercolor="0" bordersize="0,0" fontid="3" text="" inset="4,4,4,4" width="0" multiline="true" vscrollbar="true" autovscroll="true" enabled="true"  readonly="false" wantreturn="true" wantctrlreturn="true" menu="true"  normalimage="file='skin\control\edit_bkgnd.png' source='100,0,150,23' corner='2,2,2,2'" hotimage="file='skin\control\edit_bkgnd.png' source='0,0,50,23' corner='2,2,2,2'" focusedimage="file='skin\control\edit_bkgnd.png' source='50,0,100,23' corner='2,2,2,2'"  />		
+					</HorizontalLayout>
+				</AddLesson>
+
+
+
+				<SelCourseType name="课程类型" bkcolor="0"  inset="50,0,50,0" size="360,160">    	
+					
+					<HorizontalLayout  height="24" padding="0,30,0,10" >
+						<HorizontalLayout  >
+							<Label style="label_edit" text="类型" align="right"  width="50" textpadding="0,0,10,0" />								
+							<Combo style="style_combo" name="ui_cb_type"    />			
+						</HorizontalLayout>						
+					</HorizontalLayout>
+					
+				</SelCourseType>
+
+
+
+				<CJLC name="创建列车" bkcolor="0"  inset="30,0,30,0" size="420,200">    	
+
+
+
+					<HorizontalLayout  height="24" padding="0,20,0,0" >
+						<Label style="label_edit" text="轨道区段" align="right"  width="100" textpadding="0,0,10,0" />								
+						<Edit style="style_edit"  name="ui_edit_name" tipvalue=""    />		
+					</HorizontalLayout>						
+					
+
+					<HorizontalLayout  height="24" padding="0,20,0,0" >
+						<Label style="label_edit" text="运行方向" align="right"  width="100" textpadding="0,0,10,0" />				
+
+
+						<Option name="ui_op_dnway"  style="xp_style_radio"  height="16" width="60"   padding="0,4,0,4" text="上行" fontid="wryh_14"  group="h2radio" selected="true" />
+
+						<Option name="ui_op_upway"  style="xp_style_radio"  height="16" width="60"   padding="20,4,0,4" text="下行" fontid="wryh_14"  group="h2radio" />	
+					 	
+
+					</HorizontalLayout>								
+				</CJLC>
+
+
+				<SYDC name="手摇道岔" bkcolor="0"  inset="30,0,30,0" size="420,200">    	
+
+
+					<HorizontalLayout  height="24" padding="0,20,0,0" >
+						<Label style="label_edit" text="道岔名称" align="right"  width="100" textpadding="0,0,10,0" />								
+						<Edit style="style_edit"  name="ui_edit_name" tipvalue=""    />		
+					</HorizontalLayout>						
+					
+
+					<HorizontalLayout  height="24" padding="0,20,0,0" >
+						<Label style="label_edit" text="手摇位置" align="right"  width="100" textpadding="0,0,10,0" />			
+
+
+						<Option name="ui_op_normal"  style="style_radio_32"  height="16" width="60"   padding="0,4,0,4" text="定位" fontid="wryh_14"  group="h2radio" selected="true" />
+
+						<Option name="ui_op_reverse"  style="style_radio_32"  height="16" width="60"   padding="20,4,0,4" text="反位" fontid="wryh_14"  group="h2radio" />	
+					 	
+
+					</HorizontalLayout>								
+				</SYDC>
+
+				<JSMS name="驾驶模式" bkcolor="0"  inset="30,0,30,0" size="600,360">    	
+
+
+					<HorizontalLayout  height="24" padding="0,20,0,0" >
+						<Label style="label_edit" text="车组号" align="right"  width="100" textpadding="0,0,10,0" />								
+						<Edit style="style_edit"  name="ui_edit_name" tipvalue=""    />		
+					</HorizontalLayout>									
+
+					<HorizontalLayout>
+
+						<VerticalLayout> 		
+
+							
+
+							<CheckBox  name="ui_check_fam" style="style_check_green16" width="80" height="24"  textpadding="18,0,0,0" text="FAM开关" float="true" float8="3,0,10" bkc1olor="ff7b7b7b" />
+							
+							
+						</VerticalLayout> 
+						<Control width="1" bkcolor="ffd0d0d0"/>
+						<VerticalLayout  name="ui_modes" inset="20,0,0,0" childpadding="0,20"  > 		
+
+							<Option name="ui_op_1"  style="style_radio_32"  padding="0,10,0,0" height="16" width="120"  text="AM-CBTC" fontid="wryh_14"  group="h2radio" selected="true" />
+							<Option name="ui_op_2"  style="style_radio_32"  padding="0,10,0,0" height="16" width="120"  text="CM-CBTC" fontid="wryh_14"  group="h2radio" />
+							<Option name="ui_op_3"  style="style_radio_32"  padding="0,10,0,0" height="16" width="120"  text="AM-BM" fontid="wryh_14"  group="h2radio"  />
+							<Option name="ui_op_4"  style="style_radio_32"  padding="0,10,0,0" height="16" width="120"  text="CM-BM" fontid="wryh_14"  group="h2radio"  />
+							<Option name="ui_op_5"  style="style_radio_32"  padding="0,10,0,0" height="16" width="120"  text="RM" fontid="wryh_14"  group="h2radio"  />
+							<Option name="ui_op_6"  style="style_radio_32"  padding="0,10,0,0" height="16" width="120"  text="EUM" fontid="wryh_14"  group="h2radio"   />
+							<Option name="ui_op_7"  style="style_radio_32"  padding="0,10,0,0" height="16" width="120"  text="FRM" fontid="wryh_14"  group="h2radio"  visible="false" />
+							<Option name="ui_op_8"  style="style_radio_32"  padding="0,10,0,0" height="16" width="120"  text="CAM" fontid="wryh_14"  group="h2radio" visible="false" />
+						</VerticalLayout> 						
+					</HorizontalLayout>		
+				</JSMS>
+				
+
+			</TabLayout>
+
+
+			<HorizontalLayout height="36" > 			
+				<Button name="okbtn"  text="确定" style="btn_round_rect" width="60" font="5" float="true" float8="0,-40,0" height="24" />			
+				<Button name="closebtn"  text="取消" style="btn_round_rect" width="60" font="5" float="true" float8="0,40,0" height="24"/>		
+			</HorizontalLayout  >		
+	    	
+		</VerticalLayout >   
+	</VerticalLayout>
+</Window>

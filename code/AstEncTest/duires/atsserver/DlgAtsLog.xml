@@ -1,0 +1,238 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="1250,768" caption="0,0,0,40" sizebox="4,4,4,4"roundcorner="0,0" >   
+    <Font name="微软雅黑" size="13" />    
+    <Font name="微软雅黑" size="16" bold="true" />    
+    <Font name="宋体" size="12" bold="true" />
+    <Font name="宋体" size="13" bold="true" />    
+    <Font name="宋体" size="14" bold="true" /> 
+
+    <Font name="宋体" size="22" bold="true" /> 
+
+    <Font name="宋体" size="22"  /> 
+
+    <Font name="宋体" size="18"  /> 
+
+    <Font name="微软雅黑" size="20" bold="true" /> 
+
+    <Font name="微软雅黑" size="20"   /> 
+
+   <Font name="微软雅黑" size="48" bold="true" /> 
+
+
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\scrollbar.xml" />    
+	<Include source="xml\S1Control.xml" />   
+
+
+	<Style name="style_combo1" value="width=&quot;140&quot; height=&quot;0&quot; droptype=&quot;droplist&quot; textcolor=&quot;FF0000FF&quot; textpadding=&quot;4,1,1,1&quot; font=&quot;0
+	&quot; normalimage=&quot;file='atsserver\combo.png' source='0,0,100,22' corner='2,2,21,2'&quot; hotimage=&quot;file='atsserver\combo.png' source='0,22,100,44' corner='2,2,21,2'&quot; pushedimage=&quot;file='atsserver\combo.png' source='0,44,100,66' corner='2,2,21,2'
+	&quot;" />	
+	
+
+	<Style name="style_page_op" value="test=&quot;0	
+	&quot; align=&quot;left
+	&quot; valign=&quot;vcenter
+	&quot; height=&quot;16
+	&quot; fontid=&quot;宋体_12	
+	&quot; textpadding=&quot;20,0,0,0	
+	&quot; textcolor=&quot;FF000000		
+	&quot; selectedtextcolor=&quot;FFFFFFFF	
+	&quot; normalimage=&quot;file='skin\opt\opt.png' source='0,0,96,24' 
+	&quot; hotimage=&quot;file='skin\button\opt.png' source='0,0,96,24' 
+	&quot; pushedimage=&quot;file='skin\opt\opt.png' source='0,0,96,24' 
+	&quot; disabledimage=&quot;file='skin\opt\opt.png' source='0,0,96,24' 
+	&quot; selectedimage=&quot;file='skin\s1\op11_sel.png' corner='2,2,2,2' 
+	&quot; selectedhotimage=&quot;file='skin\s1\op11_sel.png' corner='2,2,2,2' 
+	&quot; selectedpushedimage=&quot;file='skin\s1\op11_sel.png' corner='2,2,2,2' 
+	&quot; disselectedimage=&quot;file='skin\opt\opt.png' source='0,24,96,48' 		
+	&quot;" />		
+
+
+
+	<Style name="style_button_key" value="textcolor=&quot;FF000000
+	&quot; hottextcolor=&quot;FFFFFFFF
+	&quot; pushedtextcolor=&quot;FFFFFFFF
+	&quot; width=&quot;32
+	&quot; height=&quot;32
+	&quot; font=&quot;0
+	&quot; normalimage=&quot;file='skin\button\btn.png' source='0,0,96,24' corner='3,3,3,3'
+	&quot; hotimage=&quot;file='skin\button\btn.png' source='0,24,96,48' corner='3,3,3,3'
+	&quot; pushedimage=&quot;file='skin\button\btn.png' source='0,48,96,72' corner='3,3,3,3'
+	&quot; disabledimage=&quot;file='skin\button\btn.png' source='0,72,96,96' corner='3,3,3,3'
+	&quot;" />		
+
+
+	<Style name="style_list_1" value="test=&quot;0
+	&quot; align=&quot;vcenter
+	&quot; valign=&quot;vcenter
+	&quot; textcolor=&quot;FFFFFFFF
+	&quot; fontid=&quot;wryh_16
+	&quot; header=&quot;show
+	&quot; vscrollbar=&quot;true
+	&quot; hscrollbar=&quot;true
+	&quot; bordersize=&quot;1
+	&quot; bordercolor=&quot;FF094163				
+	&quot; bkcolor=&quot;0
+	&quot; bkimage=&quot;file='skin\control\ToolBar_BBkgnd.png1' source='264,0,330,72' corner='4,4,4,4'
+	&quot; itemalign=&quot;center
+	&quot; itemvalign=&quot;vcenter	
+	&quot; itemtextstyle=&quot;center
+	&quot; itemtextcolor=&quot;FFFFFFFF
+	&quot; itempushedbkcolor=&quot;EE7B7B7B
+	&quot; itemselectedbkcolor=&quot;0				
+	&quot; itemhotbkcolor=&quot;EE7B7B7B	
+	&quot; itemhottextcolor=&quot;FFFFFFFF	
+	&quot; itemselectedtextcolor=&quot;FFFFFFFF			
+	&quot;" />		
+
+
+<Style name="style_list_header_1" value="test=&quot;0
+	&quot; height=&quot;24	
+	&quot; menu=&quot;false	
+	&quot; bkcolor=&quot;FF7B7B7B
+	&quot; bkcolor2=&quot;FF282923		
+	&quot;" />		
+
+	<Style name="style_list_header_2" value="test=&quot;0
+	&quot; height=&quot;24	
+	&quot; menu=&quot;false	
+	&quot; bkcolor=&quot;0
+	&quot; bkimage=&quot;file='skin\control\ToolBar_BBkgnd.png' source='264,0,330,72' corner='4,4,4,4'
+	&quot;" />		
+
+	<Style name="style_list_header_3" value="test=&quot;0
+	&quot; height=&quot;24	
+	&quot; menu=&quot;false	
+	&quot; bkcolor=&quot;0
+	&quot; bkimage=&quot;file='skin\control\ToolBar_BBkgnd.png1' source='264,0,330,72' corner='4,4,4,4'
+	&quot;" />		
+
+
+
+	<VerticalLayout name="ui_frame" bkcolor="#ff0051A2"  bkcolor3="#FFBCD5EC"   inset="2,2,2,2">	
+		<Include source="xml\FrameTitle.xml" />  
+		<VerticalLayout bkcolor="FFE6E6DC"  >			
+
+			<HorizontalLayout >		
+
+				<VerticalLayout  width="570" >		
+
+
+					<Label style="label_edit1" text="操作记录" fontid="wryh_20_1" align="center" valign="vcenter"  height="48" />	
+
+					<HorizontalLayout >
+
+						<VerticalLayout width="150" name="ui_vert_cmd">	
+
+				
+
+						</VerticalLayout>				
+
+						
+
+						<VerticalLayout >		
+
+
+							<RichEdit name="ui_re_log" textcolor="#FF000000"  inset="2,2,2,2" bkcolor="FFFFFFFF" bordersize="0,0" fontid="楷体_14" tipvalue="请输入内容"  textpadding="5,5,5,5" text=""  multiline="true" vscrollbar="true" fixedvscrollbar="true" vscrollbarstyle="VScrollBarS1" autovscroll="true" enabled="true"  readonly="false" wantreturn="true" wantctrlreturn="true" menu="true"  bkimage="file='skin\win\winbord.png' corner='2,2,2,2'"   />					
+				
+
+						</VerticalLayout>				
+
+					</HorizontalLayout >			
+
+				</VerticalLayout >			
+
+				<Control width="5" bkimage="skin\line\vl.png"  padding="2,0,2,0"/>
+				<VerticalLayout   >		
+					<Label style="label_edit1" text="等待操作" fontid="wryh_20_1" align="center" valign="vcenter"  height="48" />	
+
+
+
+					<HorizontalLayout >							
+						
+
+						<VerticalLayout  >		
+
+							
+							<List name="ui_list_add" style="style_list_313"  itemalign="center" bkcolor="FFFFFFFF" header="true" vscrollbar="true"
+							bordercolor="FF283C9D" itemfontid="wryh_16" itemselectedbkcolor="FFCD7F32" itemhotbkcolor="FF9B9B9B" bordercolor="00283C9D" >	
+								<ListHeader height="32" menu="true" bkcolor="FF487391" >					
+									<ListHeaderItem text="序号"  style="style_list_header1" width="36" />			
+
+									<ListHeaderItem text="格式"  style="style_list_header1" width="0"  />		
+
+
+									<ListHeaderItem text="状态"  style="style_list_header1" width="80" />		
+
+
+								</ListHeader>
+							</List>		
+
+							<Control height="2" bkimage="skin\line\vl2.png"  padding="2,2,2,2"/>
+
+
+
+							<HorizontalLayout height="120">
+
+								<RichEdit name="ui_re_add" textcolor="#FF000000"  inset="2,2,2,2" bkcolor="FFFFFFFF" bordersize="0,0" fontid="楷体_14" tipvalue="请输入内容"  textpadding="5,5,5,5" text=""  multiline="true" vscrollbar="true" fixedvscrollbar="true" vscrollbarstyle="VScrollBarS1" autovscroll="true" enabled="true"  readonly="false" wantreturn="true" wantctrlreturn="true" menu="true"  bkimage="file='skin\win\winbord.png' corner='2,2,2,2'"   />				
+							</HorizontalLayout >
+
+							<HorizontalLayout height="24" >	
+
+								<Control />
+								<Button name="ui_btn_add" text="增加" style="style_button_key"  width="80" height="24" padding="20,0,20,0"  />		
+								<Control width="20" />
+								<Button name="ui_btn_mdf" text="修改" style="style_button_key"  width="80" height="24" padding="20,0,20,0"  />		
+								<Control width="20" />
+								<Button name="ui_btn_del" text="移除" style="style_button_key"  width="80" height="24" padding="20,0,20,0"  />	
+
+								<Control width="20" />
+								<Button name="ui_btn_rst" text="重置" style="style_button_key"  width="80" height="24" padding="20,0,20,0"  />	
+
+								<Control width="20" />
+								<Button name="ui_btn_rstall" text="重置全部" style="style_button_key"  width="80" height="24" padding="20,0,20,0"  />	
+
+								<Control  />													
+					
+
+							</HorizontalLayout>				
+
+
+							<LabelMulti name="ui_label_des" padding="0,20,0,0" text="检测格式: A=B。A为字段，B为该字段的内容。如msgEnum=CMD_SYSTEM_KZQY。检测多个字段时，以英文逗号隔开，中间不能有空格！" fontid="wryh_12" align="left" valign="vcenter" textcolor="FF7B7B7B"  height="100" />	
+
+						</VerticalLayout>		
+
+					
+
+					</HorizontalLayout >		
+
+
+
+				</VerticalLayout >			
+
+
+
+
+
+
+
+
+
+
+			</HorizontalLayout >				
+
+
+			<HorizontalLayout height="32" >				
+
+
+				<Button name="closebtn" text="关 闭" style="style_button_key" float="true" float8="0,0,0" width="80" height="24" font="0" bordercolor="#ff969696" bordersize="1"  />			
+				
+			</HorizontalLayout>			
+
+		
+		</VerticalLayout>			
+
+
+	</VerticalLayout>	
+</Window>
+

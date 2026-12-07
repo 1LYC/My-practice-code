@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"  ?>
+<Window size="1440,900" caption="0,0,0,30" >
+	<Font name="微软雅黑" size="16" bold="true" />
+	<Font name="微软雅黑" size="24" bold="true" />
+	<Font name="新宋体" size="15"  />
+	<Font name="新宋体" size="12"  />
+	<Font name="新宋体" size="13" bold="true"/>    
+    <Font name="微软雅黑" size="14" bold="true" />  
+    <Font name="微软雅黑" size="16" bold="true" />    
+	
+	<Include source="xml\scrollbar1.xml" />    
+	<Include source="xml\ButtonStyle.xml" />
+	
+	<VerticalLayout name="ui_frame" bkcolor="FF283C9D" inset="1,1,1,1">
+		
+		<Include source="xml\FrameTitle.xml" />
+		<VerticalLayout inset="1,1,1,1" bkcolor="FFFFFFFF" >
+			<VerticalLayout bordersize="2" bordercolor="FF000000" padding="0,1,0,0">
+				<HorizontalLayout padding="2,0,2,0" height="0" bordersize="0,0,0,1" bordercolor="FF000000">
+					<Label align="center" valign="vcenter" width="0" text="日期" font="0" textcolor="FF000000" bordersize="0,0,1,0" bordercolor="FF000000"/>
+					<Label align="center" valign="vcenter" width="0" text="单位/部门" font="0" textcolor="FF000000" bordersize="0,0,1,0" bordercolor="FF000000"/>
+					<Label align="center" valign="vcenter" width="0" text="姓名" font="0" textcolor="FF000000" bordersize="0,0,1,0" bordercolor="FF000000"/>
+					<Label align="center" valign="vcenter" width="0" text="员工号" font="0" textcolor="FF000000" bordersize="0,0,1,0" bordercolor="FF000000"/>
+					<Label align="center" valign="vcenter" width="150" text="联系方式" font="0" textcolor="FF000000" bordersize="0,0,1,0" bordercolor="FF000000"/>
+					<Label align="center" valign="vcenter" width="200" text="物资名称" font="0" textcolor="FF000000" bordersize="0,0,1,0" bordercolor="FF000000"/>
+					<Label align="center" valign="vcenter" width="0" text="数量" multi="true" font="0" textcolor="FF000000" bordersize="0,0,1,0" bordercolor="FF000000"/>
+					<Label align="center" valign="vcenter" width="0" text="借用时间" multi="true" font="0" textcolor="FF000000" bordersize="0,0,1,0" bordercolor="FF000000"/>
+					<Label align="center" valign="vcenter" width="0" text="接触人签名" multi="true" font="0" textcolor="FF000000" bordersize="0,0,1,0" bordercolor="FF000000"/>
+					<Label align="center" valign="vcenter" width="0" text="归还时间" multi="true" font="0" textcolor="FF000000" bordersize="0,0,1,0" bordercolor="FF000000"/>
+					<Label align="center" valign="vcenter" width="0" text="接收人签名" multi="true" font="0" textcolor="FF000000" bordersize="0,0,1,0" bordercolor="FF000000"/>
+					<Label align="center" valign="vcenter" width="150" text="备注" multi="true" font="0" textcolor="FF000000" bordersize="0,0,0,0" bordercolor="FF000000"/>
+				</HorizontalLayout>
+
+				<List name="ui_list_book"  minwidth="15" minheight="52"  vscrollbar="true" padding="2,0,2,2">
+					<ListHeader visible="false" >
+						<ListHeaderItem width="0"   bordersize="1,0,1,1" bordercolor="FF000000"/>
+						<ListHeaderItem width="0" bordersize="0,0,1,0" bordercolor="FF000000"/>
+						<ListHeaderItem width="0" bordersize="0,0,1,0" bordercolor="FF000000"/>
+						<ListHeaderItem width="0" bordersize="0,0,1,0" bordercolor="FF000000"/>
+						<ListHeaderItem width="150"  bordersize="0,0,1,0" bordercolor="FF000000"/>
+						<ListHeaderItem width="200"  bordersize="0,0,1,0" bordercolor="FF000000"/>
+						<ListHeaderItem width="0"  bordersize="0,0,1,0" bordercolor="FF000000"/>
+						<ListHeaderItem width="0" bordersize="0,0,1,0" bordercolor="FF000000"/>						
+						<ListHeaderItem width="0" bordersize="0,0,1,0" bordercolor="FF000000"/>
+						<ListHeaderItem width="0"  bordersize="0,0,1,0" bordercolor="FF000000"/>
+						<ListHeaderItem width="0"  bordersize="0,0,1,0" bordercolor="FF000000"/>
+						<ListHeaderItem width="150"  bordersize="0,0,1,0" bordercolor="FF000000"/>
+					</ListHeader>
+				</List>
+			</VerticalLayout>
+		</VerticalLayout>
+		<HorizontalLayout height="35" bkcolor="FFFFFFFF">
+			<Control />
+			<Button name="ui_btn_ok"  text="提交" font="0" style="blue_round_button" width="100" />
+			<Control width="50"/>
+			<Button name="ui_btn_add"  text="新增" font="0" style="blue_round_button" width="100" />
+			<Control width="50"/>
+			<Button name="ui_btn_close"  text="取消" font="0" style="blue_round_button" width="100" />
+			<Control />
+		</HorizontalLayout>
+	</VerticalLayout>
+</Window>

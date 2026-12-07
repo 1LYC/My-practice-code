@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="1024,800" caption="0,0,0,40" sizebox="4,4,4,4"roundcorner="0,0" >   
+    <Font name="Î¢ÈíÑÅºÚ" size="13" />    
+    <Font name="Î¢ÈíÑÅºÚ" size="16" bold="true" />    
+    <Font name="ËÎÌå" size="12" bold="true" />
+    <Font name="ËÎÌå" size="13" bold="true" />    
+    <Font name="ËÎÌå" size="14" bold="true" /> 
+
+    <Font name="ËÎÌå" size="22" bold="true" /> 
+
+    <Font name="ËÎÌå" size="22"  /> 
+
+    <Font name="ËÎÌå" size="18"  /> 
+
+    <Font name="Î¢ÈíÑÅºÚ" size="20" bold="true" /> 
+
+    <Font name="Î¢ÈíÑÅºÚ" size="20"   /> 
+
+   <Font name="Î¢ÈíÑÅºÚ" size="48" bold="true" /> 
+
+
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\scrollbar.xml" />    
+	<Include source="xml\S1Control.xml" />   
+
+
+	<Style name="style_combo1" value="width=&quot;140&quot; height=&quot;0&quot; droptype=&quot;droplist&quot; textcolor=&quot;FF0000FF&quot; textpadding=&quot;4,1,1,1&quot; font=&quot;0
+	&quot; normalimage=&quot;file='atsserver\combo.png' source='0,0,100,22' corner='2,2,21,2'&quot; hotimage=&quot;file='atsserver\combo.png' source='0,22,100,44' corner='2,2,21,2'&quot; pushedimage=&quot;file='atsserver\combo.png' source='0,44,100,66' corner='2,2,21,2'
+	&quot;" />	
+	
+
+	<Style name="style_page_op" value="test=&quot;0	
+	&quot; align=&quot;left
+	&quot; valign=&quot;vcenter
+	&quot; height=&quot;16
+	&quot; fontid=&quot;ËÎÌå_12	
+	&quot; textpadding=&quot;20,0,0,0	
+	&quot; textcolor=&quot;FF000000		
+	&quot; selectedtextcolor=&quot;FFFFFFFF	
+	&quot; normalimage=&quot;file='skin\opt\opt.png' source='0,0,96,24' 
+	&quot; hotimage=&quot;file='skin\button\opt.png' source='0,0,96,24' 
+	&quot; pushedimage=&quot;file='skin\opt\opt.png' source='0,0,96,24' 
+	&quot; disabledimage=&quot;file='skin\opt\opt.png' source='0,0,96,24' 
+	&quot; selectedimage=&quot;file='skin\s1\op11_sel.png' corner='2,2,2,2' 
+	&quot; selectedhotimage=&quot;file='skin\s1\op11_sel.png' corner='2,2,2,2' 
+	&quot; selectedpushedimage=&quot;file='skin\s1\op11_sel.png' corner='2,2,2,2' 
+	&quot; disselectedimage=&quot;file='skin\opt\opt.png' source='0,24,96,48' 		
+	&quot;" />		
+
+
+
+
+
+
+	<VerticalLayout name="ui_frame" bkcolor="#ff0051A2"  bkcolor3="#FFBCD5EC"   inset="2,2,2,2">	
+		<Include source="xml\FrameTitle.xml" />  
+		<VerticalLayout bkcolor="FFE6E6DC"  >			
+
+			<HorizontalLayout >		
+
+				<VerticalLayout width="150" name="ui_vert_cmd">		
+
+				
+
+				</VerticalLayout>				
+
+				
+
+				<VerticalLayout width="520" >		
+
+
+					<RichEdit name="ui_re_stack" textcolor="#FF000000"  inset="2,2,2,2" bkcolor="FFFFFFFF" bordersize="0,0" fontid="¿¬Ìå_14" tipvalue="ÇëÊäÈëÄÚÈÝ"  textpadding="5,5,5,5" text=""  multiline="true" vscrollbar="true" fixedvscrollbar="true" vscrollbarstyle="VScrollBarS1" autovscroll="true" enabled="true"  readonly="false" wantreturn="true" wantctrlreturn="true" menu="true"  bkimage="file='skin\win\winbord.png' corner='2,2,2,2'"   />					
+				
+
+				</VerticalLayout>				
+
+
+
+			</HorizontalLayout >				
+
+
+			<HorizontalLayout height="32" >				
+
+
+				<Button name="closebtn" text="¹Ø ±Õ" style="button_normal" float="true" float8="0,0,0" width="80" height="24" font="0" bordercolor="#ff969696" bordersize="1"  />			
+				
+			</HorizontalLayout>			
+
+		
+		</VerticalLayout>			
+
+
+	</VerticalLayout>	
+</Window>
+

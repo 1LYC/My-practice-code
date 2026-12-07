@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="350,400" caption="0,0,0,28" roundcorner="0,0" >  
+
+
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\scrollbar.xml" />    
+	<Include source="xml\S1Control.xml" />   
+
+    <VerticalLayout bkcolor="FFf0f0f0" name="ui_frame">
+    	
+		<VerticalLayout height="28" bkcolor="FFFFFFFF" >
+	        <Label name="ui_title" text="查询站台状态" textpadding="10,0,0,0" textcolor="FF000000" align="left" valign="vcenter" fontid="Xioa_5"  />
+			<!-- <Button name="minbtn"  width="23" height="19" float="true" float8="5,50,0" normalimage="skin\title\btn_mini_normal.png" hotimage="skin\title\btn_mini_highlight.png" disabledimage="file='skin\title\btn_mini_normal.png'" /> -->
+			<Button name="maxbtn" width="23" height="19" enabled="true" float="true" float8="5,25,0" normalimage="skin\title\btn_max_normal.png" hotimage="skin\title\btn_max_highlight.png" />
+			<Button name="restorebtn" width="23" height="19" visible="false" float="true" float8="5,25,0" normalimage="skin\title\btn_restore_normal.png" hotimage="skin\title\btn_restore_highlight.png" />
+			<Button visible="true" name="closebtn" style="style_button_lyc_clsbtn " float="true" float8="5,5,0" text=""  width="18" height="18"/>
+		</VerticalLayout>
+
+		<Include source="occ\Xioa\OccUI_CmdHeadXioa.xml"  />  
+
+		<VerticalLayout height="30" > 
+			<HorizontalLayout inset="10,0,0,0">
+				<Label name="" text="站台状态" textpadding="3,0,0,0" textcolor="FF000000" align="left" valign="vcenter" fontid="Xioa_5"  />
+				<Option name="ui_op_up_dock"  style="xp_style_radio_Xioa" float="true" float8="5,40,0"  valign="vcenter" height="16" width="80"   text="上行方向" fontid="Xioa_5"  group="way" selected="true" />
+				<Option name="ui_op_dn_dock"  style="xp_style_radio_Xioa" float="true" float8="5,140,0" valign="vcenter" height="16" width="80" text="下行方向" fontid="Xioa_5"   group="way" />				
+			</HorizontalLayout>
+		</VerticalLayout  > 
+				
+		<VerticalLayout  >            
+            <VerticalLayout inset="10,0,10,10">   
+					<List name="ui_list_info" style="style_list_routeXioa" height="0" 
+						bkcolor="FFF0F0F0" inset="5,5,5,0" itemselectedtextcolor="FFFFFFFF" 
+						itemcheckimgsize="13,13" itemfontid="Xioa_5">
+					<ListHeader height="24" menu="true">
+						<ListHeaderItem text="项目" sepcolor="FFD4D4D4" sepwidth="1" width="120" />
+						<ListHeaderItem text="状态" sepcolor="FFD4D4D4" sepwidth="1" width="120" />                       
+					</ListHeader>
+				</List> 
+            </VerticalLayout> 
+    	</VerticalLayout>
+		
+	</VerticalLayout>
+		
+</Window>

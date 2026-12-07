@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window>
+	<PaneRadio name="ui_PaneRadio"  height="22" inset="0,3,0,3"  >
+
+		
+		<Option name="ui_radio_USid16"  text="USid16" style="style_page_op" padding="0,0,5,0"  selected="true" />		
+
+	
+		<Option name="ui_radio_UInt16"  text="UInt16" style="style_page_op" padding="0,0,5,0" />		
+
+
+		<Option name="ui_radio_Float"  text="Float" style="style_page_op" padding="0,0,5,0" />	
+
+
+		<Option name="ui_radio_String"  text="String" style="style_page_op" padding="0,0,5,0" />		
+
+
+		
+	</PaneRadio>		
+</Window >

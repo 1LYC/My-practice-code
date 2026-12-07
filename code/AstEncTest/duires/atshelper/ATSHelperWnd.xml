@@ -1,0 +1,131 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="1440,900" caption="0,0,0,30" sizebox="4,4,4,4" roundcorner="0,0" mininfo="1440,900"  > 
+  
+
+
+
+    <Include source="ATSHelper\ATSHelperStyle.xml" />   
+    <Include source="ATSHelper\scrollbar.xml" />   
+	<VerticalLayout name="ui_frame" bkcolor="FF687CCD"  inset="1,1,1,1">	
+
+
+		<VerticalLayout height="80" bkimage="res='atshelper\skin\01\head.png'"  name="ui_hori_test_menu" menu="true"> 
+
+			<HorizontalLayout>	  
+				<Include source="ATSHelper\FrameTitle.xml" height="48" fontid="wryh_28_1" />  
+
+				<Button name="ui_btn_alter" visible="false" float="true" float8="2,250,10"  style="style_button_send_text" width="80" height="28"  text="切换岗位"  />
+
+
+				<Label name="ui_label_account1" visible="false"  float="true" float8="1,120,-15"  height="28" width="80" text="TDDD" padding="0,0,0,0"  textcolor="#FF00F0FF" fontid="wryh_16" align="left" valign="vcenter"  bkcolor="0000FF00" />	
+
+			</HorizontalLayout>	  
+			<HorizontalLayout name="ui_menu_test" menu="true" bkcolor="00100000" menu="true" width="240" float="true" float8="1,0,0" > 
+			 	<Button name="ui_btn_head1"  padding="0,0,0,0" width="112" height="100" text=""   font="3" textcolor="#FF00FF00" bkimage="atshelper\skin\01\左上1.png"  normalimage="res='atshelper\skin\01\警察_大灰.png'  dest='0,0,80,100'" hotimage="res='atshelper\skin\01\警察_大.png'  dest='0,0,80,100'" pushedimage="res='atshelper\skin\01\警察_大.png'  dest='0,0,80,100'"  visible="false" />
+
+			 	<Button name="ui_btn_login"  padding="0,0,0,0" width="112" height="100" text=""   font="3" textcolor="#FF00FF00" normalimage="res='atshelper\skin\01\左上1.png'" hotimage="res='atshelper\skin\01\左上1.png' fade='180'" pushedimage="res='atshelper\skin\01\左上1.png' fade='200'" allwayforeimage="res='atshelper\skin\01\警察_大灰.png'  dest='0,0,80,100'" />
+
+
+			  	<Label name="ui_label_account" visible1="false1"  padding="-14,0,0,0" textpadding="0,0,0,10" width="136" height="51" text="" align="center" valign="vcenter" font="7" textcolor="#FFFFFFFF"  bkimage="res='atshelper\skin\01\左上2.png' fade='180'"  />
+
+
+			 	<Button name="ui_btn_login2"  visible="false" padding="0,10,0,0" width="32" height="32" text=""  font="7" textcolor="#FFFFFFFF"  normalimage="res='atshelper\skin\04\菜单.png' fade='180' " hotimage="res='atshelper\skin\04\菜单.png'" pushedimage="res='atshelper\skin\04\菜单.png'" />
+
+
+			 	<Control />
+				
+			</HorizontalLayout>	  
+
+			
+		</VerticalLayout>	  
+
+    	<VerticalLayout bkcolor="FF283C9D"  >		
+			
+			<VerticalLayout bkcolor="FFE9EBEE" >					
+
+				<HorizontalLayout >			
+
+
+					<VerticalLayout width="605" bkcolor="FF636DDE" >
+							
+						<TabLayout name="ui_tab_com" selectedid="0">
+							<VerticalLayout>
+								<Include source="ATSHelper\Wirecom.xml"  />  
+							</VerticalLayout>	
+							<VerticalLayout>
+								<Include source="ATSHelper\Intercom.xml"  />  
+							</VerticalLayout>	
+						</TabLayout>		
+					</VerticalLayout>		
+
+
+
+
+					<VerticalLayout >
+						<VerticalLayout height="32" bkcolor="FF9B9B9B">					
+							<Label align="center"  valign="vcenter" text="作业记录" textcolor="#FFFFFFFF" font="7" bkimage="file='atshelper\skin\bk\bk21.png' corner='0,0,24,24' " width="0"  />
+						</VerticalLayout>							
+
+
+						<HorizontalLayout>
+							<Include source="ATSHelper\ExamHis.xml" name="ui_his" />  
+
+							<List name="ui_list_role" visible="false" header= "hidden" width="200" itemtextstyle="cetner" itemtextcolor="FF000000" bkcolor="ffE5F7FC"  bordersize="1"  bordercolor="#ff969696"  vscrollbar="true" hscrollbar="true" >
+								
+							</List>														
+  			
+
+						</HorizontalLayout>	
+
+						<HorizontalLayout height="50" bkcolor="0xff0000" inset="0,1,0,1" >
+							<Option style="style_op_tool1" name="ui_op_word" text="标准用语" group="tools" />
+							<Option style="style_op_tool2" name="ui_op_hand" text="手指口呼" group="tools" />		
+							<Option style="style_op_tool3" name="ui_op_sure" text="人工确认" group="tools" />
+							<Option style="style_op_tool3" name="ui_op_ddml" text="调度命令" group="tools" />
+							<Option style="style_op_tool3" name="ui_op_kill" text="消除事件" group="tools" />
+						</HorizontalLayout>	
+
+
+
+
+						<VerticalLayout height="200" >
+							<VerticalLayout>
+								<RichEdit name="ui_re_text" enabled="true" readonly="false" textcolor="#FF000000" bkcolor="FFF0F0F0" bordercolor="0" bordersize="0,0" font="3" inset="4,4,4,4" multiline="true" vscrollbar="true" autovscroll="true" wantreturn="true" wantctrlreturn="true" menu="true"  normalimage="file='atshelper\skin\control\edit_bkgnd.png' source='100,0,150,23' corner='2,2,2,2'" hotimage="	file='atshelper\skin\control\edit_bkgnd.png' source='0,0,50,23' corner='2,2,2,2'" focusedimage="file='atshelper\skin\control\edit_bkgnd.png' source='50,0,100,23' corner='2,2,2,2'" />	
+								
+							</VerticalLayout>
+
+							<HorizontalLayout height="48">	
+								<Button name="ui_btn_send" style="style_button_send_text" width="100" height="32" float="true" float8="0,0,0" text="发送"  />
+								<Button name="ui_btn_clear_text" style="style_button_send_text"  height="24" text="清空" font="3" visible="false" />
+							</HorizontalLayout>	
+							
+						</VerticalLayout>		
+
+					</VerticalLayout>	
+					<VerticalLayout width="605">
+						<VerticalLayout height="32" bkcolor="ffF27867" >					
+							<Label align="center"  valign="vcenter" text="各调分机" textcolor="#FFFFFFFF" font="7" bkimage="file='atshelper\skin\bk\bk21.png' corner='0,0,24,24' " width="0"  />
+							
+						</VerticalLayout>				
+
+						<Include source="ATSHelper\Atscom.xml" />  			
+					</VerticalLayout>		
+				
+
+				</HorizontalLayout>			
+				
+			</VerticalLayout>
+		</VerticalLayout>
+
+		<HorizontalLayout height="28">
+			<Label name="ui_label_online" align="left"  valign="vcenter" textpadding="10,0,0,0" text="未连接" textcolor="#FF333333" fontid="wryh_14" width="100"  />
+							
+
+
+
+
+
+
+		</HorizontalLayout>
+	</VerticalLayout>
+</Window>

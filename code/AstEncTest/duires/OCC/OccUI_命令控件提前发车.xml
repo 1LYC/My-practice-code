@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window>
+	<OccUI_CMD_TQFC name="OccUI_CMD_TQFC" height="58" bkcolor="00222222" >
+		
+		 <HorizontalLayout  name="group_text" inset="10,21,10,21" bkcolor="00007F7F" bordersize="1,1,1,1" bordercolor="#00000000" height="60"  groupboxstyle="xp_style_groupbox" groupboxtext="范围"  >    
+			<HorizontalLayout>
+				<Option name="ui_op_set"  style="xp_style_radio"  height="16" width="120"  float="true" float8="1,0,0" text="本站台上行" fontid="wryh_14"  group="zdtg" selected="true" />
+			</HorizontalLayout>
+
+			<HorizontalLayout>
+				<Option name="ui_op_del"  style="xp_style_radio"  height="16" width="120"  float="true" float8="1,0,0" text="本站台下行" fontid="wryh_14"  group="zdtg" />				
+			</HorizontalLayout>		
+		</HorizontalLayout>		
+
+	</OccUI_CMD_TQFC>		
+</Window >

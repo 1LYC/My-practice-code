@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window>
+	<SelListItem width="200" height="40" hotimage="file='atshelper\skin\04\通讯设备01.png' corner='20,20,20,20'" selectedbkcolor="#FFafafaf">  
+		<HorizontalLayout >		
+			<Container width="40">
+				<Control name="ui_icon" visible="false" bkimage="file='atshelper\skin\icon\hand1.png' pos8='0,0,0,32,32' " />
+			</Container>	
+			<Label name="ui_num" align="left" valign="vcenter"  text="001" fontid="wryh_14" width="40" />
+	  		<MyLabel name="ui_text" align="left" valign="vcenter"  text="正文是否使用字体特效，" fontid1="wryh_14" />
+	  	</HorizontalLayout >		
+	</SelListItem>
+</Window>

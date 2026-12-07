@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="1920,1080" caption="0,0,0,28" sizebox="4,4,4,4" roundcorner="0,0" >  
+	
+
+	<Include source="platform\PlatformStyle.xml" />   
+    <Include source="xml\scrollbar.xml" />   
+    <VerticalLayout bkcolor="FFE8EBEC" name="ui_frame" bordersize="1,1,1,1" bordercolor="#ff7b7b7b" bkimage="file='skin\platform\bk3.png'" padding="0,2,0,0" >	   	
+		
+		<Include source="platform\PlatTitle.xml" />        
+      
+
+        <VerticalLayout bordersize="2,0,2,2" bordercolor="FFFFFFFF" inset="2,2,2,2" bkimage="file='skin\win\winbord.png' corner='2,2,2,2'"> 		
+
+        
+        	<HorizontalLayout height="80" bkcolor="FF123145" >
+        		<StationSelect name="ui_StationSelect" inset="60,0,60,0" btnhotbk="skin\btn\allbtn_over.png" />	
+        	</HorizontalLayout>		
+
+        	<HorizontalLayout >
+
+        		<InsetWnd name="ui_wnd_ats"  bkcolor="FF000000" />   
+        		 
+        	</HorizontalLayout>							
+
+			
+
+		  	<HorizontalLayout height="200" inset="0,0,0,0">		  		
+              
+		  		<Include source="platform\FaultSelect.xml" />  			
+		  		
+		  	</HorizontalLayout>
+    	
+    	</VerticalLayout>		
+
+	</VerticalLayout>
+</Window>

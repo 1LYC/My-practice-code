@@ -53,13 +53,13 @@
       <PrecompiledHeader>Use</PrecompiledHeader>
       <WarningLevel>Level3</WarningLevel>
       <Optimization>Disabled</Optimization>
-      <PreprocessorDefinitions>WIN32;_WINDOWS;_DEBUG;ATS_DLL;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
     </ClCompile>
     <Link>
       <SubSystem>Windows</SubSystem>
       <GenerateDebugInformation>true</GenerateDebugInformation>
-      <AdditionalDependencies>WSLogd.lib;hdbd.lib</AdditionalDependencies>
-      <AdditionalLibraryDirectories>../3rdpart/WSLog;../3rdpart/hdb;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>WSLogD.lib;hdbD.lib;Duilibd.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>$(SolutionDir)\lib\;..\3rdpart\WSLog;..\3rdpart\hdb;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
     </Link>
     <Midl>
       <MkTypLibCompatible>false</MkTypLibCompatible>
@@ -91,6 +91,8 @@ copy /Y "..\3rdpart\WSLog\WSLogd.dll" "$(TargetDir)"</Command>
       <GenerateDebugInformation>true</GenerateDebugInformation>
       <EnableCOMDATFolding>true</EnableCOMDATFolding>
       <OptimizeReferences>true</OptimizeReferences>
+      <AdditionalLibraryDirectories>$(SolutionDir)\lib\;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>WSLog.lib;hdb.lib;Duilib.lib;%(AdditionalDependencies)</AdditionalDependencies>
     </Link>
     <Midl>
       <MkTypLibCompatible>false</MkTypLibCompatible>
@@ -109,6 +111,7 @@ copy /Y "..\3rdpart\WSLog\WSLogd.dll" "$(TargetDir)"</Command>
     <None Include="res\ATSServer.rc2" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="..\utils\ats\ATSDLL.h" />
     <ClInclude Include="..\utils\ats\ATSFile.h" />
     <ClInclude Include="..\utils\common\Singleton.h" />
     <ClInclude Include="..\utils\common\WAfx.h" />
@@ -117,12 +120,10 @@ copy /Y "..\3rdpart\WSLog\WSLogd.dll" "$(TargetDir)"</Command>
     <ClInclude Include="..\utils\common\WSync.h" />
     <ClInclude Include="..\utils\common\WThread.h" />
     <ClInclude Include="ATSLogicService.h" />
-    <ClInclude Include="ATSServer.h" />
-    <ClInclude Include="ATSServerDlg.h" />
+    <ClInclude Include="ATSLogicWnd.h" />
     <ClInclude Include="LogMgr.h" />
     <ClInclude Include="Resource.h" />
     <ClInclude Include="stdafx.h" />
-    <ClInclude Include="targetver.h" />
     <ClInclude Include="ThreadMgr.h" />
   </ItemGroup>
   <ItemGroup>
@@ -130,9 +131,9 @@ copy /Y "..\3rdpart\WSLog\WSLogd.dll" "$(TargetDir)"</Command>
     <ClCompile Include="..\utils\common\WCharset.cpp" />
     <ClCompile Include="..\utils\common\WDBAide.cpp" />
     <ClCompile Include="..\utils\common\WSync.cpp" />
+    <ClCompile Include="ATSLogicApp.cpp" />
     <ClCompile Include="ATSLogicService.cpp" />
-    <ClCompile Include="ATSServer.cpp" />
-    <ClCompile Include="ATSServerDlg.cpp" />
+    <ClCompile Include="ATSLogicWnd.cpp" />
     <ClCompile Include="LogMgr.cpp" />
     <ClCompile Include="stdafx.cpp">
       <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Create</PrecompiledHeader>

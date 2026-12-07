@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window>
+	<FaultUnit height="26" bordersize="1,1,1,1" inset="1,1,1,1" bordercolor="FF9B9B9B" >			
+		<HorizontalLayout height="24">	
+
+			<Label style="label_edit" name="ui_label_num" text="1" width="48" />				
+			<Combo style="style_combo" name="ui_cb_sys" width="60" visible="false" />	
+			<Edit style="style_edit" name="ui_edit_sys" text="" width="60" enabled="false"  />			
+			<Edit style="style_edit"  name="ui_edit_devformat" width="0" enabled="false"  />	
+			<Combo style="style_combo" name="ui_cb_tri" width="120"  />	
+			<DateTime style="style_datetime"  name="ui_dt_tri"  dftype="time" tipvalue=""  fontid="wryh_16" width="84"  padding="5,0,0,0" />	
+
+			<Label style="label_edit" name="ui_label_time" text="" width="80" />				
+			
+			<Button name="ui_btn_addtrain"  bkimage="file='skin\platform\列车24.png' " tooltip="设置列车故障" textcolor="FF222222" height="24" width="24" padding="5,0,0,0" visible="false" />	
+			<Button name="ui_btn_addats"  bkimage="file='skin\platform\信号机24.png' " tooltip="设置信号故障" textcolor="FF222222" height="24" width="24" padding="5,0,0,0" />	
+			<Button name="ui_btn_addiscs"  bkimage="file='skin\platform\扶梯24.png' "  tooltip="设置电环故障" textcolor="FF222222" height="24" width="24" padding="5,0,0,0" />	
+			
+
+			<Button name="ui_btn_del"  bkimage="file='skin\platform\del24.png' "  tooltip="删除故障" textcolor="FF222222" height="24" width="24" padding="5,0,0,0" />	
+			
+			<Button name="ui_btn_info"  visible="false" bkimage="file='skin\platform\info24.png' "  tooltip="详细信息" textcolor="FF222222" height="24" width="24" padding="5,0,0,0" />
+
+		</HorizontalLayout>	
+	</FaultUnit>		
+</Window >

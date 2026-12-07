@@ -1,0 +1,49 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="1680,800" caption="0,0,0,48" roundcorner="0,0" bktrans="false">
+	
+
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\scrollbar.xml" />    
+	<Include source="xml\S1Control.xml" />   
+
+
+
+
+    <VerticalLayout bkcolor="ffF0F0F0" name="ui_frame" bordersize="1" bordercolor="ff000000" inset="1,1,1,1">
+    	
+		  
+	      <HorizontalLayout height="28" bkcolor="FFFFFFFF" >               
+	        <Label name="title" text="TCMS-RSALARM" textpadding="3,0,0,0" textcolor="FF000000" align="center" valign="vcenter" fontid="wryh_12" width="100" /> 	       	       
+	        <HorizontalLayout inset="0,4,5,0" > 
+	        	<Control />
+	        	<Button name="closebtn" width="23" height="19" normalimage="skin\title\btn_close_normal.png" hotimage="skin\title\btn_close_highlight.png" />
+	        </HorizontalLayout>     
+	     </HorizontalLayout>      
+
+     	<HorizontalLayout height="120">
+     		<Edit name="ui_edit_value" style="s1_style_edit_编辑框1"  height="22" width="100" float="true"  float8="1,0,0"  />
+			<Label text="车辆一级告警" textcolor="FFDC4900" align="center" valign="vcenter" fontid="wryh_24_1" width="300" height="32" bkcolor="FFFFFFFF" float="true"  float8="0,0,0" /> 	     
+				 
+		</HorizontalLayout>
+		<HorizontalLayout height="30" name="ui_bit" childpadding="3,0" inset="0,2,0,2">
+     		
+			
+		</HorizontalLayout>
+		
+
+		<HorizontalLayout bkcolor="FFF0F0F0" inset="0,32,0,0" > 		
+			<HorizontalLayout>
+				<OccUI_Table name="ui_tc" width="280" height="420" float="true" float8="4,0,0" />
+			</HorizontalLayout>
+			<Control width="50"/>
+			<VerticalLayout>
+				<OccUI_Table name="ui_mp"  width="400" height="180" />
+				<Control height="50"/>
+				<OccUI_Table name="ui_gz"  width="520" height="300" />			
+			</VerticalLayout>		
+		</HorizontalLayout>      			
+
+	</VerticalLayout>
+
+
+</Window>

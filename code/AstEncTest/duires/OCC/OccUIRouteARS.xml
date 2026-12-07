@@ -1,0 +1,70 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="320,320" caption="0,0,0,48" roundcorner="0,0" >  
+	
+
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\S1Control.xml" />   
+
+    <VerticalLayout bkcolor="FFF0F0F0" name="ui_frame" bordersize="1,1,1,1" bordercolor="#ff7b7b7b">
+    	
+		<Include source="occ\OccUIPopupTitle.xml" />      	
+        <Control height="4" bkcolor="FFBEC9CF"/>
+		<VerticalLayout inset="5,0,20,0"> 
+			<HorizontalLayout height="22" > 
+				<Label align="left" valign="vcenter" textpadding="2,0,0,0" text="集中站" textcolor="#FF222222" fontid="wryh_14" mouse="false"/>			
+				<Control width="5" />
+				<Label align="left" valign="vcenter" textpadding="2,0,0,0" text="始端信号机" textcolor="#FF222222" fontid="wryh_14" mouse="false"/>								
+
+			</HorizontalLayout>		
+
+			<HorizontalLayout height="22" > 
+				<Edit name="S1" text="唯亭站"  textcolor="#FF000000" fontid="wryh_14" enabled="false" bkimage="file='skin\win\winbord.png' corner='2,2,2,2'"/>			
+				<Control width="5" />
+				<Edit name="S2" text="X0305"  textcolor="#FF000000" fontid="wryh_14" enabled="false" bkimage="file='skin\win\winbord.png' corner='2,2,2,2'"/>								
+
+			</HorizontalLayout>		
+
+			<TabLayout name="ui_tab"> 		
+				<VerticalLayout name="设置自动进路" > 
+					<List name="ui_list_route" vscrollbar="true" padding="0,5,0,0" inset="5,5,5,5" itemcheckimgsize="13,13" itemtextpadding="5,0,0,0" hscrollbar="true" header="hidden" bkcolor="00FFFFFF" bordersize="0" bordercolor="FF828790"  itemtextstyle="center"  bkimage="file='skin\win\winbord.png' corner='2,2,2,2'" >
+						<ListHeader height="24" menu="true">
+							<ListHeaderItem text="选择" style="style_info_listheaditem" />
+							<ListHeaderItem text="进路名" style="style_info_listheaditem" />
+						</ListHeader>
+					</List>	
+
+					<VerticalLayout height="36" > 		
+
+						<CheckBox name="ui_check_all" height="18" width="60" float="true" float8="1,10,0" text="全选" textcolor="FF000000" fontid="wryh_14" textpadding="20,0,0,0"  align="left" valign="vcenter"  normalimage="file='skin\win\check13.png' pos8='1,0,0,13,13' source='0,0,13,13'" selectedimage="file='skin\win\check13.png' pos8='1,0,0,13,13' source='0,26,13,39'"  />
+
+					</VerticalLayout > 	
+				</VerticalLayout > 
+				<VerticalLayout name="查看进路状态" > 
+						<List name="ui_list_route2" vscrollbar="true" padding="0,5,0,0" inset="5,5,5,5" itemcheckimgsize="13,13" itemtextpadding="5,0,0,0" hscrollbar="true" header="hidden" bkcolor="00FFFFFF" bordersize="0" bordercolor="FF828790"  itemtextstyle="center"  bkimage="file='skin\win\winbord.png' corner='2,2,2,2'" >
+						<ListHeader height="24" menu="true">
+							<ListHeaderItem text="进路" style="style_info_listheaditem" />
+							<ListHeaderItem text="控制状态" style="style_info_listheaditem" />
+						</ListHeader>
+					</List>
+				</VerticalLayout > 	
+
+				<VerticalLayout inset="10,0,0,0" name="设置通过进路" > 
+					<Control height="15"/>
+
+					<Option name="ui_op_set" height="16" width="120" text="设置自动通过" textcolor="FF000000" fontid="wryh_14" textpadding="20,0,0,0"  align="left" valign="vcenter"  normalimage="file='skin\win\radio16.png' pos8='1,0,0,16,16' source='0,0,16,16'" selectedimage="file='skin\win\radio16.png' pos8='1,0,0,16,16' source='0,16,16,32'" group="zdtg" />
+					<Control height="15"/>
+
+					<Option name="ui_op_del" height="16" width="120" text="取消自动通过" textcolor="FF000000" fontid="wryh_14" textpadding="20,0,0,0"  align="left" valign="vcenter"  normalimage="file='skin\win\radio16.png' pos8='1,0,0,16,16' source='0,0,16,16'" selectedimage="file='skin\win\radio16.png' pos8='1,0,0,16,16' source='0,16,16,32'" group="zdtg"  />					
+					<Control height="15"/>	
+				</VerticalLayout > 	
+
+			</TabLayout > 	
+
+
+			<Include source="occ\OccUIPopupBottom.xml" />  
+
+		</VerticalLayout>			    	
+    	
+
+	</VerticalLayout>
+</Window>

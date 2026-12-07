@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="464,410" caption="0,0,0,48" roundcorner="0,0" >  
+	
+
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\S1Control.xml" />   
+    <Include source="xml\scrollbar.xml" />   
+    <VerticalLayout bkcolor="FFF0F0F0" name="ui_frame" bordersize="1,1,1,1" bordercolor="#ff7b7b7b">    	
+		<Include source="occ\OccUIPopupTitle.xml" />  
+    	<HorizontalLayout inset="20,10,5,0" >            
+
+             <List name="ui_list_area" inset="2,2,2,2" vscrollbar="true" itemcheckimgsize="14,14" itemtextpadding="5,0,0,0" hscrollbar="true" bkcolor="FFFFFFFF" bordersize="0" bordercolor="FF828790"  itembkcolor="FFFFFFFF" itemhotbkcolor="FFD9EBF9" itemlinecolor="ffd3d3d3" itemtextstyle="center" headerbkcolor="fff0f0f0" bkimage="file='skin\win\winbord.png' corner='2,2,2,2'" >
+                <ListHeader height="24" menu="true">
+                    <ListHeaderItem text="选择" sepcolor="FFD4D4D4" sepwidth="1"  style="xp_style_list_head" width="60"  />
+                    <ListHeaderItem text="车站名" sepcolor="FFD4D4D4" sepwidth="1"  style="xp_style_list_head" width="120" />     
+                    <ListHeaderItem text="当前状态" sepcolor="FFD4D4D4" sepwidth="1"  style="xp_style_list_head" width="0" />                       
+
+                </ListHeader>
+            </List> 
+            <VerticalLayout inset="10,0,0,0" width="150">
+                <Option name="ui_op_loc" style="xp_style_radion" text="请求站控" width="150" group="power" selected="true"/>
+                <Control height="10"/>
+                <Option name="ui_op_hmi" style="xp_style_radion" text="请求中控" width="150" group="power" />
+
+                <Control />
+
+                <CheckBox name="ui_check_sel" style="xp_style_check" text="全部选择" width="200"  height="14"/>      
+                <Control height="32"/>
+                <CheckBox name="ui_check_cfm" style="xp_style_check" text="全部确认" width="200"  height="14"/>      
+                <Control height="10"/>
+
+            </VerticalLayout>
+
+    	</HorizontalLayout>	
+         <HorizontalLayout  height="60" inset="0,18,0,18" >   
+                <Control />       
+                <Button name="okbtn" text="应用"  style="s1_style_btn_确认1" />
+                <Control />           
+                <Button name="closebtn" text="关闭" style="s1_style_btn_确认1" />
+                <Control />       
+        </HorizontalLayout  >       
+	</VerticalLayout>
+</Window>

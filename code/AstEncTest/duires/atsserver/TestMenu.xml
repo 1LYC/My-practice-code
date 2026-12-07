@@ -1,0 +1,158 @@
+﻿<?xml version="1.0" encoding="utf-8"  ?>
+<Window size="1440,900" caption="0,0,0,40" sizebox="4,4,4,4" roundcorner="0,0" alpha="255"  >
+    <Font name="新宋体" size="10" />    
+    <Font name="新宋体" size="11" />    
+    <Font name="新宋体" size="12" />  
+    <Font name="微软雅黑" size="16" bold="true" />    
+	<Font name="微软雅黑" size="24" bold="true" />  
+	<Font name="微软雅黑" size="28" bold="true" />  
+    <Font name="微软雅黑" size="16" bold="true" />    
+	<Font name="微软雅黑" size="36" bold="true" />     
+	<Font name="微软雅黑" size="12" bold="true" />     
+
+	<!--CheckBox-->
+	<Style name="style_check_start" value="align=&quot;left&quot; valign=&quot;vcenter&quot; textcolor=&quot;FF000000&quot; font=&quot;3
+	&quot; padding=&quot;0,0,0,0&quot; textpadding=&quot;0,0,0,0		
+	&quot; normalimage=&quot;file='skin\button\btn_round_green.png' source='0,0,115,36' corner='20,14,20,14'
+	&quot; hotimage=&quot;file='skin\button\btn_round_green.png' source='0,37,115,73' corner='20,14,20,14'
+	&quot; pushedimage=&quot;file='skin\button\btn_round_green.png' source='0,74,115,110' corner='20,14,20,14'
+	&quot; disabledimage=&quot;file='skin\icon\start_green.png' 
+	&quot; selectedimage=&quot;file='skin\button\btn_round_orange.png' source='0,0,115,36' corner='20,14,20,14'
+	&quot; selectedhotimage=&quot;file='skin\button\btn_round_orange.png' source='0,37,115,73' corner='20,14,20,14'
+	&quot; selectedpushedimage=&quot;file='skin\button\btn_round_orange.png' source='0,74,115,110' corner='20,14,20,14'
+	&quot; disselectedimage=&quot;file='skin\icon\stop_red.png' 	
+	&quot;" />		
+
+
+	<!--CheckBox-->
+	<Style name="style_check_record" value="align=&quot;left&quot; valign=&quot;vcenter&quot; textcolor=&quot;FF000000&quot; font=&quot;3
+	&quot; padding=&quot;0,0,0,0&quot; textpadding=&quot;20,0,0,0		
+	&quot; normalimage=&quot;file='skin\icon\start_green.png' 
+	&quot; hotimage=&quot;file='skin\icon\start_green.png' 
+	&quot; pushedimage=&quot;file='skin\icon\start_green.png' 
+	&quot; disabledimage=&quot;file='skin\icon\start_green.png' 
+	&quot; selectedimage=&quot;file='skin\icon\stop_red.png' 
+	&quot; selectedhotimage=&quot;file='skin\icon\stop_red.png' 
+	&quot; selectedpushedimage=&quot;file='skin\icon\stop_red.png' 
+	&quot; disselectedimage=&quot;file='skin\icon\stop_red.png' 	
+	&quot;" />		
+
+	
+	<Style name="style_option_group_station" value="test=&quot;0
+	&quot; height=&quot;28
+	&quot; align=&quot;center
+	&quot; valign=&quot;vcenter
+	&quot; font=&quot;3
+	&quot; textcolor=&quot;ff7e7e7e	
+	&quot; selectedtextcolor=&quot;FFFFFFFF	
+	&quot; group=&quot;station	
+	&quot; selectedimage=&quot;file='Skin\line\hl.png' pos8='7,0,10,120,5'	
+	&quot;" />		
+
+
+
+	<Style name="style_check_number" value="align=&quot;left&quot; valign=&quot;vcenter&quot; width=&quot;40&quot; height=&quot;24&quot; textcolor=&quot;FFffffff&quot; font=&quot;3
+	&quot; padding=&quot;0,0,0,0&quot; textpadding=&quot;20,0,0,0		
+	&quot; normalimage=&quot;file='skin\opt\check.png' source='0,0,16,16' dest='0,4,16,20'
+	&quot; hotimage=&quot;file='skin\opt\check.png' source='0,16,16,32' dest='0,4,16,20'
+	&quot; pushedimage=&quot;file='skin\opt\check.png' source='0,16,16,32' dest='0,4,16,20'
+	&quot; disabledimage=&quot;file='skin\opt\check.png' source='0,48,16,64' dest='0,4,16,20'
+	&quot; selectedimage=&quot;file='skin\opt\check.png' source='0,32,16,48' dest='0,4,16,20'
+	&quot; selectedhotimage=&quot;file='skin\opt\check.png' source='0,32,16,48' dest='0,4,16,20'
+	&quot; selectedpushedimage=&quot;file='skin\opt\check.png' source='0,32,16,48' dest='0,4,16,20'
+	&quot; disselectedimage=&quot;file='skin\opt\check.png' source='0,48,16,64' dest='0,4,16,20'		
+	&quot;" />		
+
+
+	<Style name="style_check_door" value="test=&quot;0
+	&quot; width=&quot;28
+	&quot; height=&quot;46
+	&quot; align=&quot;center
+	&quot; valign=&quot;vcenter
+	&quot; font=&quot;3
+	&quot; textcolor=&quot;FFFFFFFF			
+	&quot; textpadding=&quot;0,28,0,0			
+	&quot; bkimage=&quot;file='skin\ats\滑动门-关闭.png' pos8='3,0,0,28,28'
+	&quot; selectedforeimage=&quot;file='skin\icon\XZ.png' pos8='3,0,0,24,24'
+	&quot; selectedhotforeimage=&quot;file='skin\icon\XZ.png' pos8='3,0,0,24,24'
+	&quot; selectedpushedforeimage=&quot;file='skin\icon\XZ.png' pos8='3,0,0,24,24'
+	&quot;" />		
+
+
+	<Style name="style_check_door2" value="test=&quot;0
+	&quot; width=&quot;28
+	&quot; height=&quot;46
+	&quot; align=&quot;center
+	&quot; valign=&quot;vcenter
+	&quot; font=&quot;3
+	&quot; textcolor=&quot;FFFFFFFF			
+	&quot; textpadding=&quot;0,68,0,0		
+	&quot; bkimage=&quot;file='skin\ats\滑动门-关闭111.png' pos8='0,0,0,56,44'
+	&quot; selectedforeimage=&quot;file='skin\icon\XZ.png' pos8='3,0,0,24,24'
+	&quot; selectedhotforeimage=&quot;file='skin\icon\XZ.png' pos8='3,0,0,24,24'
+	&quot; selectedpushedforeimage=&quot;file='skin\icon\XZ.png' pos8='3,0,0,24,24'
+	&quot;" />		
+
+	<Style name="style_check_door_ems" value="test=&quot;0
+	&quot; width=&quot;28
+	&quot; height=&quot;46
+	&quot; align=&quot;center
+	&quot; valign=&quot;vcenter
+	&quot; font=&quot;3
+	&quot; textcolor=&quot;FFFFFFFF			
+	&quot; textpadding=&quot;0,28,0,0				
+	&quot; bkimage=&quot;file='skin\ats\应急门-关闭.png' pos8='3,0,0,28,28'
+	&quot; selectedforeimage=&quot;file='skin\icon\XZ.png' pos8='3,0,0,24,24'
+	&quot; selectedhotforeimage=&quot;file='skin\icon\XZ.png' pos8='3,0,0,24,24'
+	&quot; selectedpushedforeimage=&quot;file='skin\icon\XZ.png' pos8='3,0,0,24,24'
+	&quot;" />		
+
+
+	<Style name="style_check_door_ems2" value="test=&quot;0
+	&quot; width=&quot;28
+	&quot; height=&quot;46
+	&quot; align=&quot;center
+	&quot; valign=&quot;vcenter
+	&quot; font=&quot;3
+	&quot; textcolor=&quot;FFFFFFFF			
+	&quot; textpadding=&quot;0,68,0,0			
+	&quot; bkimage=&quot;file='skin\ats\应急门-关闭.png' pos8='0,0,0,56,44'
+	&quot; selectedforeimage=&quot;file='skin\icon\XZ.png' pos8='3,0,0,24,24'
+	&quot; selectedhotforeimage=&quot;file='skin\icon\XZ.png' pos8='3,0,0,24,24'
+	&quot; selectedpushedforeimage=&quot;file='skin\icon\XZ.png' pos8='3,0,0,24,24'
+	&quot;" />	
+
+
+	<Style name="button_state_nor" value="textcolor=&quot;FFfbfbfb&quot; textpadding=&quot;0,-3,0,0&quot; width=&quot;0&quot; height=&quot;36&quot; font=&quot;6	
+	&quot; normalimage=&quot;file='skin\button\btn_round_blue.png' source='0,0,115,36' corner='20,14,20,14'
+	&quot; hotimage=&quot;file='skin\button\btn_round_blue.png' source='0,37,115,73' corner='20,14,20,14'
+	&quot; pushedimage=&quot;file='skin\button\btn_round_blue.png' source='0,74,115,110' corner='20,14,20,14'
+	&quot; disabledimage=&quot;file='skin\button\btn_round_blue.png' source='0,111,115,147' corner='20,14,20,14'
+	&quot;" />		
+
+	<Style name="button_state_set" value="textcolor=&quot;FFfbfbfb&quot; textpadding=&quot;0,-3,0,0&quot; width=&quot;0&quot; height=&quot;36&quot; font=&quot;6	
+	&quot; normalimage=&quot;file='skin\button\btn_round_orange.png' source='0,0,115,36' corner='20,14,20,14'
+	&quot; hotimage=&quot;file='skin\button\btn_round_orange.png' source='0,37,115,73' corner='20,14,20,14'
+	&quot; pushedimage=&quot;file='skin\button\btn_round_orange.png' source='0,74,115,110' corner='20,14,20,14'
+	&quot; disabledimage=&quot;file='skin\button\btn_round_orange.png' source='0,111,115,147' corner='20,14,20,14'
+	&quot;" />		
+
+
+	<Style name="PsdItem_style" value="height=&quot;14&quot; align=&quot;center&quot; valign=&quot;vcenter
+	&quot; textcolor=&quot;#FFff00ff&quot; font=&quot;2
+	&quot;" />		
+
+	
+    	
+	<VerticalLayout name="ui_frame" bkcolor="FF687CCD"  inset="1,1,1,1">		
+    	<Include source="xml\FrameTitle.xml" />  
+    	<HorizontalLayout bkcolor="FF000000">    		    		
+    							
+
+			<VerticalLayout name="ui_vert_cmd" height="800">    				
+						
+			</VerticalLayout>	   		  
+    		
+    	</HorizontalLayout>
+	</VerticalLayout>
+</Window>

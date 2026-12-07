@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"  ?>
+<Window size="500,56" caption="0,0,0,0" sizebox="4,4,4,4" roundcorner="5,5" alpha="255"  >
+
+	
+  	<Include source="platform\PlatformStyle.xml" />   
+    <Include source="xml\scrollbar.xml" />   
+	<VerticalLayout name="ui_frame" bkcolor="FFFFFFFF"  borderround="5,5" inset="1,1,1,1" >	
+		
+		<HorizontalLayout bkcolor="FF487391" borderround="5,5">
+			 <Control />
+			 <Label name="ui_label_tip"  text="正在生成报表，请稍后" autow="true"  align="center" valign="vcenter" textcolor="FFFFFFFF" fontid="10"/>	
+			 <Label name="ui_label_dot"  text="" align="left" valign="vcenter" width="60" textcolor="FFFFFFFF" fontid="10"/>	
+			 <Control />
+		</HorizontalLayout>				
+		
+	</VerticalLayout>
+</Window>

@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="1248,400" caption="0,0,0,28" sizebox="4,4,4,4" roundcorner="0,0" alpha1="230" >  
+  
+
+  <Include source="SceneSet\Style.xml" />   
+  <Include source="SceneSet\scrollbar.xml" />      
+
+
+
+  <Style name="style_opt_type" value="test=&quot;0
+  &quot; height=&quot;24  
+  &quot; fontid=&quot;wryh_16
+  &quot; align=&quot;center
+  &quot; valign=&quot;vcenter  
+  &quot; textpadding=&quot;0,0,0,0 
+  &quot; textcolor=&quot;FF000000 
+  &quot; padding=&quot;5,0,5,0
+  &quot; selectedtextcolor=&quot;FFffffff
+  &quot; normalimage=&quot;file='SceneSet\ba.png' source='0,0,96,24' corner='2,2,2,' 
+  &quot; hotimage=&quot;file='SceneSet\bx.png' source='0,96,20,120' corner='2,2,2,' 
+  &quot; pushedimage=&quot;file='SceneSet\faulttype.png' source='30,0,60,30' corner='2,2,2,' 
+  &quot; disabledimage=&quot;file='SceneSet\复选24g11.png' pos8='1,0,0,24,24'  
+  &quot; selectedimage=&quot;file='SceneSet\ba.png' source='0,48,96,72' corner='2,2,2,' 
+  &quot; selectedhotimage=&quot;file='SceneSet\faulttype.png' source='60,0,90,30' corner='2,2,2,' 
+  &quot; selectedpushedimage=&quot;file='SceneSet\faulttype.png' source='60,0,90,,30' corner='2,2,2,' 
+  &quot; disselectedimage=&quot;file='SceneSet\ba.png' source='0,72,96,96' corner='2,2,2,' 
+  &quot;" />    
+
+
+
+  <VerticalLayout bkcolor="ff487391" inset="1,1,1,1" name="ui_frame" bordersize="1,1,1,1" bordercolor="#ff7487391" bkimage="file='SceneSet\bk3.png'" padding="0,0,0,0" >         
+    <Include source="xml\FrameTitle.xml" name="Title" />       
+
+    <VerticalLayout bkcolor="#0" inset="0,10,0,0"   >
+      <HorizontalLayout  bkcolor="0" >
+    
+
+         <VerticalLayout  width="280">          
+          <Label text="系统类型" align="left" valign="vcenter" fontid="wryh_16" height="24"  textpadding="20,0,0,0" />     
+          <VerticalLayout bkimage="file='SceneSet\white240_round_rect.png' corner='12,12,12,12' " inset="5,5,5,5"  padding="10,0,10,10" >            
+             <VerticalLayout name="ui_vert_script"  childpadding="10,0" vscrollbar="true" >
+
+            </VerticalLayout  >
+
+          </VerticalLayout  >    
+        </VerticalLayout  >          
+
+
+        <VerticalLayout  >          
+          <Label text="故障列表" align="left" valign="vcenter" fontid="wryh_16" height="24"  textpadding="20,0,0,0" />     
+          <VerticalLayout bkimage="file='SceneSet\white240_round_rect.png' corner='12,12,12,12' " inset="5,5,5,5"  padding="10,0,10,10" >            
+             <VerticalLayout name="ui_vert_type"  childpadding="10,0" vscrollbar="true" >
+
+            </VerticalLayout  >
+
+          </VerticalLayout  >    
+        </VerticalLayout  >               
+
+
+        <VerticalLayout  width="380" >          
+          <Label text="参数选项" align="left" valign="vcenter" fontid="wryh_16" height="24"  textpadding="20,0,0,0" />    
+          <VerticalLayout bkimage="file='SceneSet\white240_round_rect.png' corner='12,12,12,12' " inset="5,5,5,5"  padding="10,0,10,10" >
+            
+            <Label name="ui_label_type" align="center" valign="vcenter" fontid="wryh_18" height="48" textcolor="FF0000FF"   />     
+
+             <VerticalLayout name="ui_vert_attr" vscrollbar="true" inset="0,0,0,0" bkcolor="00FFFF00" inset="0,0,0,0"  >
+
+            </VerticalLayout  >
+
+          </VerticalLayout  >    
+        </VerticalLayout  >               
+
+
+       </HorizontalLayout>         
+
+
+        <VerticalLayout height="53" padding="20,0,20,0" >    
+
+          <HorizontalLayout height="0" >       
+            <Label style="label_edit" text="格式1：" autow="true" height="24"  />                    
+
+            <Edit style="style_edit"  name="ui_rich_readtext" readonly="true" width="0"  textpadding="5,5,5,5" fontid="楷体_14" multiline="true" />  
+
+          </HorizontalLayout  > 
+          <Control height="5" />
+          <HorizontalLayout height="24" >    
+            <Label style="label_edit" text="格式2：" autow="true" height="24"  />                  
+
+            <Edit style="style_edit"  name="ui_rich_codetext" readonly="true" width="0"  textpadding="5,5,5,5" fontid="楷体_14" multiline="true" />  
+
+          </HorizontalLayout  > 
+        </VerticalLayout  > 
+
+
+
+          <VerticalLayout height="48" >                           
+
+             <Button name="okbtn"  text="确定" style="btn_round_rect" height="24" width="80" fontid="wryh_14" float="true" float8="0,0,0" />      
+
+
+          
+        </VerticalLayout  >    
+     
+      </VerticalLayout>
+
+
+
+
+  </VerticalLayout>
+</Window>

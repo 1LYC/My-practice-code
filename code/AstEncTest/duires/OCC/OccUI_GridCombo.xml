@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window>
+
+	<OccUI_GridCombo name="GridColCombo" >	
+		<TabLayout name="ui_tab" selectedid="0">	
+			<HorizontalLayout>
+				<Button name="ui_btn" align="center" valign="vcenter" text="" fontid="宋体_14" textcolor="FF000000" />	
+			</HorizontalLayout>			
+			<HorizontalLayout>				
+				<Combo name="ui_combo" float="true" float8="0,0,0" width="0" height="24" itemfontid="宋体_14" inset="1,1,1,1" droptype="droplist" textpadding="4,1,1,1" tooltip="" normalimage="file='skin/Combo/Combo.png' source='0,0,100,22' corner='2,2,22,2'" hotimage="file='skin/Combo/Combo.png' source='0,22,100,44' corner='2,2,22,2'" pushedimage="file='skin/Combo/Combo.png' source='0,44,100,66' corner='2,2,22,2'" />
+			</HorizontalLayout>
+		</TabLayout>
+	</OccUI_GridCombo>		
+</Window >

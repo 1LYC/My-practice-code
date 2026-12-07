@@ -1,0 +1,55 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="380,280" caption="0,0,0,28" roundcorner="0,0" bktrans="false">
+	
+
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\scrollbar.xml" />    
+	<Include source="xml\S1Control.xml" />   
+
+    <VerticalLayout bkcolor="00F0F0F0" name="ui_frame" bordersize="1" bordercolor="ff000000" inset="1,1,1,1">
+    	
+		 <VerticalLayout height="28" bkcolor="FFFFFFFF" >               
+	        <Label name="title" text="打开会话" textpadding="3,0,0,0" textcolor="FF000000" align="left" valign="vcenter" fontid="宋体_12"  /> 
+	    </VerticalLayout>      
+		<VerticalLayout bkcolor="FFF0F0F0" > 
+
+
+		<HorizontalLayout inset="10,19,20,19" height="60"  groupboxstyle="xp_style_groupbox" groupboxtext="准备"  padding="10,15,10,0" groupboxfontid="宋体_12"  > 	
+
+			<Label text="操作设备" textpadding="0,0,10,0" textcolor="FF000001" align="right" valign="vcenter" fontid="宋体_12"  width="90" textpadding="0,0,20,0" />        
+
+	        <Edit name="ui_edit_prepare" style="s1_style_edit_编辑框1" text="全限临时限速:32"  width="0" readonly="true" height="22" fontid="宋体_12" bkcolor="FFF0F0F0"  />		
+
+		</HorizontalLayout > 		
+
+
+
+			  
+			<VerticalLayout inset="20,30,20,20"  groupboxstyle="xp_style_groupbox" groupboxtext="状态"  padding="10,0,10,0" groupboxfontid="宋体_12"  > 		
+				 
+				   <RichEdit name="ui_rich_text" textcolor="#FF000000"  inset="2,2,2,2" bkcolor="FFFFFFFF" bordersize="0,0" fontid="宋体_12"  textpadding="0,0,0,0" text=""  multiline="true" vscrollbar="false" fixedvscrollbar="false" vscrollbarstyle="VScrollBarS1" autovscroll="false"  readonly="true" wantreturn="true" wantctrlreturn="true" menu="true"  bkimage="file='skin\win\winbord.png' corner='2,2,2,2'"  />		
+
+			</VerticalLayout > 	
+				
+
+			<HorizontalLayout  height="42" inset="10,9,5,9" >   
+
+				<HorizontalLayout >  
+		           	<HorizontalLayout >  
+		           		<Label name="ui_label_timer" text="倒计时" textpadding="0,0,10,0" textcolor="FF000001" align="left" valign="vcenter" fontid="宋体_14"  width="56" visible="false" />        
+		           		<Edit name="ui_edit_timer" style="s1_style_edit_编辑框1" text="17"  width="42" enabled="true" visible="false"/>					
+		           	</HorizontalLayout  >      	
+		            <Button name="okbtn" text="确认"  style="s1_style_btn_确认2" width="64" />
+		            <Control width="24"/>
+		        </HorizontalLayout  >
+	            <Button name="closebtn" text="取消" style="s1_style_btn_确认2" width="64" />	                
+	    	</HorizontalLayout  >         
+		</VerticalLayout>  	  	
+
+		
+
+	</VerticalLayout>
+
+
+
+</Window>

@@ -1,0 +1,61 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="284,256" caption="0,0,0,48" roundcorner="0,0" >  
+	
+
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\S1Control.xml" />   
+
+    <VerticalLayout bkcolor="FFF0F0F0" name="ui_frame" bordersize="1,1,1,1" bordercolor="#ff7b7b7b">
+    	
+		<Include source="occ\OccUI_CmdTitle.xml" />               
+		<VerticalLayout inset="15,0,15,0"> 
+
+			<HorizontalLayout   >  
+				<VerticalLayout > 
+					<Label align="left" valign="vcenter" textpadding="0,0,0,0" text="车组号" textcolor="#FF222222" fontid="wryh_14" mouse="false"/>		
+					<Edit name="ui_edit_pvid" text="8010"  style="s1_style_edit_编辑框1" enabled="false" height="26" />			
+				</VerticalLayout > 
+		
+				<VerticalLayout > 
+					<Label align="left" valign="vcenter" textpadding="0,0,0,0" text="服务号" textcolor="#FF222222" fontid="wryh_14" mouse="false"/>		
+					<Edit name="ui_edit_tid" text="8010"  style="s1_style_edit_编辑框1" enabled="false"  height="26" />			
+				</VerticalLayout > 
+			</HorizontalLayout >  	
+
+
+			<HorizontalLayout  >  
+				<VerticalLayout > 
+					<Label align="left" valign="vcenter" textpadding="0,0,0,0" text="目的地号" textcolor="#FF222222" fontid="wryh_14" mouse="false"/>		
+					<Edit name="ui_edit_dcid" text="8010"  style="s1_style_edit_编辑框1" />			
+				</VerticalLayout > 
+		
+				<VerticalLayout > 
+					<Label align="left" valign="vcenter" textpadding="0,0,0,0" text="序列号" textcolor="#FF222222" fontid="wryh_14" mouse="false"/>		
+					<Edit name="ui_edit_number" text="8010"  style="s1_style_edit_编辑框1" height="26" />			
+				</VerticalLayout > 
+			</HorizontalLayout >  		
+
+
+			<HorizontalLayout  >  
+				<VerticalLayout > 
+					<Label align="left" valign="vcenter" textpadding="0,0,0,0" text="洗车类型" textcolor="#FF222222" fontid="wryh_14" mouse="false"/>		
+					<Combo name="ui_cb_type" style="xp_style_combo" text="D0104"  enabled="true"  itemfontid="楷体_16" bkcolor="FFFFFFFF"/>  			
+				</VerticalLayout > 
+		
+				<VerticalLayout width="100"  > 
+						
+					<Control />
+
+					<CheckBox  name="ui_check_fxyx" text="反向运行" style="xp_style_check" padding="10,0,0,0" />
+					
+				</VerticalLayout > 
+			</HorizontalLayout >  		
+
+
+		</VerticalLayout>			    	
+    	
+
+		<Include source="occ\OccUI_CmdBottom.xml" height="42" />     
+
+	</VerticalLayout>
+</Window>

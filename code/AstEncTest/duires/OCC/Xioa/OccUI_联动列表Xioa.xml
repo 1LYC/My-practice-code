@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="400,320" caption="0,0,0,28" roundcorner="0,0" >  
+
+
+   	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\scrollbar1.xml" />    
+	<Include source="xml\S1Control.xml" />   
+
+	
+    <VerticalLayout name="ui_frame" bkcolor="FF7b7b7b" inset="1,1,1,1" >	
+
+    	<HorizontalLayout height="28" bkcolor="FFF0F0F0" >               
+	        <Label name="title" text="联动列表" textpadding="3,0,0,0" textcolor="FF000000" autow="true" align="left" valign="vcenter" fontid="wryh_12"  /> 
+	        <Label name="count" text="(0)" textpadding="3,0,0,0" textcolor="FF000000" align="left" valign="vcenter" fontid="wryh_12"  /> 
+
+	        <Control />
+	        <Label name="netcount" text="(0)" textpadding="0,0,5,0" textcolor="FF000000" align="right" valign="vcenter" fontid="wryh_12"  width="120" /> 
+
+	    </HorizontalLayout>      					
+		<HorizontalLayout  >
+			<List name="ui_list" menu="true" vscrollbar="true" padding="0,0,0,0" inset="1,1,1,1" itemcheckimgsize="14,14" itemfont="4" itemalign="center" itemselectedtextcolor="FF00FF00" itemhottextcolor="FF00FF00" itemtextpadding="5,0,0,0" hscrollbar="true" itemselectedbkcolor="FF787878" itemhotbkcolor="FF3E3E3E" bkcolor="FF000000" bordersize="1" bordercolor="FF000000"  itembkcolor="FF000000" itemtextcolor="FF00ff00" itemlinecolor="FF000000" itemtextstyle="center" >
+				<ListHeader height="24" >
+					<ListHeaderItem text="序号"   sepcolor="FF000000" sepwidth="0" width="32" normalcolor="FF000000" hotcolor="FF000000" pushedcolor="FF000000" focusedcolor="FF000000" textcolor="FFffffff" />		
+					<ListHeaderItem text="车组号" sepcolor="FF000000" sepwidth="0" width="48" normalcolor="FF000000" hotcolor="FF000000" pushedcolor="FF000000" focusedcolor="FF000000" textcolor="FFffffff" />					
+					<ListHeaderItem text="序列号" sepcolor="FF000000" sepwidth="0" width="100" normalcolor="FF000000" hotcolor="FF000000" pushedcolor="FF000000" focusedcolor="FF000000" textcolor="FFffffff" />			
+					<ListHeaderItem text="方向"   sepcolor="FF000000" sepwidth="0" width="32" normalcolor="FF000000" hotcolor="FF000000" pushedcolor="FF000000" focusedcolor="FF000000" textcolor="FFffffff" />							
+					<ListHeaderItem text="区域"   sepcolor="FF000000" sepwidth="0" width="0"  normalcolor="FF000000" hotcolor="FF000000" pushedcolor="FF000000" focusedcolor="FF000000" textcolor="FFffffff" />		
+					<ListHeaderItem text="绑定"  sepcolor="FF000000" sepwidth="0"  width="60"  normalcolor="FF000000" hotcolor="FF000000" pushedcolor="FF000000" focusedcolor="FF000000" textcolor="FFffffff" />		
+					
+					<!-- lyc:雄安新增 -->
+					<ListHeaderItem text="显示"  sepcolor="FF000000" sepwidth="0"  width="60"  normalcolor="FF000000" hotcolor="FF000000" pushedcolor="FF000000" focusedcolor="FF000000" textcolor="FFffffff" />		
+				</ListHeader>
+			</List>	
+		</HorizontalLayout>		
+		<HorizontalLayout height="18" inset="10,0,0,0" visible="false" >
+			<Button name="ui_btn_test" width="20"/>									
+		</HorizontalLayout >	
+	</VerticalLayout>
+</Window>

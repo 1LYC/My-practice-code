@@ -1,0 +1,99 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="460,920" caption="0,0,0,24" bktrans="true">
+    
+    <Include source="xml\SuFontStyle.xml" />   
+    <Include source="xml\scrollbar1.xml" />    
+    <Include source="xml\SuControlStyle.xml" />    
+
+    <VerticalLayout name="ui_frame" bkcolor="00D1C9CC" >    
+
+
+        <!-- InsetWnd  name="ui_inset_top" height="400" bkcolor="FFF0F0F0"/-->  
+
+        <VerticalLayout bkcolor="FFD1C9CC"   >  
+
+            <HorizontalLayout height="28" bkcolor="FFF0F0F0"  inset="10,0,0,0" >             
+                <Label name="ui_title" text="安全标示界面" textcolor="FF222222" fontid="wryh_12" align="left" valign="vcenter"  />
+            </HorizontalLayout>            
+
+            <VerticalLayout name="ui_body" inset="10,10,10,10" >      
+
+                <List name="ui_list" inset="1,1,1,1" vscrollbar="true" itemcheckimgsize="14,14" itemtextcolor="FF000001" itemtextpadding="0,0,0,0" hscrollbar="true" bkcolor="FFF0F0F0" bordersize="1" bordercolor="ffB0B0B0"  itembkcolor="00FFFFFF" itempushedbkcolor="00D9EBF9" itemhotbkcolor="00D9EBF9" itemselectedbkcolor="00D9EBF9"  itemlinecolor="ffB0B0B0" itemtextstyle="center" itemfontid="楷体_14" >
+                    <ListHeader height="24" menu="true">
+                       
+                        <ListHeaderItem text="周期号" sepcolor="ffB0B0B0" sepwidth="1" width="40" style="style_info_listheaditem" fontid="楷体_14" />
+                        <ListHeaderItem text="变化时间" sepcolor="ffB0B0B0" sepwidth="1" width="0" style="style_info_listheaditem" fontid="楷体_14" />
+                        <ListHeaderItem text="变化描述" sepcolor="ffB0B0B0" sepwidth="1" width="0" style="style_info_listheaditem" fontid="楷体_14" />       
+                    </ListHeader>
+                </List>      
+
+              
+
+
+                 <HorizontalLayout height="60" >    
+
+
+                    <Control  float="true" float8="0,0,0"  bordersize="1,1,1,1" bordercolor="FFC0C0C0" height="40" padding="10,0,10,0" />    
+
+
+                    <Label float="true" float8="2,5,0" text="查询安全表示：" textcolor="FF000001" bkcolor="FFD1C9CC" fontid="楷体_14" align="center" valign="vcenter" width="100" height="20"  />
+                    <HorizontalLayout float="true" float8="0,0,0" height="22"  >    
+
+                        <Control width="5" />
+                        <Combo name="ui_combo_a"  width="0" style="style_combo_right_state" height="22" />         
+                        <Control width="5" />
+                        <Edit name="ui_edit_b"    width="100"  height="22" bkcolor="ffffffff" bordersize="1" bordercolor="ffB0B0B0"  />   
+                        <Control width="5" />
+                        <Button name="ui_btn_query" text="查询" style="style_btn_safe"  textcolor="FF222222" fontid="xtcd" width="80" heght="22"  />
+                        <Control width="5" />
+                        <Button name="ui_btn_clear" text="清除" style="style_btn_safe"  textcolor="FF222222" fontid="xtcd" width="80" heght="22"  />
+
+                        <Control width="5" />
+                    </HorizontalLayout>     
+
+                   
+
+                </HorizontalLayout>      
+
+
+                <HorizontalLayout height="60" >    
+
+                    <List name="ui_list1" inset="1,1,1,1" header="hidden" vscrollbar="true" itemcheckimgsize="14,14" itemtextpadding="0,0,0,0" hscrollbar="true" bkcolor="FFF0F0F0" bordersize="1" bordercolor="FF828790"  itembkcolor="FFFFFFFF" itemhotbkcolor="FFD9EBF9" itemlinecolor="ffE5E5E5" itemtextstyle="center" >
+                   
+                    </List>      
+                </HorizontalLayout>     
+
+              
+
+
+            </VerticalLayout>       
+
+            
+           
+                
+        </VerticalLayout>
+        <Control height="10"  />  
+
+        <VerticalLayout bkcolor="FFD1C9CC"   inset="10,10,10,10" >    
+
+             <List name="ui_list2" inset="1,1,1,1" vscrollbar="true" itemcheckimgsize="14,14" itemtextpadding="0,0,0,0" hscrollbar="true" bkcolor="FFF0F0F0" bordersize="1" bordercolor="FF828790"  itembkcolor="FFFFFFFF" itemhotbkcolor="FFD9EBF9" itemlinecolor="ffE5E5E5" itemtextstyle="center" itemfontid="宋体_14" itemtextcolor="FF000001">
+                    <ListHeader height="24" menu="true">
+                       
+                        <ListHeaderItem text="周期号" sepcolor="ffE5E5E5" sepwidth="1" width="40" style="style_info_listheaditem" fontid="宋体_14" />   
+                        <ListHeaderItem text="变化时间" sepcolor="ffE5E5E5" sepwidth="1" width="0" style="style_info_listheaditem" fontid="宋体_14" />   
+                        <ListHeaderItem text="变化描述" sepcolor="ffE5E5E5" sepwidth="1" width="0" style="style_info_listheaditem" fontid="宋体_14" />          
+                    </ListHeader>
+                </List>      
+
+            <Control height="10" />    
+            <HorizontalLayout height="60" >    
+
+                <List name="ui_list3" inset="1,1,1,1" header="hidden" vscrollbar="true" itemcheckimgsize="14,14" itemtextpadding="0,0,0,0" hscrollbar="true" bkcolor="FFF0F0F0" bordersize="1" bordercolor="FF828790"  itembkcolor="FFFFFFFF" itemhotbkcolor="FFD9EBF9" itemlinecolor="ffE5E5E5" itemtextstyle="center" >
+               
+                </List>      
+            </HorizontalLayout>         
+
+
+        </VerticalLayout>
+    </VerticalLayout>
+</Window>

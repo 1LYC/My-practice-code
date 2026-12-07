@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window>
+
+
+	<GridColEdit name="GridColEdit" >	
+		<TabLayout name="GridColEdit_tab" selectedid="0">	
+			<HorizontalLayout>
+				<Button name="GridColEdit_btn_text" align="center" valign="vcenter" text="" font="6"  textcolor="FFFFFFFF" />	
+			</HorizontalLayout>			
+			<HorizontalLayout>
+				<Edit name="GridColEdit_edit_text" style="style_edit" font="6"  padding="2,2,2,2"   />  
+			</HorizontalLayout>
+		</TabLayout>
+	</GridColEdit>		
+</Window >

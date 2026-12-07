@@ -1,0 +1,337 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<HelperStyle>	
+    <Font name="宋体" size="12" bold="false" />
+    <Font name="宋体" size="13" bold="false" />    
+    <Font name="宋体" size="14" bold="true" />  
+	<Font name="宋体" size="15" bold="true" />  
+	<Font name="宋体" size="16" bold="true" />  
+	<Font name="宋体" size="14"  />  
+	<Font name="宋体" size="15"  />  
+	<Font name="宋体" size="22" bold="true" />  
+	<Font name="微软雅黑" size="13" />    
+	<Font name="微软雅黑" size="16" />    
+    <Font name="微软雅黑" size="16" bold="true" />    	
+
+
+
+	<!--CheckBox-->
+	<Style name="style_check_ats_phone" value="align=&quot;center&quot; valign=&quot;vcenter&quot; textcolor=&quot;FFFFFFFF&quot; font=&quot;5
+	&quot; padding=&quot;0,0,0,0&quot; textpadding=&quot;0,0,0,0&quot; borderround=&quot;5,5&quot; width=&quot;70					
+	&quot; bkcolor=&quot;FF676688
+	&quot; selectedbkcolor=&quot;ff6BBE16	
+	&quot; foreimage=&quot;file='atshelper\skin\bk\green.png' dest='25,70,45,75'		
+	&quot;" />		
+
+	<Style name="style_phone_row" value="height=&quot;80	
+	&quot; childpadding=&quot;5,0
+	&quot;" />		
+
+	<Style name="style_check_ats_call" value="test=&quot;0
+	&quot; textcolor=&quot;FF000000
+	&quot; align=&quot;center
+	&quot; valign=&quot;vcenter
+	&quot; selectedtextcolor=&quot;FFFFFFFF		
+	&quot; selectedforeimage=&quot;file='atshelper\skin\icon\djj.png' pos8='1,5,0,35,100' 
+	&quot; selectedhotforeimage=&quot;file='atshelper\skin\icon\djj.png' pos8='1,5,0,35,100' 
+	&quot; selectedpushedforeimage=&quot;file='atshelper\skin\icon\djj.png' pos8='1,5,0,35,100' 
+	&quot; normalimage=&quot;file='atshelper\skin\button\btn.png' source='0,0,96,24' corner='3,3,3,3'
+	&quot; hotimage=&quot;file='atshelper\skin\button\btn.png' source='0,0,96,24' corner='3,3,3,3'
+	&quot; pushedimage=&quot;file='atshelper\skin\button\btn.png' source='0,0,96,24' corner='3,3,3,3'
+	&quot; disabledimage=&quot;file='atshelper\skin\button\btn.png' source='0,72,96,96' corner='3,3,3,3'	
+	&quot; selectedimage=&quot;file='atshelper\skin\button\btn.png' source='0,24,96,48' corner='3,3,3,3'	
+	&quot; selectedhotimage=&quot;file='atshelper\skin\button\btn.png' source='0,24,96,48' corner='3,3,3,3'
+	&quot; selectedpushedimage=&quot;file='atshelper\skin\button\btn.png' source='0,24,96,48' corner='3,3,3,3'
+	&quot; disselectedimage=&quot;file='atshelper\skin\button\btn.png' source='0,72,96,96' corner='3,3,3,3'
+	&quot;" />		
+
+	<Style name="style_check_ats_call60" value="test=&quot;0
+	&quot; textcolor=&quot;FF000000
+	&quot; align=&quot;center
+	&quot; valign=&quot;vcenter
+	&quot; selectedtextcolor=&quot;FFFFFFFF		
+	&quot; foreimage=&quot;file='atshelper\skin\icon\wire.png' pos8='3,0,0,30,60' 
+	&quot; hotforeimage=&quot;file='atshelper\skin\icon\wire.png' pos8='3,0,0,30,60' 
+	&quot; pushedforeimage=&quot;file='atshelper\skin\icon\wire.png' pos8='3,0,0,30,60' 
+	&quot; selectedforeimage=&quot;file='atshelper\skin\icon\wire.png' pos8='3,0,0,30,60' 
+	&quot; selectedhotforeimage=&quot;file='atshelper\skin\icon\wire.png' pos8='3,0,0,30,60' 
+	&quot; selectedpushedforeimage=&quot;file='atshelper\skin\icon\wire.png' pos8='3,0,0,30,60' 
+	&quot; normalimage=&quot;file='atshelper\skin\button\btn.png' source='0,0,96,24' corner='3,3,3,3'
+	&quot; hotimage=&quot;file='atshelper\skin\button\btn.png' source='0,0,96,24' corner='3,3,3,3'
+	&quot; pushedimage=&quot;file='atshelper\skin\button\btn.png' source='0,0,96,24' corner='3,3,3,3'
+	&quot; disabledimage=&quot;file='atshelper\skin\button\btn.png' source='0,72,96,96' corner='3,3,3,3'	
+	&quot; selectedimage=&quot;file='atshelper\skin\button\btn.png' source='0,24,96,48' corner='3,3,3,3'	
+	&quot; selectedhotimage=&quot;file='atshelper\skin\button\btn.png' source='0,24,96,48' corner='3,3,3,3'
+	&quot; selectedpushedimage=&quot;file='atshelper\skin\button\btn.png' source='0,24,96,48' corner='3,3,3,3'
+	&quot; disselectedimage=&quot;file='atshelper\skin\button\btn.png' source='0,72,96,96' corner='3,3,3,3'		
+	&quot; disforeimage=&quot;file='atshelper\skin\icon\wire_gray.png' pos8='3,0,0,30,60' 
+	&quot; disselectedforeimage=&quot;file='atshelper\skin\icon\wire_gray.png' pos8='3,0,0,30,60' 
+	&quot;" />		
+
+
+	<Style name="style_intercom_call" value="textcolor=&quot;FF000000&quot; align=&quot;center&quot; valign=&quot;vcenter&quot; selectedtextcolor=&quot;FFFFFFFF	
+	&quot; foreimage=&quot;file='atshelper\skin\icon\djj.png' pos8='1,5,0,35,100' 
+	&quot; hotforeimage=&quot;file='atshelper\skin\icon\djj.png' pos8='1,5,0,35,100' 
+	&quot; pushedforeimage=&quot;file='atshelper\skin\icon\djj.png' pos8='1,5,0,35,100' 
+	&quot; selectedforeimage=&quot;file='atshelper\skin\icon\djj.png' pos8='1,5,0,35,100' 
+	&quot; selectedhotforeimage=&quot;file='atshelper\skin\icon\djj.png' pos8='1,5,0,35,100' 
+	&quot; selectedpushedforeimage=&quot;file='atshelper\skin\icon\djj.png' pos8='1,5,0,35,100' 
+	&quot; normalimage=&quot;file='atshelper\skin\button\btn.png' source='0,0,96,24' corner='3,3,3,3'
+	&quot; hotimage=&quot;file='atshelper\skin\button\btn.png' source='0,0,96,24' corner='3,3,3,3'
+	&quot; pushedimage=&quot;file='atshelper\skin\button\btn.png' source='0,0,96,24' corner='3,3,3,3'
+	&quot; disabledimage=&quot;file='atshelper\skin\button\btn.png' source='0,72,96,96' corner='3,3,3,3'	
+	&quot; selectedimage=&quot;file='atshelper\skin\button\btn.png' source='0,24,96,48' corner='3,3,3,3'	
+	&quot; selectedhotimage=&quot;file='atshelper\skin\button\btn.png' source='0,24,96,48' corner='3,3,3,3'
+	&quot; selectedpushedimage=&quot;file='atshelper\skin\button\btn.png' source='0,24,96,48' corner='3,3,3,3'
+	&quot; disselectedimage=&quot;file='atshelper\skin\button\btn.png' source='0,72,96,96' corner='3,3,3,3'		
+	&quot; disforeimage=&quot;file='atshelper\skin\icon\djj_gray.png' pos8='1,5,0,35,100' 
+	&quot; disselectedforeimage=&quot;file='atshelper\skin\icon\djj.png' pos8='1,5,0,35,100' 
+	&quot;" />		
+
+
+
+	<Style name="style_check_black" value="textcolor=&quot;FF000000&quot; align=&quot;center&quot; valign=&quot;vcenter	
+	&quot; bkcolor=&quot;FF343D46
+	&quot; foreimage=&quot;file='atshelper\skin\icon\soundwhite24.png' pos8='0,0,0,34,24'		
+	&quot; hotforeimage=&quot;file='atshelper\skin\icon\soundwhite24.png' pos8='0,0,0,34,24'		
+	&quot; pushedforeimage=&quot;file='atshelper\skin\icon\soundwhite24.png' pos8='0,0,0,34,24'			
+	&quot; selectedforeimage=&quot;file='atshelper\skin\icon\soundgreen24.png' pos8='0,0,0,34,24'		
+	&quot; selectedhotforeimage=&quot;file='atshelper\skin\icon\soundgreen24.png' pos8='0,0,0,34,24'		
+	&quot; selectedpushedforeimage=&quot;file='atshelper\skin\icon\soundgreen24.png' pos8='0,0,0,34,24'		
+	&quot; disabledimage=&quot;file='atshelper\skin\button\btn.png' source='0,72,96,96' corner='3,3,3,3'
+	&quot; disforeimage=&quot;file='atshelper\skin\icon\soundwhite24.png' pos8='0,0,0,34,24'	
+	&quot; disselectedforeimage=&quot;file='atshelper\skin\icon\soundgreen24.png' pos8='0,0,0,34,24'	
+	&quot;" />		
+
+
+
+	<Style name="style_phone_key" value=" test=&quot;0
+	&quot; align=&quot;center
+	&quot; valign=&quot;vcenter
+	&quot; textcolor=&quot;FFFFFFFF
+	&quot; font=&quot;5
+	&quot; padding=&quot;0,0,0,0
+	&quot; textpadding=&quot;0,0,0,0
+	&quot; borderround=&quot;5,5
+	&quot; width=&quot;70
+	&quot; height=&quot;0
+	&quot; bkcolor=&quot;FF676688
+	&quot; selectedbkcolor=&quot;ff6BBE16
+	&quot; hotbkcolor=&quot;AA676688
+	&quot; disabledbkcolor=&quot;FF7b7b7b
+	&quot; foreimage=&quot;file='atshelper\skin\bk\green.png' dest='25,70,45,75'
+	&quot; hotforeimage=&quot;file='atshelper\skin\bk\green.png' dest='25,70,45,75'
+	&quot; pushedforeimage=&quot;file='atshelper\skin\bk\green.png' dest='25,70,45,75'
+	&quot; disabledforeimage=&quot;file='atshelper\skin\bk\green34.png' dest='25,70,45,75'
+	&quot;" />		
+	
+
+	<Style name="style_option_ats_call" value="textcolor=&quot;FF000000&quot; align=&quot;center&quot; valign=&quot;vcenter	
+	&quot; normalimage=&quot;file='atshelper\skin\button\btn.png' source='0,0,96,24' corner='3,3,3,3'
+	&quot; hotimage=&quot;file='atshelper\skin\button\btn.png' source='0,0,96,24' corner='3,3,3,3'
+	&quot; pushedimage=&quot;file='atshelper\skin\button\btn.png' source='0,0,96,24' corner='3,3,3,3'	
+	&quot; selectedimage=&quot;file='atshelper\skin\button\btn.png' source='0,24,96,48' corner='3,3,3,3'		
+	&quot; selectedhotimage=&quot;file='atshelper\skin\button\btn.png' source='0,24,96,48' corner='3,3,3,3'
+	&quot; selectedpushedimage=&quot;file='atshelper\skin\button\btn.png' source='0,24,96,48' corner='3,3,3,3'
+	&quot; selectedforeimage=&quot;file='atshelper\skin\icon\XZ.png'  pos8='1,5,0,24,24'		
+	&quot; selectedhotforeimage=&quot;file='atshelper\skin\icon\XZ.png'  pos8='1,5,0,24,24'		
+	&quot; selectedpushedforeimage=&quot;file='atshelper\skin\icon\XZ.png'  pos8='1,5,0,24,24'
+	&quot; disabledimage=&quot;file='atshelper\skin\button\btn.png' source='0,72,96,96' corner='3,3,3,3'		
+	&quot; disselectedimage=&quot;file='atshelper\skin\button\btn.png' source='0,72,96,96' corner='3,3,3,3'	
+	&quot; disselectedforeimage=&quot;file='atshelper\skin\button\btn.png' source='0,24,96,48' corner='3,3,3,3'	
+	&quot;" />		
+
+
+
+	<Style name="style_option_train" value="align=&quot;right&quot; valign=&quot;vcenter&quot; width=&quot;100&quot; height=&quot;24&quot; textcolor=&quot;FF000000&quot; font=&quot;3
+	&quot; padding=&quot;0,0,0,0&quot; textpadding=&quot;20,0,0,0		
+	&quot; normalimage=&quot;file='atshelper\skin\opt\opt.png' source='0,0,96,24' corner='3,3,3,3'
+	&quot; hotimage=&quot;file='atshelper\skin\opt\opt.png' source='0,0,96,24' corner='3,3,3,3'
+	&quot; pushedimage=&quot;file='atshelper\skin\opt\opt.png' source='0,0,96,24' corner='3,3,3,3'
+	&quot; disabledimage=&quot;file='atshelper\skin\opt\opt.png' source='0,0,96,24' corner='3,3,3,3'
+	&quot; foreimage=&quot;file='atshelper\skin\icon\train1.png' dest='20,2,40,22'
+	&quot; selectedforeimage=&quot;file='atshelper\skin\icon\train1.png' dest='20,2,40,22'
+	&quot; selectedimage=&quot;file='atshelper\skin\opt\opt.png' source='0,24,96,48' corner='3,3,3,3'
+	&quot; selectedhotimage=&quot;file='atshelper\skin\opt\opt.png' source='0,24,96,48' corner='3,3,3,3'
+	&quot; selectedpushedimage=&quot;file='atshelper\skin\opt\opt.png' source='0,24,96,48' corner='3,3,3,3'
+	&quot; disselectedimage=&quot;file='atshelper\skin\opt\opt.png' source='0,24,96,48' corner='3,3,3,3'	
+	&quot;" />		
+
+
+	<Style name="style_option_speech" value="align=&quot;left&quot; valign=&quot;vcenter&quot; width=&quot;72&quot; height=&quot;24&quot; textcolor=&quot;FF000000&quot; font=&quot;3			
+	&quot; normalimage=&quot;file='atshelper\skin\icon\enareco.png' 
+	&quot; hotimage=&quot;file='atshelper\skin\icon\enareco.png'
+	&quot; pushedimage=&quot;file='atshelper\skin\icon\enareco.png'
+	&quot; disabledimage=&quot;file='atshelper\skin\icon\enareco.png'
+	&quot; selectedimage=&quot;file='atshelper\skin\icon\disreco.png'
+	&quot; selectedhotimage=&quot;file='atshelper\skin\icon\disreco.png'
+	&quot; selectedpushedimage=&quot;file='atshelper\skin\icon\disreco.png'
+	&quot; disselectedimage=&quot;file='atshelper\skin\icon\disreco.png'	
+	&quot;" />		
+
+	<Style name="style_button_record_close" value="align=&quot;left&quot; valign=&quot;vcenter&quot; width=&quot;72&quot; height=&quot;24&quot; textcolor=&quot;FF000000&quot; font=&quot;3			
+	&quot; normalimage=&quot;file='atshelper\skin\icon\enareco.png' 
+	&quot; hotimage=&quot;file='atshelper\skin\icon\enareco.png'
+	&quot; pushedimage=&quot;file='atshelper\skin\icon\enareco.png'
+	&quot; disabledimage=&quot;file='atshelper\skin\icon\enareco.png'
+	&quot; selectedimage=&quot;file='atshelper\skin\icon\disreco.png'
+	&quot; selectedhotimage=&quot;file='atshelper\skin\icon\disreco.png'
+	&quot; selectedpushedimage=&quot;file='atshelper\skin\icon\disreco.png'
+	&quot; disselectedimage=&quot;file='atshelper\skin\icon\disreco.png'	
+	&quot;" />		
+
+	<Style name="style_button_record_open" value="align=&quot;left&quot; valign=&quot;vcenter&quot; width=&quot;72&quot; height=&quot;24&quot; textcolor=&quot;FF000000&quot; font=&quot;3			
+	&quot; normalimage=&quot;file='atshelper\skin\icon\disreco.png' 
+	&quot; hotimage=&quot;file='atshelper\skin\icon\disreco.png'
+	&quot; pushedimage=&quot;file='atshelper\skin\icon\disreco.png'
+	&quot; disabledimage=&quot;file='atshelper\skin\icon\enareco.png'
+	&quot; selectedimage=&quot;file='atshelper\skin\icon\disreco.png'
+	&quot; selectedhotimage=&quot;file='atshelper\skin\icon\disreco.png'
+	&quot; selectedpushedimage=&quot;file='atshelper\skin\icon\disreco.png'
+	&quot; disselectedimage=&quot;file='atshelper\skin\icon\disreco.png'	
+	&quot;" />		
+
+
+	<Style name="style_option_message12" value="align=&quot;left&quot; valign=&quot;vcenter&quot; textcolor=&quot;FF000000&quot; font=&quot;3			
+	&quot; normalimage=&quot;file='atshelper\skin\icon\enamsg.png'
+	&quot; hotimage=&quot;file='atshelper\skin\icon\enamsg.png'
+	&quot; pushedimage=&quot;file='atshelper\skin\icon\enamsg.png'
+	&quot; disabledimage=&quot;file='atshelper\skin\icon\enamsg.png'
+	&quot; selectedimage=&quot;file='atshelper\skin\icon\dismsg.png'
+	&quot; selectedhotimage=&quot;file='atshelper\skin\icon\dismsg.png'
+	&quot; selectedpushedimage=&quot;file='atshelper\skin\icon\dismsg.png'
+	&quot; disselectedimage=&quot;file='atshelper\skin\icon\dismsg.png'	
+	&quot;" />
+
+
+	<Style name="style_button_send_text" value="align=&quot;center&quot; valign=&quot;vcenter&quot; width=&quot;0&quot; height=&quot;0&quot; textcolor=&quot;FF000000&quot; font=&quot;8
+	&quot; hottextcolor=&quot;FFFFFFFF	
+	&quot; normalimage=&quot;file='atshelper\skin\button\btn.png' source='0,0,96,24' corner='3,3,3,3'
+	&quot; hotimage=&quot;file='atshelper\skin\button\btn.png' source='0,24,96,48' corner='3,3,3,3'
+	&quot; pushedimage=&quot;file='atshelper\skin\button\btn.png' source='0,48,96,72' corner='3,3,3,3'
+	&quot; disabledimage=&quot;file='atshelper\skin\button\btn.png' source='0,72,96,96' corner='3,3,3,3'
+	&quot;" />		
+
+
+
+	<Style name="style_op_tool" value="test=&quot;0
+	&quot; align=&quot;center	
+	&quot; valign=&quot;vcenter
+	&quot; width=&quot;80
+	&quot; height=&quot;48
+	&quot; textpadding=&quot;0,32,0,0
+	&quot; textcolor=&quot;ff7e7e7e
+	&quot; font=&quot;8
+	&quot; hottextcolor=&quot;FFFFFFFF	
+	&quot; selectedtextcolor=&quot;FF000000	
+	&quot; normalimage=&quot;file='atshelper\skin\disp\记录.png' pos8='3,0,0,32,32' fade='100'
+	&quot; hotimage=&quot;file='atshelper\skin\disp\记录.png' pos8='3,0,0,32,32' fade='100'
+	&quot; pushedimage=&quot;file='atshelper\skin\disp\记录.png' pos8='3,0,0,32,32' fade='100'
+	&quot; selectedimage=&quot;file='atshelper\skin\disp\记录.png' pos8='3,0,0,32,32'
+	&quot; selectedhotimage=&quot;file='atshelper\skin\disp\记录.png' pos8='3,0,0,32,32'
+	&quot; selectedpushedimage=&quot;file='atshelper\skin\disp\记录.png' pos8='3,0,0,32,32'
+	&quot; selectedforeimage=&quot;file='atshelper\skin\line\hl.png' pos8='7,0,0,92,5'
+	&quot; selectedhotforeimage=&quot;file='atshelper\skin\line\hl.png' pos8='7,0,0,92,5'
+	&quot; selectedpushedforeimage=&quot;file='atshelper\skin\line\hl.png' pos8='7,0,0,92,5'
+	&quot; disabledimage=&quot;file='atshelper\skin\button\btn.png' source='0,72,96,96' corner='3,3,3,3'
+	&quot;" />		
+
+
+	<Style name="style_op_tool1" value="test=&quot;0
+	&quot; align=&quot;center	
+	&quot; valign=&quot;vcenter
+	&quot; width=&quot;80
+	&quot; height=&quot;48
+	&quot; textpadding=&quot;0,32,0,0
+	&quot; textcolor=&quot;ff7e7e7e
+	&quot; font=&quot;8
+	&quot; hottextcolor=&quot;FFFFFFFF	
+	&quot; selectedtextcolor=&quot;FF000000	
+	&quot; normalimage=&quot;file='atshelper\skin\disp\对话.png' pos8='3,0,0,32,32' fade='100'
+	&quot; hotimage=&quot;file='atshelper\skin\disp\对话.png' pos8='3,0,0,32,32' fade='100'
+	&quot; pushedimage=&quot;file='atshelper\skin\disp\对话.png' pos8='3,0,0,32,32' fade='100'
+	&quot; selectedimage=&quot;file='atshelper\skin\disp\对话.png' pos8='3,0,0,32,32'
+	&quot; selectedhotimage=&quot;file='atshelper\skin\disp\对话.png' pos8='3,0,0,32,32'
+	&quot; selectedpushedimage=&quot;file='atshelper\skin\disp\对话.png' pos8='3,0,0,32,32'
+	&quot; selectedforeimage=&quot;file='atshelper\skin\line\hl.png' pos8='7,0,0,92,5'
+	&quot; selectedhotforeimage=&quot;file='atshelper\skin\line\hl.png' pos8='7,0,0,92,5'
+	&quot; selectedpushedforeimage=&quot;file='atshelper\skin\line\hl.png' pos8='7,0,0,92,5'
+	&quot; disabledimage=&quot;file='atshelper\skin\button\btn.png' source='0,72,96,96' corner='3,3,3,3'
+	&quot;" />		
+
+
+
+
+	<Style name="style_op_tool2" value="test=&quot;0
+	&quot; align=&quot;center	
+	&quot; valign=&quot;vcenter
+	&quot; width=&quot;80
+	&quot; height=&quot;48
+	&quot; textpadding=&quot;0,32,0,0
+	&quot; textcolor=&quot;ff7e7e7e
+	&quot; font=&quot;8
+	&quot; hottextcolor=&quot;FFFFFFFF	
+	&quot; selectedtextcolor=&quot;FF000000	
+	&quot; normalimage=&quot;file='atshelper\skin\disp\口呼.png' pos8='3,0,0,32,32' fade='100'
+	&quot; hotimage=&quot;file='atshelper\skin\disp\口呼.png' pos8='3,0,0,32,32' fade='100'
+	&quot; pushedimage=&quot;file='atshelper\skin\disp\口呼.png' pos8='3,0,0,32,32' fade='100'
+	&quot; selectedimage=&quot;file='atshelper\skin\disp\口呼.png' pos8='3,0,0,32,32'
+	&quot; selectedhotimage=&quot;file='atshelper\skin\disp\口呼.png' pos8='3,0,0,32,32'
+	&quot; selectedpushedimage=&quot;file='atshelper\skin\disp\口呼.png' pos8='3,0,0,32,32'
+	&quot; selectedforeimage=&quot;file='atshelper\skin\line\hl.png' pos8='7,0,0,92,5'
+	&quot; selectedhotforeimage=&quot;file='atshelper\skin\line\hl.png' pos8='7,0,0,92,5'
+	&quot; selectedpushedforeimage=&quot;file='atshelper\skin\line\hl.png' pos8='7,0,0,92,5'
+	&quot; disabledimage=&quot;file='atshelper\skin\button\btn.png' source='0,72,96,96' corner='3,3,3,3'
+	&quot;" />		
+
+
+	<Style name="style_op_tool3" value="test=&quot;0
+	&quot; align=&quot;center	
+	&quot; valign=&quot;vcenter
+	&quot; width=&quot;80
+	&quot; height=&quot;48
+	&quot; textpadding=&quot;0,32,0,0
+	&quot; textcolor=&quot;ff7e7e7e
+	&quot; font=&quot;8
+	&quot; hottextcolor=&quot;FFFFFFFF	
+	&quot; selectedtextcolor=&quot;FF000000	
+	&quot; normalimage=&quot;file='atshelper\skin\disp\确认.png' pos8='3,0,0,32,32' fade='100'
+	&quot; hotimage=&quot;file='atshelper\skin\disp\确认.png' pos8='3,0,0,32,32' fade='100'
+	&quot; pushedimage=&quot;file='atshelper\skin\disp\确认.png' pos8='3,0,0,32,32' fade='100'
+	&quot; selectedimage=&quot;file='atshelper\skin\disp\确认.png' pos8='3,0,0,32,32'
+	&quot; selectedhotimage=&quot;file='atshelper\skin\disp\确认.png' pos8='3,0,0,32,32'
+	&quot; selectedpushedimage=&quot;file='atshelper\skin\disp\确认.png' pos8='3,0,0,32,32'
+	&quot; selectedforeimage=&quot;file='atshelper\skin\line\hl.png' pos8='7,0,0,92,5'
+	&quot; selectedhotforeimage=&quot;file='atshelper\skin\line\hl.png' pos8='7,0,0,92,5'
+	&quot; selectedpushedforeimage=&quot;file='atshelper\skin\line\hl.png' pos8='7,0,0,92,5'
+	&quot; disabledimage=&quot;file='atshelper\skin\button\btn.png' source='0,72,96,96' corner='3,3,3,3'
+	&quot;" />		
+
+
+
+	<Style name="style_combo" value="test=&quot;0
+	&quot; height=&quot;24	
+	&quot; fontid=&quot;wryh_16	
+	&quot; align=&quot;left
+	&quot; valign=&quot;vcenter
+	&quot; textcolor=&quot;FF222222
+	&quot; itemtextpadding=&quot;4,0,0,0
+	&quot; droptype=&quot;droplist
+	&quot; itemfontid=&quot;思源黑体_15
+	&quot; normalimage=&quot;file='atshelper/skin/Combo/Combo.png' source='0,0,100,22' corner='2,2,20,2'
+	&quot; hotimage=&quot;file='atshelper/skin/Combo/Combo.png' source='0,22,100,44' corner='2,2,22,2'
+	&quot; pushedimage=&quot;file='atshelper/skin/Combo/Combo.png' source='0,44,100,66' corner='2,2,22,2'
+	&quot;" />		
+
+
+
+	<Style name="style_edit" value="test=&quot;0	
+	&quot; align=&quot;left
+	&quot; valign=&quot;vcenter		
+	&quot; normalimage=&quot;file='atshelper\control\edit_bkgnd.png' source='0,0,50,23' corner='2,2,2,2'
+	&quot; hotimage=&quot;file='atshelper\skin\control\edit_bkgnd.png' source='50,0,100,23' corner='2,2,2,2'
+	&quot; disselectedimage=&quot;file='atshelper\skin\control\edit_bkgnd.png' source='100,0,150,23' corner='2,2,2,2'	
+	&quot;" />		
+	
+	
+
+</HelperStyle>

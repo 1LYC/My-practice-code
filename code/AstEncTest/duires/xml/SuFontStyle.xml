@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FontStyle>	
+
+	<Font id="0" name="新宋体" size="10" />    
+    <Font id="1" name="新宋体" size="11" />    
+    <Font id="2" name="新宋体" size="12" />   
+    <Font id="3" name="新宋体" size="13" />   
+    <Font id="4" name="新宋体" size="13" bold="true"/>    
+    <Font id="5" name="微软雅黑" size="14" bold="true" />  
+    <Font id="6" name="微软雅黑" size="16" bold="true" />    
+	<Font id="7" name="微软雅黑" size="22" bold="true" />  
+	<Font id="8" name="微软雅黑" size="24" bold="true" />  
+	<Font id="9" name="微软雅黑" size="28" bold="true" />  
+	<Font id="10" name="新宋体" size="22" />    
+	<Font id="11" name="新宋体" size="24" />   
+	<Font id="12" name="新宋体" size="26" /> 
+	<Font id="13" name="新宋体" size="28" /> 
+	<Font id="14" name="新宋体" size="28" bold="true" /> 
+	<!--15-->
+	<Font id="15" name="新宋体" size="32"  />  
+	<Font id="16" name="新宋体" size="36"  />  
+	<Font id="17" name="新宋体" size="40"  />  
+
+
+	<Font id="ss" name="新宋体" size="28"  />  
+	<Font id="a6" name="微软雅黑" size="16" />  
+
+
+	<Font id="wryh_30" name="微软雅黑" size="30"  />  
+	<Font id="zzgf_14" name="造字工房" size="14"  />  
+	<Font id="wryh_14" name="微软雅黑" size="14"  />  
+	<Font id="wryh_12" name="微软雅黑" size="12"  />  
+
+	<Font id="0" name="新宋体" size="10" />    
+
+
+	<Font id="surt" name="Arial Black" size="24" bold="true" italic="true" />  
+	<Font id="lhmi" name="微软雅黑" size="12"  />  
+
+
+	<Font id="S1" name="微软雅黑" size="40"  />  
+	<Font id="LineS1" name="微软雅黑" size="20"  />  
+
+	<Font id="time" name="微软雅黑" size="20"  />  
+	<Font id="date" name="微软雅黑" size="14"  />  
+
+
+	<Font id="warnx" name="微软雅黑" size="16"  />  
+
+
+	<Font id="sehngyin" name="新宋体" size="20"  />  
+
+	<Font id="guipang" name="新宋体" size="32"  />  
+
+
+	<Font id="xtcd" name="微软雅黑" size="14"  />  
+
+	<Font id="user_font" name="微软雅黑" size="13"  />  
+
+</FontStyle>

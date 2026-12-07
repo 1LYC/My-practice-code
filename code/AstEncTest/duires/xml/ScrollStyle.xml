@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ScrollbarConfig>	
+	<Image name="scrollbar1.bmp" />
+
+	<Default name="VScrollBar" value="width=&quot;15
+	&quot; button1normalimage=&quot; 
+	&quot; button1hotimage=&quot; 
+	&quot; button1pushedimage=&quot; 
+	&quot; button1disabledimage=&quot; 
+	&quot; button2normalimage=&quot; 
+	&quot; button2hotimage=&quot; 
+	&quot; button2pushedimage=&quot; 
+	&quot; button2disabledimage=&quot; 
+	&quot; thumbmidnormalimage=&quot; 
+	&quot; thumbmidhotimage=&quot; 
+	&quot; thumbmidpushedimage=&quot; 
+	&quot; thumbmiddisabledimage=&quot; 
+	&quot; thumbforeimage=&quot; 
+	&quot; thumbnormalimage=&quot;file='skin\scrollbar\vscr1.png' source='0,0,15,46'  corner='2,2,2,2' 	
+	&quot; thumbhotimage=&quot;file='skin\scrollbar\vscr1.png' source='0,46,15,92'  corner='2,2,2,2' 	
+	&quot; thumbpushedimage=&quot;file='skin\scrollbar\vscr1.png' source='0,92,15,138'  corner='2,2,2,2' 	
+	&quot; thumbdisabledimage=&quot; 
+	&quot; railnormalimage=&quot; 
+	&quot; railhotimage=&quot; 
+	&quot; railpushedimage=&quot; 
+	&quot; raildisabledimage=&quot; 
+	&quot; bknormalimage=&quot; 
+	&quot; bkhotimage=&quot; 
+	&quot; bkpushedimage=&quot;   
+	&quot; bkdisabledimage=&quot; 
+	&quot; "/>
+
+
+
+	<Default name="HScrollBar" value="height=&quot;15
+	&quot; button1normalimage=&quot;  
+	&quot; button1hotimage=&quot;  
+	&quot; button1pushedimage=&quot;   
+	&quot; button1disabledimage=&quot; 
+	&quot; button2normalimage=&quot;  
+	&quot; button2hotimage=&quot; 
+	&quot; button2pushedimage=&quot; 	
+	&quot; button2disabledimage=&quot; 
+	&quot; thumbmidnormalimage=&quot; 
+	&quot; thumbmidhotimage=&quot; 
+	&quot; thumbmidpushedimage=&quot; 
+	&quot; thumbmiddisabledimage=&quot; 
+	&quot; thumbforeimage=&quot; 
+	&quot; thumbnormalimage=&quot;file='skin\scrollbar\hscr1.png' source='0,0,46,15'  corner='2,2,2,2'
+	&quot; thumbhotimage=&quot;file='skin\scrollbar\hscr1.png' source='46,0,92,15'  corner='2,2,2,2'
+	&quot; thumbpushedimage=&quot;file='skin\scrollbar\hscr1.png' source='92,0,138,15'  corner='2,2,2,2'
+	&quot; thumbdisabledimage=&quot; 
+	&quot; railnormalimage=&quot; 
+	&quot; railhotimage=&quot; 
+	&quot; railpushedimage=&quot; 
+	&quot; raildisabledimage=&quot; 
+	&quot; bknormalimage=&quot; 
+	&quot; bkhotimage=&quot; 
+	&quot; bkpushedimage=&quot;   
+	&quot; bkdisabledimage=&quot; 
+	&quot; " />	
+
+
+	
+</ScrollbarConfig>

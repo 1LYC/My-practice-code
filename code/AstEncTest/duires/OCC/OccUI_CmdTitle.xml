@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"  ?>
+<Window  >  
+
+
+    <OccUI_CmdTitle height="48" bkcolor="FF4E6879" name="ui_CmdTitle" >         
+      
+        <Label name="ui_label_title" text="设置进路" textcolor="FFF0F0F0" fontid="宋体_24_1" align="center" valign="top" />        
+
+    </OccUI_CmdTitle>
+</Window>

@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window>
+	<Intercom name="Intercom" bkcolor="ffffffff" >
+		<VerticalLayout height="32" >								
+			<Label align="center"  valign="vcenter" text="对讲机" bkcolor="FF636DDE" textcolor="#FFFFFFF" font="7" />							
+		</VerticalLayout>
+		<HorizontalLayout childpadding="20,5" height="110" bkcolor="ffffffff" inset="5,5,5,5" >
+			<CheckBox name="Intercom_ui_check_intercom_zz"  style="style_intercom_call"  width="120" textpadding="45,0,0,0" align="center" valign="vcenter" font="8"  text="值站" />	
+			<CheckBox name="Intercom_ui_check_intercom_sj"  style="style_intercom_call"  width="120" textpadding="45,0,0,0" align="center" valign="vcenter" font="8"  text="司机" />	
+			<CheckBox name="Intercom_ui_check_intercom_zt"  style="style_intercom_call"  width="120" textpadding="45,0,0,0" align="center" valign="vcenter" font="8"  text="站务员" />	
+		</HorizontalLayout>
+	</Intercom>		
+</Window >

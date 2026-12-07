@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="280,260" caption="0,0,0,48" roundcorner="0,0" >  
+	
+
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\scrollbar.xml" />    
+	<Include source="xml\S1Control.xml" />   
+
+    <VerticalLayout bkcolor="FFE8EBEC" name="ui_frame" bordersize="1,1,1,1" bordercolor="#ff7b7b7b">
+    	    	
+		<Include source="occ\OccUI_CmdTitle.xml" />       
+		<Include source="occ\OccUI_CmdHead.xml" padding="15,0,20,0" />      	
+		<HorizontalLayout  padding="15,0,20,0" > 		
+			<VerticalLayout > 
+				<Label align="left"  text="目的号" />	
+		        <Edit name="ui_edit_dcid" style="s1_style_edit_编辑框1"  height="22"   />
+			</VerticalLayout>		
+
+			<Control />      
+		</HorizontalLayout  >		
+
+		
+
+		<HorizontalLayout height="50" padding="15,0,20,0"  > 	
+			
+			<VerticalLayout > 
+				<Label align="left"  text="列车属性" />	
+				<HorizontalLayout height="22"  > 	
+
+					<Combo name="ui_combo_type" style="xp_style_combo"  />			
+					<Control width="10" />      
+					<CheckBox name="ui_check_fan" style="xp_style_check"  text="反向运行" width="90"/>
+				</HorizontalLayout  >		 	
+						        
+			</VerticalLayout>					
+			  
+		</HorizontalLayout  >		 
+		<Include source="occ\OccUI_CmdBottom.xml" height="0" />      
+
+	</VerticalLayout>
+</Window>

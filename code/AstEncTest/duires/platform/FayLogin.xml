@@ -1,0 +1,84 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="350,282" caption="0,0,0,100" roundcorner="4,4" dropenable="false" >
+    <Font name="微软雅黑" size="13" />    
+    <Font name="微软雅黑" size="16" bold="true" />    
+    <Font name="宋体" size="13" bold="true" />
+    <Font name="宋体" size="12" bold="true" />
+    <Font name="宋体" size="12" />
+    <Font name="宋体" size="14" bold="true" />
+    <Font name="宋体" size="22" bold="true" italic="true"/>
+	<Font name="宋体" size="22" bold="true" />
+    <Font name="宋体" size="12" />
+    <VerticalLayout  bkcolor="#FF434D58"  bkcolor3="#FF93A9C1">
+		<HorizontalLayout enabled="true" height="100" bkimage="res='skin\logo\logo.png' source='57,79,450,223' mask='ffffffff' ">   
+				<Control />
+				<HorizontalLayout width="30">
+					<Button name="closebtn" float="true" pos="0,5,0,0" enabled="true" width="28" height="19" textcolor="#FF000000" disabledtextcolor="#FFA7A6AA" align="center" normalimage="Skin\title\btn_close_normal.png" hotimage="Skin\title\btn_close_highlight.png" />
+				</HorizontalLayout>	                   		
+		</HorizontalLayout>    	
+		<Label height="32" name="TXT_NOTICE" align="center"  valign="vcenter" text="三维车站教学考核软件" textcolor="#FFFFFFff" font="7"/>
+		<TabLayout name="TabLogin" bkcolor="#FFF6F9FF" bkcolor2="#ff7f7f7f" bkcolor3="#ff4f4f4f" selectedid="0" > 	
+			<VerticalLayout >	
+				<Control />			
+				<HorizontalLayout enabled="true" height="22">
+					<Control />			
+					<Text align="center"  valign="vcenter" text="用户名:" width="60" textcolor="#FFFFFFFF" font="5"/>
+					<Edit name="account" tooltip="用户名" width="140"  />	
+					<Control />
+				</HorizontalLayout>
+				<Control height="10" />
+				<HorizontalLayout enabled="true" height="22">
+					<Control />			
+					<Text align="center"  valign="vcenter" text="密  码:" width="60" textcolor="#FFFFFFFF" font="5"/>
+					<Edit name="password" password="true" tooltip="密码" width="140"  />	
+					<Control />
+				</HorizontalLayout>
+				<Control />	
+				<HorizontalLayout enabled="true" >
+					<Control />												
+					<Button name="BTN_LOGIN" width="80" valign="vcenter" text="登 陆" font="3" textcolor="FFDDDDDD" hottextcolor="FFDDDDDD" pushedtextcolor="FF386382" normalimage="res='skin\button\btn.png' source='0,24,96,48' corner='2,2,2,2'" hotimage="res='skin\button\btn.png' source='0,48,96,72' corner='2,2,2,2'" pushedimage="res='skin\button\btn.png' source='0,0,96,24' corner='2,2,2,2'" />
+					<Control />		
+				</HorizontalLayout>		
+				<Control height="20" />	
+			</VerticalLayout>					
+			<VerticalLayout bkcolor="#FFDDDDDD" bkimage="res='skin\bk\bbk.png' source='10,50,480,400' corner='20,20,20,20'">	<!-- 登陆中-->		
+				<Control height="40"/>		
+				<HorizontalLayout height="50">
+					<Control width="20" />    			
+					<Control width="32" height="32" bkimage="skin\tip\hits.png" />    		
+					<Control width="20" /> 
+					<Label name="TXT_NOTICE" align="left"  valign="vcenter" text="用户名或密码错误!" height="28" textcolor="#FFDC143C" font="5"/>
+				</HorizontalLayout>
+				<Control />			
+				<HorizontalLayout height="50" >
+					<Control />	
+					<VerticalLayout width="80" >	
+						<Control />	
+						<Button name="BTN_RETURN" height="22" text="取消" font="3" textcolor="FFDDDDDD" hottextcolor="FF386382" normalimage="res='skin\button\btn.png' source='0,24,96,48' corner='2,2,2,2'" hotimage="res='skin\button\btn.png' source='0,0,96,24' corner='2,2,2,2'" pushedimage="res='skin\button\btn.png' source='0,48,96,72' corner='2,2,2,2'" />
+						<Control height="5" />	
+					</VerticalLayout>		
+					<Control width="5" />	
+				</HorizontalLayout>
+			</VerticalLayout>		
+			<VerticalLayout >	<!-- 失败页面-->	
+				<Control />		
+				<HorizontalLayout height="50">
+					<Control width="20" />    			
+					<Control width="32" height="32" bkimage="skin\tip\hits.png" />    		
+					<Control width="20" /> 
+					<Text name="TXT_ERROR" align="left"  valign="vcenter" text="用户名或密码错误!" height="28" textcolor="#FFDC143C" font="5"/>
+				</HorizontalLayout>
+				<Control />			
+				<HorizontalLayout height="50" >
+					<Control />	
+					<VerticalLayout width="80" >	
+						<Control />	
+						<Button name="BTN_RETURN" height="22" text="取消" font="3" textcolor="FFDDDDDD" hottextcolor="FF386382" normalimage="res='skin\button\btn.png' source='0,24,96,48' corner='2,2,2,2'" hotimage="res='skin\button\btn.png' source='0,0,96,24' corner='2,2,2,2'" pushedimage="res='skin\button\btn.png' source='0,48,96,72' corner='2,2,2,2'" />
+						<Control height="5" />	
+					</VerticalLayout>		
+					<Control width="5" />	
+				</HorizontalLayout>
+			</VerticalLayout>		
+		</TabLayout>
+	</VerticalLayout>
+</Window>

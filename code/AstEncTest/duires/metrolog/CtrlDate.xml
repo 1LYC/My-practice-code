@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window>
+  <CtrlDate height="24" width="200">
+
+  	<TabLayout>
+		<HorizontalLayout >
+
+			<HorizontalLayout width="60">
+
+				<Edit align="center" valign="vcenter" name="ui_year" text="2025" fontid="wryh_14" bkcolor="0096CDCD" bordersize="0,0,0,1" bordercolor="FF000000" />
+			</HorizontalLayout >			
+				
+			<Label valign="vcenter" autow="true" text="年"  fontid="wryh_16_1"  textcolor="FF000000" />
+			<HorizontalLayout width="40">
+				<Edit align="center" valign="vcenter" name="ui_month" text="2" fontid="wryh_14" bkcolor="0096CDCD" bordersize="0,0,0,1" bordercolor="FF000000" />
+			</HorizontalLayout >		
+			
+			<Label valign="vcenter" autow="true"  text="日"  fontid="wryh_16_1"  textcolor="FF000000" />		
+
+			<HorizontalLayout width="40">
+				<Edit align="center" valign="vcenter" name="ui_day" text="21"  fontid="wryh_14"  bkcolor="0096CDCD" bordersize="0,0,0,1" bordercolor="FF000000" />
+			</HorizontalLayout >		
+			
+			<Label valign="vcenter" autow="true"  text="日"  fontid="wryh_16_1" textcolor="FF000000" />	
+
+		</HorizontalLayout>
+		<HorizontalLayout >
+
+		</HorizontalLayout>			
+	</TabLayout>
+  </CtrlDate>
+</Window>

@@ -1,0 +1,86 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="1536,780" caption="0,0,0,28" sizebox="4,4,4,4" roundcorner="15,15" >  
+	
+
+	<Include source="platform\PlatformStyle.xml" />   
+    <Include source="xml\scrollbar.xml" />   
+
+
+
+     <VerticalLayout name="ui_frame" bkcolor="FFd6d6d6"  inset="2,0,2,2"  borderround="5,5"  bkimage="file='skin\platform\bk3.png'">    	
+	<!--VerticalLayout bkcolor="FFE8EBEC" name="ui_frame" bordersize="1,1,1,1" bordercolor="#ff7b7b7b"  inset="30,30,30,30"-->    
+      	<HorizontalLayout height="36">
+      		<Label style="style_label_courseinfo" text="导入预览" align="left" fontid="wryh_18_1" width="100" textcolor="FF487391" textpadding="5,0,0,0" />	
+      		<Button name="closebtn" style="style_button_close2" width="25" height="25" float="true" float8="5,6,0" />	 	
+        </HorizontalLayout>	
+    
+        <VerticalLayout bkcolor="FFFFFFFF" >
+
+
+
+
+
+	        <HorizontalLayout height="36">
+
+	        	<Control />
+
+	        	<HorizontalLayout  width="150">
+					<Label style="label_edit" text="总数：" align="right" width="100"  bkcolor="0" />	
+					<Label   name="ui_label_all" text="100"  fontid="wryh_18_1"  align="left" valign="vcenter"  bkcolor="0" textpadding="0,3,0,0" />									
+				</HorizontalLayout>
+
+
+				<HorizontalLayout width="150" >
+					<Label style="label_edit" text="正确：" align="right" width="100" />					
+					<Label   name="ui_label_success"  text="100"  textcolor="ff00ff00" fontid="wryh_18_1" align="left" valign="vcenter"  textpadding="0,3,0,0" />										
+									
+				</HorizontalLayout>		
+
+				<HorizontalLayout width="150" >
+					<Label style="label_edit" text="错误：" align="right" width="100" />							
+					<Label  name="ui_label_error"  text="0"  textcolor="ffff0000"  fontid="wryh_18_1"  align="left" valign="vcenter"  textpadding="0,3,0,0" />									
+									
+				</HorizontalLayout>		
+
+			
+				<Control />
+
+	      	
+
+	        </HorizontalLayout>	
+	    
+
+	        <Control height="2" bkimage="file='skin\line\vl2.png' pos8='0,0,0,56,2' " width="56"  />
+
+	        <HorizontalLayout bkcolor="FFFFFFFF" inset="5,5,5,5" >
+	        	<ListG name="ui_list_student" style="style_list_1"  itemalign="left" bkcolor="ffffffff" header="show" vscrollbar="true"
+								bordercolor="FF283C9D" itemfontid="课程表头" itemselectedbkcolor="FFCD7F32" itemhotbkcolor="FF9B9B9B" bordercolor="00283C9D" itemalign="center" >		
+					<ListHeader height="32" menu="true" bkcolor="FF487391" >					
+						<ListHeaderItem text="序号"  style="style_list_header" width="50" sepwidth="1"/>	
+						<ListHeaderItem text="账号"  style="style_list_header"  width="100" sepwidth="1"/>			
+						<ListHeaderItem text="姓名"  style="style_list_header" width="100" sepwidth="1"/>	
+						<ListHeaderItem text="性别"  style="style_list_header" width="100" sepwidth="1"/>	
+						<ListHeaderItem text="工号"  style="style_list_header" width="100" sepwidth="1"/>		
+						<ListHeaderItem text="部门"  style="style_list_header" width="200" sepwidth="1"/>		
+						<ListHeaderItem text="岗位"  style="style_list_header" width="200" sepwidth="1"/>		
+						<ListHeaderItem text="电话"  style="style_list_header" width="120" sepwidth="1"/>	
+						<ListHeaderItem text="格式检验"  style="style_list_header" width="0" sepwidth="1"/>							
+
+					</ListHeader>
+				</ListG>       
+				
+
+	        </HorizontalLayout>			
+	    </VerticalLayout>
+
+        <HorizontalLayout height="36" padding="0,5,0,0" > 			
+
+
+        	<Button name="okbtn"  text="确定" style="btn_round_rect" height="36" width="80" font="6" float="true" float8="0,-80,0" />		
+			<Button name="closebtn"  text="关闭" style="btn_round_rect" height="36" width="80" font="6" float="true" float8="0,80,0" />		
+		</HorizontalLayout  >	
+	
+    	
+
+	</VerticalLayout>
+</Window>

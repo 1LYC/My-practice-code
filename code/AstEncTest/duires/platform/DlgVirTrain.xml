@@ -1,0 +1,373 @@
+<?xml version="1.0" encoding="utf-8"  ?>
+<Window size="1256,820" caption="0,0,0,28" sizebox="4,4,4,4" roundcorner="4,4" mininfo="1024,768" al1pha="255"  >
+    <Font name="新宋体" size="10" />    
+    <Font name="新宋体" size="11" />    
+    <Font name="新宋体" size="12" />   
+    <Font name="新宋体" size="13" />   
+    <Font name="新宋体" size="13" bold="true"/>    
+    <Font name="新宋体" size="14" bold="true" />  
+    <Font name="新宋体" size="16" bold="true" />    
+	<Font name="新宋体" size="22" bold="true" />  
+	<Font name="新宋体" size="24" bold="true" />  
+	<Font name="新宋体" size="28" bold="true" />  
+	<Font name="新宋体" size="36" bold="true" />     
+	<Font name="新宋体" size="12" bold="true" />   
+	<Font name="新宋体" size="14"  bold="true" />   
+
+
+
+	<Style name="vir_radio" value="test=&quot;0	
+	&quot; height=&quot;30
+	&quot; padding=&quot;0,0,0,0	
+	&quot; textpadding=&quot;18,0,0,0	
+	&quot; align=&quot;left
+	&quot; valign=&quot;vcenter
+	&quot; fontid=&quot;wryh_14
+	&quot; normalimage=&quot;file='skin\platform\radio16.png' source='0,0,16,16' pos8='1,0,0,16,16' 
+	&quot; hotimage=&quot;file='skin\platform\radio16.png'  source='0,0,16,16' pos8='1,0,0,16,16' 
+	&quot; pushedimage=&quot;file='skin\platform\radio16.png' source='0,0,16,16' pos8='1,0,0,16,16' 
+	&quot; selectedimage=&quot;file='skin\platform\radio16.png' source='0,16,16,32' pos8='1,0,0,16,16' 
+	&quot; selectedhotimage=&quot;file='skin\platform\radio16.png'  source='0,16,16,32' pos8='1,0,0,16,16' 
+	&quot; selectedpushedimage=&quot;file='skin\platform\radio16.png' source='0,16,16,32' pos8='1,0,0,16,16' 	
+	&quot; disabledimage=&quot;file='skin\platform\radio16.png' source='0,32,16,48' pos8='1,0,0,16,16' 	
+	&quot; disselectedimage=&quot;file='skin\platform\radio16.png' source='0,16,16,32' pos8='1,0,0,16,16' fade='180'	
+	&quot;" />		
+
+
+
+	<Style name="vir_check" value="test=&quot;0
+	&quot; height=&quot;16	
+	&quot; width=&quot;16	
+	&quot; align=&quot;left
+	&quot; valign=&quot;vcenter
+	&quot; textpadding=&quot;18,0,0,0
+	&quot; padding=&quot;0,7,0,		
+	&quot; normalimage=&quot;file='skin\platform\opt\bg.png' source='0,16,16,32' corner='2,2,2,2' pos8='1,0,0,16,16' 
+	&quot; hotimage=&quot;file='skin\platform\opt\bg.png' source='0,16,16,32' corner='2,2,2,2' pos8='1,0,0,16,16' 
+	&quot; pushedimage=&quot;file='skin\platform\opt\bg.png' source='0,16,16,32' corner='2,2,2,2' pos8='1,0,0,16,16' 
+	&quot; disabledimage=&quot;file='skin\platform\opt\bg.png' source='0,48,16,64' corner='2,2,2,2' pos8='1,0,0,16,16' 
+	&quot; selectedimage=&quot;file='skin\platform\opt\bg.png' source='0,32,16,48' corner='2,2,2,2' pos8='1,0,0,16,16' 
+	&quot; selectedhotimage=&quot;file='skin\platform\opt\bg.png' source='0,32,16,48' corner='2,2,2,2' pos8='1,0,0,16,16' 
+	&quot; selectedpushedimage=&quot;file='skin\platform\opt\bg.png' source='0,32,16,48' corner='2,2,2,2' pos8='1,0,0,16,16' 
+	&quot; disselectedimage=&quot;file='skin\platform\opt\bg.png' source='0,48,16,64' corner='2,2,2,2' pos8='1,0,0,16,16' 
+	&quot;" />	
+
+
+
+
+
+
+	<Style name="label_des" value="test=&quot;0
+	&quot; textcolor=&quot;0,0,0,0	
+	&quot; textpadding=&quot;0,0,0,0	
+	&quot; padding=&quot;0,0,10,0	
+	&quot; width=&quot;80	
+	&quot; height=&quot;30	
+	&quot; align=&quot;right
+	&quot; valign=&quot;vcenter
+	&quot; fontid=&quot;wryh_14		
+	&quot;" />				
+	
+   	<Include source="platform\PlatformStyle.xml" />   
+    <Include source="xml\scrollbar.xml" />   
+     <VerticalLayout bkcolor="FFE8EBEC" name="ui_frame" border1size="1,1,1,1" bor1dercolor="#ff37586E" bkim1age="file='skin\platform\bk3.png'" pad1ding="0,2,0,0" >	   	
+		
+		<Include source="platform\PlatTitle.xml" />        
+			
+		<VerticalLayout bkcolor="FFF0F0F0" padding="1,3,1,1">    		
+				
+			<HorizontalLayout >   
+				<VerticalLayout width="360" inset="0,0,1,0" >   	
+					<List name="ui_list_train" vscrollbar="true" bkcolor="FF000000" vscrollbarstyle="VScrollBar4" inset="0,0,0,0" bordersize="1,1,1,1" bordercolor="FF37586E"  hscrollbar="true" itemalign="center"  itemaltbk="true" sepheight="-2" itemtextstyle="center" itemselectedbkcolor="FF787878" itemhotbkcolor="FF3E3E3E" >	
+						<ListHeader height="30" >								
+							<ListHeaderItem text="列车列表(0)" name="ui_list_train_header" sepcolor="FF000000" sepwidth="0" bkcolor="FF37586E" textcolor="FFF0F0F0" fontid="wryh_16_1" />												
+						</ListHeader>				
+					</List>											
+										
+				</VerticalLayout ><!--列车列表-->	
+				<TabLayout name="Page">  	
+					<HorizontalLayout name="Page_bkground" bk1image="skin\bk\loading.png" >	   	
+					</HorizontalLayout>		
+					<VerticalLayout name="Page_control" bkc1olor="ff000000">   					
+						<HorizontalLayout height="400">    					
+							<VerticalLayout width="352"  >		
+								<Label height="30" align="center" valign="vcenter" text="速度表盘" textcolor="#FFf0f0f0" fontid="wryh_16_1" bkcolor="FF37586E" />												
+								<VerticalLayout >							
+									<VirSpeed name="METER" width="350" height="350" float="true" float8="0,0,0" >
+									</VirSpeed >		
+								</VerticalLayout >								 							
+							</VerticalLayout>						
+							<VerticalLayout name="SET_TRAIN_CONT_LAYOUT"  >	
+
+								<Label height="30" align="center" valign="vcenter" text="列车控制" textcolor="#FFf0f0f0" fontid="wryh_16_1" bkcolor="FF37586E" />	
+								
+								<HorizontalLayout height="30" >										
+									<Label style="label_des" text="控制开关:" />				
+									<VirCheck name="SET_VT" padding="0,6,0,6" height="18" width="48" />	
+								</HorizontalLayout>
+								
+
+
+								<HorizontalLayout enabled="true" height="30" bkcol1or="0FFFFF0F">													
+									
+									<HorizontalLayout width="0" >										
+										<Label style="label_des" text="列车车次:" />																		
+										<Label  style="label_des"  name="GET_NUMBER" align="left" text="--" fontid="wryh_16_1"/>		
+									</HorizontalLayout>
+									
+
+									<HorizontalLayout width="0" >										
+										<Label  style="label_des" text="当前模式:"  />
+										<Label  style="label_des"  name="GET_MODE" align="left" text="--" textcolor="#FF000000" fontid="wryh_16_1"/>
+									</HorizontalLayout>
+
+
+									<HorizontalLayout width="0" >										
+										<Label  style="label_des" text="牵引动力:"  />
+										<Label  style="label_des"  name="GET_AUTO" align="left" text="--" textcolor="#FF000000" fontid="wryh_16_1"/>
+									</HorizontalLayout>
+
+
+									<HorizontalLayout width="0" visible="false" >										
+										<Label  style="label_des" text="倒计时:"  />
+										<Label  style="label_des"  name="GET_DJS" align="left" text="--" width="48" textcolor="#FF000000" fontid="wryh_16_1"/>
+									</HorizontalLayout>
+
+
+
+									<HorizontalLayout width="0" visible="false" >										
+										<Label  style="label_des" text="允许发车:"  />
+										<Label  style="label_des"  name="GET_YXFC" align="left"  text="允许" width="48" visible="false"  />
+									</HorizontalLayout>										
+									
+									
+								</HorizontalLayout>
+
+
+								<HorizontalLayout height="30" name="ui_pane_fam"  >										
+									<Label style="label_des" text="FAM开关:" />							
+									<VirCheck name="SET_FAM" padding="0,6,0,6" height="18" width="48"   />											
+								</HorizontalLayout>
+
+
+								<HorizontalLayout height="30" name="ui_pane_key"  >										
+									<Label style="label_des" text="司机钥匙:" />							
+									<VirCheck name="SET_KEY" padding="0,6,0,6" height="18" width="48"   />											
+								</HorizontalLayout>
+
+								<HorizontalLayout height="30" name="ui_pane_atc"  visible="false" >	
+									<Label style="label_des" text="车载通讯:" />					
+									<CheckBox  style="vir_check"  name="SET_ATC" padding="0,7,0,7"   />
+								</HorizontalLayout>						
+
+
+								<HorizontalLayout  height="30" bkc1olor="0FFFFF0F" name="ui_pane_lost"  >			
+									<Label style="label_des" text="列车定位:"  />		
+									<Option name="SET_LOST"  group="TRAIN_LOST"  text="丢失"  style="vir_radio" width="60" padd1ing="0,0,20,0" />
+									<Option name="SET_RELO"  group="TRAIN_LOST"  text="恢复"  style="vir_radio" width="60" padd1ing="0,0,20,0" />											
+							
+								</HorizontalLayout>
+
+
+
+
+								<HorizontalLayout height="30" name="ui_pane_eb"  >	
+									<Label style="label_des" text="紧急制动:" />					
+									<CheckBox  style="vir_check"  name="SET_EB" padding="0,7,0,7"   />
+								</HorizontalLayout>
+
+
+								<HorizontalLayout  height="30" bkc1olor="0FFFFF0F" name="ui_pane_mode"  >			
+									<Label style="label_des" text="驾驶模式:"  />		
+										<Option name="SET_AM"  group="TRAIN_MOD"  text="AM"  style="vir_radio" width="60" padd1ing="0,0,20,0" />
+										<Option name="SET_CM" group="TRAIN_MOD"   text="CM"  style="vir_radio" width="60" padd1ing="0,0,20,0" />
+									
+										<Option name="SET_AMB" group="TRAIN_MOD"  text="AMB"  style="vir_radio" width="60"  pad1ding="0,0,20,0" />
+										<Option name="SET_CMB" group="TRAIN_MOD"  text="CMB"  style="vir_radio" width="60"  padd1ing="0,0,20,0" />
+									
+										<Option name="SET_RM"   group="TRAIN_MOD"    text="RM"    style="vir_radio" width="60"  pad1ding="0,0,20,0" />
+										<Option name="SET_EUM"  group="TRAIN_MOD"   text="EUM"   style="vir_radio" width="60"  paddi1ng="0,0,20,0" />			
+							
+								</HorizontalLayout>
+
+
+
+								<HorizontalLayout  height="30"  name="ui_pane_power"  >										
+									<Label style="label_des" text="牵引动力:" />			
+									<VerticalLayout width="180">
+										<HorizontalLayout >
+											<Option style="vir_radio" name="SET_MANU"  text="鼠标控制"   group="VTRUN" padding="0,0,20,0"  />
+											<Option style="vir_radio" name="SET_AUTO"  text="系统仿真"  group="VTRUN"  />	
+										</HorizontalLayout>										
+									</VerticalLayout>																
+								</HorizontalLayout>
+
+
+								<HorizontalLayout height="30"  padding="0,10,0,0" name="ui_pane_speed"  >	
+										
+									<Label style="label_des" text="速度控制:"  />		
+								
+									<Slider name="SET_SPEED" font="5"  sendmove="true" bordersize="0" height="13" padding="0,8,0,9"  width="0" thumbsize="13,13" max="80" value="0" bkimage="res='skin\opt\slider_bg.png' " disbkimage="res='skin\opt\slider_bg_dis.png' " thumbimage="res='skin\opt\slider_thumb.png'" disthumbimage="res='skin\opt\slider_thumb_dis.png'" thumbhotimage="res='skin\opt\slider_thumb.png'" />		
+
+									<Label style="label_des" name="GET_SPEED" text="(   0 km/h)" align="left" tooltip="" width="80" />	
+																	
+								</HorizontalLayout>
+				
+								<HorizontalLayout  height="30" visible="false" >										
+									<Label style="label_des" text="运行方向:" />			
+									<VerticalLayout width="140">
+										<HorizontalLayout >
+											<Option style="vir_radio" name="SET_WAYUP"  text="上行"   group="TRAIN_WAY"  />
+											<Option style="vir_radio" name="SET_WAYDN"  text="下行"  group="TRAIN_WAY"  />	
+										</HorizontalLayout>										
+									</VerticalLayout>			
+
+													
+								</HorizontalLayout>
+
+
+								<HorizontalLayout  height="30" visible="false" >											
+									<Label style="label_des" text="车门模式:" />			
+									<VerticalLayout width="140">
+										<HorizontalLayout >
+											<Option style="vir_radio" name="SET_DOOR_AUTO" text="自动"   group="TRAIN_DOOR_MU"  />
+											<Option style="vir_radio" name="SET_DOOR_MANU"   text="手动"  group="TRAIN_DOOR_MU"  />				
+										</HorizontalLayout>										
+									</VerticalLayout>			
+
+
+									<Label style="label_des" text="车门控制:" />			
+									<VerticalLayout width="140">
+										<HorizontalLayout >
+											<Option style="vir_radio" name="SET_DOOR_OPEN"    text="打开"   group="TRAIN_DOOR_ST"  />
+											<Option style="vir_radio" name="SET_DOOR_SHUT"   text="关闭"  group="TRAIN_DOOR_ST"  />		
+										</HorizontalLayout>										
+									</VerticalLayout>																
+								</HorizontalLayout>										
+																								
+
+								<HorizontalLayout height="30" visible="false" >	
+									<Label style="label_des" text="TAU断路器:" />			
+									<CheckBox  style="vir_check"  name="SET_TAU"  />										
+								</HorizontalLayout>
+
+
+								<HorizontalLayout height="30" visible="false" >	
+									<Label style="label_des" text="列车连挂:" />													
+									<CheckBox  style="vir_check"  name="SET_COUPLED"  />									
+										
+								</HorizontalLayout>
+
+								
+								<HorizontalLayout  padding="0,30,0,0">	
+									<Label style="label_des" text="操作说明:" textcolor="FF0000FF" />													
+									<CheckBox  style="vir_check"  name="SET_des" textcolor="FF0000FF" />									
+									<LabelMulti  style="label_des"  name="SET_NOTE" align="left" text="1.控制开关打开才能操作\n2." fontid="wryh_14" textcolor="FF0000FF" />			
+								</HorizontalLayout>
+
+
+							
+							</VerticalLayout>								
+										
+						</HorizontalLayout >										
+						<VerticalLayout bkima1ge="skin\bk\bk_main.png"   >	
+							<Label height="30" align="center" valign="vcenter" text="列车明细" textcolor="#FFf0f0f0" fontid="wryh_16_1" bkcolor="FF37586E" />	
+							<Control height="10" />												
+							<HorizontalLayout height="30" >							
+								<Text align="right"  valign="vcenter" text="车组号:" width="120" textcolor="#FF808080" font="5"/>
+								<Label align="left" valign="vcenter" name="GET_T_Pvid" text="000" height="30" width="100" textcolor="#FF808080" textpadding="10,0,0,0" font="5"/>							
+								<Text align="right"  valign="vcenter" text="服务号:" width="120" textcolor="#FF808080" font="5"/>
+								<Label align="left" valign="vcenter"  name="GET_T_Tid" text="000"    height="30" width="100" textcolor="#FF808080" textpadding="10,0,0,0" font="5"/>								
+								<Text align="right"  valign="vcenter" text="行程号:" width="120" textcolor="#FF808080" font="5"/>
+								<Label align="left" valign="vcenter" name="GET_T_Trip"  text="000" height="30" width="100" textcolor="#FF808080" textpadding="10,0,0,0" font="5"/>							
+								<Text align="right"  valign="vcenter" text="目的地号:" width="120" textcolor="#FF808080" font="5"/>
+								<Label align="left" valign="vcenter" name="GET_T_Dcid" text="000"   height="30" width="100" textcolor="#FF808080" textpadding="10,0,0,0" font="5"/>							
+							</HorizontalLayout>   
+								<Control height="10" />		
+
+							<HorizontalLayout height="30" >							
+								<Text align="right"  valign="vcenter" text="早晚点:" width="120" textcolor="#FF808080" font="5"/>
+								<Label align="left" valign="vcenter" name="GET_T_Time" text="否" height="30" width="100" textcolor="#FF808080" textpadding="10,0,0,0" font="5"/>							
+								<Text align="right"  valign="vcenter" text="起点站:" width="120" textcolor="#FF808080" font="5"/>
+								<Label align="left" valign="vcenter"  name="GET_T_Start_sta" text="未知站台"    height="30" width="100" textcolor="#FF808080" textpadding="10,0,0,0" font="5"/>							
+								<Text align="right"  valign="vcenter" text="终点站:" width="120" textcolor="#FF808080" font="5"/>
+								<Label align="left" valign="vcenter" name="GET_T_End_sta"  text="未知站台" height="30" width="100" textcolor="#FF808080" textpadding="10,0,0,0" font="5"/>							
+								<Text align="right"  valign="vcenter" text="下一站:" width="120" textcolor="#FF808080" font="5"/>
+								<Label align="left" valign="vcenter" name="GET_T_Next_sta" text="未知站台"   height="30" width="100" textcolor="#FF808080" textpadding="10,0,0,0" font="5"/>							
+							</HorizontalLayout>   							
+							
+							<Control height="10" />		
+
+							<HorizontalLayout height="30" >							
+								<Text align="right"  valign="vcenter" text="当前所在区段:" width="120" textcolor="#FF808080" font="5"/>
+								<Label align="left" valign="vcenter" name="GET_T_Track" text="T0100" height="30" width="100" textcolor="#FF808080" textpadding="10,0,0,0" font="5"/>							
+								<Text align="right"  valign="vcenter" text="自动门控:" width="120" textcolor="#FF808080" font="5"/>
+								<Label align="left" valign="vcenter"  name="GET_T_AtoDoor" text="否"    height="30" width="100" textcolor="#FF808080" textpadding="10,0,0,0" font="5"/>								
+								<Text align="right"  valign="vcenter" text="驾驶模式:" width="120" textcolor="#FF808080" font="5"/>
+								<Label align="left" valign="vcenter" name="GET_T_DrvMod"  text="ATO" height="30" width="100" textcolor="#FF808080" textpadding="10,0,0,0" font="5"/>								
+								<Text align="right"  valign="vcenter" text="运行等级:" width="120" textcolor="#FF808080" font="5"/>
+								<Label align="left" valign="vcenter" name="GET_T_RunLev" text="未知"   height="30" width="100" textcolor="#FF808080" textpadding="10,0,0,0" font="5"/>							
+							</HorizontalLayout>   
+					
+									<Control height="10" />					
+										
+							<HorizontalLayout height="30" >							
+								<Text align="right"  valign="vcenter" text="停稳/停准状态:" width="120" textcolor="#FF808080" font="5"/>
+								<Label align="left" valign="vcenter" name="GET_T_StopFlag" text="停稳" height="30" width="100" textcolor="#FF808080" textpadding="10,0,0,0" font="5"/>							
+								<Text align="right"  valign="vcenter" text="是否扣车:" width="120" textcolor="#FF808080" font="5"/>
+								<Label align="left" valign="vcenter"  name="GET_T_KcFlag" text="否"    height="30" width="100" textcolor="#FF808080" textpadding="10,0,0,0" font="5"/>						
+								<Text align="right"  valign="vcenter" text="是否跳停:" width="120" textcolor="#FF808080" font="5"/>
+								<Label align="left" valign="vcenter" name="GET_T_TTFalg"  text="否" height="30" width="100" textcolor="#FF808080" textpadding="10,0,0,0" font="5"/>								
+								<Text align="right"  valign="vcenter" text="车门是否关门:" width="120" textcolor="#FF808080" font="5"/>
+								<Label align="left" valign="vcenter" name="GET_T_ISDoor" text="否"   height="30" width="100" textcolor="#FF808080" textpadding="10,0,0,0" font="5"/>							
+							</HorizontalLayout>   					
+									<Control height="10" />					
+																
+							<HorizontalLayout height="30" >							
+								<Text align="right"  valign="vcenter" text="是否紧急停车:" width="120" textcolor="#FF808080" font="5"/>
+								<Label align="left" valign="vcenter" name="GET_T_isEB" text="否" height="30" width="100" textcolor="#FF808080" textpadding="10,0,0,0" font="5"/>								
+								<Text align="right"  valign="vcenter" text="进路模式:" width="120" textcolor="#FF808080" font="5"/>
+								<Label align="left" valign="vcenter"  name="GET_T_Route" text="自动模式"    height="30" width="100" textcolor="#FF808080" textpadding="10,0,0,0" font="5"/>								
+								<Text align="right"  valign="vcenter" text="跟踪状态:" width="120" textcolor="#FF808080" font="5"/>
+								<Label align="left" valign="vcenter" name="GET_T_GzStat"  text="CBTC跟踪" height="30" width="100" textcolor="#FF808080" textpadding="10,0,0,0" font="5"/>							
+								<Text align="right"  valign="vcenter" text="运营方向:" width="120" textcolor="#FF808080" font="5"/>
+								<Label align="left" valign="vcenter" name="GET_T_RunWay" text="上行"   height="30" width="100" textcolor="#FF808080" textpadding="10,0,0,0" font="5"/>							
+							</HorizontalLayout>   		
+								<Control height="10" />		
+
+							<HorizontalLayout height="30" >							
+								<Text align="right"  valign="vcenter" text="是否停电:" width="120" textcolor="#FF808080" font="5"/>
+								<Label align="left" valign="vcenter" name="GET_T_isEl" text="否" height="30" width="100" textcolor="#FF808080" textpadding="10,0,0,0" font="5"/>							
+								<Text align="right"  valign="vcenter" text="列车类型:" width="120" textcolor="#FF808080" font="5"/>
+								<Label align="left" valign="vcenter"  name="GET_T_TrType" text="运营"    height="30" width="100" textcolor="#FF808080" textpadding="10,0,0,0" font="5"/>							
+								<Text align="right"  valign="vcenter" text="司机号:" width="120" textcolor="#FF808080" font="5"/>
+								<Label align="left" valign="vcenter" name="GET_T_DriverNO"  text="016" height="30" width="100" textcolor="#FF808080" textpadding="10,0,0,0" font="5"/>							
+								<Text align="right"  valign="vcenter" text="车组号:" width="120" textcolor="#FF808080" font="5"/>
+								<Label align="left" valign="vcenter" name="GET_T_TrainNO" text="016"   height="30" width="100" textcolor="#FF808080" textpadding="10,0,0,0" font="5"/>							
+							</HorizontalLayout>  							
+						</VerticalLayout><!--列车明细-->		
+					</VerticalLayout>				
+				</TabLayout>  		
+			</HorizontalLayout ><!--中部区域-->	
+					
+			<HorizontalLayout height="24" inset="0,0,0,0" >			
+				<HorizontalLayout >					
+					<Label align="left" valign="vcenter" text="透明度:" textcolor="#ff7b7b7b" autow="true" font="11"/>		
+					<Control width="10"/>	
+					<HorizontalLayout enabled="true" inset="0,5,0,6" >												
+						<Slider name="SET_ALPHA" font="5"  sendmove="true" bordersize="0" height="13" width="150" thumbsize="13,13" min="50" max="255" value="255" bkimage="res='skin\opt\slider_bg.png' " fgimage="res='skin\opt\slider_fg.png'" thumbimage="res='skin\opt\slider_thumb.png'" thumbhotimage="res='skin\opt\slider_thumb.png'" />
+						<Control width="5"/>	
+						<Label name="GET_ALPHA" width="50" align="left" valign="vcenter" text="(255)" textcolor="#ff7b7b7b" font="11" />											
+					</HorizontalLayout>			
+				
+					<HorizontalLayout enabled="true" inset="0,1,0,1" width="100" >												
+						<CheckBox text="前端显示"  name="SET_TOP" style="style_option_check1" textcolor="#ff7b7b7b" font="11" width="80" />													
+					</HorizontalLayout>												
+													
+				</HorizontalLayout>		
+				
+			</HorizontalLayout >	
+
+		</VerticalLayout>    	
+	</VerticalLayout>
+</Window>

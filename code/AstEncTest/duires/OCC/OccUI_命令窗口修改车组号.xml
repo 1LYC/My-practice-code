@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="230,190" caption="0,0,0,48" roundcorner="0,0" >  
+	
+
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\scrollbar.xml" />    
+	<Include source="xml\S1Control.xml" />   
+
+    <VerticalLayout bkcolor="FFE8EBEC" name="ui_frame" bordersize="1,1,1,1" bordercolor="#ff7b7b7b">
+    	
+		<Include source="occ\OccUI_CmdTitle.xml" />              	
+
+	
+
+
+		<VerticalLayout  inset="5,5,20,5"> 
+
+
+			<HorizontalLayout height="22" >	
+				<Label style="s1_style_label_静文本1" text="旧车组号" align="center"  width="80" font="1" />					
+				<Edit name="ui_edit_old_pvid" style="s1_style_edit_编辑框1"  enabled="false"  />
+			</HorizontalLayout>	
+
+			<Control />      
+	
+			<HorizontalLayout height="22"  >	
+				<Label style="s1_style_label_静文本1" text="新车组号" align="center" width="80" font="1" />	
+				<Combo name="ui_combo_new_pvid" style="xp_style_combo" />			
+				<Edit name="ui_edit_new_pvid" float="true" float8="1,80,0" padding="0,0,20,0"  />
+			</HorizontalLayout>	
+
+	
+		</VerticalLayout  > 	
+
+	
+		
+
+		<Include source="occ\OccUI_CmdBottom.xml" height="0" />      
+
+
+	</VerticalLayout>
+</Window>

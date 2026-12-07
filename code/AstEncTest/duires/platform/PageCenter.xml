@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window>
+	<PageCenter name="ui_PaneCenter" bkimage="file='skin\platform\white240_round_rect.png' corner='12,12,12,12' " inset="20,20,20,20"  >
+
+		<TabLayout name="ui_PageCenter_tab_page" selectedid="0">
+			<VerticalLayout >
+				<VerticalLayout bkimage="file='skin\platform\white214_round_rect1.png' corner='12,12,12,12' " inset="12,12,12,12" >
+					<ListG name="ui_PageCenter_list_course" style="style_list_1"  itemalign="center" bkcolor="FFF0F0F0" header="show" vscrollbar="true"
+					bordercolor="FF283C9D" itemfontid="课程表头" itemselectedbkcolor="FFCD7F32" itemhotbkcolor="FF9B9B9B" bordercolor="00283C9D" >	
+						<ListHeader height="32" menu="true" bkcolor="FF487391" >									
+							<ListHeaderItem text="编号"  style="style_list_header" width="60" />	
+							<ListHeaderItem text="名称"  style="style_list_header" width="300" />	
+							<ListHeaderItem text="类型"  	style="style_list_header" width="80" />									
+							<ListHeaderItem text="时刻表"  style="style_list_header" width="120" />	
+							<ListHeaderItem text="仿真时间"  style="style_list_header" width="80"/>		
+							<ListHeaderItem text="工作站"  style="style_list_header" width="0"/>		
+							<ListHeaderItem text=""   width="40" />		
+							<ListHeaderItem text=""   width="40" />		
+							<ListHeaderItem text=""   width="40" />		
+							<ListHeaderItem text=""   width="80" />	
+							<ListHeaderItem text=""   width="30" />	
+						</ListHeader>
+					</ListG>		
+				</VerticalLayout  >			
+				<Control height="2" bkimage="file='skin\line\vl2.png'"/>
+				<HorizontalLayout height="36" padding="0,20,0,0" > 			
+					<Button name="ui_PageCenter_btn_new"  text="新建" style="btn_round_rect" height="36" width="120" font="6" float="true" float8="0,0,0" />							
+				</HorizontalLayout  >			
+			</VerticalLayout>
+			<Include source="platform\PageCenterEdit.xml" /> 
+			<Include source="platform\PageCenterRun.xml" /> 			
+		
+		</TabLayout>
+		
+	</PageCenter>		
+</Window >

@@ -1,0 +1,56 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window >  
+	
+
+    <OccUI_CMD_HOLD_BATCH name="OccUI_CMD_HOLD_BATCH" height="400" width="600">        
+
+
+        <HorizontalLayout inset="20,10,20,0" >            
+
+            <VerticalLayout>
+                <Label text="上行线路设置扣车" style="s1_style_label_静文本1" height="26" align="left"  />                 
+                <List name="ui_list_up" style="xp_style_list" itemcheckimgsize="13,13" itemaltbk="true" header="hidden" >
+                    <ListHeader >
+                        <ListHeaderItem text="" width="62"  />
+                        <ListHeaderItem text="站台名称" width="0" />     
+                                    
+                                     
+                    </ListHeader>
+                </List> 
+            </VerticalLayout>
+            <Control width="20" />       
+            <VerticalLayout>
+                <Label text="下行线路设置扣车" style="s1_style_label_静文本1" height="26" align="left"  />         
+                 <List name="ui_list_dn" style="xp_style_list" itemcheckimgsize="13,13"  itemaltbk="true" header="hidden" >
+                    <ListHeader >
+                        <ListHeaderItem text="" width="62"  />
+                        <ListHeaderItem text="站台名称" width="0" />                   
+                                     
+                    </ListHeader>
+                </List> 
+            </VerticalLayout>        
+
+        </HorizontalLayout> 
+
+        <VerticalLayout height="68" inset="0,6,0,6">
+            <HorizontalLayout height="24" inset="20" >   
+
+                <CheckBox name="ui_check_up_zxkc" style="xp_style_check"  text="正向扣车" width="90"/>
+                 <Control width="228" />      
+                <CheckBox name="ui_check_dn_zxkc" style="xp_style_check"  text="正向扣车" width="90"/>
+
+              
+            </HorizontalLayout>
+             <Control />      
+            <HorizontalLayout height="24" inset="20" >  
+                <CheckBox name="ui_check_up_fxkc" style="xp_style_check"  text="反向扣车" width="90"/>
+                <Control width="228" />      
+                <CheckBox name="ui_check_dn_fxkc" style="xp_style_check"  text="反向扣车" width="90"/>
+            </HorizontalLayout>
+        </VerticalLayout>  
+
+    </OccUI_CMD_HOLD_BATCH > 
+
+
+
+</Window>

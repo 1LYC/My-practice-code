@@ -13,7 +13,7 @@
 #define VC_EXTRALEAN            // 从 Windows 头中排除极少使用的资料
 #endif
 
-#include "targetver.h"
+//#include "targetver.h"
 
 #define _ATL_CSTRING_EXPLICIT_CONSTRUCTORS      // 某些 CString 构造函数将是显式的
 
@@ -56,9 +56,11 @@
 #endif
 
 #include <functional>
+#include "../Duilib/UIlib.h"
+#define LYC_XIOA_ATS
 
-#include "../3rdpart/hdb/hdb.h"
 #include "../3rdpart/WSLog/WSLogHead.h"
+#include "../3rdpart/hdb/hdb.h"
 
 #include "../utils/common/Singleton.h"
 #include "../utils/common/WAfx.h"
@@ -68,7 +70,10 @@
 #include "../utils/common/WDBAide.h"
 
 #include "../utils/ats/ATSFile.h"
+#include "../utils/ats/ATSDLL.h"
 
 #include "LogMgr.h"
 #include "ThreadMgr.h"
 #include "ATSLogicService.h"
+#include "ATSLogicWnd.h"
+

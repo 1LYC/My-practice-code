@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="580,220" alpha="110" bktrans="false">  	
+    <VerticalLayout  bordercolor="FFFFFFFF">		
+		<Control />	
+		<HorizontalLayout width="34" visible="false">	
+			<Control />
+			<Button name="closebtn" enabled="true" width="24" height="24" normalimage="file='skin\button\close.png' source='0,0,24,24'" hotimage="file='skin\button\close.png' source='96,0,120,24'" pushedimage="file='skin\button\close.png' source='24,0,48,24'"/>
+			<Control />
+		</HorizontalLayout >	  	
+		<Control />
+	</VerticalLayout>
+</Window>

@@ -1,0 +1,68 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="300,300" caption="0,0,0,48" roundcorner="0,0" >  
+	
+
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\scrollbar.xml" />    
+	<Include source="xml\S1Control.xml" />   
+
+
+	<Style name="style_check_switch" value="align=&quot;left&quot; valign=&quot;vcenter&quot; textcolor=&quot;FF000000&quot; font=&quot;3
+	&quot; padding=&quot;0,0,0,&quot; textpadding=&quot;0,0,0,0		
+	&quot; normalimage=&quot;file='skin\check\switch.png' source='0,12,30,24' 
+	&quot; hotimage=&quot;file='skin\check\switch.png' source='0,12,30,24' 
+	&quot; pushedimage=&quot;file='skin\check\switch.png' source='0,12,30,24' 
+	&quot; disabledimage=&quot;file='skin\check\switch.png' source='0,12,30,24' 		
+	&quot; selectedimage=&quot;file='skin\check\switch.png' source='0,0,30,12' 
+	&quot; selectedhotimage=&quot;file='skin\check\switch.png' source='0,0,30,12' 
+	&quot; selectedpushedimage=&quot;file='skin\check\switch.png' source='0,0,30,12' 
+	&quot; disselectedimage=&quot;file='skin\check\switch.png' source='0,0,30,12' 
+	&quot;" />		
+
+    <VerticalLayout bkcolor="FFE8EBEC" name="ui_frame" bordersize="1,1,1,1" bordercolor="#ff7b7b7b">
+    	
+		<Include source="occ\OccUI_CmdTitle.xml" />       
+
+
+		<VerticalLayout inset="0,0,60,0"  height="60"> 
+			<Control />      
+			<HorizontalLayout height="22" >	
+				<Label style="s1_style_label_静文本1" text="车组号" align="center"  width="80" font="1" />					
+				<Edit name="ui_edit_pvid" style="s1_style_edit_编辑框1"  enabled="false"  />
+			</HorizontalLayout>	
+			<Control />      			
+		</VerticalLayout  > 	
+
+		<HorizontalLayout>
+
+
+			<VerticalLayout> 		
+
+				<HorizontalLayout width="120" height="18" float="true" float8="3,0,0" >
+					<Label style="s1_style_label_静文本1" text="FAM开关" autow="true" font="1" />	
+					<Control width="10" />
+					<CheckBox  width="13" height="13" name="ui_check_fam" style="xp_style_check" padding="0,2,0,0" />
+				</HorizontalLayout>
+				
+				
+			</VerticalLayout> 
+			<Control width="1" bkcolor="ffd0d0d0"/>
+			<VerticalLayout  name="ui_modes" inset="20,0,0,0" childpadding="0,20"  > 		
+
+				<Option name="ui_op_1"  style="xp_style_radio"  height="16" width="120"  text="AM-CBTC" fontid="wryh_14"  group="h2radio" selected="true" />
+				<Option name="ui_op_2"  style="xp_style_radio"  height="16" width="120"  text="CM-CBTC" fontid="wryh_14"  group="h2radio" />
+				<Option name="ui_op_3"  style="xp_style_radio"  height="16" width="120"  text="AM-BM" fontid="wryh_14"  group="h2radio"  />
+				<Option name="ui_op_4"  style="xp_style_radio"  height="16" width="120"  text="CM-BM" fontid="wryh_14"  group="h2radio"  />
+				<Option name="ui_op_5"  style="xp_style_radio"  height="16" width="120"  text="RM" fontid="wryh_14"  group="h2radio"  />
+				<Option name="ui_op_6"  style="xp_style_radio"  height="16" width="120"  text="EUM" fontid="wryh_14"  group="h2radio"   />
+				<Option name="ui_op_7"  style="xp_style_radio"  height="16" width="120"  text="FRM" fontid="wryh_14"  group="h2radio"  visible="false" />
+				<Option name="ui_op_8"  style="xp_style_radio"  height="16" width="120"  text="CAM" fontid="wryh_14"  group="h2radio" visible="false" />
+			</VerticalLayout> 
+
+			
+		</HorizontalLayout>
+		<Include source="occ\OccUI_CmdBottom.xml" height="42" />      
+
+
+	</VerticalLayout>
+</Window>

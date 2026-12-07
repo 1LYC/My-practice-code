@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window  >  	
+
+    <OccUI_ConfirmSelectBase height="60" name="ui_select_base"  >    	
+	
+		 <VerticalLayout bkcolor="00007F7F" bordersize="1,1,1,1" bordercolor="#00000000" groupboxstyle="xp_style_groupbox" groupboxtext="操作设备"  > 
+	         <Combo name="ui_combo_obj" style="xp_style_combo" text="D0104"  width="236" enabled="true"  float="true" float8="0,0,5" itemfontid="楷体_16" textcolor="FFEE2222" textbkcolor="FFF0F0F0" />  	  		
+		</VerticalLayout > 			  	    	
+
+	</OccUI_ConfirmSelectBase>
+</Window>

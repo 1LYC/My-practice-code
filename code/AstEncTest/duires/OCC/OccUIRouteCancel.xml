@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="250,180" caption="0,0,0,48" roundcorner="0,0" >  
+	
+
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\S1Control.xml" />   
+
+    <VerticalLayout bkcolor="FFF0F0F0" name="ui_frame" bordersize="1,1,1,1" bordercolor="#ff7b7b7b">
+    	<Control height="10" />
+		<Include source="occ\OccUIPopupTitle.xml" />      	
+        <Control height="4" bkcolor="FFBEC9CF"/>
+		<VerticalLayout inset="5,0,20,0"> 
+			<HorizontalLayout height="22" > 
+				<Label align="left" valign="vcenter" textpadding="2,0,0,0" text="集中站" textcolor="#FF222222" fontid="wryh_14" mouse="false"/>			
+				<Control width="5" />
+				<Label align="left" valign="vcenter" textpadding="2,0,0,0" text="始端信号机" textcolor="#FF222222" fontid="wryh_14" mouse="false"/>								
+
+			</HorizontalLayout>		
+
+			<HorizontalLayout height="22" > 
+				<Edit name="S1" text="唯亭站"  textcolor="#FF000000" font="5" enabled="false" bkimage="file='skin\win\winbord.png' corner='2,2,2,2'"/>			
+				<Control width="5" />
+				<Edit name="S2" text="X0305"  textcolor="#FF000000" font="5" enabled="false" bkimage="file='skin\win\winbord.png' corner='2,2,2,2'"/>								
+
+			</HorizontalLayout>		
+		
+
+			<Include source="occ\OccUIPopupBottom.xml" />  
+
+		</VerticalLayout>			    	
+    	
+
+	</VerticalLayout>
+</Window>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window> 
+	<DeviceUnitInfo height="22" inset="0,0,0,0" >    
+   		<HorizontalLayout >  	
+      		<Control name="ui_icon"  width="22" height="22"    />
+            <Control width="10" />
+      		<Label style="设备编号" name="ui_label_num"  text="设备编号："  />	
+      		<Label style="设备编号"  name="ui_label_name" text="学员2"   />	
+      	</HorizontalLayout>	    
+    </DeviceUnitInfo >
+</Window>

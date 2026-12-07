@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="440,400" caption="0,0,0,36" roundcorner="0,0" >  
+	
+
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\scrollbar.xml" />    
+	<Include source="xml\S1Control.xml" />   
+
+    <VerticalLayout bkcolor="FFF0F0F0" name="ui_frame" >
+    	
+		<Include source="occ\Xioa\OccUI_CmdTitleXioa.xml" />   
+      
+        <HorizontalLayout>				
+
+			<VerticalLayout>
+
+				<Include source="occ\Xioa\OccUI_CmdHeadXioa.xml"  />  
+	
+				<VerticalLayout inset="5,2,5,0">
+					<List name="ui_list_route" style="style_list_routeXioa" inset="5,5,5,0" header="true">   
+						 <ListHeader height="24" menu="true">
+							<ListHeaderItem text="进路" sepcolor="FFD4D4D4" sepwidth="1"   width="200" />
+							<ListHeaderItem text="状态" sepcolor="FFD4D4D4" sepwidth="1"   width="" />     
+						</ListHeader>
+					</List>
+				</VerticalLayout>				
+			
+				<Include source="occ\Xioa\OccUI_CmdBottomXioa.xml" height="48" />      
+			</VerticalLayout > 									
+
+		  </HorizontalLayout>	   	
+	</VerticalLayout>
+</Window>

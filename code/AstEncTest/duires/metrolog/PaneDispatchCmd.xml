@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"  ?>
+<Window >
+	
+	<PaneDispatchCmd name="PaneDispatchCmd" > 		
+		
+		<HorizontalLayout width="200">
+
+		</HorizontalLayout>
+		<Control width="1" bkcolor="FF283C9D" />		
+
+		<VerticalLayout >
+
+			
+			
+			
+		
+		</VerticalLayout>		
+	</PaneDispatchCmd>
+</Window>

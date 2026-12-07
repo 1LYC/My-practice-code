@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ButonStyle>	
+
+
+	
+	<Style name="mt4_button" value="textcolor=&quot;FFfbfbfb&quot; textpadding=&quot;0,-3,0,0&quot; width=&quot;128&quot; height=&quot;36&quot; fontid=&quot;3	
+	&quot; align=&quot;center
+	&quot; valign=&quot;vcenter	
+	&quot; textpadding=&quot;0,2,0,0	
+	&quot; normalimage=&quot;file='skin\s1\opt\a_sel_lr.png' corner='2,2,2,2'
+	&quot; hotimage=&quot;file='skin\s1\opt\a_sel_lr.png' corner='2,2,2,2' fade='180'
+	&quot; pushedimage=&quot;file='skin\s1\opt\a_sel_lr.png' corner='2,2,2,2' fade='120'
+	&quot; disabledimage=&quot;file='skin\s1\opt\a_sel_lr.png' corner='2,2,2,2' fade='40'
+	&quot;" />		
+
+
+	<Style name="style_radio_win" value="align=&quot;left&quot; textpadding=&quot;21,0,0,0&quot; foreimage=&quot;file='skin\ats\radio16_3_black.png' source='0,0,16,16'  dest='5,4,21,20'&quot;" />
+
+	<Style name="style_radio16_3_black" value="disabledtextcolor=&quot;#FF454545&quot; width=&quot;10&quot; bkcolor=&quot;00FF0000&quot; height=&quot;16&quot; textpadding=&quot;18,0,0,0&quot; padding=&quot;0,6,0,6&quot; align=&quot;left&quot; valign=&quot;vcenter&quot; autocalcwidth=&quot;true&quot; normalimage=&quot;file='skin\opt\opt_nosel.png' source='0,0,16,16' pos8='0,0,0,16,16'&quot; hotimage=&quot;file='skin\opt\opt_nosel.png' source='0,0,16,16' pos8='0,0,0,16,16'&quot; pushedimage=&quot;file='skin\opt\opt_nosel.png' source='0,32,16,48' pos8='0,0,16,16'&quot; disabledimage=&quot;file='skin\opt\opt_nosel.png' source='0,48,16,64' pos8='0,0,0,16,16'&quot; selectedimage=&quot;file='skin\opt\opt_sel.png' source='0,0,16,16' pos8='0,0,0,16,16'&quot; selectedhotimage=&quot;file='skin\opt\opt_sel.png' source='0,16,16,32' pos8='0,0,0,16,16'&quot; selectedpushedimage=&quot;file='skin\opt\opt_sel.png' source='0,32,16,48' pos8='0,0,0,16,16'&quot; " />
+
+
+	<Style name="mt4_button_blue" value="textcolor=&quot;FFfbfbfb&quot; textpadding=&quot;0,-3,0,0&quot; width=&quot;128&quot; height=&quot;36&quot; fontid=&quot;3	
+	&quot; align=&quot;center
+	&quot; valign=&quot;vcenter	
+	&quot; textpadding=&quot;0,2,0,0	
+	&quot; normalimage=&quot;file='skin\s1\opt\a_nor_lr.png' corner='4,4,4,4'
+	&quot; hotimage=&quot;file='skin\s1\opt\a_nor_lr.png' corner='4,4,4,4' fade='180'
+	&quot; pushedimage=&quot;file='skin\s1\opt\a_nor_lr.png' corner='4,4,4,4' fade='120'
+	&quot; disabledimage=&quot;file='skin\s1\opt\a_nor_lr.png' corner='4,4,4,4' fade='40'
+	&quot;" />		
+
+	<Style name="mt4_button_green" value="textcolor=&quot;FFfbfbfb&quot; textpadding=&quot;0,-3,0,0&quot; width=&quot;128&quot; height=&quot;36&quot; fontid=&quot;3	
+	&quot; align=&quot;center
+	&quot; valign=&quot;vcenter	
+	&quot; textpadding=&quot;0,2,0,0	
+	&quot; normalimage=&quot;file='skin\s1\opt\a_sel_lr_green.png' corner='2,2,2,2'
+	&quot; hotimage=&quot;file='skin\s1\opt\a_sel_lr_green.png' corner='2,2,2,2' fade='180'
+	&quot; pushedimage=&quot;file='skin\s1\opt\a_sel_lr_green.png' corner='2,2,2,2' fade='120'
+	&quot; disabledimage=&quot;file='skin\s1\opt\a_sel_lr_green.png' corner='2,2,2,2' fade='40'
+	&quot;" />		
+
+	<Style name="mt4_button_orange" value="textcolor=&quot;FFfbfbfb&quot; textpadding=&quot;0,-3,0,0&quot; width=&quot;128&quot; height=&quot;36&quot; fontid=&quot;3	
+	&quot; align=&quot;center
+	&quot; valign=&quot;vcenter	
+	&quot; textpadding=&quot;0,2,0,0	
+	&quot; normalimage=&quot;file='skin\s1\opt\a_sel_lr_orange.png' corner='2,2,2,2'
+	&quot; hotimage=&quot;file='skin\s1\opt\a_sel_lr_orange.png' corner='2,2,2,2' fade='180'
+	&quot; pushedimage=&quot;file='skin\s1\opt\a_sel_lr_orange.png' corner='2,2,2,2' fade='120'
+	&quot; disabledimage=&quot;file='skin\s1\opt\a_sel_lr_orange.png' corner='2,2,2,2' fade='40'
+	&quot;" />	
+
+
+	<Style name="mt4_button_exit" value="textcolor=&quot;FFfbfbfb&quot; textpadding=&quot;0,-3,0,0&quot; width=&quot;128&quot; height=&quot;36&quot; fontid=&quot;3	
+	&quot; align=&quot;center
+	&quot; valign=&quot;vcenter	
+	&quot; textpadding=&quot;0,2,0,0	
+	&quot; normalimage=&quot;file='skin\gzy\退出32.png' 
+	&quot; hotimage=&quot;file='skin\gzy\退出32.png' fade='180'
+	&quot; pushedimage=&quot;file='skin\gzy\退出32.png' fade='120'
+	&quot; disabledimage=&quot;file='skin\gzy\退出32.png' fade='40'
+	&quot;" />		
+	
+	<Style name="mt4_button_exit2" value="textcolor=&quot;FFfbfbfb&quot; textpadding=&quot;0,-3,0,0&quot; width=&quot;128&quot; height=&quot;36&quot; fontid=&quot;3	
+	&quot; align=&quot;center
+	&quot; valign=&quot;vcenter	
+	&quot; textpadding=&quot;0,2,0,0	
+	&quot; normalimage=&quot;file='skin\gzy\tab角标.png' 
+	&quot; hotimage=&quot;file='skin\gzy\tab角标.png' fade='180'
+	&quot; pushedimage=&quot;file='skin\gzy\tab角标.png' fade='120'
+	&quot; disabledimage=&quot;file='skin\gzy\tab角标.png' fade='40'
+	&quot;" />		
+	
+
+	<Style name="mt4_button_exit3" value="textcolor=&quot;FFfbfbfb&quot; textpadding=&quot;0,-3,0,0&quot; width=&quot;128&quot; height=&quot;36&quot; fontid=&quot;3	
+	&quot; align=&quot;center
+	&quot; valign=&quot;vcenter	
+	&quot; textpadding=&quot;0,2,0,0	
+	&quot; normalimage=&quot;file='skin\gzy\exit.png' 
+	&quot; hotimage=&quot;file='skin\gzy\exit.png' fade='180'
+	&quot; pushedimage=&quot;file='skin\gzy\exit.png' fade='120'
+	&quot; disabledimage=&quot;file='skin\gzy\exit.png' fade='40'
+	&quot;" />		
+
+	<Style name="mt4_pane_style" value="test=&quot;sad	
+	&quot; inset=&quot;0,0,0,0
+	&quot; bkimage=&quot;file='skin\bk\s1bk3.png' corner='30,30,30,30'
+	&quot;" />		
+
+
+
+		      <!--CheckBox-->
+    <Style name="mt4_option_m2" value="align=&quot;center&quot; valign=&quot;vcenter&quot; textcolor=&quot;FFFFFFFF&quot; font=&quot;3
+    &quot; padding=&quot;0,0,0,0&quot; textpadding=&quot;0,0,0,0       
+    &quot; normalimage=&quot;file='skin\opt\selx.png' corner='0,0,0,5'
+    &quot; hotimage=&quot;file='skin\s1\selx.png' corner='0,0,0,5'
+    &quot; pushedimage=&quot;file='skin\s1\selx.png' corner='0,0,0,5'
+    &quot; disabledimage=&quot;file='skin\s1\selx.png' corner='0,0,0,5'
+    &quot; selectedimage=&quot;file='skin\s1\sel2.png' corner='0,0,0,5'
+    &quot; selectedhotimage=&quot;file='skin\s1\sel2.png' corner='0,0,0,5'
+    &quot; selectedpushedimage=&quot;file='skin\s1\sel2.png' corner='0,0,0,5'
+    &quot; disselectedimage=&quot;file='skin\s1\sel2.png' corner='0,0,0,5'    
+    &quot;" />      
+
+
+    <Style name="mt4_check" value="align=&quot;left&quot; valign=&quot;vcenter&quot; width=&quot;16&quot; height=&quot;16&quot; textcolor=&quot;FF000000&quot; font=&quot;3
+	&quot; padding=&quot;0,0,0,0&quot; textpadding=&quot;20,0,0,0		
+	&quot; normalimage=&quot;file='skin\check\checkgreen.png' source='0,0,16,16' pos8='1,0,0,16,16'
+	&quot; hotimage=&quot;file='skin\check\checkgreen.png' source='0,16,16,32' pos8='1,0,0,16,16'
+	&quot; pushedimage=&quot;file='skin\check\checkgreen.png' source='0,16,16,32' pos8='1,0,0,16,16'
+	&quot; disabledimage=&quot;file='skin\check\checkgreen.png' source='0,48,16,64' pos8='1,0,0,16,16'
+	&quot; selectedimage=&quot;file='skin\check\checkgreen.png' source='0,32,16,48' pos8='1,0,0,16,16'
+	&quot; selectedhotimage=&quot;file='skin\check\checkgreen.png' source='0,32,16,48' pos8='1,0,0,16,16'
+	&quot; selectedpushedimage=&quot;file='skin\check\checkgreen.png' source='0,32,16,48' pos8='1,0,0,16,16'
+	&quot; disselectedimage=&quot;file='skin\check\checkgreen.png' source='0,48,16,64' pos8='1,0,0,16,16'	
+	&quot;" />		
+	
+
+
+	<Style name="mt4_combo" value="width=&quot;140&quot; height=&quot;0&quot; droptype=&quot;droplist&quot; textcolor=&quot;FF0000FF&quot; textpadding=&quot;4,1,1,1&quot; font=&quot;0
+	&quot; normalimage=&quot;file='skin\combo\combo.png' source='0,0,100,22' corner='2,2,21,2'
+	&quot; hotimage=&quot;file='skin\combo\combo.png' source='0,22,100,44' corner='2,2,21,2'
+	&quot; pushedimage=&quot;file='skin\combo\combo.png' source='0,44,100,66' corner='2,2,21,2'
+	&quot;" />	
+
+
+
+	<Style name="mt4_combo_1" value="width=&quot;140&quot; height=&quot;0&quot; droptype=&quot;droplist&quot; textcolor=&quot;FFFFFFFF&quot; textpadding=&quot;4,1,1,1&quot; font=&quot;0
+	&quot; normalimage=&quot;file='skin\combo\combo11.png' source='0,0,100,22' corner='2,2,21,2'
+	&quot; hotimage=&quot;file='skin\combo\combo11.png' source='0,22,100,44' corner='2,2,21,2'
+	&quot; pushedimage=&quot;file='skin\combo\combo11.png' source='0,44,100,66' corner='2,2,21,2'
+	&quot;" />	
+
+	<Style name="mt4_button_close" value="textcolor=&quot;FFfbfbfb&quot; textpadding=&quot;0,-3,0,0&quot; width=&quot;128&quot; height=&quot;36&quot; fontid=&quot;3	
+	&quot; align=&quot;center
+	&quot; valign=&quot;vcenter	
+	&quot; textpadding=&quot;0,2,0,0	
+	&quot; normalimage=&quot;file='skin\gzy\exit.png' 
+	&quot; hotimage=&quot;file='skin\gzy\exit.png' fade='180'
+	&quot; pushedimage=&quot;file='skin\gzy\exit.png' fade='120'
+	&quot; disabledimage=&quot;file='skin\gzy\exit.png' fade='40'
+	&quot;" />		
+
+
+
+	<Style name="mt4_client_button" value="textcolor=&quot;FFfbfbfb&quot; textpadding=&quot;0,-3,0,0&quot; width=&quot;128&quot; height=&quot;36&quot; fontid=&quot;3	
+	&quot; align=&quot;center
+	&quot; valign=&quot;vcenter	
+	&quot; textpadding=&quot;0,0,0,0	
+	&quot; normalimage=&quot;file='skin\ui\A9_5.png' corner='8,8,8,8'
+	&quot; hotimage=&quot;file='skin\ui\A9_5.png' corner='8,8,8,8' fade='180'
+	&quot; pushedimage=&quot;file='skin\ui\A9_5.png' corner='8,8,8,8' fade='120'
+	&quot; disabledimage=&quot;file='skin\ui\A9_7.png' corner='8,8,8,8'
+	&quot;" />		
+	
+
+	<Style name="mt4_button_text" value="align=&quot;center&quot; valign=&quot;vcenter&quot; textpadding=&quot;0,0,0,0&quot; textcolor=&quot;FFFFFFFF
+	&quot; hottextcolor=&quot;FF0000ff
+	&quot; hottextunderline=&quot;true
+	&quot;" />		
+
+
+
+	<Style name="mt4_edit" value="align=&quot;left&quot; valign=&quot;vcenter&quot; textcolor=&quot;FF000000&quot; font=&quot;3
+	&quot; padding=&quot;0,0,0,0&quot; textpadding=&quot;22,0,0,0
+	&quot; normalimage=&quot;file='skin\mt4\输入框默认.png' corner='7,7,7,7'
+	&quot; hotimage=&quot;file='skin\mt4\输入框默认.png' corner='7,7,7,7'
+	&quot; pushedimage=&quot;file='skin\mt4\输入框选中.png' corner='7,7,7,7'
+	&quot; focusedimage=&quot;file='skin\mt4\输入框选中.png' corner='7,7,7,7'
+	&quot; disabledimage=&quot;file='skin\mt4\btn1.png' source='0,72,20,96' 			
+	&quot;" />		
+
+
+	<Style name="mt4_button_format" value="textcolor=&quot;FFfbfbfb&quot; textpadding=&quot;0,-3,0,0&quot; width=&quot;128&quot; height=&quot;36&quot; fontid=&quot;3	
+	&quot; align=&quot;center
+	&quot; valign=&quot;vcenter	
+	&quot; textpadding=&quot;0,0,0,0	
+	&quot; normalimage=&quot;file='FMT' corner='8,8,8,8'
+	&quot; hotimage=&quot;file='FMT' corner='8,8,8,8' fade='180'
+	&quot; pushedimage=&quot;file='FMT' corner='8,8,8,8' fade='120'
+	&quot; disabledimage=&quot;file='FMT' corner='8,8,8,8' fade='40'
+	&quot;" />		
+
+
+
+	
+</ButonStyle>

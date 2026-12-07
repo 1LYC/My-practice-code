@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="412,276" caption="0,0,0,48" roundcorner="0,0" >  
+	
+
+	<Include source="xml\S1Font.xml" />   
+    <Include source="xml\scrollbar.xml" />   
+	<Include source="xml\S1Control.xml" />   
+   
+    <VerticalLayout bkcolor="FFF0F0F0" name="ui_frame" bordersize="1,1,1,1" bordercolor="#ff7b7b7b">    	
+		<Include source="occ\OccUIPopupTitle.xml" />  
+    	<HorizontalLayout inset="10,10,10,0" >            
+
+             <List name="ui_list_info" style="xp_style_list" >
+                <ListHeader >
+                    <ListHeaderItem text="进程" width="115"  />
+                    <ListHeaderItem text="状态" width="115" />     
+                    <ListHeaderItem text="启动时间"  width="0" />                     
+                    <ListHeaderItem text=""  width="10" />                   
+                </ListHeader>
+            </List> 
+         
+
+    	</HorizontalLayout>	
+         <HorizontalLayout  height="48" inset="0,12,0,12" >   
+                
+            <Control />         
+            <Button name="closebtn" text="关闭" style="s1_style_btn_确认1" width="80" height="20" />
+            <Control />         
+                     
+        </HorizontalLayout  >       
+	</VerticalLayout>
+</Window>

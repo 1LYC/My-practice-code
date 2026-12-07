@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window>
+
+
+	<OccUI_GridEdit name="GridColEdit" >	
+		<TabLayout name="ui_tab" selectedid="0">	
+			<HorizontalLayout>
+				<Button name="ui_btn" align="center" valign="vcenter" text="" fontid="宋体_14"  width="0"  textcolor="FF000000" />	
+			</HorizontalLayout>			
+			<HorizontalLayout>
+				<Edit name="ui_edit" style="style_edit" font="2"  padding="2,2,2,2" width="0" fontid="宋体_14"  />  
+			</HorizontalLayout>
+		</TabLayout>
+	</OccUI_GridEdit>		
+</Window >

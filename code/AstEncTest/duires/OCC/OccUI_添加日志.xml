@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="436,266" caption="0,0,0,48" roundcorner="0,0" >  
+	
+
+	<Include source="xml\S1Font.xml" />   
+	<Include source="xml\S1Control.xml" />   
+    <Include source="xml\scrollbar.xml" />   
+    <VerticalLayout bkcolor="FFF0F0F0" name="ui_frame" bordersize="1,1,1,1" bordercolor="#ff7b7b7b">    	
+		<Include source="occ\OccUIPopupTitle.xml" />  
+    	<VerticalLayout inset="15,0,15,0" >            
+            <Label text="记录时间" style="s1_style_label_静文本1"  align="left" height="22" />        
+            <DateTime name="ui_dt_time" width="120"  dftype="time" textcolor="ff000000"  textpadding="4,0,0,0" fontid="宋体_15" height="20" bkimage="file='skin\win\winbord.png' corner='2,2,2,2'" bkcolor="FFFFFFFF" />  
+            <Label text="记录内容" style="s1_style_label_静文本1"  align="left" height="22" />          
+            <RichEdit name="ui_rich_text" textcolor="#FF000000"  text=""  bkcolor="FFFFFFFF" bordercolor="0" bordersize="0,0" inset="4,4,4,4" multiline="true" autovscroll="true" readonly="false" wantreturn="true" wantctrlreturn="true" menu="true"  bkimage="file='skin\win\winbord.png' corner='2,2,2,2'"  vscrollbar="true" keepshowvs="true" hscrollbar="true"   keepshowhs="true"  vscrollbarstyle="VScrollBarS1" hscrollbarstyle="HScrollBarS1" enabled="true" fontid="黑体_16" />  
+
+    	</VerticalLayout>	
+
+     
+        <HorizontalLayout  height="42" inset="0,9,0,9" >            
+            <Control />      
+            <Button name="okbtn" text="确认"  style="s1_style_btn_确认1" width="56" height="20" fontid="思源黑体_13" />
+            <Control />      
+            <Button name="closebtn" text="取消" style="s1_style_btn_确认1" width="56" height="20" fontid="思源黑体_13" />
+            <Control />       
+        </HorizontalLayout  >         
+	</VerticalLayout>
+</Window>

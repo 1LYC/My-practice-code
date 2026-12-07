@@ -1,0 +1,50 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="1920,48" >
+
+	
+	<Include source="xml\S1Font.xml" />   
+    <Include source="xml\S1Control.xml" />   
+    <Include source="xml\scrollbar.xml" />       
+	
+    <VerticalLayout bkcolor="FFF0F0F0"  name="ui_frame" >	
+
+        <TabLayout name="ui_tab_menu" height="48" inset="10,4,1,4" >
+            <HorizontalLayout  > 
+                 <Button width="56" bkimage="file='skin\occ\登录48.png' pos8='0,0,0,40,40' " name="ui_menu_login" />
+            </HorizontalLayout>   
+
+     		<HorizontalLayout  >                
+
+                <Button width="56" bkimage="file='skin\occ\设置48.png' pos8='0,0,0,40,40' " name="ui_menu_system" tooltip="系统" />
+
+                <Button width="56" bkimage="file='skin\occ\站场48.png' pos8='0,0,0,40,40' " name="ui_menu_map" tooltip="站场静态图标显示/隐藏" />
+
+                <Button width="56" bkimage="file='skin\occ\告警48.png' pos8='0,0,0,40,40' " name="ui_menu_warn" tooltip="告警视图" />
+
+                <Button width="56" bkimage="file='skin\occ\限速48.png' pos8='0,0,0,40,40' " name="ui_menu_limit" tooltip="临时限速" />
+
+                <Button width="56" bkimage="file='skin\occ\视图48.png' pos8='0,0,0,40,40' " name="ui_menu_view" tooltip="视图" />
+
+                <Button width="56" bkimage="file='skin\occ\批量48.png' pos8='0,0,0,40,40' " name="ui_menu_batch" tooltip="批处理" />
+
+                <Button width="56" bkimage="file='skin\occ\状态48.png' pos8='0,0,0,40,40' " name="ui_menu_state" tooltip="详细设备状态" />
+
+                <Button width="56" bkimage="file='skin\occ\计划48.png' pos8='0,0,0,40,40' " name="ui_menu_plan" tooltip="运行图" />
+
+                <Button width="56" bkimage="file='skin\occ\报告48.png' pos8='0,0,0,40,40' " name="ui_menu_report" tooltip="报告分析" />
+
+                <Button width="56" bkimage="file='skin\occ\回放48.png' pos8='0,0,0,40,40' " />
+
+                <Button width="56" bkimage="file='skin\occ\计划48.png' pos8='0,0,0,40,40' " />
+
+                <Button width="56" bkimage="file='skin\occ\报表48.png' pos8='0,0,0,40,40' " />
+
+                <Button width="56" bkimage="file='skin\occ\问号48.png' pos8='0,0,0,40,40' " />
+
+            </HorizontalLayout>   
+
+        </TabLayout>       
+
+		
+	</VerticalLayout>
+</Window>

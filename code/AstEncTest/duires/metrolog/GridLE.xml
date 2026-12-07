@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window>
+  <GridLE >		
+	<Label text="值班人员：" autow="true" font="2" textcolor="FF000000" float="true" float8="1,0,0"  />							
+	<Edit text="值班人员：" name="edit"   align="left"  valign="vcenter" font="2" padding="0,5,0,5" bordersize="0,0,0,0" float="true" float8="1,100,0"  />		
+  </GridLE>
+</Window>
