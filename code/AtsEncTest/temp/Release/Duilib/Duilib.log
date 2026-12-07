@@ -1,0 +1,66 @@
+﻿生成启动时间为 2026/12/3 0:07:13。
+     1>项目“D:\code\My-practice-code\code\AstEncTest\src\Duilib\Duilib.vcxproj”在节点 2 上(build 个目标)。
+     1>C:\Program Files (x86)\MSBuild\Microsoft.Cpp\v4.0\Microsoft.CppBuild.targets(299,5): warning MSB8004: Output 目录未以斜杠结尾。此生成实例将添加斜杠，因为必须有这个斜杠才能正确计算 Output 目录。
+     1>InitializeBuildStatus:
+         正在创建“D:\code\My-practice-code\code\AstEncTest\\temp\Release\Duilib\Duilib.unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+       ClCompile:
+         所有输出均为最新。
+         d:\software\VC\bin\CL.exe /c /Zi /nologo /W3 /WX- /O2 /Oi /Oy- /GL /D WIN32 /D NDEBUG /D _LIB /D UILIB_API /D _MBCS /Gm- /EHsc /MD /GS /Gy /fp:precise /Zc:wchar_t /Zc:forScope /Yc"StdAfx.h" /Fp"D:\code\My-practice-code\code\AstEncTest\\temp\Release\Duilib\Duilib.pch" /Fo"D:\code\My-practice-code\code\AstEncTest\\temp\Release\Duilib\\" /Fd"D:\code\My-practice-code\code\AstEncTest\\temp\Release\Duilib\vc100.pdb" /Gd /TP /analyze- /errorReport:prompt stdafx.cpp
+         stdafx.cpp
+     1>d:\code\my-practice-code\code\astenctest\src\duilib\../Duilib/UIlib.h(14): warning C4005: “UILIB_API”: 宏重定义
+                 命令行参数: 参见前面的“UILIB_API”定义
+     1>d:\code\my-practice-code\code\astenctest\src\duilib\Utils/UIDelegate.h(78): warning C4251: “UiLib::CDelegateBase::m_stdn”: class“std::tr1::function<_Fty>”需要有 dll 接口由 class“UiLib::CDelegateBase”的客户端使用
+                 with
+                 [
+                     _Fty=bool (UiLib::TNotifyUI *,LPARAM,WPARAM)
+                 ]
+     1>d:\code\my-practice-code\code\astenctest\src\duilib\Core/UIControl.h(343): warning C4251: “UiLib::CControlUI::m_float8”: struct“UiLib::tagFloat8”需要有 dll 接口由 class“UiLib::CControlUI”的客户端使用
+                 d:\code\my-practice-code\code\astenctest\src\duilib\Core/UIControl.h(19) : 参见“UiLib::tagFloat8”的声明
+     1>d:\code\my-practice-code\code\astenctest\src\duilib\Core/UIContainer.h(152): warning C4251: “UiLib::CContainerUI::m_groupbox”: struct“UiLib::CContainerUI::stGroupBox”需要有 dll 接口由 class“UiLib::CContainerUI”的客户端使用
+                 d:\code\my-practice-code\code\astenctest\src\duilib\Core/UIContainer.h(137) : 参见“UiLib::CContainerUI::stGroupBox”的声明
+     1>d:\code\my-practice-code\code\astenctest\src\duilib\Control/UIList.h(607): warning C4251: “UiLib::CListTextElementUI::m_mColControl”: class“std::map<_Kty,_Ty>”需要有 dll 接口由 class“UiLib::CListTextElementUI”的客户端使用
+                 with
+                 [
+                     _Kty=int,
+                     _Ty=UiLib::CControlUI *
+                 ]
+     1>d:\code\my-practice-code\code\astenctest\src\duilib\Control/UITreeView.h(151): warning C4251: “UiLib::CTreeNodeUI::m_fnCallSubControl”: class“std::tr1::function<_Fty>”需要有 dll 接口由 class“UiLib::CTreeNodeUI”的客户端使用
+                 with
+                 [
+                     _Fty=bool (UiLib::TNotifyUI *,LPARAM,WPARAM)
+                 ]
+     1>d:\code\my-practice-code\code\astenctest\src\duilib\Control/UITreeView.h(152): warning C4251: “UiLib::CTreeNodeUI::m_fnCallRename”: class“std::tr1::function<_Fty>”需要有 dll 接口由 class“UiLib::CTreeNodeUI”的客户端使用
+                 with
+                 [
+                     _Fty=void (UiLib::CTreeNodeUI *,LPCTSTR)
+                 ]
+     1>d:\code\my-practice-code\code\astenctest\src\duilib\Control/UITreeView.h(197): warning C4251: “UiLib::CTreeViewUI::m_fnInsert”: class“std::tr1::function<_Fty>”需要有 dll 接口由 class“UiLib::CTreeViewUI”的客户端使用
+                 with
+                 [
+                     _Fty=bool (UiLib::CTreeNodeUI *,int)
+                 ]
+     1>d:\code\my-practice-code\code\astenctest\src\duilib\Control/UITreeView.h(198): warning C4251: “UiLib::CTreeViewUI::m_fnDelete”: class“std::tr1::function<_Fty>”需要有 dll 接口由 class“UiLib::CTreeViewUI”的客户端使用
+                 with
+                 [
+                     _Fty=bool (UiLib::CTreeNodeUI *,int)
+                 ]
+     1>d:\code\my-practice-code\code\astenctest\src\duilib\Extend/CtrlEx.h(28): warning C4244: “=”: 从“LONG”转换到“Gdiplus::REAL”，可能丢失数据
+     1>d:\code\my-practice-code\code\astenctest\src\duilib\Extend/CtrlEx.h(29): warning C4244: “=”: 从“LONG”转换到“Gdiplus::REAL”，可能丢失数据
+     1>d:\code\my-practice-code\code\astenctest\src\duilib\Extend/CtrlEx.h(30): warning C4244: “=”: 从“LONG”转换到“Gdiplus::REAL”，可能丢失数据
+     1>d:\code\my-practice-code\code\astenctest\src\duilib\Extend/CtrlEx.h(31): warning C4244: “=”: 从“LONG”转换到“Gdiplus::REAL”，可能丢失数据
+     1>d:\code\my-practice-code\code\astenctest\src\duilib\../Duilib/UIlib.h(144): warning C4073: 初始值设定项放置在库初始化区域中
+         所有输出均为最新。
+         d:\software\VC\bin\CL.exe /c /Zi /nologo /W3 /WX- /O2 /Oi /Oy- /GL /D WIN32 /D NDEBUG /D _LIB /D UILIB_API /D _MBCS /Gm- /EHsc /MD /GS /Gy /fp:precise /Zc:wchar_t /Zc:forScope /Yu"StdAfx.h" /Fp"D:\code\My-practice-code\code\AstEncTest\\temp\Release\Duilib\Duilib.pch" /Fo"D:\code\My-practice-code\code\AstEncTest\\temp\Release\Duilib\\" /Fd"D:\code\My-practice-code\code\AstEncTest\\temp\Release\Duilib\vc100.pdb" /Gd /TP /analyze- /errorReport:prompt UIlib.cpp
+         UIlib.cpp
+       Lib:
+         d:\software\VC\bin\Lib.exe /OUT:"D:\code\My-practice-code\code\AstEncTest\\lib\temp\Duilib.lib" /NOLOGO /LTCG "D:\code\My-practice-code\code\AstEncTest\\temp\Release\Duilib\stdafx.obj"
+         "D:\code\My-practice-code\code\AstEncTest\\temp\Release\Duilib\UIlib.obj"
+         Duilib.vcxproj -> D:\code\My-practice-code\code\AstEncTest\\lib\temp\Duilib.lib
+       FinalizeBuildStatus:
+         正在删除文件“D:\code\My-practice-code\code\AstEncTest\\temp\Release\Duilib\Duilib.unsuccessfulbuild”。
+         正在对“D:\code\My-practice-code\code\AstEncTest\\temp\Release\Duilib\Duilib.lastbuildstate”执行 Touch 任务。
+     1>已完成生成项目“D:\code\My-practice-code\code\AstEncTest\src\Duilib\Duilib.vcxproj”(build 个目标)的操作。
+
+生成成功。
+
+已用时间 00:00:04.69

@@ -1,0 +1,172 @@
+﻿生成启动时间为 2026/12/7 23:26:38。
+     1>项目“D:\code\My-practice-code\code\AtsEncTest\src\ATSServer\ATSServer.vcxproj”在节点 2 上(build 个目标)。
+     1>InitializeBuildStatus:
+         正在对“D:\code\My-practice-code\code\AtsEncTest\\temp\Debug\ATSServer\ATSServer.unsuccessfulbuild”执行 Touch 任务。
+       ClCompile:
+         d:\software\VC\bin\CL.exe /c /ZI /nologo /W3 /WX- /Od /Oy- /D WIN32 /D _WINDOWS /D _DEBUG /D _MBCS /D _AFXDLL /Gm /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Yc"StdAfx.h" /Fp"D:\code\My-practice-code\code\AtsEncTest\\temp\Debug\ATSServer\ATSServerd.pch" /Fo"D:\code\My-practice-code\code\AtsEncTest\\temp\Debug\ATSServer\\" /Fd"D:\code\My-practice-code\code\AtsEncTest\\temp\Debug\ATSServer\vc100.pdb" /Gd /TP /analyze- /errorReport:prompt stdafx.cpp
+         stdafx.cpp
+         _WIN32_WINNT not defined. Defaulting to _WIN32_WINNT_MAXVER (see WinSDKVer.h)
+     1>d:\code\my-practice-code\code\atsenctest\src\duilib\extend\ctrlex.h(28): warning C4244: “=”: 从“LONG”转换到“Gdiplus::REAL”，可能丢失数据
+     1>d:\code\my-practice-code\code\atsenctest\src\duilib\extend\ctrlex.h(29): warning C4244: “=”: 从“LONG”转换到“Gdiplus::REAL”，可能丢失数据
+     1>d:\code\my-practice-code\code\atsenctest\src\duilib\extend\ctrlex.h(30): warning C4244: “=”: 从“LONG”转换到“Gdiplus::REAL”，可能丢失数据
+     1>d:\code\my-practice-code\code\atsenctest\src\duilib\extend\ctrlex.h(31): warning C4244: “=”: 从“LONG”转换到“Gdiplus::REAL”，可能丢失数据
+     1>d:\code\my-practice-code\code\atsenctest\src\duilib\uilib.h(145): warning C4073: 初始值设定项放置在库初始化区域中
+     1>d:\code\my-practice-code\code\atsenctest\src\3rdpart\wslog\wsloghead.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+     1>d:\code\my-practice-code\code\atsenctest\src\utils\common\wafx.h(206): warning C4996: '_vsnprintf': This function or variable may be unsafe. Consider using _vsnprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 d:\software\vc\include\stdio.h(363) : 参见“_vsnprintf”的声明
+     1>d:\code\my-practice-code\code\atsenctest\src\utils\common\wafx.h(217): warning C4996: '_vsnwprintf': This function or variable may be unsafe. Consider using _vsnwprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 d:\software\vc\include\stdio.h(488) : 参见“_vsnwprintf”的声明
+     1>d:\code\my-practice-code\code\atsenctest\src\utils\common\wafx.h(245): warning C4996: 'strcat': This function or variable may be unsafe. Consider using strcat_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 d:\software\vc\include\string.h(110) : 参见“strcat”的声明
+     1>d:\code\my-practice-code\code\atsenctest\src\utils\common\wafx.h(295): warning C4996: '_vsnprintf': This function or variable may be unsafe. Consider using _vsnprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 d:\software\vc\include\stdio.h(363) : 参见“_vsnprintf”的声明
+     1>d:\code\my-practice-code\code\atsenctest\src\utils\common\wafx.h(318): warning C4996: '_vsnwprintf': This function or variable may be unsafe. Consider using _vsnwprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 d:\software\vc\include\stdio.h(488) : 参见“_vsnwprintf”的声明
+     1>d:\code\my-practice-code\code\atsenctest\src\utils\common\wafx.h(949): warning C4996: 'localtime': This function or variable may be unsafe. Consider using localtime_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 d:\software\vc\include\time.inl(112) : 参见“localtime”的声明
+     1>d:\code\my-practice-code\code\atsenctest\src\utils\common\wafx.h(964): warning C4244: “=”: 从“long”转换到“WORD”，可能丢失数据
+     1>d:\code\my-practice-code\code\atsenctest\src\utils\common\wafx.h(1008): warning C4101: “tt”: 未引用的局部变量
+     1>d:\code\my-practice-code\code\atsenctest\src\utils\common\wafx.h(1078): warning C4244: “=”: 从“WAFX::wtime_tt”转换到“long”，可能丢失数据
+         d:\software\VC\bin\CL.exe /c /ZI /nologo /W3 /WX- /Od /Oy- /D WIN32 /D _WINDOWS /D _DEBUG /D _MBCS /D _AFXDLL /Gm /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Yu"StdAfx.h" /Fp"D:\code\My-practice-code\code\AtsEncTest\\temp\Debug\ATSServer\ATSServerd.pch" /Fo"D:\code\My-practice-code\code\AtsEncTest\\temp\Debug\ATSServer\\" /Fd"D:\code\My-practice-code\code\AtsEncTest\\temp\Debug\ATSServer\vc100.pdb" /Gd /TP /analyze- /errorReport:prompt ..\utils\ats\ATSFile.cpp ..\utils\common\WCharset.cpp ..\utils\common\WDBAide.cpp ..\utils\common\WSync.cpp ATSLogicApp.cpp ATSLogicService.cpp ATSLogicWnd.cpp LogMgr.cpp ThreadMgr.cpp
+         ThreadMgr.cpp
+         LogMgr.cpp
+     1>d:\code\my-practice-code\code\atsenctest\src\atsserver\logmgr.cpp(39): warning C4996: '_vsnprintf': This function or variable may be unsafe. Consider using _vsnprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 d:\software\vc\include\stdio.h(363) : 参见“_vsnprintf”的声明
+     1>d:\code\my-practice-code\code\atsenctest\src\atsserver\logmgr.cpp(89): warning C4996: '_vsnprintf': This function or variable may be unsafe. Consider using _vsnprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 d:\software\vc\include\stdio.h(363) : 参见“_vsnprintf”的声明
+         ATSLogicWnd.cpp
+         ATSLogicService.cpp
+         ATSLogicApp.cpp
+     1>d:\code\my-practice-code\code\atsenctest\src\atsserver\atslogicapp.cpp(95): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 d:\software\vc\include\string.h(105) : 参见“strcpy”的声明
+     1>d:\code\my-practice-code\code\atsenctest\src\atsserver\atslogicapp.cpp(97): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 d:\software\vc\include\string.h(105) : 参见“strcpy”的声明
+         WSync.cpp
+         WDBAide.cpp
+     1>d:\code\my-practice-code\code\atsenctest\src\utils\common\wdbaide.cpp(97): warning C4800: “int”: 将值强制为布尔值“true”或“false”(性能警告)
+     1>d:\code\my-practice-code\code\atsenctest\src\utils\common\wdbaide.cpp(143): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+     1>d:\code\my-practice-code\code\atsenctest\src\utils\common\wdbaide.cpp(189): warning C4018: “<”: 有符号/无符号不匹配
+     1>d:\code\my-practice-code\code\atsenctest\src\utils\common\wdbaide.cpp(203): warning C4101: “st”: 未引用的局部变量
+     1>d:\code\my-practice-code\code\atsenctest\src\utils\common\wdbaide.cpp(211): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 d:\software\vc\include\string.h(105) : 参见“strcpy”的声明
+         WCharset.cpp
+     1>d:\code\my-practice-code\code\atsenctest\src\utils\common\wcharset.cpp(175): warning C4018: “<”: 有符号/无符号不匹配
+         ATSFile.cpp
+     1>d:\code\my-practice-code\code\atsenctest\src\utils\ats\atsfile.cpp(277): warning C4018: “<”: 有符号/无符号不匹配
+         正在生成代码...
+     1>d:\code\my-practice-code\code\atsenctest\src\utils\ats\atsfile.cpp(46): warning C4715: “CATSFile::Read”: 不是所有的控件路径都返回值
+     1>d:\code\my-practice-code\code\atsenctest\src\atsserver\atslogicwnd.cpp(204): warning C4700: 使用了未初始化的局部变量“cpu”
+       ResourceCompile:
+         C:\Program Files (x86)\Microsoft SDKs\Windows\v7.0A\bin\rc.exe /D _DEBUG /D _AFXDLL /l"0x0804" /I"D:\code\My-practice-code\code\AtsEncTest\\temp\Debug\ATSServer\\" /nologo /fo"D:\code\My-practice-code\code\AtsEncTest\\temp\Debug\ATSServer\ATSServer.res" ATSServer.rc 
+       ManifestResourceCompile:
+         C:\Program Files (x86)\Microsoft SDKs\Windows\v7.0A\bin\rc.exe /nologo /fo"D:\code\My-practice-code\code\AtsEncTest\\temp\Debug\ATSServer\ATSServerd.exe.embed.manifest.res" D:\code\My-practice-code\code\AtsEncTest\\temp\Debug\ATSServer\ATSServerd_manifest.rc 
+       Link:
+         d:\software\VC\bin\link.exe /ERRORREPORT:PROMPT /OUT:"D:\code\My-practice-code\code\AtsEncTest\\bin\ATSServerd.exe" /INCREMENTAL /NOLOGO /LIBPATH:"D:\code\My-practice-code\code\AtsEncTest\\lib\\" /LIBPATH:..\3rdpart\WSLog /LIBPATH:..\3rdpart\hdb WSLogD.lib hdbD.lib Duilibd.lib /MANIFEST /ManifestFile:"D:\code\My-practice-code\code\AtsEncTest\\temp\Debug\ATSServer\ATSServerd.exe.intermediate.manifest" /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /DEBUG /PDB:"D:\code\My-practice-code\code\AtsEncTest\bin\ATSServerd.pdb" /SUBSYSTEM:WINDOWS /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"D:\code\My-practice-code\code\AtsEncTest\\bin\ATSServerd.lib" /MACHINE:X86 "D:\code\My-practice-code\code\AtsEncTest\\temp\Debug\ATSServer\ATSServer.res"
+         "D:\code\My-practice-code\code\AtsEncTest\\temp\Debug\ATSServer\ATSServerd.exe.embed.manifest.res"
+         "D:\code\My-practice-code\code\AtsEncTest\\temp\Debug\ATSServer\ATSFile.obj"
+         "D:\code\My-practice-code\code\AtsEncTest\\temp\Debug\ATSServer\WCharset.obj"
+         "D:\code\My-practice-code\code\AtsEncTest\\temp\Debug\ATSServer\WDBAide.obj"
+         "D:\code\My-practice-code\code\AtsEncTest\\temp\Debug\ATSServer\WSync.obj"
+         "D:\code\My-practice-code\code\AtsEncTest\\temp\Debug\ATSServer\ATSLogicApp.obj"
+         "D:\code\My-practice-code\code\AtsEncTest\\temp\Debug\ATSServer\ATSLogicService.obj"
+         "D:\code\My-practice-code\code\AtsEncTest\\temp\Debug\ATSServer\ATSLogicWnd.obj"
+         "D:\code\My-practice-code\code\AtsEncTest\\temp\Debug\ATSServer\LogMgr.obj"
+         "D:\code\My-practice-code\code\AtsEncTest\\temp\Debug\ATSServer\stdafx.obj"
+         "D:\code\My-practice-code\code\AtsEncTest\\temp\Debug\ATSServer\ThreadMgr.obj"
+            正在创建库 D:\code\My-practice-code\code\AtsEncTest\\bin\ATSServerd.lib 和对象 D:\code\My-practice-code\code\AtsEncTest\\bin\ATSServerd.exp
+     1>Duilibd.lib(WXml.obj) : warning LNK4099: 未找到 PDB“vc100.pdb”(使用“Duilibd.lib(WXml.obj)”或在“D:\code\My-practice-code\code\AtsEncTest\bin\vc100.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>Duilibd.lib(Menu.obj) : warning LNK4099: 未找到 PDB“vc100.pdb”(使用“Duilibd.lib(Menu.obj)”或在“D:\code\My-practice-code\code\AtsEncTest\bin\vc100.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>Duilibd.lib(UIChartView.obj) : warning LNK4099: 未找到 PDB“vc100.pdb”(使用“Duilibd.lib(UIChartView.obj)”或在“D:\code\My-practice-code\code\AtsEncTest\bin\vc100.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>Duilibd.lib(UIDateTime.obj) : warning LNK4099: 未找到 PDB“vc100.pdb”(使用“Duilibd.lib(UIDateTime.obj)”或在“D:\code\My-practice-code\code\AtsEncTest\bin\vc100.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>Duilibd.lib(UIEditCombox.obj) : warning LNK4099: 未找到 PDB“vc100.pdb”(使用“Duilibd.lib(UIEditCombox.obj)”或在“D:\code\My-practice-code\code\AtsEncTest\bin\vc100.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>Duilibd.lib(UIFlash.obj) : warning LNK4099: 未找到 PDB“vc100.pdb”(使用“Duilibd.lib(UIFlash.obj)”或在“D:\code\My-practice-code\code\AtsEncTest\bin\vc100.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>Duilibd.lib(UIGifAnim.obj) : warning LNK4099: 未找到 PDB“vc100.pdb”(使用“Duilibd.lib(UIGifAnim.obj)”或在“D:\code\My-practice-code\code\AtsEncTest\bin\vc100.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>Duilibd.lib(UIActiveX.obj) : warning LNK4099: 未找到 PDB“vc100.pdb”(使用“Duilibd.lib(UIActiveX.obj)”或在“D:\code\My-practice-code\code\AtsEncTest\bin\vc100.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>Duilibd.lib(UIAnimation.obj) : warning LNK4099: 未找到 PDB“vc100.pdb”(使用“Duilibd.lib(UIAnimation.obj)”或在“D:\code\My-practice-code\code\AtsEncTest\bin\vc100.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>Duilibd.lib(UIButton.obj) : warning LNK4099: 未找到 PDB“vc100.pdb”(使用“Duilibd.lib(UIButton.obj)”或在“D:\code\My-practice-code\code\AtsEncTest\bin\vc100.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>Duilibd.lib(UICheckBox.obj) : warning LNK4099: 未找到 PDB“vc100.pdb”(使用“Duilibd.lib(UICheckBox.obj)”或在“D:\code\My-practice-code\code\AtsEncTest\bin\vc100.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>Duilibd.lib(UICombo.obj) : warning LNK4099: 未找到 PDB“vc100.pdb”(使用“Duilibd.lib(UICombo.obj)”或在“D:\code\My-practice-code\code\AtsEncTest\bin\vc100.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>Duilibd.lib(UIComboBox.obj) : warning LNK4099: 未找到 PDB“vc100.pdb”(使用“Duilibd.lib(UIComboBox.obj)”或在“D:\code\My-practice-code\code\AtsEncTest\bin\vc100.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>Duilibd.lib(UIEdit.obj) : warning LNK4099: 未找到 PDB“vc100.pdb”(使用“Duilibd.lib(UIEdit.obj)”或在“D:\code\My-practice-code\code\AtsEncTest\bin\vc100.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>Duilibd.lib(UIFadeButton.obj) : warning LNK4099: 未找到 PDB“vc100.pdb”(使用“Duilibd.lib(UIFadeButton.obj)”或在“D:\code\My-practice-code\code\AtsEncTest\bin\vc100.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>Duilibd.lib(UIHeadIcon.obj) : warning LNK4099: 未找到 PDB“vc100.pdb”(使用“Duilibd.lib(UIHeadIcon.obj)”或在“D:\code\My-practice-code\code\AtsEncTest\bin\vc100.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>Duilibd.lib(UILabel.obj) : warning LNK4099: 未找到 PDB“vc100.pdb”(使用“Duilibd.lib(UILabel.obj)”或在“D:\code\My-practice-code\code\AtsEncTest\bin\vc100.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>Duilibd.lib(UIList.obj) : warning LNK4099: 未找到 PDB“vc100.pdb”(使用“Duilibd.lib(UIList.obj)”或在“D:\code\My-practice-code\code\AtsEncTest\bin\vc100.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>Duilibd.lib(UIOption.obj) : warning LNK4099: 未找到 PDB“vc100.pdb”(使用“Duilibd.lib(UIOption.obj)”或在“D:\code\My-practice-code\code\AtsEncTest\bin\vc100.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>Duilibd.lib(UIProgress.obj) : warning LNK4099: 未找到 PDB“vc100.pdb”(使用“Duilibd.lib(UIProgress.obj)”或在“D:\code\My-practice-code\code\AtsEncTest\bin\vc100.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>Duilibd.lib(UIRichEdit.obj) : warning LNK4099: 未找到 PDB“vc100.pdb”(使用“Duilibd.lib(UIRichEdit.obj)”或在“D:\code\My-practice-code\code\AtsEncTest\bin\vc100.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>Duilibd.lib(UIScrollBar.obj) : warning LNK4099: 未找到 PDB“vc100.pdb”(使用“Duilibd.lib(UIScrollBar.obj)”或在“D:\code\My-practice-code\code\AtsEncTest\bin\vc100.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>Duilibd.lib(UISlider.obj) : warning LNK4099: 未找到 PDB“vc100.pdb”(使用“Duilibd.lib(UISlider.obj)”或在“D:\code\My-practice-code\code\AtsEncTest\bin\vc100.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>Duilibd.lib(UIText.obj) : warning LNK4099: 未找到 PDB“vc100.pdb”(使用“Duilibd.lib(UIText.obj)”或在“D:\code\My-practice-code\code\AtsEncTest\bin\vc100.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>Duilibd.lib(UITreeView.obj) : warning LNK4099: 未找到 PDB“vc100.pdb”(使用“Duilibd.lib(UITreeView.obj)”或在“D:\code\My-practice-code\code\AtsEncTest\bin\vc100.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>Duilibd.lib(UIWebBrowser.obj) : warning LNK4099: 未找到 PDB“vc100.pdb”(使用“Duilibd.lib(UIWebBrowser.obj)”或在“D:\code\My-practice-code\code\AtsEncTest\bin\vc100.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>Duilibd.lib(DragTarget.obj) : warning LNK4099: 未找到 PDB“vc100.pdb”(使用“Duilibd.lib(DragTarget.obj)”或在“D:\code\My-practice-code\code\AtsEncTest\bin\vc100.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>Duilibd.lib(UIBase.obj) : warning LNK4099: 未找到 PDB“vc100.pdb”(使用“Duilibd.lib(UIBase.obj)”或在“D:\code\My-practice-code\code\AtsEncTest\bin\vc100.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>Duilibd.lib(UIContainer.obj) : warning LNK4099: 未找到 PDB“vc100.pdb”(使用“Duilibd.lib(UIContainer.obj)”或在“D:\code\My-practice-code\code\AtsEncTest\bin\vc100.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>Duilibd.lib(UIControl.obj) : warning LNK4099: 未找到 PDB“vc100.pdb”(使用“Duilibd.lib(UIControl.obj)”或在“D:\code\My-practice-code\code\AtsEncTest\bin\vc100.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>Duilibd.lib(UIDlgBuilder.obj) : warning LNK4099: 未找到 PDB“vc100.pdb”(使用“Duilibd.lib(UIDlgBuilder.obj)”或在“D:\code\My-practice-code\code\AtsEncTest\bin\vc100.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>Duilibd.lib(UIDxAnimation.obj) : warning LNK4099: 未找到 PDB“vc100.pdb”(使用“Duilibd.lib(UIDxAnimation.obj)”或在“D:\code\My-practice-code\code\AtsEncTest\bin\vc100.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>Duilibd.lib(UIManager.obj) : warning LNK4099: 未找到 PDB“vc100.pdb”(使用“Duilibd.lib(UIManager.obj)”或在“D:\code\My-practice-code\code\AtsEncTest\bin\vc100.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>Duilibd.lib(UIMarkup.obj) : warning LNK4099: 未找到 PDB“vc100.pdb”(使用“Duilibd.lib(UIMarkup.obj)”或在“D:\code\My-practice-code\code\AtsEncTest\bin\vc100.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>Duilibd.lib(UIRender.obj) : warning LNK4099: 未找到 PDB“vc100.pdb”(使用“Duilibd.lib(UIRender.obj)”或在“D:\code\My-practice-code\code\AtsEncTest\bin\vc100.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>Duilibd.lib(UITimer.obj) : warning LNK4099: 未找到 PDB“vc100.pdb”(使用“Duilibd.lib(UITimer.obj)”或在“D:\code\My-practice-code\code\AtsEncTest\bin\vc100.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>Duilibd.lib(CtrlEx.obj) : warning LNK4099: 未找到 PDB“vc100.pdb”(使用“Duilibd.lib(CtrlEx.obj)”或在“D:\code\My-practice-code\code\AtsEncTest\bin\vc100.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>Duilibd.lib(DlgBkShadow.obj) : warning LNK4099: 未找到 PDB“vc100.pdb”(使用“Duilibd.lib(DlgBkShadow.obj)”或在“D:\code\My-practice-code\code\AtsEncTest\bin\vc100.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>Duilibd.lib(DlgMessageBox.obj) : warning LNK4099: 未找到 PDB“vc100.pdb”(使用“Duilibd.lib(DlgMessageBox.obj)”或在“D:\code\My-practice-code\code\AtsEncTest\bin\vc100.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>Duilibd.lib(DlgWaitCursor.obj) : warning LNK4099: 未找到 PDB“vc100.pdb”(使用“Duilibd.lib(DlgWaitCursor.obj)”或在“D:\code\My-practice-code\code\AtsEncTest\bin\vc100.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>Duilibd.lib(DuiApp.obj) : warning LNK4099: 未找到 PDB“vc100.pdb”(使用“Duilibd.lib(DuiApp.obj)”或在“D:\code\My-practice-code\code\AtsEncTest\bin\vc100.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>Duilibd.lib(DuiTooltip.obj) : warning LNK4099: 未找到 PDB“vc100.pdb”(使用“Duilibd.lib(DuiTooltip.obj)”或在“D:\code\My-practice-code\code\AtsEncTest\bin\vc100.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>Duilibd.lib(FrameTitle.obj) : warning LNK4099: 未找到 PDB“vc100.pdb”(使用“Duilibd.lib(FrameTitle.obj)”或在“D:\code\My-practice-code\code\AtsEncTest\bin\vc100.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>Duilibd.lib(InsetWnd.obj) : warning LNK4099: 未找到 PDB“vc100.pdb”(使用“Duilibd.lib(InsetWnd.obj)”或在“D:\code\My-practice-code\code\AtsEncTest\bin\vc100.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>Duilibd.lib(TooltipBase.obj) : warning LNK4099: 未找到 PDB“vc100.pdb”(使用“Duilibd.lib(TooltipBase.obj)”或在“D:\code\My-practice-code\code\AtsEncTest\bin\vc100.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>Duilibd.lib(WindowBase.obj) : warning LNK4099: 未找到 PDB“vc100.pdb”(使用“Duilibd.lib(WindowBase.obj)”或在“D:\code\My-practice-code\code\AtsEncTest\bin\vc100.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>Duilibd.lib(UIAnimationTabLayout.obj) : warning LNK4099: 未找到 PDB“vc100.pdb”(使用“Duilibd.lib(UIAnimationTabLayout.obj)”或在“D:\code\My-practice-code\code\AtsEncTest\bin\vc100.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>Duilibd.lib(UIChildLayout.obj) : warning LNK4099: 未找到 PDB“vc100.pdb”(使用“Duilibd.lib(UIChildLayout.obj)”或在“D:\code\My-practice-code\code\AtsEncTest\bin\vc100.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>Duilibd.lib(UIHorizontalLayout.obj) : warning LNK4099: 未找到 PDB“vc100.pdb”(使用“Duilibd.lib(UIHorizontalLayout.obj)”或在“D:\code\My-practice-code\code\AtsEncTest\bin\vc100.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>Duilibd.lib(UIHVLayout.obj) : warning LNK4099: 未找到 PDB“vc100.pdb”(使用“Duilibd.lib(UIHVLayout.obj)”或在“D:\code\My-practice-code\code\AtsEncTest\bin\vc100.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>Duilibd.lib(UITabLayout.obj) : warning LNK4099: 未找到 PDB“vc100.pdb”(使用“Duilibd.lib(UITabLayout.obj)”或在“D:\code\My-practice-code\code\AtsEncTest\bin\vc100.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>Duilibd.lib(UITileLayout.obj) : warning LNK4099: 未找到 PDB“vc100.pdb”(使用“Duilibd.lib(UITileLayout.obj)”或在“D:\code\My-practice-code\code\AtsEncTest\bin\vc100.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>Duilibd.lib(UIVerticalLayout.obj) : warning LNK4099: 未找到 PDB“vc100.pdb”(使用“Duilibd.lib(UIVerticalLayout.obj)”或在“D:\code\My-practice-code\code\AtsEncTest\bin\vc100.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>Duilibd.lib(StdAfx.obj) : warning LNK4099: 未找到 PDB“vc100.pdb”(使用“Duilibd.lib(StdAfx.obj)”或在“D:\code\My-practice-code\code\AtsEncTest\bin\vc100.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>Duilibd.lib(CustomToolTipWnd.obj) : warning LNK4099: 未找到 PDB“vc100.pdb”(使用“Duilibd.lib(CustomToolTipWnd.obj)”或在“D:\code\My-practice-code\code\AtsEncTest\bin\vc100.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>Duilibd.lib(DuiAutoComplete.obj) : warning LNK4099: 未找到 PDB“vc100.pdb”(使用“Duilibd.lib(DuiAutoComplete.obj)”或在“D:\code\My-practice-code\code\AtsEncTest\bin\vc100.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>Duilibd.lib(DuiTrayIcon.obj) : warning LNK4099: 未找到 PDB“vc100.pdb”(使用“Duilibd.lib(DuiTrayIcon.obj)”或在“D:\code\My-practice-code\code\AtsEncTest\bin\vc100.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>Duilibd.lib(stb_image.obj) : warning LNK4099: 未找到 PDB“vc100.pdb”(使用“Duilibd.lib(stb_image.obj)”或在“D:\code\My-practice-code\code\AtsEncTest\bin\vc100.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>Duilibd.lib(UIDelegate.obj) : warning LNK4099: 未找到 PDB“vc100.pdb”(使用“Duilibd.lib(UIDelegate.obj)”或在“D:\code\My-practice-code\code\AtsEncTest\bin\vc100.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>Duilibd.lib(UIShadow.obj) : warning LNK4099: 未找到 PDB“vc100.pdb”(使用“Duilibd.lib(UIShadow.obj)”或在“D:\code\My-practice-code\code\AtsEncTest\bin\vc100.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>Duilibd.lib(Utils.obj) : warning LNK4099: 未找到 PDB“vc100.pdb”(使用“Duilibd.lib(Utils.obj)”或在“D:\code\My-practice-code\code\AtsEncTest\bin\vc100.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>Duilibd.lib(WinImplBase.obj) : warning LNK4099: 未找到 PDB“vc100.pdb”(使用“Duilibd.lib(WinImplBase.obj)”或在“D:\code\My-practice-code\code\AtsEncTest\bin\vc100.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>Duilibd.lib(XUnzip.obj) : warning LNK4099: 未找到 PDB“vc100.pdb”(使用“Duilibd.lib(XUnzip.obj)”或在“D:\code\My-practice-code\code\AtsEncTest\bin\vc100.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+       Manifest:
+         C:\Program Files (x86)\Microsoft SDKs\Windows\v7.0A\bin\mt.exe /nologo /verbose /out:"D:\code\My-practice-code\code\AtsEncTest\\temp\Debug\ATSServer\ATSServerd.exe.embed.manifest" /manifest "D:\code\My-practice-code\code\AtsEncTest\\temp\Debug\ATSServer\ATSServerd.exe.intermediate.manifest" d:\software\VC\Include\Manifest\dpiaware.manifest
+         C:\Program Files (x86)\Microsoft SDKs\Windows\v7.0A\bin\rc.exe /nologo /fo"D:\code\My-practice-code\code\AtsEncTest\\temp\Debug\ATSServer\ATSServerd.exe.embed.manifest.res" D:\code\My-practice-code\code\AtsEncTest\\temp\Debug\ATSServer\ATSServerd_manifest.rc 
+       LinkEmbedManifest:
+         d:\software\VC\bin\link.exe /ERRORREPORT:PROMPT /OUT:"D:\code\My-practice-code\code\AtsEncTest\\bin\ATSServerd.exe" /INCREMENTAL /NOLOGO /LIBPATH:"D:\code\My-practice-code\code\AtsEncTest\\lib\\" /LIBPATH:..\3rdpart\WSLog /LIBPATH:..\3rdpart\hdb WSLogD.lib hdbD.lib Duilibd.lib /MANIFEST /ManifestFile:"D:\code\My-practice-code\code\AtsEncTest\\temp\Debug\ATSServer\ATSServerd.exe.intermediate.manifest" /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /DEBUG /PDB:"D:\code\My-practice-code\code\AtsEncTest\bin\ATSServerd.pdb" /SUBSYSTEM:WINDOWS /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"D:\code\My-practice-code\code\AtsEncTest\\bin\ATSServerd.lib" /MACHINE:X86 "D:\code\My-practice-code\code\AtsEncTest\\temp\Debug\ATSServer\ATSServer.res"
+         "D:\code\My-practice-code\code\AtsEncTest\\temp\Debug\ATSServer\ATSServerd.exe.embed.manifest.res"
+         "D:\code\My-practice-code\code\AtsEncTest\\temp\Debug\ATSServer\ATSFile.obj"
+         "D:\code\My-practice-code\code\AtsEncTest\\temp\Debug\ATSServer\WCharset.obj"
+         "D:\code\My-practice-code\code\AtsEncTest\\temp\Debug\ATSServer\WDBAide.obj"
+         "D:\code\My-practice-code\code\AtsEncTest\\temp\Debug\ATSServer\WSync.obj"
+         "D:\code\My-practice-code\code\AtsEncTest\\temp\Debug\ATSServer\ATSLogicApp.obj"
+         "D:\code\My-practice-code\code\AtsEncTest\\temp\Debug\ATSServer\ATSLogicService.obj"
+         "D:\code\My-practice-code\code\AtsEncTest\\temp\Debug\ATSServer\ATSLogicWnd.obj"
+         "D:\code\My-practice-code\code\AtsEncTest\\temp\Debug\ATSServer\LogMgr.obj"
+         "D:\code\My-practice-code\code\AtsEncTest\\temp\Debug\ATSServer\stdafx.obj"
+         "D:\code\My-practice-code\code\AtsEncTest\\temp\Debug\ATSServer\ThreadMgr.obj"
+         ATSServer.vcxproj -> D:\code\My-practice-code\code\AtsEncTest\\bin\ATSServerd.exe
+       PostBuildEvent:
+         copy /Y "..\3rdpart\hdb\libmysql.dll" "D:\code\My-practice-code\code\AtsEncTest\bin\"
+         copy /Y "..\3rdpart\hdb\hdbd.dll" "D:\code\My-practice-code\code\AtsEncTest\bin\"
+         copy /Y "..\3rdpart\WSLog\WSLogd.dll" "D:\code\My-practice-code\code\AtsEncTest\bin\"
+         :VCEnd
+         已复制         1 个文件。
+         已复制         1 个文件。
+         已复制         1 个文件。
+       FinalizeBuildStatus:
+         正在删除文件“D:\code\My-practice-code\code\AtsEncTest\\temp\Debug\ATSServer\ATSServer.unsuccessfulbuild”。
+         正在对“D:\code\My-practice-code\code\AtsEncTest\\temp\Debug\ATSServer\ATSServer.lastbuildstate”执行 Touch 任务。
+     1>已完成生成项目“D:\code\My-practice-code\code\AtsEncTest\src\ATSServer\ATSServer.vcxproj”(build 个目标)的操作。
+
+生成成功。
+
+已用时间 00:00:12.45
