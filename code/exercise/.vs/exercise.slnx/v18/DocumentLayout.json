@@ -3,8 +3,8 @@
   "WorkspaceRootPath": "D:\\code\\My-practice-code\\code\\exercise\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{0E39E19E-9520-416E-95F0-E229CC70FC6B}|exercise.vcxproj|D:\\code\\My-practice-code\\code\\exercise\\code\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{0E39E19E-9520-416E-95F0-E229CC70FC6B}|exercise.vcxproj|solutionrelative:code\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{0E39E19E-9520-416E-95F0-E229CC70FC6B}|exercise.vcxproj|D:\\code\\My-practice-code\\code\\exercise\\src\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0E39E19E-9520-416E-95F0-E229CC70FC6B}|exercise.vcxproj|solutionrelative:src\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
   "DocumentGroupContainers": [
@@ -20,14 +20,20 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "main.cpp",
-              "DocumentMoniker": "D:\\code\\My-practice-code\\code\\exercise\\code\\main.cpp",
-              "RelativeDocumentMoniker": "code\\main.cpp",
-              "ToolTip": "D:\\code\\My-practice-code\\code\\exercise\\code\\main.cpp",
-              "RelativeToolTip": "code\\main.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAIAAAAAAAAAA==",
+              "DocumentMoniker": "D:\\code\\My-practice-code\\code\\exercise\\src\\main.cpp",
+              "RelativeDocumentMoniker": "src\\main.cpp",
+              "ToolTip": "D:\\code\\My-practice-code\\code\\exercise\\src\\main.cpp",
+              "RelativeToolTip": "src\\main.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-10-22T15:30:35.149Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-08T15:07:45.574Z",
+              "IsPinned": true,
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
             }
           ]
         }
