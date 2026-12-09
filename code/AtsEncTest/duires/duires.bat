@@ -1,8 +1,6 @@
-@echo off
-setlocal enabledelayedexpansion
-::============================================
-::Ä¿Â¼
 
+@echo off 
+setlocal enabledelayedexpansion
 
 SET EXE=duires
 SET DIR=%CD%\´ò°ü
